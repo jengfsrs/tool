@@ -197,7 +197,11 @@ function signIn(up) {
       if (!b || !b.access_token) { ui.msg = 'Account made. Click the confirmation link in your email, then sign in here.'; return; }
       keep(b); me.email = email; saveMe(); ui.msg = '';
       if (window.PE_PAGE) PE_PAGE.reconnect();
-    }, function (e) { ui.msg = e.message || 'Sign-in failed.'; })
+    }, function (e) {
+      var m = e.message || '';
+      ui.msg = /fetch|load failed|network/i.test(m) ? 'You\'re offline.' : /invalid login/i.test(m) ? 'Wrong email or password. New here? Use Create account.' :
+        /not confirmed/i.test(m) ? 'This account still needs its email confirmed.' : /already registered/i.test(m) ? 'That email already has an account. Use Sign in.' : m || 'Sign-in failed.';
+    })
     .then(function () { ui.busy = false; paint(); if (window.PE_PAGE) PE_PAGE.render(); });
 }
 function signOut() {
