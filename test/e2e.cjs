@@ -1,5 +1,5 @@
 /* End to end in Chrome, after `python3 build.py`: two devices syncing through the stand-in Supabase, a third
-   importing an exported progress file, offline use after "Save offline", and an Anki download.
+   importing an exported progress file, and offline use after "Save offline".
    node test/e2e.cjs   (needs playwright-core; PW=<path to playwright-core>, CHROME=<chrome binary>) */
 const fs = require('fs'), path = require('path'), os = require('os'), assert = require('assert');
 const { chromium } = require(process.env.PW || 'playwright-core');
@@ -77,14 +77,20 @@ const dist = path.join(__dirname, '../dist');
   console.log('C imported', cKeys.length, 'keys');
   await C.p.click('.host-x');
 
-  // Anki deck downloads as a plain .apkg
-  await C.p.click('[data-act=home]').catch(() => {});
-  await C.p.click('[data-act=open-unit][data-unit="physiology-exam-4"]');
-  const [dl] = await Promise.all([C.p.waitForEvent('download'), C.p.click('[data-act=anki-download][data-scope=exam]')]);
-  assert.ok(/\.apkg$/.test(dl.suggestedFilename()), 'anki file name ' + dl.suggestedFilename());
-  console.log('Anki download', dl.suggestedFilename());
-
   // offline: the service worker takes over, "Save offline" for Physiology Exam 2, then no network
+  // settings menu: gear, review settings only on an exam page, no review card on topic pages, no Anki
+  await C.p.click('[data-act=home]').catch(() => {});
+  await C.p.click('[data-act=set-toggle]');
+  assert.ok(!(await C.p.$('[data-act=fsrs-settings]')), 'no review settings on home');
+  await C.p.click('[data-act=set-toggle]');
+  await C.p.click('[data-act=open-unit][data-unit="physiology-exam-4"]');
+  assert.ok(!(await C.p.$('[data-act=anki-download]')), 'no Anki button');
+  await C.p.click('[data-act=set-toggle]'); await C.p.click('[data-act=fsrs-settings]');
+  await C.p.waitForSelector('.fs-modal'); await C.p.click('[data-act=fsrs-settings-close] >> nth=-1');
+  await C.p.click('[data-act=open-subject] >> nth=0');
+  assert.ok(!(await C.p.$('.review-card')), 'no review card on a topic page');
+  await C.p.click('[data-act=to-unit]');
+  assert.ok(await C.p.$('.review-card'), 'review card on the exam page');
   await C.p.reload(); await C.p.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller, null, { timeout: 30000 });
   await account(C.p, 'offline');
   await C.p.click('[data-h=save][data-u="physiology-exam-2"]');

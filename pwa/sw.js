@@ -1,9 +1,9 @@
 /* Offline cache. build.py fills in VERSION and FILES (the shell: page, catalog, CSVs, lecture text, math.js,
-   icons), so every deploy gets a fresh shell cache. Media (slides, figures, guides, Anki decks, transcript PDFs)
+   icons), so every deploy gets a fresh shell cache. Media (slides, figures, guides, transcript PDFs)
    lives in one lasting cache, filled as it's opened or by "Save offline"; media.json lists a hash per file so a
    deploy drops only the copies that changed. */
 const VERSION='__VERSION__',CACHE='pe-shell-'+VERSION,MEDIA='pe-media',FILES=__FILES__;
-const isMedia=p=>/\/(slides|figures|guides|anki|transcripts)\//.test(p);
+const isMedia=p=>/\/(slides|figures|guides|transcripts)\//.test(p);
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))))});
 async function pruneMedia(){
   const shell=await caches.open(CACHE),r=await shell.match('media.json');if(!r)return;

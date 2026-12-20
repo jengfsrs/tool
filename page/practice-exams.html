@@ -822,6 +822,11 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
 .scale-row .seg button { flex: 1; font-variant-numeric: tabular-nums; }
 .scale-row .seg button:first-child, .scale-row .seg button:last-child { flex: 0 0 44px; font-size: 17px; line-height: 1; }
 .scale-row .seg button:disabled { opacity: 0.4; cursor: default; }
+/* settings menu rows that open a dialog (Review settings, Account and sync) */
+.menu-link { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 10px; text-align: left; background: none; border: 0; border-radius: 8px; padding: 8px 0; margin: 0; color: var(--text); font: inherit; cursor: pointer; }
+.menu-link:hover { background: var(--surface-2); }
+.menu-link small { display: block; font-size: 12px; color: var(--text-muted); margin-top: 1px; }
+.menu-chev { font-size: 20px; line-height: 1; color: var(--text-muted); }
 </style>
 
 <!--
@@ -2522,7 +2527,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
     var u = view.unit.unit, sm = view.exam.stream, q = view.exam.questions[0], remote = fsrsUI().remote;
     return themeOpen() +
       '<header class="page-head quiz-head"><div class="quiz-head-top"><div class="quiz-title">' + quizCrumbs() +
-        '<h1>' + esc(view.exam.title) + '</h1></div><div class="quiz-actions">' + streamToolsHTML() + calcToggleHTML() + settingsHTML() +
+        '<h1>' + esc(view.exam.title) + '</h1></div><div class="quiz-actions">' + calcToggleHTML() + settingsHTML() +
         '<button class="primaryLight small" data-act="exit">Exit review</button></div></div>' +
       '</header>' +
       '<div class="card">' +
@@ -2539,7 +2544,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
       .filter(function (m) { return m != null && m > now; }).sort(function (a, b) { return a - b; });
     if (lf.length) { var mins = lf[0] - now; later = plural(lf.length, 'learning card') + ' left, next in ' + (mins < 60 ? mins + ' min' : Math.round(mins / 60) + ' h') + '.'; }
     return '<div class="app themed" style="--cls:' + clsColor(view.unit.cls) + '">' +
-      '<div class="top-row"><button class="back-btn" data-act="exit">← Back</button><span class="top-tools">' + (canStreamUndo() ? streamToolsHTML(true) : '') + themeBtnHTML() + '</span></div>' +
+      '<div class="top-row"><button class="back-btn" data-act="exit">← Back</button><span class="top-tools">' + themeBtnHTML() + '</span></div>' +
       '<div class="card st-done"><h1>Congratulations!</h1><p>You\'ve finished ' + (t != null ? 'this topic' : 'this exam\'s reviews') + ' for now.</p>' +
         (later ? '<p class="meta">' + esc(later) + '</p>' : '') +
         '<div class="st-done-actions">' + (lf.length ? '<button class="primaryLight" data-act="stream-again">Check again</button>' : '') +
@@ -2672,7 +2677,6 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
     var examLine = x == null ? '' : x < today ? 'Exam was ' + dayLabel(x) : x === today ? 'Exam today' : 'Exam ' + dayLabel(x) + ' · ' + plural(x - today, 'day');
     var tools = '<span class="rv-tools"><button type="button" class="primaryLight small rv-btn" data-act="fsrs-browse" title="Browse cards" aria-label="Browse cards">' + ICON_BROWSE + '<span>Browse</span></button>' +
       '<button type="button" class="primaryLight small rv-btn" data-act="fsrs-stats" title="Statistics" aria-label="Statistics">' + ICON_STATS + '<span>Stats</span></button>' +
-      '<button type="button" class="set-toggle" data-act="fsrs-settings" aria-label="Review settings" title="Review settings">' + GEAR_ICON + '</button>' +
       '<button type="button" class="set-toggle rv-fold' + (shut ? ' shut' : '') + '" data-act="review-collapse" aria-expanded="' + !shut + '" aria-label="' + (shut ? 'Show' : 'Hide') + ' review" title="' + (shut ? 'Show' : 'Hide') + '">' + ICON_CHEV + '</button></span>';
     var info = '<details class="info-tip"><summary aria-label="How reviews work" title="How reviews work">i</summary><div class="info-pop">' +
       'Depth 1 questions become cards. Study runs until nothing is left for today: answer, then rate Hard, Good or Easy (a miss is Again). FSRS schedules each card just before you\'d forget it.</div></details>';
@@ -4457,7 +4461,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
 
   /* ---------- screens ---------- */
   // dark theme: each class color gets a lighter tint so stripes, badges and buttons stand out on the dark page
-  var DARK_CLS = { '#21314d': '#b8bec8', '#1f6f78': '#5cb8c2', '#4f7a28': '#8cbf5c', '#7a4b9a': '#b994d8', '#b5562b': '#e8936a' };
+  var DARK_CLS = { '#21314d': '#8fb3ee', '#1f6f78': '#5cb8c2', '#4f7a28': '#8cbf5c', '#7a4b9a': '#b994d8', '#b5562b': '#e8936a' };
   function clsColor(c) {
     var col = /^#[0-9a-fA-F]{3,8}$/.test(c.color || '') ? c.color : '#21314d';
     if (!isDark()) return col;
@@ -4470,7 +4474,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
       (act ? '<p><button class="primaryDark" data-act="' + act + '">' + esc(label) + '</button></p>' : '') + '</div>';
   }
   function renderHome() {
-    var html = '<div class="app wide"><div class="top-row home-top"><h1 class="home-title">Practice Exams</h1>' + themeBtnHTML() + '</div>';
+    var html = '<div class="app wide"><div class="top-row home-top"><h1 class="home-title">Jeng FSRS</h1>' + themeBtnHTML() + '</div>';
     if (catalogError) return html + messageCard('Couldn\'t load the exam list', 'Check your connection and try again.', 'retry-catalog', 'Try again') + '</div>';
     if (!catalog) return html + '<p class="meta">Loading…</p></div>';
     html += '<div class="class-list">' + catalog.classes.map(function (c) {
@@ -4635,7 +4639,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
     var topic = topics[ti] && topics[ti].name === view.group ? topics[ti] : { practice: [] };
     var list = topic.practice.map(function (p) { return findExam(p.id); }).filter(Boolean);
     var body;
-    if (list.length) body = reviewCardHTML(u, view.group) + '<div class="exam-grid">' + list.map(examCardHTML).join('') + '</div>' + weakSpotsHTML(u, view.group);
+    if (list.length) body = '<div class="exam-grid">' + list.map(examCardHTML).join('') + '</div>' + weakSpotsHTML(u, view.group);
     else if (view.loading) body = '<p class="meta">Loading…</p>';
     else if (topic.practice.length) body = messageCard('Couldn\'t load these exams', 'Check your connection and try again.', 'retry-unit', 'Try again');
     else body = '<div class="card empty"><div class="empty-title">No exams yet</div>' +
@@ -5065,7 +5069,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
         if (col[cu]) delete col[cu]; else col[cu] = 1;
         setFsrs({ collapsed: col }); render(); break;
       }
-      case 'fsrs-settings': view.fsrsSet = true; view.fsrsWErr = null; render(); break;
+      case 'fsrs-settings': view.menuOpen = false; view.fsrsSet = true; view.fsrsWErr = null; render(); break;
       case 'fsrs-stats': view.stats = { topic: view.screen === 'subject' ? view.group : null, range: 30 }; render(); break;
       case 'stats-close': view.stats = null; render(); break;
       case 'stx-tab': view.stats.tab = t.getAttribute('data-t'); render(); break;
@@ -5350,14 +5354,14 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
     var rows = stream ?
       setRow('toggle-remote', 'Anki remote mode', ui.remote, 'Show answer, then rate yourself. ' + esc(keyLabel(remoteKeys().flip)) + ' shows it. Keys are in Review settings.') +
         (units ? setRow('toggle-units', 'Ignore units', settings.ignoreUnits, 'Typing a unit on calculations is optional.') : '') +
-        '<button type="button" class="set-link" data-act="fsrs-settings">Review settings…</button>' :
+        '' :
       (base.review ? '' : setRow('toggle-grade', 'Grade immediately', settings.gradeNow)) +
         setRow('toggle-autonext', 'Auto-next', settings.autoNext, nextOff ? 'Turn on Grade immediately to use this.' : 'Moves on 600 ms after a correct answer.', nextOff) +
         (units ? setRow('toggle-units', 'Ignore units', settings.ignoreUnits, 'Typing a unit on calculations is optional.') : '') +
         (view.exam.depth === 1 || base.depth === 1 ? setRow('toggle-d1order', 'Lecture order', !!settings.d1Order, 'Depth 1 questions follow the order the lecture covers them, instead of shuffled.') : '');
     return '<span class="set-wrap"><button type="button" class="set-toggle' + (view.menuOpen ? ' on' : '') + '" data-act="set-toggle" aria-expanded="' + !!view.menuOpen + '" aria-label="Exam settings" title="Settings">' + GEAR_ICON + '</button>' +
       (view.menuOpen ? '<div class="set-pop" role="dialog" aria-label="Exam settings">' +
-        rows + (rows ? '<div class="options-menu-divider"></div>' : '') + themeRowHTML() + scaleRowHTML() + accountRowHTML() +
+        rows + (rows ? '<div class="options-menu-divider"></div>' : '') + themeRowHTML() + scaleRowHTML() + reviewRowHTML() + accountRowHTML() +
       '</div>' : '') + '</span>';
   }
   function themeRowHTML() {
@@ -5370,7 +5374,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
   // GitHub Pages site: Account (sign-in, offline, import) opens pwa/host.js's own dialog. claude.ai artifacts: Export progress
   // saves every synced key as a file the Pages site imports (Jordan 2026-12-20)
   function accountRowHTML() {
-    if (window.PE_HOST) return '<div class="theme-row"><span>Account</span><button type="button" class="primaryLight small" data-act="host-account">' + esc(PE_HOST.label ? PE_HOST.label() : 'Sync and offline') + '</button></div>';
+    if (window.PE_HOST) return '<div class="options-menu-divider"></div><button type="button" class="menu-link" data-act="host-account"><span>Account and sync<small>' + esc(PE_HOST.label ? PE_HOST.label() : '') + '</small></span><span class="menu-chev" aria-hidden="true">›</span></button>';
     if (!window.claude) return '';
     return '<div class="theme-row"><span>Progress</span><button type="button" class="primaryLight small" data-act="export-progress">Export progress</button></div>' +
       (view.exportText ? '<div class="theme-row"><textarea readonly rows="3" style="width:100%" aria-label="Progress file">' + esc(view.exportText) + '</textarea></div><div class="theme-row"><span class="meta">Copy all of it into a .json file.</span></div>' : '');
@@ -5384,8 +5388,14 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
   }
   // the page-level appearance button (home, topics, topic, results, review); exams use the gear pop-up instead
   function themeBtnHTML() {
-    return '<span class="set-wrap theme-btn"><button type="button" class="set-toggle' + (view.menuOpen ? ' on' : '') + '" data-act="set-toggle" aria-expanded="' + !!view.menuOpen + '" aria-label="Appearance" title="Appearance">' + (isDark() ? MOON_ICON : SUN_ICON) + '</button>' +
-      (view.menuOpen ? '<div class="set-pop theme-pop" role="dialog" aria-label="Appearance">' + themeRowHTML() + scaleRowHTML() + accountRowHTML() + '</div>' : '') + '</span>';
+    return '<span class="set-wrap theme-btn"><button type="button" class="set-toggle' + (view.menuOpen ? ' on' : '') + '" data-act="set-toggle" aria-expanded="' + !!view.menuOpen + '" aria-label="Settings" title="Settings">' + GEAR_ICON + '</button>' +
+      (view.menuOpen ? '<div class="set-pop theme-pop" role="dialog" aria-label="Settings">' + themeRowHTML() + scaleRowHTML() + reviewRowHTML() + accountRowHTML() + '</div>' : '') + '</span>';
+  }
+  // review (FSRS) settings for the exam that's open, from the settings menu (Jordan 2026-12-20: no gear on the review card)
+  function reviewRowHTML() {
+    var u = view.unit && view.unit.unit, here = view.screen === 'unit' || view.screen === 'subject' || (view.screen === 'quiz' && view.exam && view.exam.stream);
+    if (!u || !here || view.loading || !reviewOn(u)) return '';
+    return '<div class="options-menu-divider"></div><button type="button" class="menu-link" data-act="fsrs-settings"><span>Review settings<small>Exam date, retention, daily limits, keys</small></span><span class="menu-chev" aria-hidden="true">›</span></button>';
   }
   var SUN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   var MOON_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';

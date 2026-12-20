@@ -126,7 +126,7 @@ function ensureBox() {
 }
 function open() { ui.open = true; ui.msg = ''; paint(); loadOffline(); }
 function close() { ui.open = false; paint(); }
-function label() { return !READY ? 'Offline and import' : signedIn() ? 'Signed in' : 'Sign in to sync'; }
+function label() { return !READY ? 'Offline copies and importing progress' : signedIn() ? 'Signed in as ' + (me.email || 'you') : 'Not signed in. Progress stays on this device.'; }
 
 function syncHTML() {
   if (!READY) return '<p>Account sync isn\'t set up on this site yet. Progress is saved on this device.</p>';
@@ -143,7 +143,7 @@ function offlineHTML() {
   var o = ui.offline;
   if (!('caches' in window) || !navigator.serviceWorker) return '<p>This browser can\'t keep offline copies.</p>';
   if (!o) return '<p class="host-muted">Loading…</p>';
-  return '<p>Questions work offline everywhere. Save an exam to keep its slides, figures, guides and Anki deck too.</p><ul class="host-list">' +
+  return '<p>Questions work offline everywhere. Save an exam to keep its slides, figures and guides too.</p><ul class="host-list">' +
     o.units.map(function (u) {
       var p = ui.prog[u.id], have = u.have || 0, done = have >= u.files.length;
       var btn = p ? '<span class="host-muted">' + Math.round(100 * p.n / p.of) + '%</span>' :
@@ -153,7 +153,7 @@ function offlineHTML() {
     }).join('') + '</ul>' + (o.usage ? '<p class="host-muted" style="margin-top:10px">Using ' + mb(o.usage) + ' on this device.</p>' : '');
 }
 function moveHTML() {
-  return '<p>Bring over progress from the claude.ai exam pages: on each one, open the Appearance menu and press <b>Export progress</b>, then pick the saved files here. Importing the same file twice is safe; newer progress wins.</p>' +
+  return '<p>Bring over progress from the claude.ai exam pages: on each one, open the Appearance menu (sun icon) and press <b>Export progress</b>, then pick the saved files here. Importing the same file twice is safe; newer progress wins.</p>' +
     '<div class="host-row"><label class="btn-link primaryDark small" style="cursor:pointer">Import progress files<input id="host-file" type="file" accept=".json,application/json" multiple hidden></label>' +
     '<button type="button" class="primaryLight small" data-h="export">Export from this site</button></div>';
 }
@@ -164,8 +164,8 @@ function paint() {
   var tabs = [['sync', 'Sync'], ['offline', 'Offline'], ['move', 'Move progress']];
   var body = ui.tab === 'offline' ? offlineHTML() : ui.tab === 'move' ? moveHTML() : syncHTML();
   var keep = box.querySelector('input[type=email]'), em = keep && keep.value, pw = box.querySelector('input[type=password]'), pv = pw && pw.value;
-  box.innerHTML = '<div class="host-dlg" data-h="close-bg"><div class="host-card" role="dialog" aria-modal="true" aria-label="Account">' +
-    '<div class="host-head"><b>Account</b><button type="button" class="host-x" data-h="close" aria-label="Close">&times;</button></div>' +
+  box.innerHTML = '<div class="host-dlg" data-h="close-bg"><div class="host-card" role="dialog" aria-modal="true" aria-label="Account and sync">' +
+    '<div class="host-head"><b>Account and sync</b><button type="button" class="host-x" data-h="close" aria-label="Close">&times;</button></div>' +
     '<div class="host-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" aria-selected="' + (ui.tab === t[0]) + '" class="' + (ui.tab === t[0] ? 'on' : '') + '" data-h="tab" data-t="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' +
     '<div class="host-body">' + body + (ui.msg ? '<div class="host-msg" role="status">' + esc(ui.msg) + '</div>' : '') + '</div></div></div>';
   var e2 = box.querySelector('input[type=email]'), p2 = box.querySelector('input[type=password]');
@@ -232,7 +232,7 @@ function loadOffline() {
   Promise.all([fetch('offline.json').then(function (r) { return r.json(); }), caches.open(MEDIA)]).then(function (r) {
     var o = r[0], c = r[1];
     return c.keys().then(function (ks) {
-      var have = {}; ks.forEach(function (q) { have[new URL(q.url).pathname.replace(/^.*?\/(?=(slides|figures|guides|anki|transcripts)\/)/, '')] = 1; });
+      var have = {}; ks.forEach(function (q) { have[new URL(q.url).pathname.replace(/^.*?\/(?=(slides|figures|guides|transcripts)\/)/, '')] = 1; });
       o.units.forEach(function (u) { u.have = u.files.filter(function (f) { return have[f]; }).length; });
       ui.offline = o;
       return navigator.storage && navigator.storage.estimate ? navigator.storage.estimate().then(function (e) { o.usage = e.usage; }) : null;

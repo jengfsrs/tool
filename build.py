@@ -2,7 +2,7 @@
 
     python3 build.py
 
-content/   the served tree (catalog.json, questions/, sources/, slides/, figures/, guides/, transcripts/, anki/),
+content/   the served tree (catalog.json, questions/, sources/, slides/, figures/, guides/, transcripts/),
            written by tools/import_project.py
 page/      practice-exams.html, the exam page (shared with the claude.ai artifacts)
 pwa/       host.js (Supabase sync, downloads, Account dialog), config.js, sw.js, register.js, manifest, icons
@@ -18,7 +18,7 @@ root = os.path.dirname(os.path.abspath(__file__))
 C, W = root + '/content/', root + '/pwa/'
 out = root + '/dist/'
 read = lambda f: open(f, encoding='utf-8').read()
-MEDIA = ('slides/', 'figures/', 'guides/', 'anki/', 'transcripts/')
+MEDIA = ('slides/', 'figures/', 'guides/', 'transcripts/')
 
 shutil.rmtree(out, ignore_errors=True)
 shutil.copytree(C, out)
@@ -36,10 +36,10 @@ head = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
         '<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#21314d">'
         '<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">'
         '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">'
-        '<meta name="apple-mobile-web-app-title" content="Exams"><meta name="apple-mobile-web-app-status-bar-style" content="default">'
+        '<meta name="apple-mobile-web-app-title" content="Jeng FSRS"><meta name="apple-mobile-web-app-status-bar-style" content="default">'
         '<script src="config.js"></script><script src="host.js"></script>\n')
 assert page.lstrip().startswith('<title>'), 'page should start with its <title>'
-page = re.sub(r'<title>[^<]*</title>', '<title>Practice Exams</title>', page, count=1)
+page = re.sub(r'<title>[^<]*</title>', '<title>Jeng FSRS</title>', page, count=1)
 i = page.index('</style>') + len('</style>')
 page = head + page[:i] + '\n</head><body>' + page[i:] + '\n<script>' + read(W + 'register.js').replace('</script', '<\\/script') + '</script>\n</body></html>\n'
 open(out + 'index.html', 'w', encoding='utf-8').write(page)
@@ -76,7 +76,6 @@ for c in cat['classes']:
                         for n in x.get('s', []): files.add('slides/%s/%02d.jpg' % (x['k'], n))
             for f in (t.get('guide'), (t.get('guide') or '')[:-4] + '.json' if t.get('guide') else None, t.get('transcriptPdf')):
                 if f: files.add(f)
-        if u.get('anki', {}).get('url'): files.add(u['anki']['url'])
         files = sorted(f for f in files if f in media)
         if files:
             units.append({'id': u['id'], 'title': u.get('title') or (c['name'] + ' ' + u['name']), 'files': files,

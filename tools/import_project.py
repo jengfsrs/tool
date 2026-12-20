@@ -4,12 +4,13 @@
 
 Port of exam/build_site.py for one site holding every exam. Differences: images are written as plain
 files (slides/<key>/NN.jpg, figures/<name>) instead of base64 packs, catalog.assets = "files" tells the page
-so, and each exam's Anki deck ships as anki/<exam id>.apkg (catalog unit.anki.url). Study-guide page packs
+so. Study-guide page packs
 (guides/<key>.json) stay packs because the page's guide viewer reads them that way.
 
 Images are re-saved at their served size (slides 1280 px JPEG q72, figures 1600 px JPEG q82 unless the
 original is smaller), so the repo never holds full-size originals. Unchanged files are left alone so git
-only sees real changes. The page itself (exam/practice-exams.html) goes to page/practice-exams.html.
+only sees real changes. The page (page/practice-exams.html) lives in this repo since 2026-12-20 and is not copied.
+Anki decks are not shipped (Jordan 2026-12-20).
 """
 import csv, hashlib, io, json, os, re, shutil, subprocess, sys, tempfile
 from PIL import Image
@@ -55,24 +56,6 @@ cat = json.load(open(EXAM + '/catalog.json'))
 cat.pop('_readme', None)
 cat['assets'] = 'files'
 ids = set()
-
-# Anki: the whole-exam deck per exam, as a plain .apkg
-for c in cat['classes']:
-    for u in c['exams']:
-        adir = EXAM + '/anki/out/' + u['id']
-        if not os.path.exists(adir + '/manifest.json'): continue
-        am = json.load(open(adir + '/manifest.json'))
-        newest = 0
-        for key, e in am['topics'].items():
-            t = next((t for t in u.get('topics', []) if t['name'] == e['topic']), None)
-            if not t: problems.append('anki deck for unknown topic ' + e['topic']); continue
-            st = json.load(open(EXAM + '/anki/state/' + key + '.json'))
-            upd = max((r['mod'] for r in st['cards'].values()), default=0)
-            newest = max(newest, upd)
-            t['anki'] = {'version': e['version'], 'cards': e['cards'], 'date': e['date'], 'updated': upd}
-        rel = 'anki/' + u['id'] + '.apkg'
-        if copy(adir + '/exam.apkg', rel):
-            u['anki'] = {'url': rel, 'version': am['version'], 'cards': am['cards'], 'date': am['date'], 'updated': newest}
 
 # cross-lecture refs: other lectures' slides a question cites ("x" entries)
 site_keys = [t['source'] for c in cat['classes'] for u in c['exams'] for t in u.get('topics', []) if t.get('source')]
@@ -138,7 +121,5 @@ for dp, _, fs in os.walk(OUT):
     for f in fs:
         rel = os.path.relpath(dp + '/' + f, OUT)
         if rel not in written: os.remove(dp + '/' + f); gone += 1
-os.makedirs(REPO + '/page', exist_ok=True)
-shutil.copy(EXAM + '/practice-exams.html', REPO + '/page/practice-exams.html')
 size = sum(os.path.getsize(OUT + '/' + r) for r in written)
 print('%d files, %.1f MB, %d removed' % (len(written), size / 1e6, gone))

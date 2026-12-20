@@ -20,7 +20,7 @@ test('signed out: db and user are null, downloads exist, sync not set up stays d
   assert.equal(await g.claude.use('db'), null);
   assert.equal(await g.claude.use('user'), null);
   assert.ok((await g.claude.use('downloads')).save);
-  assert.equal(g.PE_HOST.label(), 'Offline and import');
+  assert.match(g.PE_HOST.label(), /Offline copies/);
 });
 
 test('signed in: set then get round-trips, newer wins, paging past 1000 rows', async () => {

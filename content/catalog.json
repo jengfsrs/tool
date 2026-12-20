@@ -505,13 +505,7 @@
        "source": "intro-endocrine-hpa",
        "guide": "guides/intro-endocrine-hpa.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/intro-endocrine-hpa.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 93,
-        "date": "2026-12-10",
-        "updated": 1796915975
-       }
+       "transcriptPdf": "transcripts/intro-endocrine-hpa.pdf"
       },
       {
        "name": "Growth Hormone and Prolactin",
@@ -538,13 +532,7 @@
        "source": "gh-prl",
        "guide": "guides/gh-prl.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/gh-prl.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 57,
-        "date": "2026-12-10",
-        "updated": 1796915983
-       }
+       "transcriptPdf": "transcripts/gh-prl.pdf"
       },
       {
        "name": "Insulin and Glucagon",
@@ -571,13 +559,7 @@
        "source": "insulin-glucagon",
        "guide": "guides/insulin-glucagon.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/insulin-glucagon.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 73,
-        "date": "2026-12-10",
-        "updated": 1796915990
-       }
+       "transcriptPdf": "transcripts/insulin-glucagon.pdf"
       },
       {
        "name": "Adrenal and Thyroid",
@@ -614,13 +596,7 @@
        "source": "adrenal-thyroid",
        "guide": "guides/adrenal-thyroid.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/adrenal-thyroid.pdf",
-       "anki": {
-        "version": 3,
-        "cards": 84,
-        "date": "2026-12-10",
-        "updated": 1796916000
-       }
+       "transcriptPdf": "transcripts/adrenal-thyroid.pdf"
       },
       {
        "name": "Reproduction",
@@ -652,13 +628,7 @@
        "source": "reproduction",
        "guide": "guides/reproduction.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/reproduction.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 63,
-        "date": "2026-12-10",
-        "updated": 1796916013
-       }
+       "transcriptPdf": "transcripts/reproduction.pdf"
       },
       {
        "name": "Pregnancy",
@@ -690,13 +660,7 @@
        "source": "pregnancy",
        "guide": "guides/pregnancy.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/pregnancy.pdf",
-       "anki": {
-        "version": 3,
-        "cards": 66,
-        "date": "2026-12-10",
-        "updated": 1796916017
-       }
+       "transcriptPdf": "transcripts/pregnancy.pdf"
       },
       {
        "name": "Control of Digestion",
@@ -728,13 +692,7 @@
        "source": "control-of-digestion",
        "guide": "guides/control-of-digestion.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/control-of-digestion.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 51,
-        "date": "2026-12-10",
-        "updated": 1796916022
-       }
+       "transcriptPdf": "transcripts/control-of-digestion.pdf"
       },
       {
        "name": "Oral and Gastric Phases of Digestion",
@@ -771,13 +729,7 @@
        "source": "oral-gastric-phases",
        "guide": "guides/oral-gastric-phases.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/oral-gastric-phases.pdf",
-       "anki": {
-        "version": 5,
-        "cards": 91,
-        "date": "2026-12-10",
-        "updated": 1796916027
-       }
+       "transcriptPdf": "transcripts/oral-gastric-phases.pdf"
       },
       {
        "name": "Intestinal Phases of Digestion and Absorption",
@@ -814,13 +766,7 @@
        "source": "intestinal-phases",
        "guide": "guides/intestinal-phases.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/intestinal-phases.pdf",
-       "anki": {
-        "version": 1,
-        "cards": 93,
-        "date": "2026-12-12",
-        "updated": 1797105048
-       }
+       "transcriptPdf": "transcripts/intestinal-phases.pdf"
       },
       {
        "name": "Colonic Phase of Digestion",
@@ -852,24 +798,11 @@
        "source": "colonic-phase",
        "guide": "guides/colonic-phase.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/colonic-phase.pdf",
-       "anki": {
-        "version": 1,
-        "cards": 42,
-        "date": "2026-12-12",
-        "updated": 1797104710
-       }
+       "transcriptPdf": "transcripts/colonic-phase.pdf"
       }
      ],
      "review": true,
-     "examDate": "2027-01-05",
-     "anki": {
-      "url": "anki/physiology-exam-4.apkg",
-      "version": 12,
-      "cards": 713,
-      "date": "2026-12-12",
-      "updated": 1797105048
-     }
+     "examDate": "2027-01-05"
     },
     {
      "id": "physiology-exam-5",
@@ -1257,13 +1190,7 @@
          "file": "questions/lymphatic-system-lab-depth-3.csv"
         }
        ],
-       "source": "lymphatic-lab",
-       "anki": {
-        "version": 2,
-        "cards": 43,
-        "date": "2026-12-09",
-        "updated": 1796832906
-       }
+       "source": "lymphatic-lab"
       },
       {
        "name": "Blood Cells",
@@ -1290,13 +1217,7 @@
        "source": "blood-cells",
        "guide": "guides/blood-cells.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/blood-cells.pdf",
-       "anki": {
-        "version": 5,
-        "cards": 66,
-        "date": "2026-12-10",
-        "updated": 1796916107
-       }
+       "transcriptPdf": "transcripts/blood-cells.pdf"
       },
       {
        "name": "Blood Cells (Lab)",
@@ -1320,13 +1241,7 @@
          "file": "questions/blood-cells-lab-depth-3.csv"
         }
        ],
-       "source": "blood-cells-lab",
-       "anki": {
-        "version": 3,
-        "cards": 34,
-        "date": "2026-12-09",
-        "updated": 1796832919
-       }
+       "source": "blood-cells-lab"
       },
       {
        "name": "Blood Cell Formation",
@@ -1353,13 +1268,7 @@
        "source": "blood-cell-formation",
        "guide": "guides/blood-cell-formation.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/blood-cell-formation.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 56,
-        "date": "2026-12-10",
-        "updated": 1796916116
-       }
+       "transcriptPdf": "transcripts/blood-cell-formation.pdf"
       },
       {
        "name": "Blood Cell Formation (Lab)",
@@ -1383,13 +1292,7 @@
          "file": "questions/blood-cell-formation-lab-depth-3.csv"
         }
        ],
-       "source": "blood-cell-formation-lab",
-       "anki": {
-        "version": 2,
-        "cards": 28,
-        "date": "2026-12-09",
-        "updated": 1796832933
-       }
+       "source": "blood-cell-formation-lab"
       },
       {
        "name": "Digestive System",
@@ -1416,13 +1319,7 @@
        "source": "digestive-system",
        "guide": "guides/digestive-system.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/digestive-system.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 63,
-        "date": "2026-12-10",
-        "updated": 1796916125
-       }
+       "transcriptPdf": "transcripts/digestive-system.pdf"
       },
       {
        "name": "Digestive System (Lab)",
@@ -1446,13 +1343,7 @@
          "file": "questions/digestive-system-lab-depth-3.csv"
         }
        ],
-       "source": "digestive-system-lab",
-       "anki": {
-        "version": 4,
-        "cards": 50,
-        "date": "2026-12-09",
-        "updated": 1796832947
-       }
+       "source": "digestive-system-lab"
       },
       {
        "name": "Accessory Glands of the GI Tract",
@@ -1484,13 +1375,7 @@
        "source": "accessory-glands",
        "guide": "guides/accessory-glands.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/accessory-glands.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 64,
-        "date": "2026-12-10",
-        "updated": 1796916139
-       }
+       "transcriptPdf": "transcripts/accessory-glands.pdf"
       },
       {
        "name": "Accessory Glands of the GI Tract (Lab)",
@@ -1514,13 +1399,7 @@
          "file": "questions/accessory-glands-lab-depth-3.csv"
         }
        ],
-       "source": "accessory-glands-lab",
-       "anki": {
-        "version": 3,
-        "cards": 42,
-        "date": "2026-12-09",
-        "updated": 1796832967
-       }
+       "source": "accessory-glands-lab"
       },
       {
        "name": "Urinary System",
@@ -1547,13 +1426,7 @@
        "source": "urinary-system",
        "guide": "guides/urinary-system.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/urinary-system.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 77,
-        "date": "2026-12-10",
-        "updated": 1796916155
-       }
+       "transcriptPdf": "transcripts/urinary-system.pdf"
       },
       {
        "name": "Urinary System (Lab)",
@@ -1577,13 +1450,7 @@
          "file": "questions/urinary-system-lab-depth-3.csv"
         }
        ],
-       "source": "urinary-system-lab",
-       "anki": {
-        "version": 2,
-        "cards": 66,
-        "date": "2026-12-09",
-        "updated": 1796832981
-       }
+       "source": "urinary-system-lab"
       },
       {
        "name": "Skin",
@@ -1610,13 +1477,7 @@
        "source": "skin",
        "guide": "guides/skin.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/skin.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 63,
-        "date": "2026-12-10",
-        "updated": 1796916170
-       }
+       "transcriptPdf": "transcripts/skin.pdf"
       },
       {
        "name": "Skin (Lab)",
@@ -1640,13 +1501,7 @@
          "file": "questions/skin-lab-depth-3.csv"
         }
        ],
-       "source": "skin-lab",
-       "anki": {
-        "version": 3,
-        "cards": 71,
-        "date": "2026-12-09",
-        "updated": 1796832996
-       }
+       "source": "skin-lab"
       },
       {
        "name": "Oral Cavity I",
@@ -1673,13 +1528,7 @@
        "source": "oral-cavity-i",
        "guide": "guides/oral-cavity-i.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/oral-cavity-i.pdf",
-       "anki": {
-        "version": 4,
-        "cards": 55,
-        "date": "2026-12-10",
-        "updated": 1796916183
-       }
+       "transcriptPdf": "transcripts/oral-cavity-i.pdf"
       },
       {
        "name": "Oral Cavity II",
@@ -1706,24 +1555,11 @@
        "source": "oral-cavity-ii",
        "guide": "guides/oral-cavity-ii.pdf",
        "transcript": true,
-       "transcriptPdf": "transcripts/oral-cavity-ii.pdf",
-       "anki": {
-        "version": 2,
-        "cards": 61,
-        "date": "2026-12-10",
-        "updated": 1796916194
-       }
+       "transcriptPdf": "transcripts/oral-cavity-ii.pdf"
       }
      ],
      "review": true,
-     "examDate": "2027-01-12",
-     "anki": {
-      "url": "anki/histology-exam-3.apkg",
-      "version": 16,
-      "cards": 839,
-      "date": "2026-12-10",
-      "updated": 1796916194
-     }
+     "examDate": "2027-01-12"
     }
    ]
   },

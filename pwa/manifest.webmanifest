@@ -1,6 +1,6 @@
 {
-  "name": "Practice Exams",
-  "short_name": "Exams",
+  "name": "Jeng FSRS",
+  "short_name": "Jeng FSRS",
   "description": "Practice exams with spaced review, synced across devices.",
   "start_url": "./",
   "scope": "./",
