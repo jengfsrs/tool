@@ -1,0 +1,451 @@
+{
+"lecture": "Respiratory Mechanics",
+"paras": [
+{
+"h": "Overview",
+"t": "Respiratory is divided into two parts. The first part, which we'll do over the next two days, is **mechanics**. The second part is **gas exchange** and control. There are eight hours in all, split fairly equally. There's one notes file for mechanics; I may have posted it twice, but it's the same file. There are objectives. I'd encourage you to study first, then go back to the objectives and see if you hit the right topics."
+},
+{
+"h": "Overview",
+"t": "There is a property of the lungs called **elastance**. In cardiovascular they talked about **compliance**: how stiff something is. **Elastance is the reciprocal of compliance.** High compliance means it's not stiff, it's easy to stretch. High elastance means it's difficult to stretch. Pulmonary people use the term elastance."
+},
+{
+"h": "Functions of the pulmonary system",
+"t": "The primary function is **ventilation**, to regulate **oxygen and carbon dioxide**. Over the next four days I'll try to convince you that **CO2 is probably the major regulated variable**. But we make CO2 by consuming oxygen, so when we regulate one, we're regulating the other."
+},
+{
+"h": "Functions of the pulmonary system",
+"t": "The pulmonary blood flow is there to **match your oxygen consumption with your CO2 production**. Sitting in a chair: low O2 demand, low CO2 production, low respiratory function. Start exercising and all of these increase. What we're going to see is that **the ventilation to perfusion ratio is the key to lung function**. Perfusion is the blood flow coming into the lung; it's how CO2 made in the body gets to the lung and how oxygen gets from the lung into the body. Next week, in gas exchange, we'll see there's an ideal ratio."
+},
+{
+"h": "Functions of the pulmonary system",
+"t": "Oxygen and CO2 are carried in the blood very differently. **Oxygen is carried mostly on hemoglobin**; **CO2 is mostly converted to bicarbonate** and carried as a dissolved solute."
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "I call these secondary roles (I made up the term):"
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "**Blood reservoir.** The lungs are very compliant (cardiovascular people's term) or have low elastance (pulmonary people's term), so they're easy to distend and they pool blood. Going from supine to standing shifts this blood.",
+"li": true
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "**Blood filter.** The lungs receive, for practical purposes, the **entire cardiac output**, because the right and left heart are **in series, not in parallel**. Anything that goes to the left ventricle has to come out of the right ventricle. So the lung filters small clots, air and fat emboli.",
+"li": true
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "Air: pressure in the veins of the neck can be **below zero** (zero = atmospheric), because hydrostatic pressure is ρgh relative to the heart and the neck is above it. A puncture there can suck air into the vasculature. Central venous pressure is usually a little above zero.",
+"li": true
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "Fat doesn't dissolve in the liquid phase of blood, so fat emboli get filtered too.",
+"li": true
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "It's a matter of size. A large clot, usually from the leg, lodging in the lung (**pulmonary embolism**) can be devastating. Most clots that form and break off are small, get trapped in the lung and are degraded.",
+"li": true
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "**Epithelial barrier.** The epithelium lining the airways, with tight junctions, is a barrier against everything nasty you inhale.",
+"li": true
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "**Endothelial (hormone) functions.** Endothelial cells release things like endothelin and nitric oxide, and they modify hormones. **Angiotensin I is converted to angiotensin II by ACE mainly in the lung.** Nothing is special about lung endothelium: most endothelial cells have ACE. It happens in the lung **only because of the anatomy**: the entire blood supply passes through it, so it's the blood's first real chance to meet endothelium. [He said \"angiotensinogen to angiotensin\"; ACE converts angiotensin I to angiotensin II.]",
+"li": true
+},
+{
+"h": "Functions of the pulmonary system › Secondary functions",
+"t": "None of these are rate-limiting at rest. You get along fine with half a lung (the Pope had part of a lung removed). In extreme conditions they can become rate-limiting."
+},
+{
+"h": "Airways",
+"t": "We focus on the lungs, but air has to get there. **Sleep apnea** is a problem with the upper airway at the back of the throat. The nose flares with breathing; spinal cord injury can lose that too. I don't know how important it is in humans; it may be vestigial."
+},
+{
+"h": "Airways",
+"t": "The **trachea is lined by cartilage**: very stiff, like a metal tube, hard to crush, so it's rarely rate-limiting. Past the trachea, the **large bronchi** are more crushable, but problems there are rare. They're huge, like the aorta in the circulation."
+},
+{
+"h": "Airways",
+"t": "From the nose down to the start of the lungs there is **no gas exchange**; the walls are too thick. The business end is the **alveoli**."
+},
+{
+"h": "Airways",
+"t": "The airway is **not a circuit, it's a blind sac**. You breathe in and out along the same pathway. Blood leaves the heart, goes through the periphery and comes back; air doesn't. So at the end of inspiration the conducting tubes hold atmospheric air, and at the end of expiration they hold alveolar air, and the two intermix. That's **dead space**: areas not engaged in gas exchange. The bigger the dead space, the more air low in O2 and high in CO2 mixes with the air brought in on inspiration."
+},
+{
+"h": "Airways",
+"t": "What matters is **not how much air you breathe, but how much gets into the alveoli**. If disease or a respirator increases dead space, you have to increase ventilation to compensate. The alveoli are completely surrounded by pulmonary capillaries; that's where O2 comes in and CO2 leaves."
+},
+{
+"h": "Game plan",
+"t": "**Spirometry**: where all the lung-specific terms come from (tidal volume, dead space, and so on), and how we assess lung function.",
+"li": true
+},
+{
+"h": "Game plan",
+"t": "**Pulmonary blood flow**: you need enough blood flow to use the air; the balance between ventilation and blood flow is key. Mostly a review of the last three weeks (resistance, vascular control). The lungs are very compliant (low elastance), so as cardiac output increases, resistance falls almost to match it. The primary determinant of resistance is **radius**, because it's raised to the fourth power. Raising pressure even a little dilates the vessels, almost like an autoregulatory response.",
+"li": true
+},
+{
+"h": "Game plan",
+"t": "**The pressures driving ventilation**: what's unique about moving air.",
+"li": true
+},
+{
+"h": "Game plan",
+"t": "Thursday: **pathophysiology**. Two basic disease states: **restrictive** (something makes the lung stiff, so you can't expand it to take in air) and **obstructive** (problems with the airways). **Asthma is obstructive**: nothing wrong with the lungs per se, it's an airway resistance problem. Spirometry is how we assess both.",
+"li": true
+},
+{
+"h": "Ventilatory mechanics",
+"t": "The high school model: two balloons in a sealed jar with a rubber bottom. Pull the bottom (the diaphragm) down and the volume in the jar gets bigger. In a sealed container, **bigger volume means lower pressure** (pressure and volume are inversely related; the product is what matters). The balloons (lungs) are open to the atmosphere, roughly zero, and very compliant. Outside them the pressure goes negative, so inside minus outside is positive, and that **positive gradient expands the lungs**."
+},
+{
+"h": "Ventilatory mechanics",
+"t": "In the body, the chest is a space surrounded by the ribs. During **inspiration** we contract and **lower the diaphragm** and **move the chest wall out**. Think of a **bucket handle**: raising the handle sweeps out a bigger volume. Both moves make the thorax bigger; it's sealed, so pressure inside falls, and that gradient draws air in. **Expiration** reverses it: the diaphragm relaxes and comes back up, and muscles can pull the ribs back down."
+},
+{
+"h": "Ventilatory mechanics › Respiratory muscles",
+"t": "Call it three sets:"
+},
+{
+"h": "Ventilatory mechanics › Respiratory muscles",
+"t": "**Diaphragm.** At rest it's the only thing you use. It's **dome-shaped and flattens when it contracts**; losing the dome increases chest volume. Quiet breathing with the diaphragm alone is **diaphragmatic breathing**.",
+"li": true
+},
+{
+"h": "Ventilatory mechanics › Respiratory muscles",
+"t": "**External intercostals**: inspiratory; contract to **raise the ribs**. (Not an anatomy class: just know there are skeletal muscles that raise the ribs.)",
+"li": true
+},
+{
+"h": "Ventilatory mechanics › Respiratory muscles",
+"t": "**Internal intercostals**: **bring the ribs back down**. Muscles can only shorten, so you need one set to raise and one to lower.",
+"li": true
+},
+{
+"h": "Ventilatory mechanics › Respiratory muscles",
+"t": "With exercise you go to active breathing: you raise the ribs and also force them down. Take a maximal breath and force it out and you can feel it."
+},
+{
+"h": "Spirometry › The water spirometer",
+"t": "You'll never see one, but all the terminology came from it. An inverted bell in a container of water with two one-way tubes, one in and one out. Breathe in from it and out into it, and the bell rises and falls; a string connects it to a pen on a rotating drum."
+},
+{
+"h": "Spirometry › The water spirometer",
+"t": "The key point: **the zero is arbitrary**. **A spirometer only measures the movement of air**, not the volume of air in the lungs. We don't know there are 5 liters of air in the lungs; we only know we move 5 liters in a minute. Spirometers measure air movement, not volume. \"That's like question number 12. I think the answer is C. Don't write that down.\""
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "\"From the two hours of lecture today, this is by far the most important chart.\""
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Residual volume (RV)**: air left after a maximal exhalation. It is never zero. Like the heart, which can't collapse its walls against each other at maximal contractility, you can contract the internal intercostals as hard as you like and not get all the air out. That's a good thing: **collapsed alveoli are very difficult to reinflate**. **We cannot measure residual volume** with a spirometer.",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Tidal volume (VT)**: the air taken in on each breath.",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Inspiratory reserve volume (IRV)**: additional air you can take in after a normal tidal breath (like the diastolic reserve in the heart).",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Inspiratory capacity (IC) = VT + IRV**: the total amount you can breathe in. **A capacity always includes at least two volumes.**",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Expiratory reserve volume (ERV)**: from the end of a normal tidal expiration down to residual volume (like the systolic reserve). We don't know its absolute position, only that we can move this extra air.",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Functional residual capacity (FRC) = ERV + RV**: the starting point of normal breathing, where your lungs sit after you breathe out passively. **A spirometer cannot measure FRC**, because it includes residual volume. We know when we're at it, not its absolute value.",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Total lung capacity (TLC)**: all the air the lungs can hold; contains all the other volumes. **Not measurable by spirometry** (includes RV).",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "**Forced vital capacity (FVC)**: the total volume you can move, starting at total lung capacity and ending at residual volume, with a maximal inspiration and then forcing air out with the internal intercostals. In theory it's the **maximum tidal volume**, but that takes huge effort; running to win a 400 meter race you'd come close.",
+"li": true
+},
+{
+"h": "Spirometry › Lung volumes and capacities",
+"t": "In disease, residual volume can change (lungs become very stiff, highly elastant), and total lung capacity can change: **in emphysema the chest wall and lungs become very compliant** (non-elastic) and stretch out."
+},
+{
+"h": "Spirometry › Timed expiration",
+"t": "Even more important, I can measure **how long it takes to expire the air**. Two things determine any flow: the **pressure gradient** and the **resistance** (radius to the fourth power). \"This would be question 22 on the exam Friday, I think.\" The pressure gradient for expiration is essentially fixed: you can't exceed a certain value however hard you try, because, as with venous return, overdoing it just collapses the airways. So **the time to expire is primarily a measure of airway resistance**. The total volume moved gives an idea of **restrictive** disease; **the rate of forced expiration gives an idea of obstructive** disease."
+},
+{
+"h": "Spirometry › The table of terms",
+"t": "The asterisk marks the ones you **can't measure with a spirometer**, because those capacities contain the residual volume. The numbers are typical, not magic. **Size determines lung function**: mainly **height**, plus a **sex difference** (for the same height, females differ slightly from males). Spirometers have this built in and report your values **relative to a predicted normal**. These are terms you need to know, including which ones are affected by residual volume."
+},
+{
+"h": "Spirometry › The table of terms",
+"t": "The bar version of the same chart: total lung capacity breaks into **inspiratory capacity** and **functional residual capacity**, and FRC contains residual volume."
+},
+{
+"h": "Pulmonary blood flow",
+"t": "Mostly review. The key is the **bulk flow law**: **flow is proportional to the pressure gradient and inversely proportional to resistance**. Blood flow in the lungs works like any other bed; what's unique is the pressure gradient and the resistance."
+},
+{
+"h": "Pulmonary blood flow",
+"t": "Of everything in the resistance equation, we really care about **radius**, raised to the fourth power: **doubling the radius changes resistance 16-fold**. Viscosity depends mainly on **red blood cells** (anemia lowers it, polycythemia raises it), but we don't adjust resistance physiologically by changing red cell count. Vessel length changes from birth to now, but not quickly or physiologically. **Adding parallel pathways always decreases resistance**; how much depends on the resistance of the new pathway. [Long aside about pi day and his birthday omitted.]"
+},
+{
+"h": "Pulmonary blood flow",
+"t": "Because the lungs are very compliant (low elastance), increasing flow raises pressure a little, the vessels **dilate passively**, and resistance falls: almost autoregulatory."
+},
+{
+"h": "Pulmonary blood flow › Series circuit and pressures",
+"t": "The pulmonary and systemic circulations are **in series**, so anything that interferes with the right ventricle eventually affects the left; pulmonary obstruction and congestion back up."
+},
+{
+"h": "Pulmonary blood flow › Series circuit and pressures",
+"t": "Systemic: mean arterial pressure about **93–95 mmHg** (from 120/80), right atrial pressure about 2, so the gradient is about **93 mmHg**.",
+"li": true
+},
+{
+"h": "Pulmonary blood flow › Series circuit and pressures",
+"t": "Pulmonary: mean pulmonary arterial pressure about **15 mmHg**, left atrial pressure about **5**, so the gradient is about **10 mmHg**.",
+"li": true
+},
+{
+"h": "Pulmonary blood flow › Series circuit and pressures",
+"t": "**Practically 100% of cardiac output goes through the lungs** (a little doesn't, we'll get to that). So the whole cardiac output flows with about **one-ninth of the pressure gradient**. Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**. [He said \"one-tenth\" first, then corrected to one-ninth; the slide example says 10 times.]"
+},
+{
+"h": "Pulmonary blood flow › Series circuit and pressures",
+"t": "**Right ventricular pressure is about 25/0** (maybe slightly below zero, since it's in the chest), versus about 120/0 for the left ventricle. **Pulmonary artery pressure is about 25/10**, versus **120/80** systemic."
+},
+{
+"h": "Pulmonary blood flow › Series circuit and pressures",
+"t": "**Pulmonary artery wedge pressure**: \"I'm not going to talk to you really about\" it. A catheter is jammed into the pulmonary circulation as far as it goes so there's no flow; no flow means no pressure drop, so it measures **left atrial pressure**, which determines filling of the left ventricle. It's an important but very invasive clinical technique. Normally right atrial pressure is used as the index. [He said he'll crop this slide out someday.]"
+},
+{
+"h": "Pulmonary blood flow › Pulmonary vs bronchial circulation",
+"t": "The **pulmonary artery** branches into capillaries around the alveoli. It is **the only artery with relatively low O2 and high CO2**: it carries **systemic venous blood**. Blood exchanges CO2, picks up O2, and returns to the left heart in the **pulmonary veins**, oxygenated and relatively depleted of CO2 (there's always some CO2; acid-base comes in renal). \"If I were drawing this diagram, I would have made this blue and this red.\""
+},
+{
+"h": "Pulmonary blood flow › Pulmonary vs bronchial circulation",
+"t": "The pulmonary circulation gets about **95% of the flow**. The **bronchial arteries** come from the **aorta** and supply the lung tissue itself with nutrients and oxygen: a few percent of cardiac output. Bronchial flow is part of the **normal shunt**: blood that goes through the lungs but **does not take part in gas exchange**."
+},
+{
+"h": "Pulmonary blood flow › Lymphatics",
+"t": "The lungs have a **very dense lymphatic system**. The lungs are very distensible, and we don't want fluid building up outside the cells. Pulmonary lymphatics remove excess extravascular fluid and also defend the lung: inhaled particles and infectious agents dumped into the interstitial fluid outside the alveoli are removed by lymph, not by the capillaries."
+},
+{
+"h": "Pulmonary blood flow › Recruitment and distension",
+"t": "In a normal lung not all pathways are open (like **skeletal muscle**, where only a fraction of capillaries are perfused at once). Two ways to lower resistance: **recruit** under-perfused vessels, or **dilate** (distend) the ones already open. Both happen in the lung; recruitment improves perfusion especially near the apex."
+},
+{
+"h": "Pulmonary blood flow › Lung volume and vascular resistance",
+"t": "Inspiring expands the alveoli, which **compresses the capillaries around them**, so resistance goes up. Forcing air out makes the alveoli smaller, which removes that compression but **increases compression on the vessels leading into and out of the capillaries** (small arterioles and venules), so resistance goes up again. The sweet spot, **minimum pulmonary vascular resistance, is at functional residual capacity**, where you end a passive breath. \"Mother nature is really clever.\""
+},
+{
+"h": "Pulmonary blood flow › Gravity",
+"t": "Because pulmonary pressures are so low (maximum only about 25), the **height of lung tissue above the heart becomes significant**. Going from apex to base, **blood flow increases**, because at the base total pressure is highest (right ventricular pressure plus hydrostatic pressure) and keeps vessels dilated. Higher up the hydrostatic pressure is much less; high enough, **alveolar pressure (atmospheric) exceeds arterial and venous pressure and the vessels collapse**, so flow at the apex is quite low. In most normal lungs apical flow is **not zero**: the vessels are greatly narrowed, not completely collapsed. When you need more gas exchange, **raising arterial pressure a little opens these vessels**, which is like recruiting new vessels."
+},
+{
+"h": "Pulmonary blood flow › Hypoxic vasoconstriction",
+"t": "A unique local control. In most systemic beds, **hypoxia causes dilation**. In the lung, a **hypoxic area constricts**: if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**. It makes perfect teleological sense. As far as he knows it's unique, apart from the gill of the salmon."
+},
+{
+"h": "Pulmonary blood flow › Hypoxic vasoconstriction",
+"t": "The problem: if the **whole lung is hypoxic**, the whole lung constricts, resistance rises, and you get **pulmonary hypertension**. At **altitude**, the whole lung sees low O2 and you get altitude hypoxic vasoconstriction, part of **altitude sickness**."
+},
+{
+"h": "Pulmonary blood flow › Hypoxic vasoconstriction",
+"t": "**Nitric oxide relaxes smooth muscle** (\"this I know is on the exam on Friday because Dr. Sun spent 20 years studying\" it). NO is a gas, so it can be **added to inhaled air** to deliver it straight to pulmonary smooth muscle and dilate it: used in the hospital to **treat pulmonary hypertension**."
+},
+{
+"h": "Pulmonary blood flow › Hypoxic vasoconstriction",
+"t": "[Break.]"
+},
+{
+"h": "Air movement",
+"t": "Now the unique part: how air gets in and out. **Airflow is gradient-driven**, just like blood flow."
+},
+{
+"h": "Air movement",
+"t": "**Pressures are measured relative to atmospheric, which is zero.** Same as blood pressure: 120/80 really means 880/840; you're 120 mmHg above the 760 of atmosphere. [He said \"880\" for systolic.]"
+},
+{
+"h": "Air movement",
+"t": "Airflow is **not a circuit but a blind sac**; air flows in and out along exactly the same pathway. The gradient for inflow comes from **expansion of the thoracic cavity**: bigger volume, sealed, pressure goes down."
+},
+{
+"h": "Air movement",
+"t": "**The important volume is not what enters the respiratory system but what enters the alveoli**, because that's where gas exchange happens."
+},
+{
+"h": "Air movement › Conducting vs gas-exchange zones, dead space",
+"t": "Two divisions: the **conducting pathways** (upper airways, trachea, bronchi) and the **gas exchange** areas (alveoli). **Dead space is anywhere there's no gas exchange.** Normally all dead space is **anatomical** (the conducting pathways). If alveoli get air but **no or insufficient blood flow**, there's no gas exchange there, so **dead space increases**: **ventilation without gas exchange is dead space**. Normally all alveoli are perfused and this doesn't happen; it's pathological. A **respirator's long connecting tube is dead space** too, and respirators have to allow for it."
+},
+{
+"h": "Air movement › Conducting vs gas-exchange zones, dead space",
+"t": "The airways **arborize** like a tree: trunk, branches, smaller branches. The airways get smaller at every level, and we keep airflow going by putting a huge number of them **in parallel**, like capillaries."
+},
+{
+"h": "Air movement › Minute and alveolar ventilation",
+"t": "**Minute volume** (total ventilation, V̇E): the dot over the V means **per unit time**. It's **tidal volume × breaths per minute**, just like **cardiac output = stroke volume × heart rate**."
+},
+{
+"h": "Air movement › Minute and alveolar ventilation",
+"t": "Tidal volume splits into **dead space volume** and **alveolar volume**. Some of each breath stays in the trachea, bronchi and bronchioles."
+},
+{
+"h": "Air movement › Minute and alveolar ventilation",
+"t": "**Physiological dead space** = total dead space. The name comes from how it's measured: you learn there's a volume that doesn't exchange gas, but not where it is (\"I've always taken this as a personal attack on physiologists\"). Normally **physiological = anatomical**; you can't change the volume of the trachea and bronchi. With **alveolar dead space** (alveoli ventilated but not participating), **physiological dead space is greater than anatomical**. Example: a **clot lodges in the blood supply** around some alveoli; they still get air, but there's no exchange with blood, so they've become dead space."
+},
+{
+"h": "Air movement › Minute and alveolar ventilation",
+"t": "**Bohr equation**: \"I do not want you to memorize this equation. You will not be asked to measure the ratio of dead space to tidal volume with this Bohr equation.\" It's there because it's explanatory. It compares **alveolar CO2** (essentially the same as arterial) with **average CO2 in expired gas**. Air left in the dead space at the end of inspiration is atmospheric air, with essentially **zero CO2**. Mixing it with alveolar gas lowers the average expired CO2. Measuring expired CO2 and blood CO2 gives the **ratio of dead space to tidal volume**; tidal volume is easy to measure, so you get dead space."
+},
+{
+"h": "Air movement › Minute and alveolar ventilation",
+"t": "\\dot V_A = (V_T - V_D) \\times f",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -0.566ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"19.724ex\" height=\"2.846ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -1008 8718.1 1258\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"msub\"><g data-mml-node=\"TeXAtom\" data-mjx-texclass=\"ORD\"><g data-mml-node=\"mover\"><g data-mml-node=\"mi\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(431,239) translate(-250 0)\"><path data-c=\"2D9\" d=\"M190 609Q190 637 208 653T252 669Q275 667 292 652T309 609Q309 579 292 564T250 549Q225 549 208 564T190 609Z\"></path></g></g></g><g data-mml-node=\"mi\" transform=\"translate(616,-152.7) scale(0.707)\"><path data-c=\"1D434\" d=\"M208 74Q208 50 254 46Q272 46 272 35Q272 34 270 22Q267 8 264 4T251 0Q249 0 239 0T205 1T141 2Q70 2 50 0H42Q35 7 35 11Q37 38 48 46H62Q132 49 164 96Q170 102 345 401T523 704Q530 716 547 716H555H572Q578 707 578 706L606 383Q634 60 636 57Q641 46 701 46Q726 46 726 36Q726 34 723 22Q720 7 718 4T704 0Q701 0 690 0T651 1T578 2Q484 2 455 0H443Q437 6 437 9T439 27Q443 40 445 43L449 46H469Q523 49 533 63L521 213H283L249 155Q208 86 208 74ZM516 260Q516 271 504 416T490 562L463 519Q447 492 400 412L310 260L413 259Q516 259 516 260Z\"></path></g></g><g data-mml-node=\"mo\" transform=\"translate(1474.1,0)\"><path data-c=\"3D\" d=\"M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(2529.9,0)\"><path data-c=\"28\" d=\"M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z\"></path></g><g data-mml-node=\"msub\" transform=\"translate(2918.9,0)\"><g data-mml-node=\"mi\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(616,-150) scale(0.707)\"><path data-c=\"1D447\" d=\"M40 437Q21 437 21 445Q21 450 37 501T71 602L88 651Q93 669 101 677H569H659Q691 677 697 676T704 667Q704 661 687 553T668 444Q668 437 649 437Q640 437 637 437T631 442L629 445Q629 451 635 490T641 551Q641 586 628 604T573 629Q568 630 515 631Q469 631 457 630T439 622Q438 621 368 343T298 60Q298 48 386 46Q418 46 427 45T436 36Q436 31 433 22Q429 4 424 1L422 0Q419 0 415 0Q410 0 363 1T228 2Q99 2 64 0H49Q43 6 43 9T45 27Q49 40 55 46H83H94Q174 46 189 55Q190 56 191 56Q196 59 201 76T241 233Q258 301 269 344Q339 619 339 625Q339 630 310 630H279Q212 630 191 624Q146 614 121 583T67 467Q60 445 57 441T43 437H40Z\"></path></g></g><g data-mml-node=\"mo\" transform=\"translate(4304.9,0)\"><path data-c=\"2212\" d=\"M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z\"></path></g><g data-mml-node=\"msub\" transform=\"translate(5305.1,0)\"><g data-mml-node=\"mi\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(616,-150) scale(0.707)\"><path data-c=\"1D437\" d=\"M287 628Q287 635 230 637Q207 637 200 638T193 647Q193 655 197 667T204 682Q206 683 403 683Q570 682 590 682T630 676Q702 659 752 597T803 431Q803 275 696 151T444 3L430 1L236 0H125H72Q48 0 41 2T33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM703 469Q703 507 692 537T666 584T629 613T590 629T555 636Q553 636 541 636T512 636T479 637H436Q392 637 386 627Q384 623 313 339T242 52Q242 48 253 48T330 47Q335 47 349 47T373 46Q499 46 581 128Q617 164 640 212T683 339T703 469Z\"></path></g></g><g data-mml-node=\"mo\" transform=\"translate(6556.6,0)\"><path data-c=\"29\" d=\"M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(7167.8,0)\"><path data-c=\"D7\" d=\"M630 29Q630 9 609 9Q604 9 587 25T493 118L389 222L284 117Q178 13 175 11Q171 9 168 9Q160 9 154 15T147 29Q147 36 161 51T255 146L359 250L255 354Q174 435 161 449T147 471Q147 480 153 485T168 490Q173 490 175 489Q178 487 284 383L389 278L493 382Q570 459 587 475T609 491Q630 491 630 471Q630 464 620 453T522 355L418 250L522 145Q606 61 618 48T630 29Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(8168.1,0)\"><path data-c=\"1D453\" d=\"M118 -162Q120 -162 124 -164T135 -167T147 -168Q160 -168 171 -155T187 -126Q197 -99 221 27T267 267T289 382V385H242Q195 385 192 387Q188 390 188 397L195 425Q197 430 203 430T250 431Q298 431 298 432Q298 434 307 482T319 540Q356 705 465 705Q502 703 526 683T550 630Q550 594 529 578T487 561Q443 561 443 603Q443 622 454 636T478 657L487 662Q471 668 457 668Q445 668 434 658T419 630Q412 601 403 552T387 469T380 433Q380 431 435 431Q480 431 487 430T498 424Q499 420 496 407T491 391Q489 386 482 386T428 385H372L349 263Q301 15 282 -47Q255 -132 212 -173Q175 -205 139 -205Q107 -205 81 -186T55 -132Q55 -95 76 -78T118 -61Q162 -61 162 -103Q162 -122 151 -136T127 -157L118 -162Z\"></path></g></g></g></svg>"
+},
+{
+"h": "Air movement › Minute and alveolar ventilation",
+"t": "**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.** It's the important number, because it determines gas exchange."
+},
+{
+"h": "Air movement › Worked example",
+"t": "Normal: **15 breaths/min** (12 is probably closer for most people; 12–20 is normal), **tidal volume 500 mL** (70 kg person), total ventilation **7,500 mL/min**. **Anatomical dead space about 150 mL**, so 350 mL alveolar per breath; alveolar ventilation 350 × 15 ≈ **5,250 mL/min**. [He said \"5200\".]",
+"li": true
+},
+{
+"h": "Air movement › Worked example",
+"t": "**Slow, deep**: halve the rate to **7.5/min**, double tidal volume to **1,000 mL**: total ventilation unchanged at 7,500. **Dead space is unchanged** (150, it's anatomical), so alveolar volume is 850 per breath; 850 × 7.5 ≈ **6,375 mL/min**. [He said \"6300\".] Total ventilation the same, **alveolar ventilation up**. Slow deep breathing is more efficient for gas exchange.",
+"li": true
+},
+{
+"h": "Air movement › Worked example",
+"t": "So why breathe about 15 times a minute? A big tidal volume means contracting a lot of skeletal muscle, and as the chest expands it gets **stiffer (more elastant)**, like a balloon getting harder to blow up. More efficient for gas exchange, much **less efficient for work**.",
+"li": true
+},
+{
+"h": "Air movement › Worked example",
+"t": "**Rapid, shallow**: double the rate to **30/min**, halve tidal volume to **250 mL**: total ventilation the same, but dead space is still 150, so only 100 mL per breath reaches alveoli (100 × 30 = 3,000 mL/min). **Rapid breathing is very inefficient.** At around 40 breaths/min (hysterical breathing) almost no air reaches the alveoli and CO2 builds up [as spoken]; breathing into a bag raises CO2 and slows the rate.",
+"li": true
+},
+{
+"h": "Air movement › Bulk flow vs diffusion; airway resistance by generation",
+"t": "In the respiratory tree, molecules move by **bulk flow** (pressure gradient) or **diffusion**. There are about **20 branch generations**. Going down the generations, **resistance goes down**, because of all the parallel branches. **Velocity depends on flow and cross-sectional area**: huge cross-sectional area means very low velocity, so in the terminal airways **gas moves essentially all by diffusion** (from the pre-alveolar segments into the alveoli). Up top it's bulk flow."
+},
+{
+"h": "Air movement › Turbulence",
+"t": "Turbulent vs laminar flow is predicted by the **Reynolds number**. **Big airways with high velocity are more likely to be turbulent.** Normally there's almost no turbulence, so the lungs are quiet. A stethoscope listens for turbulence, which sets up audible vibrations. With a bad cold or the flu, **fluid narrows the airways, velocity goes up, and you get turbulence** and breath sounds."
+},
+{
+"h": "Air movement › Turbulence",
+"t": "Turbulence is costly: **double the flow and it takes about four times the pressure gradient** (a square function, rule of thumb). So turbulent flow takes much more work; that's why breathing is labored with fluid in the airways. You don't need more oxygen; you need a bigger gradient to move the same air."
+},
+{
+"h": "Air movement › Turbulence",
+"t": "In the Reynolds number, **velocity and diameter** are the things that change; we don't change air **density or viscosity** meaningfully, except **heliox** (helium-oxygen mixture) in the hospital, which lowers density and reduces turbulence. Any change in diameter changes cross-sectional area by the square (πr²), so small decreases in diameter raise velocity a lot. **Velocity is generally the most important factor for predicting turbulence.**"
+},
+{
+"h": "Air movement › Airway resistance",
+"t": "Airway resistance depends mainly on **1/radius⁴** (**Poiseuille's equation**)."
+},
+{
+"h": "Air movement › Airway resistance",
+"t": "**Neural control**: **parasympathetics constrict** bronchial smooth muscle; **sympathetics cause bronchodilation**. An asthma inhaler holds **albuterol**, a sympathetic (sympathomimetic) **bronchodilator**. Other drugs: take pharmacology.",
+"li": true
+},
+{
+"h": "Air movement › Airway resistance",
+"t": "**Mechanical**: **as lung volume increases, airway resistance decreases**; expanding the chest stretches the airways open. The slide also plots **conductance**, the reciprocal of resistance, which rises with lung volume and is roughly linear.",
+"li": true
+},
+{
+"h": "Pressures and flow during a breath",
+"t": "\"This is one that you really need to understand.\""
+},
+{
+"h": "Pressures and flow during a breath",
+"t": "In absolute terms: alveolar pressure starts at **760** (atmospheric). Expand the sealed chest; the alveoli are one cell thick and very distensible, so the fall in pressure passes almost immediately to the alveoli. At the start of inspiration it drops to about **758**. Air rushes in. **It doesn't take much of a gradient**, about **2 mmHg**, because airway resistance is so low. As air flows in, alveolar volume increases and pressure comes back up; **at the end of inspiration alveolar pressure is back to atmospheric**. How do we know? At the end of inspiration **airflow is zero**, and zero flow means zero gradient."
+},
+{
+"h": "Pressures and flow during a breath",
+"t": "**Quiet expiration is passive**: stop contracting the diaphragm (and any intercostals) and the **elastance (recoil) of the chest wall** brings it back, like a stretched rubber band you simply stop stretching. That compresses the alveoli, pressure goes **above atmospheric**, and air flows out. As air leaves, the pressure comes back to 760."
+},
+{
+"h": "Pressures and flow during a breath",
+"t": "**Before inspiration, at the end of inspiration and at the end of expiration, alveolar pressure equals atmospheric.** \"This is really a key point... it's going to come back multiple times.\""
+},
+{
+"h": "Pressures and flow during a breath › The conventions",
+"t": "Atmospheric is **zero**: alveolar pressure falls to **−2**, not 758.",
+"li": true
+},
+{
+"h": "Pressures and flow during a breath › The conventions",
+"t": "Pressures are given in **cm H2O**, not mmHg. Mercury is about 13 times denser than water, so **1 mmHg ≈ 13 mm H2O** (1.3 cm H2O). It's easier to measure and was how it was originally done. [He said \"1.13th the density\"; water is about 1/13.6 the density of mercury.]",
+"li": true
+},
+{
+"h": "Pressures and flow during a breath › The figure: volume, alveolar pressure, flow, pleural pressure",
+"t": "**Alveolar pressure**: starts at 0, goes **negative during inspiration**, **most negative about halfway through inspiration** (only about **1 cm H2O**), back to 0 at the end of inspiration; positive during expiration, then back to 0.",
+"li": true
+},
+{
+"h": "Pressures and flow during a breath › The figure: volume, alveolar pressure, flow, pleural pressure",
+"t": "**Airflow**: zero at the start of inspiration; inflow plotted as **negative** (convention only, it just means air going in); back to zero at the end of inspiration; outward during expiration.",
+"li": true
+},
+{
+"h": "Pressures and flow during a breath › The figure: volume, alveolar pressure, flow, pleural pressure",
+"t": "**Lung (thoracic) volume**: rises throughout inspiration. At the end of inspiration the inspiratory muscles are **held**, not contracted more, so volume stays up while pressure returns to 0. Relax them, the chest recoils, volume falls, pressure goes above atmospheric, air flows out.",
+"li": true
+},
+{
+"h": "Pressures and flow during a breath › The figure: volume, alveolar pressure, flow, pleural pressure",
+"t": "**Intrapleural pressure** is **not zero at the start of inspiration**: it **starts negative and gets more negative** during inspiration. It starts negative because the lungs are being held out a little so they don't collapse.",
+"li": true
+},
+{
+"h": "Pressures and flow during a breath › The figure: volume, alveolar pressure, flow, pleural pressure",
+"t": "You should be able to recognize this pattern."
+},
+{
+"h": "Pressures and flow during a breath › The figure: volume, alveolar pressure, flow, pleural pressure",
+"t": "**Summary**: the **increase in thoracic (pleural) volume** increases the **distending (transmural) pressure**, the difference between the pressure inside the alveoli and outside them, and that produces the tidal volume. **Larger distension, larger tidal volume.** The flow traces at rest and with bigger tidal volumes (mild exercise) are **symmetrical**: everything that comes in has to go out, or you'd blow up or collapse. There are **two ways to distend the lung: lower the pressure outside, or raise the pressure inside** (more on Thursday)."
+},
+{
+"h": "Spirograms with exercise",
+"t": "Light exercise: tidal volume increases **mostly by using the inspiratory reserve**, with a little from the expiratory reserve. Harder exercise: bigger tidal volume, smaller inspiratory reserve, more expiratory reserve used. **Frequency also increases**, so ventilation increases. Don't forget frequency; like heart rate alongside stroke volume."
+},
+{
+"h": "Spirograms with exercise",
+"t": "Untrained vs trained: the **untrained** person got a big tidal volume with a **big decrease in expiratory reserve**; the **trained** person had an equally large tidal volume but **relied more on inspiratory reserve**. He doesn't know why training changes this. With maximal inspiration and expiration there's no reserve left, and that's the **maximum possible tidal volume**."
+},
+{
+"h": "Spirograms with exercise",
+"t": "On Thursday we'll continue with mechanics in more detail."
+}
+]
+}

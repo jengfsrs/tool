@@ -1,0 +1,734 @@
+{
+ "hist_rs_lab1_01": {
+  "s": [
+   1
+  ],
+  "p": [
+   0,
+   25
+  ],
+  "q": [
+   "The olfactory mucosa has a pseudostratified columnar epithelium and a thick lamina propria."
+  ]
+ },
+ "hist_rs_lab1_02": {
+  "s": [
+   1
+  ],
+  "p": [
+   0,
+   3,
+   25
+  ],
+  "q": [
+   "The respiratory epithelium is a pseudostratified ciliated columnar with numerous goblet cells and rests on a thin lamina propria."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_03": {
+  "s": [
+   3
+  ],
+  "p": [
+   3,
+   4,
+   25
+  ],
+  "q": [
+   "Find Bowman's glands, olfactory nerves and blood vessels in the lamina propria."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_04": {
+  "s": [
+   3
+  ],
+  "p": [
+   3,
+   4,
+   25
+  ],
+  "q": [
+   "Find Bowman's glands, olfactory nerves and blood vessels in the lamina propria."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_05": {
+  "s": [
+   3
+  ],
+  "p": [
+   3,
+   4
+  ],
+  "q": [
+   "olfactory epithelium (explain which cells are present)"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_06": {
+  "s": [
+   1
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "animals with an acute sense of smell, such as the cat, have an extensive surface area of olfactory mucosa."
+  ]
+ },
+ "hist_rs_lab1_07": {
+  "s": [
+   5
+  ],
+  "p": [
+   6,
+   26
+  ],
+  "q": [
+   "The epiglottis is made up of elastic cartilage, as are parts of the corniculate and cuneiform cartilages."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_08": {
+  "s": [
+   5
+  ],
+  "p": [
+   6,
+   27
+  ],
+  "q": [
+   "the epithelium of the vestibule is stratified squamous."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_09": {
+  "s": [
+   5
+  ],
+  "p": [
+   6,
+   27
+  ],
+  "q": [
+   "Find the vocalis muscle; what type of muscle is present?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_10": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "The lower part of the larynx (infraglottic region) is lined with pseudostratified ciliated columnar epithelium containing some goblet cells."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_11": {
+  "s": [
+   6,
+   7
+  ],
+  "p": [
+   7,
+   11
+  ],
+  "q": [
+   "It is a conduit for air and is held open by a series of C shaped hyaline cartilages."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_12": {
+  "s": [
+   6,
+   7
+  ],
+  "p": [
+   8,
+   11,
+   28
+  ],
+  "q": [
+   "Trachea: find the trachealis muscle."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_13": {
+  "s": [
+   6
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "The wall of the trachea consists of a mucosa, submucosa, cartilaginous layer and adventitia."
+  ]
+ },
+ "hist_rs_lab1_14": {
+  "s": [
+   6,
+   8
+  ],
+  "p": [
+   9,
+   11
+  ],
+  "q": [
+   "the epithelium facing the lumen (name the cells present)"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_15": {
+  "s": [
+   8
+  ],
+  "p": [
+   9,
+   11
+  ],
+  "q": [
+   "submucosal glands"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_16": {
+  "s": [
+   8
+  ],
+  "p": [
+   9,
+   11
+  ],
+  "q": [
+   "hyaline cartilage; artifact."
+  ]
+ },
+ "hist_rs_lab1_17": {
+  "s": [
+   10
+  ],
+  "p": [
+   12,
+   15,
+   16
+  ],
+  "q": [
+   "The cartilaginous layer should be readily recognized."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_18": {
+  "s": [
+   9
+  ],
+  "p": [
+   12,
+   14,
+   29
+  ],
+  "q": [
+   "in the bronchus, smooth muscle marks the boundary between the mucosa and submucosa."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_19": {
+  "s": [
+   10
+  ],
+  "p": [
+   12,
+   16
+  ],
+  "q": [
+   "Lymph nodes are prominent at this area."
+  ]
+ },
+ "hist_rs_lab1_20": {
+  "s": [
+   12
+  ],
+  "p": [
+   17,
+   18,
+   20,
+   30
+  ],
+  "q": [
+   "Find a bronchiole; cartilage is absent, there is a thick layer of smooth muscle"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_21": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "Find a bronchiole; cartilage is absent, there is a thick layer of smooth muscle, epithelium is ciliated and goblet cells are reduced or absent."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_22": {
+  "s": [
+   12
+  ],
+  "p": [
+   18,
+   20,
+   31
+  ],
+  "q": [
+   "Alveolar ducts have walls made up of alveoli and the epithelium is a simple squamous type."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_23": {
+  "s": [
+   14
+  ],
+  "p": [
+   21,
+   22,
+   24
+  ],
+  "q": [
+   "panel B, at higher magnification, marks a type I alveolar cell, the basal laminae and a capillary endothelial cell over an erythrocyte."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_24": {
+  "s": [
+   13
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "Type I cells are thin squamous cells that line approximately 95% of the alveolar surface area."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab1_25": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   23,
+   31
+  ],
+  "q": [
+   "Type II cells (septal, great alveolar) are cuboidal-shaped and secretory."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_01": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   0,
+   1,
+   25
+  ],
+  "q": [
+   "point out the junction where the olfactory mucosa changes to respiratory mucosa."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_02": {
+  "s": [
+   3
+  ],
+  "p": [
+   3,
+   4,
+   25
+  ],
+  "q": [
+   "Find Bowman's glands, olfactory nerves and blood vessels in the lamina propria."
+  ]
+ },
+ "hist_rs_lab2_03": {
+  "s": [
+   3
+  ],
+  "p": [
+   3,
+   25
+  ],
+  "q": [
+   "Find Bowman's glands, olfactory nerves and blood vessels in the lamina propria."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_04": {
+  "s": [
+   1
+  ],
+  "p": [
+   0,
+   2
+  ],
+  "q": [
+   "Image 2: indicate the cell types you expect to find."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_05": {
+  "s": [
+   5
+  ],
+  "p": [
+   6,
+   27
+  ],
+  "q": [
+   "Locate glands in the different parts of the larynx and indicate their type (e.g., serous, mucous)."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_06": {
+  "s": [
+   5
+  ],
+  "p": [
+   6,
+   27
+  ],
+  "q": [
+   "Locate glands in the different parts of the larynx and indicate their type (e.g., serous, mucous)."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_07": {
+  "s": [
+   5
+  ],
+  "p": [
+   6,
+   26
+  ],
+  "q": [
+   "The remaining cartilages of the larynx and the tracheal rings are made up of hyaline cartilage."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_08": {
+  "s": [
+   4
+  ],
+  "p": [
+   5,
+   26
+  ],
+  "q": [
+   "The larynx connects the inferior portion of the pharynx (oropharynx) with the trachea."
+  ]
+ },
+ "hist_rs_lab2_09": {
+  "s": [
+   4
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "The epithelium that forms a transition between the stratified squamous and the pseudostratified ciliated columnar has been characterized as a stratified columnar."
+  ]
+ },
+ "hist_rs_lab2_10": {
+  "s": [
+   7
+  ],
+  "p": [
+   8,
+   11
+  ],
+  "q": [
+   "region of the epithelium (define the type of epithelium)"
+  ]
+ },
+ "hist_rs_lab2_11": {
+  "s": [
+   6
+  ],
+  "p": [
+   7,
+   10
+  ],
+  "q": [
+   "Note that a distinct boundary between the mucosal and submucosal layers is not observed using H&E."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_12": {
+  "s": [
+   8
+  ],
+  "p": [
+   9,
+   11
+  ],
+  "q": [
+   "lamina propria; submucosal glands"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_13": {
+  "s": [
+   8
+  ],
+  "p": [
+   9,
+   11,
+   26
+  ],
+  "q": [
+   "the tracheal rings are made up of hyaline cartilage."
+  ]
+ },
+ "hist_rs_lab2_14": {
+  "s": [
+   6
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "terminates at the sternal angle where it divides into the right and left bronchi."
+  ]
+ },
+ "hist_rs_lab2_15": {
+  "s": [
+   10
+  ],
+  "p": [
+   13,
+   16,
+   29
+  ],
+  "q": [
+   "Define mucosa and point to the extent of the mucosa."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_16": {
+  "s": [
+   10
+  ],
+  "p": [
+   16,
+   29
+  ],
+  "q": [
+   "Beneath this smooth muscle are dense connective tissue and seromucous glands of the submucosa."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_17": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "From the perspective of cartilage, what distinguishes cartilage in the bronchus from that in the trachea?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_18": {
+  "s": [
+   11
+  ],
+  "p": [
+   17,
+   30
+  ],
+  "q": [
+   "find a small bronchus, which usually is accompanied with a branch of pulmonary artery."
+  ]
+ },
+ "hist_rs_lab2_19": {
+  "s": [
+   12
+  ],
+  "p": [
+   18,
+   20,
+   31
+  ],
+  "q": [
+   "Alveolar ducts open into alveolar sacs."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_20": {
+  "s": [
+   11
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "The wall is interrupted by numerous alveoli and rings of smooth muscle surround alveolar entrances."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_21": {
+  "s": [
+   11
+  ],
+  "p": [
+   19,
+   30,
+   31
+  ],
+  "q": [
+   "Discuss where you expect to find glands, cartilage, smooth muscle, elastic fibers, type 1 alveolar cells, and type 2 alveolar cells."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_22": {
+  "s": [
+   14
+  ],
+  "p": [
+   22,
+   24
+  ],
+  "q": [
+   "Explain Image 10 and define a fused or shared basal lamina."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_23": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   21,
+   22,
+   24,
+   31
+  ],
+  "q": [
+   "Alveolar walls consist of flattened epithelial cells in close contact with capillaries and a delicate connective tissue framework."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_24": {
+  "s": [
+   14
+  ],
+  "p": [
+   23,
+   24
+  ],
+  "q": [
+   "What is released from the lamellar body?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ },
+ "hist_rs_lab2_25": {
+  "s": [
+   14
+  ],
+  "p": [
+   23,
+   31
+  ],
+  "q": [
+   "Explain features of this cell that distinguish it from a type 1 alveolar cell."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Respiratory System chapter)"
+  ]
+ }
+}

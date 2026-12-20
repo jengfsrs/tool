@@ -1,0 +1,1072 @@
+{
+ "hist_bd1_01": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   7,
+   4,
+   8,
+   6
+  ],
+  "q": [
+   "That ridge, the **apical ectodermal ridge, is a source of FGF8**.",
+   "**two cell layers of epithelium**",
+   "**prevent the ridge from developing or make the ridge recede prematurely**",
+   "**missing distal structures, because the proximal structures form first**"
+  ]
+ },
+ "hist_bd1_02": {
+  "s": [
+   15
+  ],
+  "p": [
+   25,
+   24
+  ],
+  "q": [
+   "Then **blood vessels grow in from the new periosteum**, and they bring in a population of cells.",
+   "**chondroclasts, because they're not going to be chewing away bone; they're going to be chewing away hypertrophied calcified cartilage**"
+  ]
+ },
+ "hist_bd1_03": {
+  "s": [
+   29
+  ],
+  "p": [
+   45
+  ],
+  "q": [
+   "**osteoblasts also make something called osteoprotegerin, OPG, and that blocks RANK ligand**",
+   "**no longer attach to the RANK receptor**"
+  ]
+ },
+ "hist_bd1_04": {
+  "s": [
+   21,
+   17
+  ],
+  "p": [
+   35,
+   30,
+   31
+  ],
+  "q": [
+   "the **zone of hypertrophy**",
+   "**the cells are swollen. They have glycogen and lipid in them, and this makes them hypertrophied.**",
+   "**new kind of collagen is produced in the transitional tissue, in the hypertrophied cartilage. It's called type 10 collagen.**"
+  ]
+ },
+ "hist_bd1_05": {
+  "s": [
+   14,
+   23
+  ],
+  "p": [
+   20,
+   21,
+   37,
+   29
+  ],
+  "q": [
+   "**flat bones, like the bones of the skull, and parts of the jaw**",
+   "**Other bones, like the long bones, the bony parts of the ribs and the vertebrae, form from cartilage.**",
+   "**develops by intramembranous bone formation**",
+   "**parts of the face, the cranium**"
+  ]
+ },
+ "hist_bd1_06": {
+  "s": [
+   7,
+   3
+  ],
+  "p": [
+   5,
+   10
+  ],
+  "q": [
+   "**condensation is mediated by extracellular matrix proteins; fibronectin is one of them**",
+   "**contact each other, signal each other, and then differentiate into cartilage**"
+  ]
+ },
+ "hist_bd1_07": {
+  "s": [
+   25
+  ],
+  "p": [
+   39,
+   33
+  ],
+  "q": [
+   "**yellowish tissue is osteoid. That is the least mature bone, one of its first forms.**",
+   "**the first bone matrix that forms is called osteoid. It has type I collagen, but it doesn't have hydroxyapatite yet.**"
+  ]
+ },
+ "hist_bd1_08": {
+  "s": [
+   15,
+   14
+  ],
+  "p": [
+   23,
+   24,
+   25
+  ],
+  "q": [
+   "**In the very center, the perichondrium turns into a periosteum**",
+   "**the joints don't have perichondrium on their surfaces**",
+   "**chondrocytes undergoing swelling, hypertrophy, and the cartilage undergoing mineralization**",
+   "**blood vessels also bring in stem cells that produce marrow**"
+  ]
+ },
+ "hist_bd1_09": {
+  "s": [
+   31,
+   33
+  ],
+  "p": [
+   49,
+   48
+  ],
+  "q": [
+   "**external callus**, formed from **cartilage that has been produced by the newly formed perichondrium**",
+   "**periosteum turning back into a perichondrium**"
+  ]
+ },
+ "hist_bd1_10": {
+  "s": [
+   21
+  ],
+  "p": [
+   36,
+   27
+  ],
+  "q": [
+   "**if the growth plate is damaged during childhood or adolescence, before the bone has reached its definitive size, then you can get limbs that are not the same length**",
+   "**There are no tertiary centers**"
+  ]
+ },
+ "hist_bd1_11": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   16,
+   17,
+   15
+  ],
+  "q": [
+   "**blood vessels are growing into the cartilage as well**",
+   "**the cartilage had some loosely associated factor, which turns out to be a protein, that prevented the blood vessels from growing in**",
+   "**it's not that bone has something that attracts the blood vessels; the tissue itself is permissive. The cartilage had something that was repelling the blood vessels.**"
+  ]
+ },
+ "hist_bd1_12": {
+  "s": [
+   22,
+   25,
+   28
+  ],
+  "p": [
+   20,
+   33,
+   42
+  ],
+  "q": [
+   "**they don't push out the blood vessels; the blood vessels remain**",
+   "**directly form bone**",
+   "**the first bone matrix that forms is called osteoid. It has type I collagen, but it doesn't have hydroxyapatite yet.**",
+   "**on a tissue, microscopic level, the bone looks the same**"
+  ]
+ },
+ "hist_bd1_13": {
+  "s": [
+   29
+  ],
+  "p": [
+   46,
+   45
+  ],
+  "q": [
+   "**Parathyroid hormone activates the parathyroid hormone receptor on osteoblasts and causes them to make RANK ligand.**",
+   "**parathyroid hormone indirectly activates osteoclasts**"
+  ]
+ },
+ "hist_bd1_14": {
+  "s": [
+   3,
+   6
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "**condensation occurs proximodistally, and chondrogenesis, cartilage differentiation, occurs proximodistally**",
+   "**missing distal structures, because the proximal structures form first**"
+  ]
+ },
+ "hist_bd1_15": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   31,
+   33
+  ],
+  "q": [
+   "**hypertrophied chondrocytes in a developing bone; that's the only place where that kind of collagen forms**",
+   "**the first bone matrix that forms is called osteoid. It has type I collagen, but it doesn't have hydroxyapatite yet.**"
+  ]
+ },
+ "hist_bd1_16": {
+  "s": [
+   36
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "**You're not really acting on the tooth itself; you're acting on the bone.**",
+   "**new bone forms and bone is taken away**",
+   "**the ability to remodel bone is very tangible, unlike cartilage, which you can't remodel this way**"
+  ]
+ },
+ "hist_bd1_17": {
+  "s": [
+   15,
+   21
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "**the production of bone overtakes the replacement of cartilage, and there's no more plate**",
+   "**happens during adolescence**"
+  ]
+ },
+ "hist_bd1_18": {
+  "s": [
+   13,
+   28
+  ],
+  "p": [
+   42,
+   19
+  ],
+  "q": [
+   "**you have no way of knowing whether it formed by intramembranous or endochondral ossification unless you know what bone you're looking at**",
+   "**the result is the same**"
+  ]
+ },
+ "hist_bd1_19": {
+  "s": [
+   30,
+   31,
+   33
+  ],
+  "p": [
+   48,
+   49,
+   50
+  ],
+  "q": [
+   "**a blood clot forms within a day or two, and that splints it somewhat**",
+   "**restoration of processes that happened in the fetus and in the embryo**",
+   "**cells being activated without any cartilage participation, forming new bone, ectopic bone**",
+   "**the ectopic bone is taken away by osteoclasts, and the cartilage is resolved by chondroclasts**"
+  ]
+ },
+ "hist_bd1_20": {
+  "s": [
+   24,
+   25
+  ],
+  "p": [
+   38,
+   39
+  ],
+  "q": [
+   "**An osteoblast becomes an osteocyte once it's completely surrounded by matrix.**",
+   "**The mesenchyme winds up on the surface of the trabeculae, and it becomes osteoblasts that then turn into osteocytes.**"
+  ]
+ },
+ "hist_bd1_21": {
+  "s": [
+   15,
+   21
+  ],
+  "p": [
+   27,
+   28
+  ],
+  "q": [
+   "**this region turns into a disk: this is the growth plate, or the epiphyseal plate**",
+   "**There are no tertiary centers**",
+   "**descendants of the cartilage from this cartilaginous model**"
+  ]
+ },
+ "hist_bd1_22": {
+  "s": [
+   35
+  ],
+  "p": [
+   51,
+   52
+  ],
+  "q": [
+   "**takes advantage of the fact that bone can get remodeled**",
+   "**break the bone and turn the screw so that there's a very tiny gap, about a millimeter**",
+   "**the bone gets repaired**"
+  ]
+ },
+ "hist_bd1_23": {
+  "s": [
+   3
+  ],
+  "p": [
+   4,
+   13
+  ],
+  "q": [
+   "**mesenchyme is loose embryonic connective tissue**",
+   "It's going to turn partly into cartilage and partly into the spaces between the cartilages.",
+   "**The mesenchyme itself has blood vessels in it, but the blood vessels recede during development**"
+  ]
+ },
+ "hist_bd1_24": {
+  "s": [
+   15
+  ],
+  "p": [
+   28,
+   23
+  ],
+  "q": [
+   "**articular cartilages**, and you can see they are **descendants of the cartilage from this cartilaginous model**",
+   "**the joints don't have perichondrium on their surfaces**"
+  ]
+ },
+ "hist_bd1_25": {
+  "s": [
+   14
+  ],
+  "p": [
+   19,
+   20,
+   21
+  ],
+  "q": [
+   "**the result is the same**",
+   "**they don't push out the blood vessels; the blood vessels remain**",
+   "**that cartilage gets replaced by bone**"
+  ]
+ },
+ "hist_bd2_01": {
+  "s": [
+   15,
+   17
+  ],
+  "p": [
+   22,
+   30,
+   31
+  ],
+  "q": [
+   "**cells hypertrophy, which means that they swell**",
+   "**matrix becomes more scant, and calcium salts accumulate**",
+   "**transitional tissue; that's the tissue that gets replaced by bone**",
+   "**hypertrophied chondrocytes in a developing bone; that's the only place where that kind of collagen forms**"
+  ]
+ },
+ "hist_bd2_02": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   7,
+   8,
+   6
+  ],
+  "q": [
+   "**apical ectodermal ridge, is a source of FGF8**",
+   "**if the ridge is damaged during development, you can get truncation**",
+   "**distal structures fail to develop**"
+  ]
+ },
+ "hist_bd2_03": {
+  "s": [
+   29
+  ],
+  "p": [
+   46,
+   47
+  ],
+  "q": [
+   "**Parathyroid hormone activates the parathyroid hormone receptor on osteoblasts and causes them to make RANK ligand.**",
+   "**parathyroid hormone indirectly activates osteoclasts**"
+  ]
+ },
+ "hist_bd2_04": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   12,
+   11
+  ],
+  "q": [
+   "**alternatively spliced**, so the two halves can have different protein sequences, even though they're specified by the same gene.",
+   "**where the cells are compact, the fibronectin is very high in concentration**",
+   "**you can inhibit the fibronectin, and then you don't get the condensations**"
+  ]
+ },
+ "hist_bd2_05": {
+  "s": [
+   15
+  ],
+  "p": [
+   27,
+   36
+  ],
+  "q": [
+   "**the production of bone overtakes the replacement of cartilage, and there's no more plate**",
+   "**The growth plate is what's responsible for producing the definitive length of the bone.**"
+  ]
+ },
+ "hist_bd2_06": {
+  "s": [
+   14
+  ],
+  "p": [
+   21,
+   20,
+   37
+  ],
+  "q": [
+   "**Other bones, like the long bones, the bony parts of the ribs and the vertebrae, form from cartilage.**",
+   "**flat bones, like the bones of the skull, and parts of the jaw**",
+   "**parts of the face, the cranium**"
+  ]
+ },
+ "hist_bd2_07": {
+  "s": [
+   15,
+   21,
+   17
+  ],
+  "p": [
+   27,
+   26,
+   36
+  ],
+  "q": [
+   "**this region turns into a disk: this is the growth plate, or the epiphyseal plate**",
+   "**chondrocytes divide by interstitial growth**",
+   "**all the growth is in the length**",
+   "**growth plates in the young child that finally complete in adolescence**"
+  ]
+ },
+ "hist_bd2_08": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   13,
+   17,
+   16
+  ],
+  "q": [
+   "**The mesenchyme itself has blood vessels in it, but the blood vessels recede during development**",
+   "**it's not that bone has something that attracts the blood vessels; the tissue itself is permissive. The cartilage had something that was repelling the blood vessels.**",
+   "**the cartilage had some loosely associated factor, which turns out to be a protein, that prevented the blood vessels from growing in**"
+  ]
+ },
+ "hist_bd2_09": {
+  "s": [
+   31
+  ],
+  "p": [
+   49,
+   48
+  ],
+  "q": [
+   "**external callus**, formed from **cartilage that has been produced by the newly formed perichondrium**",
+   "**periosteum turning back into a perichondrium**"
+  ]
+ },
+ "hist_bd2_10": {
+  "s": [
+   23
+  ],
+  "p": [
+   37,
+   20
+  ],
+  "q": [
+   "**nasal septum, which is hyaline cartilage**",
+   "**alveolar and bundle bone**",
+   "**develops by intramembranous bone formation**"
+  ]
+ },
+ "hist_bd2_11": {
+  "s": [
+   19,
+   20
+  ],
+  "p": [
+   25,
+   34
+  ],
+  "q": [
+   "**chondroclasts, because they're not going to be chewing away bone; they're going to be chewing away hypertrophied calcified cartilage**",
+   "**chondroclast or an osteoclast; they're probably the same cell type**"
+  ]
+ },
+ "hist_bd2_12": {
+  "s": [
+   5
+  ],
+  "p": [
+   9,
+   8
+  ],
+  "q": [
+   "**normal ridge and still have split hand/split foot malformation**",
+   "**mesenchyme can fail to respond to the FGF8**",
+   "**heterogeneous**"
+  ]
+ },
+ "hist_bd2_13": {
+  "s": [
+   21
+  ],
+  "p": [
+   35
+  ],
+  "q": [
+   "Then the **zone of reserve cartilage**, the **zone of proliferation** (all cartilage), the **zone of hypertrophy**, the **zone of calcified cartilage**, bone, and osteoclasts."
+  ]
+ },
+ "hist_bd2_14": {
+  "s": [
+   29
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**FGF18, through FGFR3, inhibits the proliferation of cartilage.**",
+   "Remember, FGF8 is involved in limb development, but this is **FGF18**"
+  ]
+ },
+ "hist_bd2_15": {
+  "s": [
+   27
+  ],
+  "p": [
+   41,
+   33
+  ],
+  "q": [
+   "**the blue is osteoid, but the red is definitive bone**",
+   "**the first bone matrix that forms is called osteoid. It has type I collagen, but it doesn't have hydroxyapatite yet.**"
+  ]
+ },
+ "hist_bd2_16": {
+  "s": [
+   15
+  ],
+  "p": [
+   27,
+   25
+  ],
+  "q": [
+   "**two secondary centers**",
+   "**There are no tertiary centers**",
+   "**primary center of ossification**"
+  ]
+ },
+ "hist_bd2_17": {
+  "s": [
+   14
+  ],
+  "p": [
+   20,
+   19
+  ],
+  "q": [
+   "**they don't push out the blood vessels; the blood vessels remain**",
+   "**directly form bone**",
+   "**the result is the same**"
+  ]
+ },
+ "hist_bd2_18": {
+  "s": [
+   15,
+   14
+  ],
+  "p": [
+   25,
+   24,
+   23
+  ],
+  "q": [
+   "Then **blood vessels grow in from the new periosteum**, and they bring in a population of cells.",
+   "**blood vessels also bring in stem cells that produce marrow**"
+  ]
+ },
+ "hist_bd2_19": {
+  "s": [
+   33,
+   34
+  ],
+  "p": [
+   48,
+   49
+  ],
+  "q": [
+   "**endochondral bone formation happening on the outside, and intramembranous bone formation on the inside**",
+   "**cells being activated without any cartilage participation, forming new bone, ectopic bone**"
+  ]
+ },
+ "hist_bd2_20": {
+  "s": [
+   24,
+   26
+  ],
+  "p": [
+   40,
+   38
+  ],
+  "q": [
+   "**osteoblasts on the surface**",
+   "**mesenchyme condensing to begin to form more bone**",
+   "**The osteoclasts are very active here.**",
+   "**An osteoblast becomes an osteocyte once it's completely surrounded by matrix.**"
+  ]
+ },
+ "hist_bd2_21": {
+  "s": [
+   4
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "**two cell layers of epithelium**",
+   "but it's a ridge that goes around the tip of the limb."
+  ]
+ },
+ "hist_bd2_22": {
+  "s": [
+   29
+  ],
+  "p": [
+   45,
+   46
+  ],
+  "q": [
+   "**RANK ligand is made by osteoblasts and other cell types**",
+   "**osteoblasts also make something called osteoprotegerin, OPG, and that blocks RANK ligand**"
+  ]
+ },
+ "hist_bd2_23": {
+  "s": [
+   28
+  ],
+  "p": [
+   43,
+   33
+  ],
+  "q": [
+   "**collagen is randomly arranged, and the cells are randomly arranged**",
+   "**only after several cycles of remodeling that you have mature bone, with layered arrangements of osteocytes and lamellae**"
+  ]
+ },
+ "hist_bd2_24": {
+  "s": [
+   21,
+   15
+  ],
+  "p": [
+   35,
+   27
+  ],
+  "q": [
+   "**ends of the bones are called the epiphyses**",
+   "**shaft of the bone is called the diaphysis**"
+  ]
+ },
+ "hist_bd2_25": {
+  "s": [
+   35,
+   36
+  ],
+  "p": [
+   52,
+   51
+  ],
+  "q": [
+   "**the same principle as the Fitbone surgery**",
+   "**the ability to remodel bone is very tangible, unlike cartilage, which you can't remodel this way**",
+   "**You're not really acting on the tooth itself; you're acting on the bone.**"
+  ]
+ },
+ "hist_bd3_01": {
+  "s": [
+   29
+  ],
+  "p": [
+   45,
+   44
+  ],
+  "q": [
+   "**RANK ligand is made by osteoblasts and other cell types**",
+   "**osteoblasts also make something called osteoprotegerin, OPG, and that blocks RANK ligand**",
+   "**continues somewhat into the adult, where remodeling continues**"
+  ]
+ },
+ "hist_bd3_02": {
+  "s": [
+   21,
+   17
+  ],
+  "p": [
+   35,
+   26,
+   30
+  ],
+  "q": [
+   "the **zone of proliferation** (all cartilage)",
+   "**chondrocytes divide by interstitial growth**",
+   "**all the growth is in the length**"
+  ]
+ },
+ "hist_bd3_03": {
+  "s": [
+   3,
+   6
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "**condensation occurs proximodistally, and chondrogenesis, cartilage differentiation, occurs proximodistally**",
+   "**proximodistal direction**"
+  ]
+ },
+ "hist_bd3_04": {
+  "s": [
+   33,
+   31
+  ],
+  "p": [
+   48,
+   49
+  ],
+  "q": [
+   "**periosteum turning back into a perichondrium**",
+   "**produce cartilage, which increases the splinting effect**",
+   "**cartilage that has been produced by the newly formed perichondrium**"
+  ]
+ },
+ "hist_bd3_05": {
+  "s": [
+   15,
+   14
+  ],
+  "p": [
+   23,
+   24
+  ],
+  "q": [
+   "**In the very center, the perichondrium turns into a periosteum**",
+   "When that happens, **the environment inside changes**"
+  ]
+ },
+ "hist_bd3_06": {
+  "s": [
+   8
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "**where the cells are compact, the fibronectin is very high in concentration**",
+   "**you can inhibit the fibronectin, and then you don't get the condensations**",
+   "**one of the causal factors for forming the condensations**"
+  ]
+ },
+ "hist_bd3_07": {
+  "s": [
+   14,
+   15
+  ],
+  "p": [
+   21,
+   19
+  ],
+  "q": [
+   "**Other bones, like the long bones, the bony parts of the ribs and the vertebrae, form from cartilage.**",
+   "**that cartilage gets replaced by bone**",
+   "**the result is the same**"
+  ]
+ },
+ "hist_bd3_08": {
+  "s": [
+   28
+  ],
+  "p": [
+   43,
+   42
+  ],
+  "q": [
+   "**collagen is randomly arranged, and the cells are randomly arranged**",
+   "**only after several cycles of remodeling that you have mature bone, with layered arrangements of osteocytes and lamellae**",
+   "**you have no way of knowing whether it formed by intramembranous or endochondral ossification unless you know what bone you're looking at**"
+  ]
+ },
+ "hist_bd3_09": {
+  "s": [
+   11
+  ],
+  "p": [
+   16,
+   17
+  ],
+  "q": [
+   "**blood vessels are growing into the cartilage as well**",
+   "**the cartilage had some loosely associated factor, which turns out to be a protein, that prevented the blood vessels from growing in**"
+  ]
+ },
+ "hist_bd3_10": {
+  "s": [
+   29
+  ],
+  "p": [
+   47,
+   26
+  ],
+  "q": [
+   "**FGF18, through FGFR3, inhibits the proliferation of cartilage.**",
+   "**chondrocytes divide by interstitial growth**"
+  ]
+ },
+ "hist_bd3_11": {
+  "s": [
+   15,
+   16
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "**bone now forming inside as well as outside**",
+   "**primary center of ossification**"
+  ]
+ },
+ "hist_bd3_12": {
+  "s": [
+   15,
+   21
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "**the production of bone overtakes the replacement of cartilage, and there's no more plate**",
+   "**definitive length of the bone**"
+  ]
+ },
+ "hist_bd3_13": {
+  "s": [
+   35
+  ],
+  "p": [
+   51,
+   52
+  ],
+  "q": [
+   "**takes advantage of the fact that bone can get remodeled**",
+   "**the bone gets repaired**",
+   "**the ability to remodel bone is very tangible, unlike cartilage, which you can't remodel this way**"
+  ]
+ },
+ "hist_bd3_14": {
+  "s": [
+   3,
+   4,
+   5
+  ],
+  "p": [
+   4,
+   9
+  ],
+  "q": [
+   "**mesenchyme is loose embryonic connective tissue**",
+   "**ridge of ectoderm that produces a growth factor called FGF8**",
+   "**normal ridge and still have split hand/split foot malformation**"
+  ]
+ },
+ "hist_bd3_15": {
+  "s": [
+   25,
+   27
+  ],
+  "p": [
+   33,
+   39
+  ],
+  "q": [
+   "**the first bone matrix that forms is called osteoid. It has type I collagen, but it doesn't have hydroxyapatite yet.**",
+   "**mineralized**",
+   "**layering**",
+   "**yellowish tissue is osteoid. That is the least mature bone, one of its first forms.**"
+  ]
+ },
+ "hist_bd3_16": {
+  "s": [
+   14,
+   18,
+   26
+  ],
+  "p": [
+   19,
+   20,
+   32,
+   40
+  ],
+  "q": [
+   "**the result is the same**",
+   "**they don't push out the blood vessels; the blood vessels remain**",
+   "**constant remodeling**",
+   "**The osteoclasts are very active here.**"
+  ]
+ },
+ "hist_bd3_17": {
+  "s": [
+   15
+  ],
+  "p": [
+   25,
+   23
+  ],
+  "q": [
+   "Then **blood vessels grow in from the new periosteum**, and they bring in a population of cells.",
+   "**perichondrium around it, except at the very tips**"
+  ]
+ },
+ "hist_bd3_18": {
+  "s": [
+   21
+  ],
+  "p": [
+   36,
+   27
+  ],
+  "q": [
+   "**if the growth plate is damaged during childhood or adolescence, before the bone has reached its definitive size, then you can get limbs that are not the same length**",
+   "**growth plates in the young child that finally complete in adolescence**"
+  ]
+ },
+ "hist_bd3_19": {
+  "s": [
+   9
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "Fibronectin, you recall, is a **dimeric molecule**. It's **alternatively spliced**, so the two halves can have different protein sequences, even though they're specified by the same gene."
+  ]
+ },
+ "hist_bd3_20": {
+  "s": [
+   30,
+   32,
+   34
+  ],
+  "p": [
+   48,
+   49,
+   50
+  ],
+  "q": [
+   "**a blood clot forms within a day or two, and that splints it somewhat**",
+   "**cells being activated without any cartilage participation, forming new bone, ectopic bone**",
+   "**the ectopic bone is taken away by osteoclasts, and the cartilage is resolved by chondroclasts**"
+  ]
+ },
+ "hist_bd3_21": {
+  "s": [
+   23
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**nasal septum, which is hyaline cartilage**",
+   "**develops by intramembranous bone formation**"
+  ]
+ },
+ "hist_bd3_22": {
+  "s": [
+   29
+  ],
+  "p": [
+   46
+  ],
+  "q": [
+   "**Parathyroid hormone activates the parathyroid hormone receptor on osteoblasts and causes them to make RANK ligand.**",
+   "**parathyroid hormone indirectly activates osteoclasts**"
+  ]
+ },
+ "hist_bd3_23": {
+  "s": [
+   15
+  ],
+  "p": [
+   28,
+   27
+  ],
+  "q": [
+   "**articular cartilages**, and you can see they are **descendants of the cartilage from this cartilaginous model**",
+   "**the production of bone overtakes the replacement of cartilage, and there's no more plate**"
+  ]
+ },
+ "hist_bd3_24": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   15,
+   17
+  ],
+  "q": [
+   "**The bone is very permissive for blood vessel entry.**",
+   "The bone stayed the same; nothing important for blood vessel growth was taken out of it."
+  ]
+ },
+ "hist_bd3_25": {
+  "s": [
+   15,
+   17
+  ],
+  "p": [
+   26,
+   30
+  ],
+  "q": [
+   "**all the growth is in the length**",
+   "**longer in both directions**",
+   "**chondrocytes are lined up in chains**"
+  ]
+ }
+}

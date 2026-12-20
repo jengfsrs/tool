@@ -1,0 +1,1265 @@
+{
+"phys_ekg_01": {
+"s": [
+23,
+27,
+20
+],
+"p": [
+36,
+42,
+19
+],
+"q": [
+"The charge brought in by calcium and the charge taken out by potassium are **nearly equal**, so the membrane potential doesn't change much.",
+"The **plateau** is due to nearly equal Ca2+ influx and K+ efflux.",
+"Remember this is a very long action potential; the membrane potential stays up here."
+]
+},
+"phys_ekg_02": {
+"s": [
+21,
+27
+],
+"p": [
+34
+],
+"q": [
+"A high dose on cardiomyocytes means no action potential, and the heart won't pump.",
+"The cardiac sodium channel subunits differ slightly from the neuronal ones and are **less sensitive to tetrodotoxin**, but they can still be blocked."
+]
+},
+"phys_ekg_03": {
+"s": [
+19,
+16,
+27
+],
+"p": [
+30,
+24,
+41,
+27
+],
+"q": [
+"So: sodium and calcium channels always mediate an **inward current**, positive charges going in, which **depolarizes** the cell.",
+"Potassium currents are **outward**, and positive charges leaving the cell **repolarize** it.",
+"The **upstroke** is due to the fast inward Na+ current.",
+"For sodium and calcium, which are more concentrated outside, the equilibrium potential is very positive.",
+"Its concentration is much higher inside, so following mainly the chemical gradient, potassium **leaves** the cell."
+]
+},
+"phys_ekg_04": {
+"s": [
+33,
+55
+],
+"p": [
+50,
+51,
+49,
+99
+],
+"q": [
+"Slow-response cells have a slow **diastolic depolarization**, the typical feature of SA nodal cells, due to **pacemaker currents**.",
+"Slow-response cells like SA nodal cells have a low-amplitude, slow depolarization because they **don't have fast sodium channels**.",
+"SA nodal cells **don't have IK1**, so they can't reach that potential.",
+"In the SA and AV nodes conduction is very slow."
+]
+},
+"phys_ekg_05": {
+"s": [
+25,
+27,
+31
+],
+"p": [
+38,
+43,
+49
+],
+"q": [
+"They're very important: with them open, the membrane potential sits near the **equilibrium potential for potassium**.",
+"The **resting membrane potential** of ventricular myocytes is dictated by membrane **permeability to K+** through inward rectifier channels.",
+"SA nodal cells **don't have IK1**, so they can't reach that potential."
+]
+},
+"phys_ekg_06": {
+"s": [
+42,
+49,
+48
+],
+"p": [
+68,
+82
+],
+"q": [
+"They're called funny because they **activate at negative potentials, on hyperpolarization**.",
+"Carried mostly by sodium, but don't call these sodium channels, because they also conduct some potassium.",
+"If was first identified in neurons, the channels are **HCN channels**, and it's an **inward current**.",
+"It **increases If and ICa**, which increases the rate of discharge (steeper slope, and the threshold shifts to more negative potentials)."
+]
+},
+"phys_ekg_07": {
+"s": [
+37,
+38
+],
+"p": [
+60,
+63
+],
+"q": [
+"The long refractory period lets the muscle contract and then relax.",
+"Many action potentials in a row would cause **tetanization**, the heart fully contracted, and that's very dangerous.",
+"The long refractory period **prevents premature re-excitation** of cardiac cells and **prevents tetanization** of cardiac muscle."
+]
+},
+"phys_ekg_08": {
+"s": [
+51,
+39
+],
+"p": [
+86,
+66,
+90,
+89
+],
+"q": [
+"The SA node fires at about **100 to 120 bpm**.",
+"If something goes wrong with it, other parts, like the **AV node** or **Purkinje fibers**, can take over as pacemakers, but only when something goes wrong.",
+"Subsidiary pacemakers have lower rates.",
+"The **SA node** is the normal dominant pacemaker, but **AV node** and **Purkinje** cells can act as subsidiary pacemakers.",
+"**Sympathetic** nerves increase and **parasympathetic** nerves decrease the SA node rate."
+]
+},
+"phys_ekg_09": {
+"s": [
+46,
+48
+],
+"p": [
+73,
+74,
+75,
+79
+],
+"q": [
+"Going from A to B with a shallower slope means it takes longer to reach threshold for calcium to come in and depolarize the cell.",
+"If the cell starts more negative, even with the same slope, diastolic depolarization takes longer, so heart rate is lower.",
+"If the threshold changes (less negative), it takes longer to reach and fire.",
+"reducing **If** and reducing **ICa**, which gives a less steep diastolic depolarization;"
+]
+},
+"phys_ekg_10": {
+"s": [
+48,
+47
+],
+"p": [
+79,
+80,
+81,
+78
+],
+"q": [
+"reducing **If** and reducing **ICa**, which gives a less steep diastolic depolarization;",
+"activating **acetylcholine-activated potassium channels (IKACh)**, which makes the maximum diastolic potential more negative;",
+"shifting the threshold to a less negative value (via reduced ICa).",
+"**Parasympathetic** activity slows heart rate, for example when you sleep."
+]
+},
+"phys_ekg_11": {
+"s": [
+58,
+55,
+51
+],
+"p": [
+109,
+99,
+106,
+86,
+90
+],
+"q": [
+"Purkinje fibers are the fastest, **4 m/s**.",
+"Purkinje fibers are large cells.",
+"The **SA node** is the normal dominant pacemaker, but **AV node** and **Purkinje** cells can act as subsidiary pacemakers.",
+"Conduction is **remarkably slow in the AV node**, **strikingly rapid in Purkinje fibers**, and rapid in the ventricular myocardium."
+]
+},
+"phys_ekg_12": {
+"s": [
+21,
+19,
+27
+],
+"p": [
+34,
+41
+],
+"q": [
+"Once threshold is reached, **sodium channels open**, sodium enters, and positive charges depolarize the membrane.",
+"The **upstroke** is due to the fast inward Na+ current."
+]
+},
+"phys_ekg_13": {
+"s": [
+46,
+48
+],
+"p": [
+79,
+80,
+81
+],
+"q": [
+"reducing **If** and reducing **ICa**, which gives a less steep diastolic depolarization;",
+"activating **acetylcholine-activated potassium channels (IKACh)**, which makes the maximum diastolic potential more negative;",
+"shifting the threshold to a less negative value (via reduced ICa)."
+]
+},
+"phys_ekg_14": {
+"s": [
+56,
+58,
+59
+],
+"p": [
+102,
+109,
+114,
+95
+],
+"q": [
+"In the intercalated disks are **gap junctions**, which let small ions pass between cells.",
+"the slide says gap junctions are made of proteins called **connexins**.",
+"Propagation involves **intracellular currents through gap junctions** activating neighboring tissue.",
+"Cells are **electrically coupled**, forming a **functional syncytium**."
+]
+},
+"phys_ekg_15": {
+"s": [
+60,
+65,
+66
+],
+"p": [
+116,
+122,
+132,
+127
+],
+"q": [
+"It's the **recording of changes in potential at the skin surface resulting from depolarization and repolarization of the heart**.",
+"**P wave: depolarization of the atria.**",
+"But remember: **the ECG does not give direct information about the pumping or mechanical events of the heart**.",
+"We **don't see atrial repolarization** because the atrial signal is too small and is **hidden by the QRS complex**."
+]
+},
+"phys_ekg_16": {
+"s": [
+28,
+33
+],
+"p": [
+46
+],
+"q": [
+"The **fast response** action potentials are the ones in the ventricle we just discussed: a fast depolarization phase and good amplitude.",
+"Atrial muscle, Purkinje fibers, and ventricular fibers all have fast responses.",
+"In the SA node and AV node, the action potentials are called **slow response** action potentials, because they have a **slow upstroke**, low in both amplitude and steepness."
+]
+},
+"phys_ekg_17": {
+"s": [
+50
+],
+"p": [
+136,
+77,
+85
+],
+"q": [
+"A person with a transplanted heart? About **100 to 110 bpm**, because there's no autonomic modulation of the SA node's intrinsic rate.",
+"A person with a **transplanted heart** has no nerves reaching it, so their heart rate changes minimally.",
+"That's the **intrinsic heart rate**, the intrinsic rate of the SA node."
+]
+},
+"phys_ekg_18": {
+"s": [
+50,
+51
+],
+"p": [
+85,
+83,
+84,
+90
+],
+"q": [
+"Give both atropine and propranolol, blocking the autonomic nervous system, and heart rate is about **100 to 110 bpm**.",
+"That's the **intrinsic heart rate**, the intrinsic rate of the SA node.",
+"Here's an experiment where a group of people were given **atropine**, which blocks the acetylcholine (muscarinic) receptors that mediate those ion channel changes.",
+"**Propranolol** is a **beta blocker**."
+]
+},
+"phys_ekg_19": {
+"s": [
+27,
+24,
+20
+],
+"p": [
+33,
+30
+],
+"q": [
+"Also, if you remove one channel, say you depolarize the cell and then block the potassium channels with a drug or toxin, the cell stays depolarized.",
+"**It's the ion channels and the currents that generate the action potential.**",
+"Potassium currents are **outward**, and positive charges leaving the cell **repolarize** it."
+]
+},
+"phys_ekg_20": {
+"s": [
+65,
+69
+],
+"p": [
+130,
+137
+],
+"q": [
+"slide 65 also defines the QT interval as running from depolarization of the first ventricular action potential to repolarization of the last",
+"The **QT interval** is how long the excitation remains in the heart."
+]
+},
+"phys_ekg_21": {
+"s": [
+65
+],
+"p": [
+130,
+126
+],
+"q": [
+"explains that QRS and T have similar polarity because repolarization runs opposite to depolarization (the first cells depolarized have longer action potentials)",
+"As cells repolarize they create an opposite dipole and a new waveform."
+]
+},
+"phys_ekg_22": {
+"s": [
+69,
+65
+],
+"p": [
+137,
+123
+],
+"q": [
+"The **PR interval**, from the start of P to the start of QRS, tells you how long the impulse takes to go from atria to ventricles.",
+"It reflects the slow conduction and the delay in the **AV node**.",
+"The excitation then has to pass through the **AV node**, with a little delay."
+]
+},
+"phys_ekg_23": {
+"s": [
+69,
+65
+],
+"p": [
+125,
+131,
+137,
+129
+],
+"q": [
+"All ventricular cells are now in the **plateau phase** (remember, about 300 ms), so you get an **isoelectric line**.",
+"Ventricular contraction comes a bit later, after the start of the QRS complex.",
+"It reflects the slow conduction and the delay in the **AV node**.",
+"The **PR interval**, from the start of P to the start of QRS, tells you how long the impulse takes to go from atria to ventricles.",
+"The **QT interval** is how long the excitation remains in the heart.",
+"The **QRS interval reflects conduction of excitation throughout the ventricles**.",
+"The P wave is conduction through the atria; the QRS is conduction through the ventricles."
+]
+},
+"phys_ekg_24": {
+"s": [
+36,
+35
+],
+"p": [
+58
+],
+"q": [
+"At threshold they change from closed to open and allow depolarization.",
+"At around +20 to +30 mV they close and become **inactivated**.",
+"To open them again you have to go back down, get the key, and unlock them: **recovery from inactivation**."
+]
+},
+"phys_ekg_25": {
+"s": [
+54,
+55,
+58
+],
+"p": [
+97,
+96,
+101,
+115,
+94
+],
+"q": [
+"The **normal conduction path is the same for each beat**: SA node, then through the AV node to the ventricles.",
+"The **plane of the valves is electrically inert**, like an insulator; excitation can't pass through it.",
+"Conduction velocity depends on **cell size**, **gap junction density and properties**, and the **amplitude and slope of phase 0**.",
+"There are places where conduction slows down, but in the ventricle conduction is very fast, so the excitation reaches all the cells at approximately the same time.",
+"Not exactly the same time, but you get a nearly **synchronous** squeeze of the heart, which is very efficient."
+]
+},
+"phys_ekg2_01": {
+"s": [
+25,
+19
+],
+"p": [
+38,
+44,
+35,
+37
+],
+"q": [
+"**Phase 1, early repolarization: transient outward K+ current (Ito).**",
+"This is the phase of rapid partial repolarization.",
+"**Phase 3, repolarization: IK and the inward rectifier K+ current (IK1).**"
+]
+},
+"phys_ekg2_02": {
+"s": [
+18,
+19
+],
+"p": [
+26,
+30,
+25
+],
+"q": [
+"Open a sodium channel and sodium goes in because the chemical gradient favors it.",
+"So: sodium and calcium channels always mediate an **inward current**, positive charges going in, which **depolarizes** the cell.",
+"Its concentration is much higher inside, so following mainly the chemical gradient, potassium **leaves** the cell."
+]
+},
+"phys_ekg2_03": {
+"s": [
+43,
+23,
+48
+],
+"p": [
+51,
+36,
+82,
+81
+],
+"q": [
+"Their upstroke is due to **calcium channels**.",
+"The charge brought in by calcium and the charge taken out by potassium are **nearly equal**, so the membrane potential doesn't change much.",
+"It **increases If and ICa**, which increases the rate of discharge (steeper slope, and the threshold shifts to more negative potentials).",
+"shifting the threshold to a less negative value (via reduced ICa)."
+]
+},
+"phys_ekg2_04": {
+"s": [
+19,
+42
+],
+"p": [
+30,
+68
+],
+"q": [
+"So: sodium and calcium channels always mediate an **inward current**, positive charges going in, which **depolarizes** the cell.",
+"If was first identified in neurons, the channels are **HCN channels**, and it's an **inward current**.",
+"Potassium currents are **outward**, and positive charges leaving the cell **repolarize** it."
+]
+},
+"phys_ekg2_05": {
+"s": [
+36,
+21,
+33
+],
+"p": [
+58,
+41,
+51
+],
+"q": [
+"At around +20 to +30 mV they close and become **inactivated**.",
+"To open them again you have to go back down, get the key, and unlock them: **recovery from inactivation**.",
+"The **upstroke** is due to the fast inward Na+ current.",
+"Slow-response cells like SA nodal cells have a low-amplitude, slow depolarization because they **don't have fast sodium channels**."
+]
+},
+"phys_ekg2_06": {
+"s": [
+42,
+46
+],
+"p": [
+68,
+73,
+71
+],
+"q": [
+"When the cell repolarizes, If channels open, bring in mainly sodium, and depolarize the membrane.",
+"Going from A to B with a shallower slope means it takes longer to reach threshold for calcium to come in and depolarize the cell.",
+"Remove one and you lose the diastolic depolarization."
+]
+},
+"phys_ekg2_07": {
+"s": [
+31,
+34,
+29
+],
+"p": [
+49,
+54
+],
+"q": [
+"SA nodal cells **don't have IK1**, so they can't reach that potential.",
+"In ventricular myocytes it's about **-88 to -90 mV** because the **IK1** inward rectifier channels stay open and hold the membrane near the potassium equilibrium potential.",
+"**Lack of IK1** in SA and AV nodal cells makes the maximum diastolic potential of slow responses **less negative**."
+]
+},
+"phys_ekg2_08": {
+"s": [
+53,
+54,
+56
+],
+"p": [
+94,
+95,
+98,
+102
+],
+"q": [
+"Cardiac cells also have **conductivity**, the ability to propagate the electrical impulse from one cell to the next.",
+"Cells are **electrically coupled**, forming a **functional syncytium**.",
+"**Conduction velocity varies significantly along the route.**",
+"Here's a cardiomyocyte with its nucleus, an **intercalated disk**, and the next cell."
+]
+},
+"phys_ekg2_09": {
+"s": [
+8,
+9,
+15
+],
+"p": [
+10,
+11,
+12,
+23
+],
+"q": [
+"It's the difference in potential between the inside and outside of the cell.",
+"We measure it by placing one electrode inside the cell and one outside.",
+"If we measure a cardiomyocyte at rest, stable and not contracting, we get about **-88 mV**.",
+"If we open channels and let positive ions in, we reverse that."
+]
+},
+"phys_ekg2_10": {
+"s": [
+24,
+26
+],
+"p": [
+37
+],
+"q": [
+"**Phase 3, repolarization: IK and the inward rectifier K+ current (IK1).**",
+"Calcium channels close faster than the potassium channels, and the potassium channels stay open, so the cell repolarizes."
+]
+},
+"phys_ekg2_11": {
+"s": [
+60
+],
+"p": [
+117,
+116
+],
+"q": [
+"A **lead** is made of **two electrodes**.",
+"connected to a machine that measures the difference of potential between those two sites",
+"But it's a small signal, millivolts, so the subject shouldn't move during the recording; otherwise electrical activity from other parts of the body adds noise."
+]
+},
+"phys_ekg2_12": {
+"s": [
+51,
+44,
+45
+],
+"p": [
+88,
+86,
+51,
+90
+],
+"q": [
+"The rhythmicity of SA nodal cells comes from the interaction of **If, ICa, and IK**.",
+"The SA node fires at about **100 to 120 bpm**.",
+"Subsidiary pacemakers have lower rates.",
+"Slow-response cells like SA nodal cells have a low-amplitude, slow depolarization because they **don't have fast sodium channels**."
+]
+},
+"phys_ekg2_13": {
+"s": [
+46,
+48
+],
+"p": [
+75,
+81
+],
+"q": [
+"If the threshold changes (less negative), it takes longer to reach and fire.",
+"shifting the threshold to a less negative value (via reduced ICa)."
+]
+},
+"phys_ekg2_14": {
+"s": [
+50,
+48
+],
+"p": [
+83,
+85
+],
+"q": [
+"Here's an experiment where a group of people were given **atropine**, which blocks the acetylcholine (muscarinic) receptors that mediate those ion channel changes.",
+"Heart rate went way up.",
+"That means that normally there's a lot of **parasympathetic** tone active.",
+"Give atropine and you unmask the high rate."
+]
+},
+"phys_ekg2_15": {
+"s": [
+5,
+4
+],
+"p": [
+6,
+5
+],
+"q": [
+"Every time the cell is electrically stimulated, it fires an **action potential**, and today we'll review how that action potential originates.",
+"The action potential leads to an increase in calcium in the cytoplasm.",
+"Calcium binds the myofilaments and the cell contracts.",
+"During **systole** the heart squeezes and pushes blood out into the circulation."
+]
+},
+"phys_ekg2_16": {
+"s": [
+19,
+25,
+31
+],
+"p": [
+24,
+38,
+49,
+30,
+44
+],
+"q": [
+"They're very important: with them open, the membrane potential sits near the **equilibrium potential for potassium**.",
+"SA nodal cells **don't have IK1**, so they can't reach that potential.",
+"Potassium currents are **outward**, and positive charges leaving the cell **repolarize** it.",
+"They **are not time-dependent**; that's the exception.",
+"As long as the cell stays at rest they remain open, keeping the membrane potential close to EK, the reversal potential for potassium."
+]
+},
+"phys_ekg2_17": {
+"s": [
+65,
+66,
+68
+],
+"p": [
+129,
+130,
+133,
+132
+],
+"q": [
+"The **QRS interval reflects conduction of excitation throughout the ventricles**.",
+"slide 65 also defines the QT interval as running from depolarization of the first ventricular action potential to repolarization of the last",
+"The ECG lets you determine **heart rate**, **conduction in the heart**, the **direction of depolarization (electrical axis)**, **damage to the heart**, and **arrhythmias**.",
+"But remember: **the ECG does not give direct information about the pumping or mechanical events of the heart**."
+]
+},
+"phys_ekg2_18": {
+"s": [
+37,
+38,
+35
+],
+"p": [
+60,
+56,
+59,
+57,
+58
+],
+"q": [
+"The long refractory period lets the muscle contract and then relax.",
+"Many action potentials in a row would cause **tetanization**, the heart fully contracted, and that's very dangerous.",
+"After the onset of the action potential, the depolarized cell can't initiate another one until it has **partly repolarized**.",
+"The cardiac action potential is about 300 ms; a nerve action potential is about 5 ms.",
+"If it repolarizes a bit more, you can get a **smaller response**.",
+"At around +20 to +30 mV they close and become **inactivated**."
+]
+},
+"phys_ekg2_19": {
+"s": [
+56
+],
+"p": [
+102
+],
+"q": [
+"**Skeletal muscle cells don't have gap junctions**, so the two tissues differ in how they're recruited to contract.",
+"In skeletal muscle, you need additional motor neurons activated.",
+"In the heart, **every cell is activated with every beat**.",
+"the slide says gap junctions are made of proteins called **connexins**."
+]
+},
+"phys_ekg2_20": {
+"s": [
+16,
+36,
+33
+],
+"p": [
+24,
+58,
+34,
+51,
+40
+],
+"q": [
+"At around +20 to +30 mV they close and become **inactivated**.",
+"The cardiac sodium channel subunits differ slightly from the neuronal ones and are **less sensitive to tetrodotoxin**, but they can still be blocked.",
+"Slow-response cells like SA nodal cells have a low-amplitude, slow depolarization because they **don't have fast sodium channels**.",
+"Time-dependent is the door again: some open slowly, some, like sodium channels, open and close fast.",
+"This phase is very rapid."
+]
+},
+"phys_ekg2_21": {
+"s": [
+7,
+39,
+53
+],
+"p": [
+8,
+65,
+94
+],
+"q": [
+"**Electrical excitability** is the property of cells in which depolarization of the membrane above a certain **threshold** triggers an action potential.",
+"An **action potential** is a rapid, **all-or-none** change in membrane potential, followed by a return to the resting membrane potential.",
+"**Automaticity** is the ability to undergo a **spontaneous, time-dependent depolarization** of the cell membrane that leads to an action potential: the ability for **self-excitation**.",
+"Cardiac cells also have **conductivity**, the ability to propagate the electrical impulse from one cell to the next."
+]
+},
+"phys_ekg2_22": {
+"s": [
+65,
+69
+],
+"p": [
+125,
+129
+],
+"q": [
+"All ventricular cells are now in the **plateau phase** (remember, about 300 ms), so you get an **isoelectric line**.",
+"Then all cells are in the plateau, the isoelectric **ST segment**."
+]
+},
+"phys_ekg2_23": {
+"s": [
+50,
+51
+],
+"p": [
+85,
+86
+],
+"q": [
+"Give both atropine and propranolol, blocking the autonomic nervous system, and heart rate is about **100 to 110 bpm**.",
+"That's the **intrinsic heart rate**, the intrinsic rate of the SA node.",
+"The SA node fires at about **100 to 120 bpm**."
+]
+},
+"phys_ekg2_24": {
+"s": [
+49,
+46,
+48
+],
+"p": [
+82,
+80
+],
+"q": [
+"It **increases If and ICa**, which increases the rate of discharge (steeper slope, and the threshold shifts to more negative potentials).",
+"activating **acetylcholine-activated potassium channels (IKACh)**, which makes the maximum diastolic potential more negative;"
+]
+},
+"phys_ekg2_25": {
+"s": [
+58,
+55,
+59
+],
+"p": [
+100,
+106,
+108,
+115,
+99
+],
+"q": [
+"A bigger cell offers less resistance, so ions flow easily between cells and within the cell.",
+"A large upstroke creates a big gradient between the active cell (+20 mV) and the resting cell (-88 mV), which favors ion movement.",
+"Conduction velocity depends on **cell size**, **gap junction density and properties**, and the **amplitude and slope of phase 0**.",
+"Atrial and ventricular myocytes aren't slow, but not as fast as Purkinje fibers.",
+"Purkinje fibers are the fastest, **4 m/s**."
+]
+},
+"phys_ekg3_01": {
+"s": [
+33,
+31,
+58
+],
+"p": [
+46,
+51,
+49,
+100,
+54,
+99
+],
+"q": [
+"In the SA node and AV node, the action potentials are called **slow response** action potentials, because they have a **slow upstroke**, low in both amplitude and steepness.",
+"Their upstroke is due to **calcium channels**.",
+"SA nodal cells **don't have IK1**, so they can't reach that potential.",
+"**Lack of IK1** in SA and AV nodal cells makes the maximum diastolic potential of slow responses **less negative**.",
+"In the SA and AV nodes conduction is very slow.",
+"Atrial and ventricular myocytes aren't slow, but not as fast as Purkinje fibers."
+]
+},
+"phys_ekg3_02": {
+"s": [
+35,
+36
+],
+"p": [
+57,
+58
+],
+"q": [
+"If it repolarizes a bit more, you can get a **smaller response**.",
+"If the cell hasn't fully repolarized and you stimulate again, you might get a response, but that depolarization is due to **calcium**, not sodium.",
+"To restore the full action potential, the cell has to repolarize."
+]
+},
+"phys_ekg3_03": {
+"s": [
+23,
+24,
+44
+],
+"p": [
+36,
+37,
+70,
+30
+],
+"q": [
+"**L-type calcium channels** mediate calcium entry; **delayed rectifier potassium channels** let potassium out.",
+"Calcium channels close faster than the potassium channels, and the potassium channels stay open, so the cell repolarizes.",
+"Potassium channels open and mediate repolarization.",
+"Potassium currents are **outward**, and positive charges leaving the cell **repolarize** it."
+]
+},
+"phys_ekg3_04": {
+"s": [
+51,
+52,
+32
+],
+"p": [
+90,
+86,
+50,
+66
+],
+"q": [
+"The **SA node** is the normal dominant pacemaker, but **AV node** and **Purkinje** cells can act as subsidiary pacemakers.",
+"Subsidiary pacemakers have lower rates.",
+"Ventricular myocytes have no pacemaker currents; they have IK1, which prevents any change in membrane potential.",
+"If something goes wrong with it, other parts, like the **AV node** or **Purkinje fibers**, can take over as pacemakers, but only when something goes wrong."
+]
+},
+"phys_ekg3_05": {
+"s": [
+65
+],
+"p": [
+127
+],
+"q": [
+"We **don't see atrial repolarization** because the atrial signal is too small and is **hidden by the QRS complex**."
+]
+},
+"phys_ekg3_06": {
+"s": [
+58,
+59
+],
+"p": [
+107,
+115,
+110,
+114
+],
+"q": [
+"Purkinje fibers have many gap junctions with properties that favor ion movement.",
+"Conduction velocity depends on **cell size**, **gap junction density and properties**, and the **amplitude and slope of phase 0**.",
+"A larger intercellular current gives faster conduction.",
+"Propagation involves **intracellular currents through gap junctions** activating neighboring tissue.",
+"In the SA and AV nodes, gap junctions are **small and sparse**, and their subunits don't allow easy passage of charge."
+]
+},
+"phys_ekg3_07": {
+"s": [
+37
+],
+"p": [
+61,
+96,
+113,
+90
+],
+"q": [
+"slide 37 also says the long refractory period of AV node cells lets them act as a \"frequency filter\" during atrial fibrillation, flutter, or tachycardia.",
+"The **AV node** is the only part that conducts from the upper heart down to the ventricles.",
+"Impulses follow a relatively invariant pathway, with **slow conduction through the AV node** and **very rapid conduction through Purkinje fibers** and ventricular myocardium.",
+"The **SA node** is the normal dominant pacemaker, but **AV node** and **Purkinje** cells can act as subsidiary pacemakers."
+]
+},
+"phys_ekg3_08": {
+"s": [
+65,
+5
+],
+"p": [
+131,
+6
+],
+"q": [
+"The atria contract a bit earlier, after the P wave: excitation, then excitation-contraction coupling, then atrial squeeze.",
+"Ventricular contraction comes a bit later, after the start of the QRS complex.",
+"The action potential leads to an increase in calcium in the cytoplasm.",
+"Calcium binds the myofilaments and the cell contracts."
+]
+},
+"phys_ekg3_09": {
+"s": [
+69,
+65,
+54
+],
+"p": [
+137,
+129,
+96
+],
+"q": [
+"The **PR interval**, from the start of P to the start of QRS, tells you how long the impulse takes to go from atria to ventricles.",
+"It reflects the slow conduction and the delay in the **AV node**.",
+"The **QRS interval reflects conduction of excitation throughout the ventricles**.",
+"The **AV node** is the only part that conducts from the upper heart down to the ventricles."
+]
+},
+"phys_ekg3_10": {
+"s": [
+65,
+69
+],
+"p": [
+129,
+130,
+124
+],
+"q": [
+"The **QRS interval reflects conduction of excitation throughout the ventricles**.",
+"The start of the Q wave is the first ventricular cell to fire an action potential; the end of the QRS is the last.",
+"explains that QRS and T have similar polarity because repolarization runs opposite to depolarization (the first cells depolarized have longer action potentials)",
+"**QRS complex: depolarization of the ventricles.**",
+"Then all cells are in the plateau, the isoelectric **ST segment**."
+]
+},
+"phys_ekg3_11": {
+"s": [
+50,
+48
+],
+"p": [
+85,
+78
+],
+"q": [
+"But we have a lot of parasympathetic tone, so your measured heart rate is about **60 to 80 bpm**.",
+"Withdraw parasympathetic tone and heart rate goes up.",
+"That's the **intrinsic heart rate**, the intrinsic rate of the SA node.",
+"Normally you have a lot of parasympathetic tone keeping heart rate down."
+]
+},
+"phys_ekg3_12": {
+"s": [
+49,
+47
+],
+"p": [
+82,
+89
+],
+"q": [
+"The **sympathetic** system releases **norepinephrine**, in the fight-or-flight response, and heart rate goes up.",
+"It **increases If and ICa**, which increases the rate of discharge (steeper slope, and the threshold shifts to more negative potentials).",
+"**Sympathetic** nerves increase and **parasympathetic** nerves decrease the SA node rate."
+]
+},
+"phys_ekg3_13": {
+"s": [
+22,
+27
+],
+"p": [
+35
+],
+"q": [
+"At about +20 mV, other voltage-gated channels open: the **transient outward potassium channels**.",
+"Potassium is much more concentrated inside, so it goes out, positive charges leave, and the membrane repolarizes a little.",
+"This is the phase of rapid partial repolarization."
+]
+},
+"phys_ekg3_14": {
+"s": [
+26
+],
+"p": [
+39
+],
+"q": [
+"During diastole, two proteins restore the ion concentrations: the **Na+/K+-ATPase** and the **Na+/Ca2+ exchanger**.",
+"The Na+/K+-ATPase exchanges sodium for potassium, and the Na+/Ca2+ exchanger exchanges sodium and calcium.",
+"That restores the concentrations inside and outside the cell.",
+"Sodium doesn't want to go out, so extruding it takes **ATP**, energy."
+]
+},
+"phys_ekg3_15": {
+"s": [
+33,
+43,
+34
+],
+"p": [
+51,
+55
+],
+"q": [
+"Slow-response cells like SA nodal cells have a low-amplitude, slow depolarization because they **don't have fast sodium channels**.",
+"Their upstroke is due to **calcium channels**.",
+"**Lack of fast Na+ channels** in SA and AV nodal cells makes the upstroke **slow and small**."
+]
+},
+"phys_ekg3_16": {
+"s": [
+36,
+35
+],
+"p": [
+58,
+56
+],
+"q": [
+"At around +20 to +30 mV they close and become **inactivated**.",
+"To open them again you have to go back down, get the key, and unlock them: **recovery from inactivation**.",
+"After the onset of the action potential, the depolarized cell can't initiate another one until it has **partly repolarized**."
+]
+},
+"phys_ekg3_17": {
+"s": [
+65,
+69
+],
+"p": [
+130,
+137
+],
+"q": [
+"slide 65 also defines the QT interval as running from depolarization of the first ventricular action potential to repolarization of the last",
+"The **QT interval** is how long the excitation remains in the heart."
+]
+},
+"phys_ekg3_18": {
+"s": [
+58,
+55
+],
+"p": [
+109,
+100,
+99
+],
+"q": [
+"Atrial and ventricular myocytes aren't slow, but not as fast as Purkinje fibers."
+]
+},
+"phys_ekg3_19": {
+"s": [
+66,
+67
+],
+"p": [
+133,
+132
+],
+"q": [
+"The ECG lets you determine **heart rate**, **conduction in the heart**, the **direction of depolarization (electrical axis)**, **damage to the heart**, and **arrhythmias**.",
+"But remember: **the ECG does not give direct information about the pumping or mechanical events of the heart**."
+]
+},
+"phys_ekg3_20": {
+"s": [
+15,
+9
+],
+"p": [
+23,
+13,
+26,
+34,
+30,
+68,
+55
+],
+"q": [
+"If we open channels and let positive ions in, we reverse that.",
+"That's **depolarization**: now there are more positive charges inside, and Vm is positive, say +20 mV.",
+"With a small stimulus, if the cell reaches threshold, we get the **upstroke**: depolarization from -88 mV to a positive potential.",
+"Open a sodium channel and sodium goes in because the chemical gradient favors it.",
+"At a negative potential there's also an electrical gradient: sodium is positive and is attracted to the negative charges inside.",
+"Once threshold is reached, **sodium channels open**, sodium enters, and positive charges depolarize the membrane.",
+"Its concentration is much higher inside, so following mainly the chemical gradient, potassium **leaves** the cell.",
+"They're called funny because they **activate at negative potentials, on hyperpolarization**.",
+"**Lack of fast Na+ channels** in SA and AV nodal cells makes the upstroke **slow and small**."
+]
+},
+"phys_ekg3_21": {
+"s": [
+65
+],
+"p": [
+126,
+129
+],
+"q": [
+"**T wave: repolarization of the ventricles.**",
+"When cells start repolarizing the T wave begins, and when all have repolarized, the T wave ends."
+]
+},
+"phys_ekg3_22": {
+"s": [
+24,
+19
+],
+"p": [
+37,
+36,
+41,
+35
+],
+"q": [
+"Calcium channels close faster than the potassium channels, and the potassium channels stay open, so the cell repolarizes.",
+"**Phase 2, plateau: L-type Ca2+ current (ICaL) and delayed rectifier K+ current (IK).**",
+"The charge brought in by calcium and the charge taken out by potassium are **nearly equal**, so the membrane potential doesn't change much.",
+"The **upstroke** is due to the fast inward Na+ current.",
+"**Phase 1, early repolarization: transient outward K+ current (Ito).**"
+]
+},
+"phys_ekg3_23": {
+"s": [
+31,
+34
+],
+"p": [
+49,
+54
+],
+"q": [
+"SA nodal cells **don't have IK1**, so they can't reach that potential.",
+"**Lack of IK1** in SA and AV nodal cells makes the maximum diastolic potential of slow responses **less negative**."
+]
+},
+"phys_ekg3_24": {
+"s": [
+39,
+52,
+40
+],
+"p": [
+65,
+66,
+85
+],
+"q": [
+"**Automaticity** is the ability to undergo a **spontaneous, time-dependent depolarization** of the cell membrane that leads to an action potential: the ability for **self-excitation**.",
+"They have this **diastolic depolarization** (phase 4, the pacemaker potential) that reaches threshold and leads to an action potential, and it's rhythmic.",
+"If something goes wrong with it, other parts, like the **AV node** or **Purkinje fibers**, can take over as pacemakers, but only when something goes wrong.",
+"Give both atropine and propranolol, blocking the autonomic nervous system, and heart rate is about **100 to 110 bpm**."
+]
+},
+"phys_ekg3_25": {
+"s": [
+58,
+59
+],
+"p": [
+109,
+106,
+107,
+108
+],
+"q": [
+"A bigger cell offers less resistance, so ions flow easily between cells and within the cell.",
+"In the SA and AV nodes, gap junctions are **small and sparse**, and their subunits don't allow easy passage of charge.",
+"A large upstroke creates a big gradient between the active cell (+20 mV) and the resting cell (-88 mV), which favors ion movement."
+]
+}
+}

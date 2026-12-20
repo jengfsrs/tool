@@ -1,0 +1,725 @@
+{
+"hist_ep_lab1_01": {
+"s": [
+1,
+2
+],
+"p": [
+1,
+3,
+51
+],
+"q": [
+"This is composed of a simple squamous epithelium referred to as mesothelium and an underlying connective tissue.",
+"Since the cytoplasm of these cells is attenuated, only the flattened dense-staining nuclei can be seen."
+]
+},
+"hist_ep_lab1_02": {
+"s": [
+1,
+2
+],
+"p": [
+1,
+2,
+5
+],
+"q": [
+"The stomach is a large, hollow, muscular organ and the outer surface is covered by a serosa."
+]
+},
+"hist_ep_lab1_03": {
+"s": [
+3
+],
+"p": [
+3,
+51
+],
+"q": [
+"Since the cytoplasm of these cells is attenuated, only the flattened dense-staining nuclei can be seen."
+]
+},
+"hist_ep_lab1_04": {
+"s": [
+4,
+5
+],
+"p": [
+6,
+53
+],
+"q": [
+"Other tubes are lined by cuboidal epithelial cells."
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab1_05": {
+"s": [
+4,
+5
+],
+"p": [
+6,
+7,
+8,
+9,
+53
+],
+"q": [
+"The cytoplasm will appear eosinophilic and granular in nature.",
+"The cell boundaries of the epithelial cells often appear distinct; however, the plasma membrane is not visible using light microscopy."
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab1_06": {
+"s": [
+6,
+7
+],
+"p": [
+12,
+15,
+54
+],
+"q": [
+"the follicles of the thyroid are sac-like units lined by a single layer of cuboidal epithelium."
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+]
+},
+"hist_ep_lab1_07": {
+"s": [
+6,
+7
+],
+"p": [
+12,
+13
+],
+"q": [
+"Although not hollow, the central core of each follicle (colloid) is equivalent to the lumen of a hollow organ."
+]
+},
+"hist_ep_lab1_08": {
+"s": [
+8,
+9
+],
+"p": [
+17,
+22
+]
+},
+"hist_ep_lab1_09": {
+"s": [
+8,
+9
+],
+"p": [
+20,
+22
+],
+"q": [
+"Indicate the location of the basement membrane and discuss layers of the basement membrane."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab1_10": {
+"s": [
+8,
+9
+],
+"p": [
+17
+],
+"q": [
+"These columnar epithelial cells are taller than they are wide.",
+"Nuclei are oval and disposed near the base of the cells.",
+"With the light microscope microvilli appear as a thin \"fuzzy\" line."
+]
+},
+"hist_ep_lab1_11": {
+"s": [
+10
+],
+"p": [
+23,
+28
+],
+"q": [
+"you can view microscopic folds called villi that are present on larger folds called plicae circularis (boxed area in the above micrograph)"
+]
+},
+"hist_ep_lab1_12": {
+"s": [
+11
+],
+"p": [
+23,
+27,
+28
+],
+"q": [
+"in the intestine microvilli are collectively called the striated border"
+]
+},
+"hist_ep_lab1_13": {
+"s": [
+11
+],
+"p": [
+23,
+27
+],
+"q": [
+"With the light microscope, microvilli appear as striations"
+],
+"c": [
+"Epithelial Tissue lecture outline",
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab1_14": {
+"s": [
+10,
+11
+],
+"p": [
+23
+],
+"q": [
+"The basophilic nuclei are elongated and occupy the basal half of the cells; cytoplasm is finely granular and eosinophilic."
+]
+},
+"hist_ep_lab1_15": {
+"s": [
+12,
+13
+],
+"p": [
+30,
+35
+],
+"q": [
+"Point out the region of basal bodies and define their significance."
+],
+"c": [
+"Epithelial Tissue lecture outline",
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab1_16": {
+"s": [
+13
+],
+"p": [
+31,
+32
+],
+"q": [
+"Indicate the region of the basement membrane"
+]
+},
+"hist_ep_lab1_17": {
+"s": [
+12,
+13
+],
+"p": [
+29,
+30
+],
+"q": [
+"This layer is primarily basophilic due to the numerous nuclei, which appear in approximately 3 rows.",
+"Cell boundaries are indistinct.",
+"goblet cells do not possess cilia"
+]
+},
+"hist_ep_lab1_18": {
+"s": [
+12,
+13
+],
+"p": [
+29,
+34
+],
+"q": [
+"Define why this epithelium is pseudostratified."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab1_19": {
+"s": [
+12,
+13
+],
+"p": [
+29,
+33
+],
+"q": [
+"Explain why the nuclei are staining basophilic and the cytoplasm is staining eosinophilic."
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Methods chapter)"
+]
+},
+"hist_ep_lab1_20": {
+"s": [
+14,
+15
+],
+"p": [
+37,
+43
+],
+"q": [
+"The luminal surface of the esophagus is lined with a stratified squamous epithelium."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab1_21": {
+"s": [
+14,
+15
+],
+"p": [
+42
+],
+"q": [
+"Where do you expect to see mitotic figures? Why?"
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab1_22": {
+"s": [
+14,
+15
+],
+"p": [
+37,
+39
+],
+"q": [
+"The cells within stratified squamous epithelium vary from polygonal to a flat scale-like shape."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab1_23": {
+"s": [
+16,
+17
+],
+"p": [
+44,
+49,
+50
+],
+"q": [
+"transitional epithelium is distinctive in that the cells of the luminal layer are large and are commonly referred to as \"dome shaped\""
+]
+},
+"hist_ep_lab1_24": {
+"s": [
+16,
+17
+],
+"p": [
+44
+],
+"q": [
+"This type of epithelium is present only in parts of the urinary system.",
+"Often 'dome cells\" are binucleated.",
+"Depending upon the state of distention of the organ, the surface epithelium may range from 2-3 cell layers deep (stretched) to 4-5 cell layers deep (contracted)."
+]
+},
+"hist_ep_lab1_25": {
+"s": [
+16
+],
+"p": [
+44,
+46
+]
+},
+"hist_ep_lab2_01": {
+"s": [
+1
+],
+"p": [
+4,
+5
+],
+"q": [
+"In Image #1, there is a large flap of adipose tissue referred to as the omentum."
+]
+},
+"hist_ep_lab2_02": {
+"s": [
+3
+],
+"p": [
+4,
+52
+],
+"q": [
+"Since their cytoplasm is attenuated, only the flattened dense-staining nuclei can be seen lining the lumen of the artery."
+]
+},
+"hist_ep_lab2_03": {
+"s": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"p": [
+6,
+15,
+51,
+52
+],
+"q": [
+"Some of these tubes are capillaries (erythrocytes can be seen as flat, red-staining discs) lined by a simple squamous epithelium"
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+]
+},
+"hist_ep_lab2_04": {
+"s": [
+1,
+2
+],
+"p": [
+1,
+51
+],
+"q": [
+"This is composed of a simple squamous epithelium referred to as mesothelium and an underlying connective tissue."
+]
+},
+"hist_ep_lab2_05": {
+"s": [
+5
+],
+"p": [
+6,
+11,
+51,
+52,
+54
+],
+"q": [
+"Some of these tubes are capillaries (erythrocytes can be seen as flat, red-staining discs) lined by a simple squamous epithelium",
+"Other tubes are lined by cuboidal epithelial cells.",
+"This is composed of a simple squamous epithelium referred to as mesothelium and an underlying connective tissue.",
+"Within the omentum, look for blood vessels whose lumens are lined by simple squamous epithelium referred to as endothelium.",
+"Since their cytoplasm is attenuated, only the flattened dense-staining nuclei can be seen lining the lumen of the artery.",
+"The nuclei of these follicular cells are large and light-staining"
+]
+},
+"hist_ep_lab2_06": {
+"s": [
+5
+],
+"p": [
+10,
+53
+],
+"q": [
+"The surface of the epithelial cells facing the lumen is the apical surface, while that away from the lumen is the basal surface."
+]
+},
+"hist_ep_lab2_07": {
+"s": [
+4,
+5
+],
+"p": [
+6,
+9,
+53
+],
+"q": [
+"At the basal surface of the tubules capillaries are present.",
+"The cell boundaries of the epithelial cells often appear distinct"
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab2_08": {
+"s": [
+6,
+7
+],
+"p": [
+12,
+13
+],
+"q": [
+"Although not hollow, the central core of each follicle (colloid) is equivalent to the lumen of a hollow organ."
+]
+},
+"hist_ep_lab2_09": {
+"s": [
+6,
+7
+],
+"p": [
+14,
+54
+],
+"q": [
+"Cell boundaries are indistinct."
+]
+},
+"hist_ep_lab2_10": {
+"s": [
+8,
+9
+],
+"p": [
+17,
+22
+],
+"q": [
+"These columnar epithelial cells are taller than they are wide."
+]
+},
+"hist_ep_lab2_11": {
+"s": [
+9
+],
+"p": [
+20
+],
+"q": [
+"Indicate the location of the basement membrane and discuss layers of the basement membrane."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab2_12": {
+"s": [
+9
+],
+"p": [
+22
+],
+"q": [
+"Image 8 marks the simple columnar epithelium, the loose connective tissue beneath it and smooth muscle."
+]
+},
+"hist_ep_lab2_13": {
+"s": [
+10
+],
+"p": [
+23,
+28
+],
+"q": [
+"you can view microscopic folds called villi that are present on larger folds called plicae circularis"
+]
+},
+"hist_ep_lab2_14": {
+"s": [
+10
+],
+"p": [
+24
+],
+"q": [
+"In image 9, there are profiles of villi that are cross-sectioned vs sectioned longitudinally"
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab2_15": {
+"s": [
+11
+],
+"p": [
+28,
+23,
+24,
+30
+],
+"q": [
+"Image 10 marks villi, secretory granules of goblet cells and, in an 80x inset, the striated border.",
+"you can observe the tall columnar shape of the cells lining the lumen",
+"in the intestine microvilli are collectively called the striated border",
+"there are profiles of villi that are cross-sectioned vs sectioned longitudinally",
+"A characteristic feature of the apical surface of epithelial cells lining the trachea is cilia."
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab2_16": {
+"s": [
+9,
+11
+],
+"p": [
+17,
+23
+],
+"q": [
+"Microvilli are present on the apical surface.",
+"in the intestine microvilli are collectively called the striated border"
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab2_17": {
+"s": [
+13
+],
+"p": [
+30
+],
+"q": [
+"These appear as wavy strands that project into the lumen."
+]
+},
+"hist_ep_lab2_18": {
+"s": [
+13
+],
+"p": [
+29,
+30
+],
+"q": [
+"These cells are oval and contain mucus",
+"goblet cells do not possess cilia"
+]
+},
+"hist_ep_lab2_19": {
+"s": [
+12,
+13
+],
+"p": [
+35
+],
+"q": [
+"Define the role of cilia. Point out the region of basal bodies and define their significance."
+],
+"c": [
+"Epithelial Tissue lecture outline",
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Epithelial Tissue chapter)"
+]
+},
+"hist_ep_lab2_20": {
+"s": [
+15
+],
+"p": [
+37,
+43
+],
+"q": [
+"disregard the presence of parasitic eggs in the epithelial lining of the esophagus"
+]
+},
+"hist_ep_lab2_21": {
+"s": [
+14,
+15
+],
+"p": [
+37,
+39,
+41,
+42
+],
+"q": [
+"The cells within stratified squamous epithelium vary from polygonal to a flat scale-like shape."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab2_22": {
+"s": [
+14,
+15
+],
+"p": [
+29,
+43
+],
+"q": [
+"The section on the left (image 11, black & white image) contains both the trachea and esophagus."
+]
+},
+"hist_ep_lab2_23": {
+"s": [
+16
+],
+"p": [
+44,
+47
+],
+"q": [
+"Identify the region of the basement membrane."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+},
+"hist_ep_lab2_24": {
+"s": [
+17
+],
+"p": [
+44,
+50
+],
+"q": [
+"Often 'dome cells\" are binucleated."
+]
+},
+"hist_ep_lab2_25": {
+"s": [
+16,
+17
+],
+"p": [
+44
+],
+"q": [
+"Depending upon the state of distention of the organ, the surface epithelium may range from 2-3 cell layers deep (stretched) to 4-5 cell layers deep (contracted)."
+],
+"c": [
+"Epithelial Tissue lecture outline"
+]
+}
+}

@@ -1,0 +1,2200 @@
+{
+ "classes": [
+  {
+   "id": "physiology",
+   "name": "Physiology",
+   "color": "#21314d",
+   "exams": [
+    {
+     "id": "physiology-exam-1",
+     "name": "Exam 1",
+     "title": "Physiology Exam 1",
+     "topics": []
+    },
+    {
+     "id": "physiology-exam-2",
+     "name": "Exam 2",
+     "title": "Physiology Exam 2",
+     "topics": [
+      {
+       "name": "EKG and Cardiac Electrical Properties",
+       "practice": [
+        {
+         "id": "phys_ekg",
+         "title": "Practice Exam 1",
+         "file": "questions/ekg-cardiac-electrical.csv"
+        },
+        {
+         "id": "phys_ekg2",
+         "title": "Practice Exam 2",
+         "file": "questions/ekg-cardiac-electrical-2.csv"
+        },
+        {
+         "id": "phys_ekg3",
+         "title": "Practice Exam 3",
+         "file": "questions/ekg-cardiac-electrical-3.csv"
+        }
+       ],
+       "source": "ekg"
+      },
+      {
+       "name": "Cardiac Muscle and Cardiac Mechanical Properties",
+       "practice": [
+        {
+         "id": "phys_cm1",
+         "title": "Practice Exam 1",
+         "file": "questions/cardiac-muscle-1.csv"
+        },
+        {
+         "id": "phys_cm2",
+         "title": "Practice Exam 2",
+         "file": "questions/cardiac-muscle-2.csv"
+        },
+        {
+         "id": "phys_cm3",
+         "title": "Practice Exam 3",
+         "file": "questions/cardiac-muscle-3.csv"
+        },
+        {
+         "id": "phys_cmn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/cardiac-muscle-lecture-notes.csv"
+        }
+       ],
+       "source": "cardiac-muscle"
+      },
+      {
+       "name": "Cardiac Cycle",
+       "practice": [
+        {
+         "id": "phys_cc1",
+         "title": "Practice Exam 1",
+         "file": "questions/cardiac-cycle-1.csv"
+        },
+        {
+         "id": "phys_cc2",
+         "title": "Practice Exam 2",
+         "file": "questions/cardiac-cycle-2.csv"
+        },
+        {
+         "id": "phys_cc3",
+         "title": "Practice Exam 3",
+         "file": "questions/cardiac-cycle-3.csv"
+        },
+        {
+         "id": "phys_ccn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/cardiac-cycle-lecture-notes.csv"
+        }
+       ],
+       "source": "cardiac-cycle"
+      },
+      {
+       "name": "Hemodynamics",
+       "practice": [
+        {
+         "id": "phys_hd1",
+         "title": "Practice Exam 1",
+         "file": "questions/hemodynamics-1.csv"
+        },
+        {
+         "id": "phys_hd2",
+         "title": "Practice Exam 2",
+         "file": "questions/hemodynamics-2.csv"
+        },
+        {
+         "id": "phys_hd3",
+         "title": "Practice Exam 3",
+         "file": "questions/hemodynamics-3.csv"
+        },
+        {
+         "id": "phys_hdn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/hemodynamics-lecture-notes.csv"
+        }
+       ],
+       "source": "hemodynamics"
+      },
+      {
+       "name": "Microcirculation",
+       "practice": [
+        {
+         "id": "phys_mc1",
+         "title": "Practice Exam 1",
+         "file": "questions/microcirculation-1.csv"
+        },
+        {
+         "id": "phys_mc2",
+         "title": "Practice Exam 2",
+         "file": "questions/microcirculation-2.csv"
+        },
+        {
+         "id": "phys_mc3",
+         "title": "Practice Exam 3",
+         "file": "questions/microcirculation-3.csv"
+        },
+        {
+         "id": "phys_mcn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/microcirculation-lecture-notes.csv"
+        }
+       ],
+       "source": "microcirculation"
+      },
+      {
+       "name": "Cardiac Output",
+       "practice": [
+        {
+         "id": "phys_co1",
+         "title": "Practice Exam 1",
+         "file": "questions/cardiac-output-1.csv"
+        },
+        {
+         "id": "phys_co2",
+         "title": "Practice Exam 2",
+         "file": "questions/cardiac-output-2.csv"
+        },
+        {
+         "id": "phys_co3",
+         "title": "Practice Exam 3",
+         "file": "questions/cardiac-output-3.csv"
+        },
+        {
+         "id": "phys_con",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/cardiac-output-lecture-notes.csv"
+        }
+       ],
+       "source": "cardiac-output"
+      },
+      {
+       "name": "Control of Blood Pressure",
+       "practice": [
+        {
+         "id": "phys_bp1",
+         "title": "Practice Exam 1",
+         "file": "questions/control-of-blood-pressure-1.csv"
+        },
+        {
+         "id": "phys_bp2",
+         "title": "Practice Exam 2",
+         "file": "questions/control-of-blood-pressure-2.csv"
+        },
+        {
+         "id": "phys_bp3",
+         "title": "Practice Exam 3",
+         "file": "questions/control-of-blood-pressure-3.csv"
+        },
+        {
+         "id": "phys_bpn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/control-of-blood-pressure-lecture-notes.csv"
+        }
+       ],
+       "source": "control-of-blood-pressure"
+      }
+     ],
+     "unitInput": false
+    },
+    {
+     "id": "physiology-exam-3",
+     "name": "Exam 3",
+     "title": "Physiology Exam 3",
+     "topics": [
+      {
+       "name": "Respiratory Mechanics I and II",
+       "practice": [
+        {
+         "id": "phys_rm_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/respiratory-mechanics-depth-1.csv"
+        },
+        {
+         "id": "phys_rm_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/respiratory-mechanics-depth-2.csv"
+        },
+        {
+         "id": "phys_rm_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/respiratory-mechanics-depth-3.csv"
+        },
+        {
+         "id": "phys_rmn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/respiratory-mechanics-lecture-notes.csv"
+        }
+       ],
+       "source": "respiratory-mechanics"
+      },
+      {
+       "name": "Respiratory Mechanics III and IV",
+       "practice": [
+        {
+         "id": "phys_rmb_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/respiratory-mechanics-iii-iv-depth-1.csv"
+        },
+        {
+         "id": "phys_rmb_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/respiratory-mechanics-iii-iv-depth-2.csv"
+        },
+        {
+         "id": "phys_rmb_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/respiratory-mechanics-iii-iv-depth-3.csv"
+        },
+        {
+         "id": "phys_rmbn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/respiratory-mechanics-iii-iv-lecture-notes.csv"
+        }
+       ],
+       "source": "respiratory-mechanics-iii-iv"
+      },
+      {
+       "name": "Gas Exchange I and II",
+       "practice": [
+        {
+         "id": "phys_ge_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/gas-exchange-i-ii-depth-1.csv"
+        },
+        {
+         "id": "phys_ge_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/gas-exchange-i-ii-depth-2.csv"
+        },
+        {
+         "id": "phys_ge_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/gas-exchange-i-ii-depth-3.csv"
+        },
+        {
+         "id": "phys_gen",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/gas-exchange-i-ii-lecture-notes.csv"
+        }
+       ],
+       "source": "gas-exchange-i-ii"
+      },
+      {
+       "name": "Gas Exchange III and Control of Ventilation",
+       "source": "gas-exchange-iii-control-of-ventilation",
+       "practice": [
+        {
+         "id": "phys_gv_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/gas-exchange-iii-control-of-ventilation-depth-1.csv"
+        },
+        {
+         "id": "phys_gv_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/gas-exchange-iii-control-of-ventilation-depth-2.csv"
+        },
+        {
+         "id": "phys_gv_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/gas-exchange-iii-control-of-ventilation-depth-3.csv"
+        },
+        {
+         "id": "phys_gxn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/gas-exchange-iii-control-of-ventilation-lecture-notes.csv"
+        }
+       ]
+      },
+      {
+       "name": "Body Fluids, Kidney Structure, Filtration, Clearance and GFR",
+       "practice": [
+        {
+         "id": "phys_bk_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/body-fluids-kidney-gfr-depth-1.csv"
+        },
+        {
+         "id": "phys_bk_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/body-fluids-kidney-gfr-depth-2.csv"
+        },
+        {
+         "id": "phys_bk_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/body-fluids-kidney-gfr-depth-3.csv"
+        },
+        {
+         "id": "phys_bkn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/body-fluids-kidney-gfr-lecture-notes.csv"
+        },
+        {
+         "id": "phys_bfq",
+         "title": "Body Fluids Quiz",
+         "file": "questions/body-fluids-quiz.csv"
+        },
+        {
+         "id": "phys_ksq",
+         "title": "Kidney Structure Quiz",
+         "file": "questions/kidney-structure-quiz.csv"
+        }
+       ],
+       "source": "body-fluids-kidney-gfr"
+      },
+      {
+       "name": "Autoregulation and Renal Function",
+       "practice": [
+        {
+         "id": "phys_ar_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/autoregulation-renal-function-depth-1.csv"
+        },
+        {
+         "id": "phys_ar_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/autoregulation-renal-function-depth-2.csv"
+        },
+        {
+         "id": "phys_ar_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/autoregulation-renal-function-depth-3.csv"
+        },
+        {
+         "id": "phys_arn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/autoregulation-renal-function-lecture-notes.csv"
+        },
+        {
+         "id": "phys_afq",
+         "title": "Function and Calculations Quiz",
+         "file": "questions/function-calculations-quiz.csv"
+        },
+        {
+         "id": "phys_ahq",
+         "title": "Autoregulation and Renal Hemodynamics Quiz",
+         "file": "questions/autoregulation-hemodynamics-quiz.csv"
+        }
+       ],
+       "source": "autoregulation-renal-function"
+      },
+      {
+       "name": "Distal Tubule and Collecting Ducts",
+       "practice": [
+        {
+         "id": "phys_dt_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/distal-tubule-collecting-ducts-depth-1.csv"
+        },
+        {
+         "id": "phys_dt_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/distal-tubule-collecting-ducts-depth-2.csv"
+        },
+        {
+         "id": "phys_dt_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/distal-tubule-collecting-ducts-depth-3.csv"
+        },
+        {
+         "id": "phys_dtn",
+         "title": "Lecture Notes Practice Questions",
+         "file": "questions/distal-tubule-collecting-ducts-lecture-notes.csv"
+        },
+        {
+         "id": "phys_rtq",
+         "title": "Renal Transporters Quiz",
+         "file": "questions/renal-transporters-quiz.csv"
+        },
+        {
+         "id": "phys_ccq",
+         "title": "Countercurrent Mechanism and ADH Quiz",
+         "file": "questions/countercurrent-adh-quiz.csv"
+        }
+       ],
+       "source": "distal-tubule-collecting-ducts"
+      },
+      {
+       "name": "Acid Base Mechanisms",
+       "practice": [
+        {
+         "id": "phys_ab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/acid-base-mechanisms-depth-1.csv"
+        },
+        {
+         "id": "phys_ab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/acid-base-mechanisms-depth-2.csv"
+        },
+        {
+         "id": "phys_ab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/acid-base-mechanisms-depth-3.csv"
+        },
+        {
+         "id": "phys_abq",
+         "title": "Acid-Base Regulation Quiz",
+         "file": "questions/acid-base-regulation-quiz.csv"
+        },
+        {
+         "id": "phys_abc",
+         "title": "Acid-Base Disorders Case Studies",
+         "file": "questions/acid-base-case-studies.csv"
+        },
+        {
+         "id": "phys_rpq",
+         "title": "Review Practice Questions",
+         "file": "questions/renal-review-practice-questions.csv"
+        }
+       ],
+       "source": "acid-base-mechanisms"
+      }
+     ]
+    },
+    {
+     "id": "physiology-exam-4",
+     "name": "Exam 4",
+     "title": "Physiology Exam 4",
+     "topics": [
+      {
+       "name": "Intro to Endocrine and Hypothalamus-Pituitary Axis",
+       "practice": [
+        {
+         "id": "phys_ie_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/intro-endocrine-hpa-depth-1.csv"
+        },
+        {
+         "id": "phys_ie_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/intro-endocrine-hpa-depth-2.csv"
+        },
+        {
+         "id": "phys_ie_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/intro-endocrine-hpa-depth-3.csv"
+        }
+       ],
+       "source": "intro-endocrine-hpa",
+       "guide": "guides/intro-endocrine-hpa.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/intro-endocrine-hpa.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 93,
+        "date": "2026-12-10",
+        "updated": 1796915975
+       }
+      },
+      {
+       "name": "Growth Hormone and Prolactin",
+       "practice": [
+        {
+         "id": "phys_gp_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/gh-prl-depth-1.csv"
+        },
+        {
+         "id": "phys_gp_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/gh-prl-depth-2.csv"
+        },
+        {
+         "id": "phys_gp_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/gh-prl-depth-3.csv"
+        }
+       ],
+       "source": "gh-prl",
+       "guide": "guides/gh-prl.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/gh-prl.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 57,
+        "date": "2026-12-10",
+        "updated": 1796915983
+       }
+      },
+      {
+       "name": "Insulin and Glucagon",
+       "practice": [
+        {
+         "id": "phys_ig_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/insulin-glucagon-depth-1.csv"
+        },
+        {
+         "id": "phys_ig_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/insulin-glucagon-depth-2.csv"
+        },
+        {
+         "id": "phys_ig_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/insulin-glucagon-depth-3.csv"
+        }
+       ],
+       "source": "insulin-glucagon",
+       "guide": "guides/insulin-glucagon.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/insulin-glucagon.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 73,
+        "date": "2026-12-10",
+        "updated": 1796915990
+       }
+      },
+      {
+       "name": "Adrenal and Thyroid",
+       "practice": [
+        {
+         "id": "phys_at_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/adrenal-thyroid-depth-1.csv"
+        },
+        {
+         "id": "phys_at_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/adrenal-thyroid-depth-2.csv"
+        },
+        {
+         "id": "phys_at_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/adrenal-thyroid-depth-3.csv"
+        },
+        {
+         "id": "phys_atq",
+         "title": "Adrenal Gland Practice Questions",
+         "file": "questions/adrenal-practice-questions.csv"
+        },
+        {
+         "id": "phys_thq",
+         "title": "Thyroid Practice Questions",
+         "file": "questions/thyroid-practice-questions.csv"
+        }
+       ],
+       "source": "adrenal-thyroid",
+       "guide": "guides/adrenal-thyroid.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/adrenal-thyroid.pdf",
+       "anki": {
+        "version": 3,
+        "cards": 84,
+        "date": "2026-12-10",
+        "updated": 1796916000
+       }
+      },
+      {
+       "name": "Reproduction",
+       "practice": [
+        {
+         "id": "phys_rs_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/reproduction-depth-1.csv"
+        },
+        {
+         "id": "phys_rs_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/reproduction-depth-2.csv"
+        },
+        {
+         "id": "phys_rs_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/reproduction-depth-3.csv"
+        },
+        {
+         "id": "phys_rsq",
+         "title": "Reproductive System Practice Questions",
+         "file": "questions/reproduction-practice-questions.csv"
+        }
+       ],
+       "source": "reproduction",
+       "guide": "guides/reproduction.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/reproduction.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 63,
+        "date": "2026-12-10",
+        "updated": 1796916013
+       }
+      },
+      {
+       "name": "Pregnancy",
+       "practice": [
+        {
+         "id": "phys_pg_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/pregnancy-depth-1.csv"
+        },
+        {
+         "id": "phys_pg_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/pregnancy-depth-2.csv"
+        },
+        {
+         "id": "phys_pg_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/pregnancy-depth-3.csv"
+        },
+        {
+         "id": "phys_pgq",
+         "title": "Pregnancy Practice Questions",
+         "file": "questions/pregnancy-practice-questions.csv"
+        }
+       ],
+       "source": "pregnancy",
+       "guide": "guides/pregnancy.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/pregnancy.pdf",
+       "anki": {
+        "version": 3,
+        "cards": 66,
+        "date": "2026-12-10",
+        "updated": 1796916017
+       }
+      },
+      {
+       "name": "Control of Digestion",
+       "practice": [
+        {
+         "id": "phys_cd_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/control-of-digestion-depth-1.csv"
+        },
+        {
+         "id": "phys_cd_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/control-of-digestion-depth-2.csv"
+        },
+        {
+         "id": "phys_cd_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/control-of-digestion-depth-3.csv"
+        },
+        {
+         "id": "phys_cdq",
+         "title": "Control Mechanisms and Motility Practice Questions",
+         "file": "questions/control-of-digestion-practice-questions.csv"
+        }
+       ],
+       "source": "control-of-digestion",
+       "guide": "guides/control-of-digestion.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/control-of-digestion.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 51,
+        "date": "2026-12-10",
+        "updated": 1796916022
+       }
+      },
+      {
+       "name": "Oral and Gastric Phases of Digestion",
+       "practice": [
+        {
+         "id": "phys_og_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/oral-gastric-phases-depth-1.csv"
+        },
+        {
+         "id": "phys_og_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/oral-gastric-phases-depth-2.csv"
+        },
+        {
+         "id": "phys_og_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/oral-gastric-phases-depth-3.csv"
+        },
+        {
+         "id": "phys_ogq",
+         "title": "Cephalic, Oral and Esophageal Practice Questions",
+         "file": "questions/oral-gastric-phases-practice-questions.csv"
+        },
+        {
+         "id": "phys_ogg",
+         "title": "Gastric Phase Practice Questions",
+         "file": "questions/gastric-phase-practice-questions.csv"
+        }
+       ],
+       "source": "oral-gastric-phases",
+       "guide": "guides/oral-gastric-phases.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/oral-gastric-phases.pdf",
+       "anki": {
+        "version": 5,
+        "cards": 91,
+        "date": "2026-12-10",
+        "updated": 1796916027
+       }
+      },
+      {
+       "name": "Intestinal Phases of Digestion and Absorption",
+       "practice": [
+        {
+         "id": "phys_ip_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/intestinal-phases-depth-1.csv"
+        },
+        {
+         "id": "phys_ip_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/intestinal-phases-depth-2.csv"
+        },
+        {
+         "id": "phys_ip_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/intestinal-phases-depth-3.csv"
+        },
+        {
+         "id": "phys_ipq",
+         "title": "Pancreatic and Biliary Secretion Practice Questions",
+         "file": "questions/pancreatic-biliary-practice-questions.csv"
+        },
+        {
+         "id": "phys_isq",
+         "title": "Small Intestinal Phase Practice Questions",
+         "file": "questions/small-intestinal-phase-practice-questions.csv"
+        }
+       ],
+       "source": "intestinal-phases",
+       "guide": "guides/intestinal-phases.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/intestinal-phases.pdf",
+       "anki": {
+        "version": 1,
+        "cards": 93,
+        "date": "2026-12-12",
+        "updated": 1797105048
+       }
+      },
+      {
+       "name": "Colonic Phase of Digestion",
+       "practice": [
+        {
+         "id": "phys_cp_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/colonic-phase-depth-1.csv"
+        },
+        {
+         "id": "phys_cp_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/colonic-phase-depth-2.csv"
+        },
+        {
+         "id": "phys_cp_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/colonic-phase-depth-3.csv"
+        },
+        {
+         "id": "phys_cpq",
+         "title": "Colonic Phase and Salt-Water Practice Questions",
+         "file": "questions/colonic-phase-practice-questions.csv"
+        }
+       ],
+       "source": "colonic-phase",
+       "guide": "guides/colonic-phase.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/colonic-phase.pdf",
+       "anki": {
+        "version": 1,
+        "cards": 42,
+        "date": "2026-12-12",
+        "updated": 1797104710
+       }
+      }
+     ],
+     "review": true,
+     "examDate": "2027-01-05",
+     "anki": {
+      "url": "anki/physiology-exam-4.apkg",
+      "version": 12,
+      "cards": 713,
+      "date": "2026-12-12",
+      "updated": 1797105048
+     }
+    },
+    {
+     "id": "physiology-exam-5",
+     "name": "Exam 5",
+     "title": "Physiology Exam 5",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "histology",
+   "name": "Histology",
+   "color": "#7a4b9a",
+   "exams": [
+    {
+     "id": "histology-exam-1",
+     "name": "Exam 1",
+     "title": "Histology Exam 1",
+     "topics": []
+    },
+    {
+     "id": "histology-exam-2",
+     "name": "Exam 2",
+     "title": "Histology Exam 2",
+     "topics": [
+      {
+       "name": "Epithelial Tissue (Lab)",
+       "practice": [
+        {
+         "id": "hist_ep_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/epithelial-tissue-lab-1.csv"
+        },
+        {
+         "id": "hist_ep_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/epithelial-tissue-lab-2.csv"
+        }
+       ],
+       "source": "epithelial-lab"
+      },
+      {
+       "name": "Connective Tissue (Lab)",
+       "practice": [
+        {
+         "id": "hist_ct_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/connective-tissue-lab-1.csv"
+        },
+        {
+         "id": "hist_ct_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/connective-tissue-lab-2.csv"
+        }
+       ],
+       "source": "connective-lab"
+      },
+      {
+       "name": "Muscle Tissue",
+       "practice": [
+        {
+         "id": "hist_mt1",
+         "title": "Practice Exam 1",
+         "file": "questions/muscle-tissue-1.csv"
+        },
+        {
+         "id": "hist_mt2",
+         "title": "Practice Exam 2",
+         "file": "questions/muscle-tissue-2.csv"
+        },
+        {
+         "id": "hist_mt3",
+         "title": "Practice Exam 3",
+         "file": "questions/muscle-tissue-3.csv"
+        }
+       ],
+       "source": "muscle-tissue"
+      },
+      {
+       "name": "Muscle Tissue (Lab)",
+       "practice": [
+        {
+         "id": "hist_mt_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/muscle-tissue-lab-1.csv"
+        },
+        {
+         "id": "hist_mt_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/muscle-tissue-lab-2.csv"
+        }
+       ],
+       "source": "muscle-lab"
+      },
+      {
+       "name": "Nervous Tissue",
+       "practice": [
+        {
+         "id": "hist_nt1",
+         "title": "Practice Exam 1",
+         "file": "questions/nervous-tissue-1.csv"
+        },
+        {
+         "id": "hist_nt2",
+         "title": "Practice Exam 2",
+         "file": "questions/nervous-tissue-2.csv"
+        },
+        {
+         "id": "hist_nt3",
+         "title": "Practice Exam 3",
+         "file": "questions/nervous-tissue-3.csv"
+        }
+       ],
+       "source": "nervous-tissue"
+      },
+      {
+       "name": "Nervous Tissue (Lab)",
+       "practice": [
+        {
+         "id": "hist_nt_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/nervous-tissue-lab-1.csv"
+        },
+        {
+         "id": "hist_nt_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/nervous-tissue-lab-2.csv"
+        }
+       ],
+       "source": "nervous-lab"
+      },
+      {
+       "name": "Respiratory System",
+       "practice": [
+        {
+         "id": "hist_rsys1",
+         "title": "Practice Exam 1",
+         "file": "questions/respiratory-system-1.csv"
+        },
+        {
+         "id": "hist_rsys2",
+         "title": "Practice Exam 2",
+         "file": "questions/respiratory-system-2.csv"
+        },
+        {
+         "id": "hist_rsys3",
+         "title": "Practice Exam 3",
+         "file": "questions/respiratory-system-3.csv"
+        }
+       ],
+       "source": "respiratory-system"
+      },
+      {
+       "name": "Respiratory System (Lab)",
+       "practice": [
+        {
+         "id": "hist_rs_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/respiratory-system-lab-1.csv"
+        },
+        {
+         "id": "hist_rs_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/respiratory-system-lab-2.csv"
+        }
+       ],
+       "source": "respiratory-lab"
+      },
+      {
+       "name": "Cartilage and Bone",
+       "practice": [
+        {
+         "id": "hist_cb1",
+         "title": "Practice Exam 1",
+         "file": "questions/cartilage-and-bone-1.csv"
+        },
+        {
+         "id": "hist_cb2",
+         "title": "Practice Exam 2",
+         "file": "questions/cartilage-and-bone-2.csv"
+        },
+        {
+         "id": "hist_cb3",
+         "title": "Practice Exam 3",
+         "file": "questions/cartilage-and-bone-3.csv"
+        }
+       ],
+       "source": "cartilage-and-bone"
+      },
+      {
+       "name": "Cartilage and Bone (Lab)",
+       "practice": [
+        {
+         "id": "hist_cb_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/cartilage-and-bone-lab-1.csv"
+        },
+        {
+         "id": "hist_cb_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/cartilage-and-bone-lab-2.csv"
+        }
+       ],
+       "source": "cartilage-bone-lab"
+      },
+      {
+       "name": "Bone Development",
+       "practice": [
+        {
+         "id": "hist_bd1",
+         "title": "Practice Exam 1",
+         "file": "questions/bone-development-1.csv"
+        },
+        {
+         "id": "hist_bd2",
+         "title": "Practice Exam 2",
+         "file": "questions/bone-development-2.csv"
+        },
+        {
+         "id": "hist_bd3",
+         "title": "Practice Exam 3",
+         "file": "questions/bone-development-3.csv"
+        }
+       ],
+       "source": "bone-development"
+      },
+      {
+       "name": "Bone Development (Lab)",
+       "practice": [
+        {
+         "id": "hist_bd_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/bone-development-lab-1.csv"
+        },
+        {
+         "id": "hist_bd_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/bone-development-lab-2.csv"
+        }
+       ],
+       "source": "bone-development-lab"
+      },
+      {
+       "name": "Cardiovascular System",
+       "practice": [
+        {
+         "id": "hist_cv1",
+         "title": "Practice Exam 1",
+         "file": "questions/cardiovascular-system-1.csv"
+        },
+        {
+         "id": "hist_cv2",
+         "title": "Practice Exam 2",
+         "file": "questions/cardiovascular-system-2.csv"
+        },
+        {
+         "id": "hist_cv3",
+         "title": "Practice Exam 3",
+         "file": "questions/cardiovascular-system-3.csv"
+        }
+       ],
+       "source": "cardiovascular-system"
+      },
+      {
+       "name": "Cardiovascular System (Lab)",
+       "practice": [
+        {
+         "id": "hist_cv_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/cardiovascular-system-lab-1.csv"
+        },
+        {
+         "id": "hist_cv_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/cardiovascular-system-lab-2.csv"
+        }
+       ],
+       "source": "cardiovascular-lab"
+      },
+      {
+       "name": "Endocrine System",
+       "practice": [
+        {
+         "id": "hist_en1",
+         "title": "Practice Exam 1",
+         "file": "questions/endocrine-system-1.csv"
+        },
+        {
+         "id": "hist_en2",
+         "title": "Practice Exam 2",
+         "file": "questions/endocrine-system-2.csv"
+        },
+        {
+         "id": "hist_en3",
+         "title": "Practice Exam 3",
+         "file": "questions/endocrine-system-3.csv"
+        }
+       ],
+       "source": "endocrine-system"
+      },
+      {
+       "name": "Endocrine System (Lab)",
+       "practice": [
+        {
+         "id": "hist_en_lab1",
+         "title": "Practice Exam 1",
+         "file": "questions/endocrine-system-lab-1.csv"
+        },
+        {
+         "id": "hist_en_lab2",
+         "title": "Practice Exam 2",
+         "file": "questions/endocrine-system-lab-2.csv"
+        }
+       ],
+       "source": "endocrine-lab"
+      },
+      {
+       "name": "Lymphatic System I",
+       "practice": [
+        {
+         "id": "hist_ly1",
+         "title": "Practice Exam 1",
+         "file": "questions/lymphatic-system-i-1.csv"
+        },
+        {
+         "id": "hist_ly2",
+         "title": "Practice Exam 2",
+         "file": "questions/lymphatic-system-i-2.csv"
+        },
+        {
+         "id": "hist_ly3",
+         "title": "Practice Exam 3",
+         "file": "questions/lymphatic-system-i-3.csv"
+        }
+       ],
+       "source": "lymphatic-system-i"
+      },
+      {
+       "name": "Lymphatic System II",
+       "practice": [
+        {
+         "id": "hist_lyii1",
+         "title": "Practice Exam 1",
+         "file": "questions/lymphatic-system-ii-1.csv"
+        },
+        {
+         "id": "hist_lyii2",
+         "title": "Practice Exam 2",
+         "file": "questions/lymphatic-system-ii-2.csv"
+        },
+        {
+         "id": "hist_lyii3",
+         "title": "Practice Exam 3",
+         "file": "questions/lymphatic-system-ii-3.csv"
+        }
+       ],
+       "source": "lymphatic-system-ii"
+      }
+     ]
+    },
+    {
+     "id": "histology-exam-3",
+     "name": "Exam 3",
+     "title": "Histology Exam 3",
+     "topics": [
+      {
+       "name": "Lymphatic System I and II (Lab)",
+       "practice": [
+        {
+         "id": "hist_lylab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/lymphatic-system-lab-depth-1.csv"
+        },
+        {
+         "id": "hist_lylab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/lymphatic-system-lab-depth-2.csv"
+        },
+        {
+         "id": "hist_lylab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/lymphatic-system-lab-depth-3.csv"
+        }
+       ],
+       "source": "lymphatic-lab",
+       "anki": {
+        "version": 2,
+        "cards": 43,
+        "date": "2026-12-09",
+        "updated": 1796832906
+       }
+      },
+      {
+       "name": "Blood Cells",
+       "practice": [
+        {
+         "id": "hist_bc_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/blood-cells-depth-1.csv"
+        },
+        {
+         "id": "hist_bc_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/blood-cells-depth-2.csv"
+        },
+        {
+         "id": "hist_bc_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/blood-cells-depth-3.csv"
+        }
+       ],
+       "source": "blood-cells",
+       "guide": "guides/blood-cells.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/blood-cells.pdf",
+       "anki": {
+        "version": 5,
+        "cards": 66,
+        "date": "2026-12-10",
+        "updated": 1796916107
+       }
+      },
+      {
+       "name": "Blood Cells (Lab)",
+       "practice": [
+        {
+         "id": "hist_bclab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/blood-cells-lab-depth-1.csv"
+        },
+        {
+         "id": "hist_bclab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/blood-cells-lab-depth-2.csv"
+        },
+        {
+         "id": "hist_bclab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/blood-cells-lab-depth-3.csv"
+        }
+       ],
+       "source": "blood-cells-lab",
+       "anki": {
+        "version": 3,
+        "cards": 34,
+        "date": "2026-12-09",
+        "updated": 1796832919
+       }
+      },
+      {
+       "name": "Blood Cell Formation",
+       "practice": [
+        {
+         "id": "hist_bcf_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/blood-cell-formation-depth-1.csv"
+        },
+        {
+         "id": "hist_bcf_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/blood-cell-formation-depth-2.csv"
+        },
+        {
+         "id": "hist_bcf_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/blood-cell-formation-depth-3.csv"
+        }
+       ],
+       "source": "blood-cell-formation",
+       "guide": "guides/blood-cell-formation.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/blood-cell-formation.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 56,
+        "date": "2026-12-10",
+        "updated": 1796916116
+       }
+      },
+      {
+       "name": "Blood Cell Formation (Lab)",
+       "practice": [
+        {
+         "id": "hist_bflab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/blood-cell-formation-lab-depth-1.csv"
+        },
+        {
+         "id": "hist_bflab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/blood-cell-formation-lab-depth-2.csv"
+        },
+        {
+         "id": "hist_bflab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/blood-cell-formation-lab-depth-3.csv"
+        }
+       ],
+       "source": "blood-cell-formation-lab",
+       "anki": {
+        "version": 2,
+        "cards": 28,
+        "date": "2026-12-09",
+        "updated": 1796832933
+       }
+      },
+      {
+       "name": "Digestive System",
+       "practice": [
+        {
+         "id": "hist_ds_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/digestive-system-depth-1.csv"
+        },
+        {
+         "id": "hist_ds_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/digestive-system-depth-2.csv"
+        },
+        {
+         "id": "hist_ds_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/digestive-system-depth-3.csv"
+        }
+       ],
+       "source": "digestive-system",
+       "guide": "guides/digestive-system.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/digestive-system.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 63,
+        "date": "2026-12-10",
+        "updated": 1796916125
+       }
+      },
+      {
+       "name": "Digestive System (Lab)",
+       "practice": [
+        {
+         "id": "hist_dglab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/digestive-system-lab-depth-1.csv"
+        },
+        {
+         "id": "hist_dglab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/digestive-system-lab-depth-2.csv"
+        },
+        {
+         "id": "hist_dglab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/digestive-system-lab-depth-3.csv"
+        }
+       ],
+       "source": "digestive-system-lab",
+       "anki": {
+        "version": 4,
+        "cards": 50,
+        "date": "2026-12-09",
+        "updated": 1796832947
+       }
+      },
+      {
+       "name": "Accessory Glands of the GI Tract",
+       "practice": [
+        {
+         "id": "hist_ag_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/accessory-glands-depth-1.csv"
+        },
+        {
+         "id": "hist_ag_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/accessory-glands-depth-2.csv"
+        },
+        {
+         "id": "hist_ag_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/accessory-glands-depth-3.csv"
+        },
+        {
+         "id": "hist_agq",
+         "title": "Lecturer's Practice Question",
+         "file": "questions/accessory-glands-practice-question.csv"
+        }
+       ],
+       "source": "accessory-glands",
+       "guide": "guides/accessory-glands.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/accessory-glands.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 64,
+        "date": "2026-12-10",
+        "updated": 1796916139
+       }
+      },
+      {
+       "name": "Accessory Glands of the GI Tract (Lab)",
+       "practice": [
+        {
+         "id": "hist_aglab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/accessory-glands-lab-depth-1.csv"
+        },
+        {
+         "id": "hist_aglab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/accessory-glands-lab-depth-2.csv"
+        },
+        {
+         "id": "hist_aglab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/accessory-glands-lab-depth-3.csv"
+        }
+       ],
+       "source": "accessory-glands-lab",
+       "anki": {
+        "version": 3,
+        "cards": 42,
+        "date": "2026-12-09",
+        "updated": 1796832967
+       }
+      },
+      {
+       "name": "Urinary System",
+       "practice": [
+        {
+         "id": "hist_us_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/urinary-system-depth-1.csv"
+        },
+        {
+         "id": "hist_us_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/urinary-system-depth-2.csv"
+        },
+        {
+         "id": "hist_us_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/urinary-system-depth-3.csv"
+        }
+       ],
+       "source": "urinary-system",
+       "guide": "guides/urinary-system.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/urinary-system.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 77,
+        "date": "2026-12-10",
+        "updated": 1796916155
+       }
+      },
+      {
+       "name": "Urinary System (Lab)",
+       "practice": [
+        {
+         "id": "hist_urlab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/urinary-system-lab-depth-1.csv"
+        },
+        {
+         "id": "hist_urlab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/urinary-system-lab-depth-2.csv"
+        },
+        {
+         "id": "hist_urlab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/urinary-system-lab-depth-3.csv"
+        }
+       ],
+       "source": "urinary-system-lab",
+       "anki": {
+        "version": 2,
+        "cards": 66,
+        "date": "2026-12-09",
+        "updated": 1796832981
+       }
+      },
+      {
+       "name": "Skin",
+       "practice": [
+        {
+         "id": "hist_sk_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/skin-depth-1.csv"
+        },
+        {
+         "id": "hist_sk_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/skin-depth-2.csv"
+        },
+        {
+         "id": "hist_sk_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/skin-depth-3.csv"
+        }
+       ],
+       "source": "skin",
+       "guide": "guides/skin.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/skin.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 63,
+        "date": "2026-12-10",
+        "updated": 1796916170
+       }
+      },
+      {
+       "name": "Skin (Lab)",
+       "practice": [
+        {
+         "id": "hist_sklab_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/skin-lab-depth-1.csv"
+        },
+        {
+         "id": "hist_sklab_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/skin-lab-depth-2.csv"
+        },
+        {
+         "id": "hist_sklab_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/skin-lab-depth-3.csv"
+        }
+       ],
+       "source": "skin-lab",
+       "anki": {
+        "version": 3,
+        "cards": 71,
+        "date": "2026-12-09",
+        "updated": 1796832996
+       }
+      },
+      {
+       "name": "Oral Cavity I",
+       "practice": [
+        {
+         "id": "hist_oc_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/oral-cavity-i-depth-1.csv"
+        },
+        {
+         "id": "hist_oc_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/oral-cavity-i-depth-2.csv"
+        },
+        {
+         "id": "hist_oc_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/oral-cavity-i-depth-3.csv"
+        }
+       ],
+       "source": "oral-cavity-i",
+       "guide": "guides/oral-cavity-i.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/oral-cavity-i.pdf",
+       "anki": {
+        "version": 4,
+        "cards": 55,
+        "date": "2026-12-10",
+        "updated": 1796916183
+       }
+      },
+      {
+       "name": "Oral Cavity II",
+       "practice": [
+        {
+         "id": "hist_oc2_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/oral-cavity-ii-depth-1.csv"
+        },
+        {
+         "id": "hist_oc2_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/oral-cavity-ii-depth-2.csv"
+        },
+        {
+         "id": "hist_oc2_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/oral-cavity-ii-depth-3.csv"
+        }
+       ],
+       "source": "oral-cavity-ii",
+       "guide": "guides/oral-cavity-ii.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/oral-cavity-ii.pdf",
+       "anki": {
+        "version": 2,
+        "cards": 61,
+        "date": "2026-12-10",
+        "updated": 1796916194
+       }
+      }
+     ],
+     "review": true,
+     "examDate": "2027-01-12",
+     "anki": {
+      "url": "anki/histology-exam-3.apkg",
+      "version": 16,
+      "cards": 839,
+      "date": "2026-12-10",
+      "updated": 1796916194
+     }
+    }
+   ]
+  },
+  {
+   "id": "oral-radiology",
+   "name": "Oral Radiology",
+   "color": "#1f6f78",
+   "exams": [
+    {
+     "id": "oral-radiology-midterm",
+     "name": "Midterm",
+     "title": "Oral Radiology Midterm",
+     "topics": [
+      {
+       "name": "Fall 2022",
+       "practice": [
+        {
+         "id": "oralrad-midterm-fall-2022",
+         "title": "Fall 2022",
+         "file": "questions/oralrad-midterm-fall-2022.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2021",
+       "practice": [
+        {
+         "id": "oralrad-midterm-fall-2021",
+         "title": "Fall 2021",
+         "file": "questions/oralrad-midterm-fall-2021.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2020",
+       "practice": [
+        {
+         "id": "oralrad-midterm-fall-2020",
+         "title": "Fall 2020",
+         "file": "questions/oralrad-midterm-fall-2020.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2019",
+       "practice": [
+        {
+         "id": "oralrad-midterm-fall-2019",
+         "title": "Fall 2019",
+         "file": "questions/oralrad-midterm-fall-2019.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2018",
+       "practice": [
+        {
+         "id": "oralrad-midterm-fall-2018",
+         "title": "Fall 2018",
+         "file": "questions/oralrad-midterm-fall-2018.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2017",
+       "practice": [
+        {
+         "id": "oralrad-midterm-fall-2017",
+         "title": "Fall 2017",
+         "file": "questions/oralrad-midterm-fall-2017.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2016",
+       "practice": [
+        {
+         "id": "oralrad-midterm-fall-2016",
+         "title": "Fall 2016",
+         "file": "questions/oralrad-midterm-fall-2016.csv"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oral-radiology-final",
+     "name": "Final",
+     "title": "Oral Radiology Final",
+     "topics": [
+      {
+       "name": "Fall 2022",
+       "practice": [
+        {
+         "id": "oralrad-final-fall-2022",
+         "title": "Fall 2022",
+         "file": "questions/oralrad-final-fall-2022.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2021",
+       "practice": [
+        {
+         "id": "oralrad-final-fall-2021",
+         "title": "Fall 2021",
+         "file": "questions/oralrad-final-fall-2021.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2020",
+       "practice": [
+        {
+         "id": "oralrad-final-fall-2020",
+         "title": "Fall 2020",
+         "file": "questions/oralrad-final-fall-2020.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2019",
+       "practice": [
+        {
+         "id": "oralrad-final-fall-2019",
+         "title": "Fall 2019",
+         "file": "questions/oralrad-final-fall-2019.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2018",
+       "practice": [
+        {
+         "id": "oralrad-final-fall-2018",
+         "title": "Fall 2018",
+         "file": "questions/oralrad-final-fall-2018.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2017",
+       "practice": [
+        {
+         "id": "oralrad-final-fall-2017",
+         "title": "Fall 2017",
+         "file": "questions/oralrad-final-fall-2017.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2016",
+       "practice": [
+        {
+         "id": "oralrad-final-fall-2016",
+         "title": "Fall 2016",
+         "file": "questions/oralrad-final-fall-2016.csv"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "flat": true
+  },
+  {
+   "id": "pcod-1",
+   "name": "PCOD I",
+   "color": "#b5562b",
+   "exams": [
+    {
+     "id": "pcod-1-midterm",
+     "name": "Midterm",
+     "title": "PCOD I Midterm",
+     "topics": [
+      {
+       "name": "Fall 2022",
+       "practice": [
+        {
+         "id": "pcod1-midterm-fall-2022",
+         "title": "Fall 2022",
+         "file": "questions/pcod1-midterm-fall-2022.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2021",
+       "practice": [
+        {
+         "id": "pcod1-midterm-fall-2021",
+         "title": "Fall 2021",
+         "file": "questions/pcod1-midterm-fall-2021.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2020",
+       "practice": [
+        {
+         "id": "pcod1-midterm-fall-2020",
+         "title": "Fall 2020",
+         "file": "questions/pcod1-midterm-fall-2020.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2018",
+       "practice": [
+        {
+         "id": "pcod1-midterm-fall-2018",
+         "title": "Fall 2018",
+         "file": "questions/pcod1-midterm-fall-2018.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2017",
+       "practice": [
+        {
+         "id": "pcod1-midterm-fall-2017",
+         "title": "Fall 2017",
+         "file": "questions/pcod1-midterm-fall-2017.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2016",
+       "practice": [
+        {
+         "id": "pcod1-midterm-fall-2016",
+         "title": "Fall 2016",
+         "file": "questions/pcod1-midterm-fall-2016.csv"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pcod-1-final",
+     "name": "Final",
+     "title": "PCOD I Final",
+     "topics": [
+      {
+       "name": "Fall 2022",
+       "practice": [
+        {
+         "id": "pcod1-final-fall-2022",
+         "title": "Fall 2022",
+         "file": "questions/pcod1-final-fall-2022.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2021",
+       "practice": [
+        {
+         "id": "pcod1-final-fall-2021",
+         "title": "Fall 2021",
+         "file": "questions/pcod1-final-fall-2021.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2020",
+       "practice": [
+        {
+         "id": "pcod1-final-fall-2020",
+         "title": "Fall 2020",
+         "file": "questions/pcod1-final-fall-2020.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2018",
+       "practice": [
+        {
+         "id": "pcod1-final-fall-2018",
+         "title": "Fall 2018",
+         "file": "questions/pcod1-final-fall-2018.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2017",
+       "practice": [
+        {
+         "id": "pcod1-final-fall-2017",
+         "title": "Fall 2017",
+         "file": "questions/pcod1-final-fall-2017.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2016",
+       "practice": [
+        {
+         "id": "pcod1-final-fall-2016",
+         "title": "Fall 2016",
+         "file": "questions/pcod1-final-fall-2016.csv"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pcod-1-quiz",
+     "name": "Quizzes",
+     "title": "PCOD I Quizzes",
+     "topics": [
+      {
+       "name": "Fall 2018",
+       "practice": [
+        {
+         "id": "pcod1-quiz-fall-2018-1",
+         "title": "Fall 2018 Quiz 1",
+         "file": "questions/pcod1-quiz-fall-2018-1.csv"
+        },
+        {
+         "id": "pcod1-quiz-fall-2018-2",
+         "title": "Fall 2018 Quiz 2",
+         "file": "questions/pcod1-quiz-fall-2018-2.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2017",
+       "practice": [
+        {
+         "id": "pcod1-quiz-fall-2017-1",
+         "title": "Fall 2017 Quiz 1",
+         "file": "questions/pcod1-quiz-fall-2017-1.csv"
+        },
+        {
+         "id": "pcod1-quiz-fall-2017-2",
+         "title": "Fall 2017 Quiz 2",
+         "file": "questions/pcod1-quiz-fall-2017-2.csv"
+        },
+        {
+         "id": "pcod1-quiz-fall-2017-3",
+         "title": "Fall 2017 Quiz 3",
+         "file": "questions/pcod1-quiz-fall-2017-3.csv"
+        },
+        {
+         "id": "pcod1-quiz-fall-2017-4",
+         "title": "Fall 2017 Quiz 4",
+         "file": "questions/pcod1-quiz-fall-2017-4.csv"
+        }
+       ]
+      },
+      {
+       "name": "Fall 2016",
+       "practice": [
+        {
+         "id": "pcod1-quiz-fall-2016-1",
+         "title": "Fall 2016 Quiz 1",
+         "file": "questions/pcod1-quiz-fall-2016-1.csv"
+        },
+        {
+         "id": "pcod1-quiz-fall-2016-2",
+         "title": "Fall 2016 Quiz 2",
+         "file": "questions/pcod1-quiz-fall-2016-2.csv"
+        },
+        {
+         "id": "pcod1-quiz-fall-2016-3",
+         "title": "Fall 2016 Quiz 3",
+         "file": "questions/pcod1-quiz-fall-2016-3.csv"
+        },
+        {
+         "id": "pcod1-quiz-fall-2016-4",
+         "title": "Fall 2016 Quiz 4",
+         "file": "questions/pcod1-quiz-fall-2016-4.csv"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "flat": true
+  },
+  {
+   "id": "cariology",
+   "name": "Cariology",
+   "color": "#4f7a28",
+   "flat": true,
+   "exams": [
+    {
+     "id": "cariology-final",
+     "name": "Final",
+     "title": "Cariology Final",
+     "topics": [
+      {
+       "name": "Spring 2023",
+       "practice": [
+        {
+         "id": "cario-final-spring-2023",
+         "title": "Spring 2023",
+         "file": "questions/cario-final-spring-2023.csv"
+        }
+       ]
+      },
+      {
+       "name": "Spring 2022",
+       "practice": [
+        {
+         "id": "cario-final-spring-2022",
+         "title": "Spring 2022",
+         "file": "questions/cario-final-spring-2022.csv"
+        }
+       ]
+      },
+      {
+       "name": "Spring 2021",
+       "practice": [
+        {
+         "id": "cario-final-spring-2021",
+         "title": "Spring 2021",
+         "file": "questions/cario-final-spring-2021.csv"
+        }
+       ]
+      },
+      {
+       "name": "Spring 2020",
+       "practice": [
+        {
+         "id": "cario-final-spring-2020",
+         "title": "Spring 2020",
+         "file": "questions/cario-final-spring-2020.csv"
+        }
+       ]
+      },
+      {
+       "name": "Spring 2019",
+       "practice": [
+        {
+         "id": "cario-final-spring-2019",
+         "title": "Spring 2019",
+         "file": "questions/cario-final-spring-2019.csv"
+        }
+       ]
+      },
+      {
+       "name": "Spring 2018",
+       "practice": [
+        {
+         "id": "cario-final-spring-2018",
+         "title": "Spring 2018",
+         "file": "questions/cario-final-spring-2018.csv"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cariology-quiz",
+     "name": "Quizzes",
+     "title": "Cariology Quizzes",
+     "topics": [
+      {
+       "name": "Spring 2018",
+       "practice": [
+        {
+         "id": "cario-quiz-spring-2018-1",
+         "title": "Spring 2018 Quiz 1",
+         "file": "questions/cario-quiz-spring-2018-1.csv"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assets": "files"
+}

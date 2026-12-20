@@ -1,0 +1,156 @@
+{
+"lecture": "Urinary System (Lab)",
+"paras": [
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Identify the components of the nephron (renal corpuscles and renal tubules) and collecting tubules and ducts; explain their molecular structure and functions.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Describe the molecular components of the glomerular filtration barrier.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Describe the molecular components of the juxtaglomerular apparatus.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Compare the light and electron microscopic appearance of proximal and distal convoluted tubules.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Describe the ultrastructure of cells located in different portions of the nephron and in the collecting tubules and ducts.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Discuss endocrine and exocrine functions of the kidney.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Describe the blood supply of the kidney.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 67)",
+"t": "Describe the morphology of the extrarenal collecting system (ureter, bladder, urethra).",
+"li": true
+},
+{
+"h": "Lab manual: #88 Kidney, rat (p 67)",
+"t": "This slide contains a frontal section of a unilobar (unipyramidal) kidney. The human kidney is multilobar."
+},
+{
+"h": "Lab manual: #88 Kidney, rat (p 67)",
+"t": "The cortex is crowded with tubular profiles (longitudinal and transverse sections). Spherical renal corpuscles are scattered among the tubules."
+},
+{
+"h": "Lab manual: #88 Kidney, rat (p 68)",
+"t": "The medulla contains parallel tubules, which give this area a striated appearance. No renal corpuscles are present in this area. Can you distinguish between the outer and inner zone of the medulla? Note the location of the large blood vessels. The paucity of connective tissue within this organ is a unique feature."
+},
+{
+"h": "Lab manual: #56 Kidney, rabbit (p 68)",
+"t": "In this sagittal section of part of a kidney, locate the thin capsule. Renal corpuscle: spherical tuft of capillaries form the glomerulus; a cup-like epithelial sac is called Bowman's capsule. Attempt to find examples of vascular and urinary poles of the renal corpuscles in your slide."
+},
+{
+"h": "Lab manual: #56 Kidney, rabbit (p 68)",
+"t": "Proximal and distal tubules and collecting ducts: these can be distinguished by diameter, cell height, and the brush border. The macula densa is a special region of the distal segment near the vascular pole of the renal corpuscle. The cells of the macula densa are particularly tall and their nuclei crowded together. In the medulla there are several types of thin-walled tubules: loops of Henle, and capillaries. Collecting ducts are readily distinguished from these tubular structures in that the lining epithelium is simple cuboidal (or low columnar) and the cell boundaries are distinct (unlike proximal and distal tubules) and the lumens are large."
+},
+{
+"h": "Lab manual: #56 Kidney, rabbit (p 68)",
+"t": "The tip of the pyramid (papilla) projects into a calyx. What type of epithelium lines the calyces?"
+},
+{
+"h": "Lab manual: #56 Kidney, rabbit (p 68)",
+"t": "The loose adipose connective tissue, which surrounds the calyces and pelvis of the ureter, fills a space called the renal sinus. Look for large blood vessels within the sinus."
+},
+{
+"h": "Lab manual: #57 Ureter (p 69)",
+"t": "The star-shaped lumen and the lining transitional epithelium are distinctive features of the ureter. Examine the epithelium. The smooth muscle in the muscularis layer is arranged in distinct circular and longitudinal layers (inner longitudinal, middle circular, outer longitudinal). In the adventitia, look for blood vessels and nerves."
+},
+{
+"h": "Lab manual: #58 Urinary bladder (p 69)",
+"t": "Study the transitional epithelium. Notice the richness of cells in the lamina propria (loose connective tissue) as opposed to the paucity of cells in the layers beneath, where the collagen bundles are numerous, mixed in with an increasingly large number of smooth muscle cells, arranged irregularly, but somewhat in a layered fashion. Note that the superior surface of the human bladder is covered by a serosa whereas the inferior and posterior sides are lined by adventitia. These latter surfaces are not present in our sections."
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "1. Define these terms as they apply to kidney structure: a) lobe and lobule, b) medullary ray, c) renal column, d) pyramid, e) nephron.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "2. Define the term renal corpuscle and explain the difference between cortical and juxtamedullary corpuscles.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "3. List the structural components of the filtration barrier and describe the ultrafiltrate found in the urinary space.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "4. Give the cytological features of the cell types found in the following regions of a nephron: a) parietal layer of Bowman's capsule, b) proximal convoluted tubule, c) thin ascending limb of Henle's loop, d) thick ascending limb of Henle's loop, e) collecting tubule in the medulla.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "5. In the nephron, where would one find: a) sodium pumps, b) most protein absorption, c) cells responsive to aldosterone.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "6. Indicate how the following capillary beds are involved in kidney function: a) glomerular capillaries, b) vasa recta, c) peritubular capillaries.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "7. Explain the structure and possible function of each of the components of the juxtaglomerular apparatus: a) juxtaglomerular cells, b) macula densa, c) mesangial cells.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "7a. Describe these components found in the renal sinus: a) area cribrosa, b) minor calyx, c) transitional epithelium.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, urinary system (pp 70-71)",
+"t": "8. Identify items 1-6 in the schematic representation of the kidney (answer key, p 110): 1 lobe, 2 renal columns, 3 medullary rays, 4 major calyces, 5 minor calyces, 6 renal cortex. Key: Ca fibrous capsule, AC adipose tissue, Me renal medulla, Py renal pyramids, S renal sinus, P renal pelvis, RA renal artery, RV renal vein, H renal hilus.",
+"li": true
+},
+{
+"h": "Lab presentation: kidney (image 1)",
+"t": "Discuss morphological features of the proximal convoluted (PC) tubules. Explain how the morphology seen here will differ from that of the distal convoluted tubules. Define the macula densa. Where is it found within the nephron? Define the JG apparatus and what three components comprise the JG apparatus? Point out the parietal and visceral layers of Bowman's capsule. Point out the region of the glomerulus. Define glomerulus.",
+"li": true
+},
+{
+"h": "Lab presentation: kidney, electron micrograph (image 2)",
+"t": "Define the type of electron micrograph. Indicate what the following are: P, E, C. The red arrow is pointing to what structure? Describe its composition.",
+"li": true
+},
+{
+"h": "Lab presentation: kidney, electron micrograph (image 3)",
+"t": "Describe the features that allow for the identification of the ascending thick limb, descending thin limb, and collecting tubule. Is this section from the cortex or medulla of the kidney? Explain.",
+"li": true
+},
+{
+"h": "Lab presentation: kidney (image 4)",
+"t": "Using this H&E tissue section, describe the features that allow for the identification of thick limbs, thin limbs, and collecting ducts. Is this section from the cortex or medulla of the kidney? Explain.",
+"li": true
+},
+{
+"h": "Lab presentation: ureter (image 5)",
+"t": "Explain features of the ureter.",
+"li": true
+},
+{
+"h": "Lab presentation: bladder (image 6)",
+"t": "Describe the wall of the bladder. Indicate regions of smooth muscle and dense irregular connective tissue. What type of epithelium is observed?",
+"li": true
+}
+]
+}

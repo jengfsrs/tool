@@ -1,0 +1,1045 @@
+{
+"phys_hd1_01": {
+"s": [
+11,
+12
+],
+"p": [
+38,
+39
+],
+"q": [
+"By definition, all the particles move in the same direction, parallel to each other.",
+"Most blood flow in our circulation is laminar.",
+"Laminar flow has a specific **parabolic velocity profile**: the highest velocity is in the center, and the lowest velocity is very close to the vessel wall, even reaching zero.",
+"Here the particles flow in different directions and with different magnitudes."
+]
+},
+"phys_hd1_02": {
+"s": [
+16
+],
+"p": [
+54,
+55,
+22,
+65
+],
+"q": [
+"The pressure drop across the arterioles is much larger than across any other vessels.",
+"Here's the conclusion: **small arteries and arterioles are the major component of TPR**.",
+"Flow through the entire circulation is the same and equals cardiac output.",
+"So the larger ΔP across the arterioles means the arterioles have higher resistance.",
+"Which segment has the highest resistance? Small arteries and arterioles.",
+"the capillaries are all parallel to each other",
+"In all the large vessels, the measured blood pressure should be very similar to aortic pressure, because large vessels have very low resistance."
+]
+},
+"phys_hd1_03": {
+"s": [
+4
+],
+"p": [
+10,
+11,
+12
+],
+"q": [
+"I highlighted it in red: it's **7% of body weight**.",
+"Most of it is in the systemic circulation, which here holds more than 4 L.",
+"**More than 60% of circulating blood volume is in the venous vessels.**",
+"because of gravity, much of my blood sits in the venous vessels of my lower extremities. So my venous return while standing is lower than when I'm lying down."
+]
+},
+"phys_hd1_04": {
+"s": [
+16,
+22
+],
+"p": [
+56,
+80
+],
+"q": [
+"If flow is the same and pressure in the pulmonary artery is lower than in the aorta, the resistance of the pulmonary circulation must be much, much less than that of the systemic circulation.",
+"The resistance of the pulmonary circulation is only **2 mmHg·min/L**, one tenth of the systemic circulation."
+]
+},
+"phys_hd1_05": {
+"s": [
+13
+],
+"p": [
+40,
+42
+],
+"q": [
+"The Reynolds number is proportional to velocity (v) and vessel diameter (d).",
+"[Editor's note: the slide gives Re 200 to 400 for turbulence at large arterial branches, and adds that anemia lowers viscosity and promotes turbulent flow. Neither was said in the recording.]"
+]
+},
+"phys_hd1_06": {
+"s": [
+20
+],
+"p": [
+67,
+66
+],
+"q": [
+"Lying down, the driving pressure is 85, and standing up, the driving pressure between the artery and the vein is still **85 mmHg**, even though hydrostatic pressure increased in both the arterial and the venous vessels."
+]
+},
+"phys_hd1_07": {
+"s": [
+24,
+22
+],
+"p": [
+88,
+78
+],
+"q": [
+"So **resistance is proportional to the length of the vessel and the viscosity of the blood, and inversely proportional to the fourth power of the radius**."
+]
+},
+"phys_hd1_08": {
+"s": [
+30,
+31
+],
+"p": [
+105,
+108
+],
+"q": [
+"It's the **change in volume per unit change in pressure**.",
+"Because of the high compliance of the large arteries, they're stretchable, so they expand as the stroke volume enters the aorta."
+]
+},
+"phys_hd1_09": {
+"s": [
+15
+],
+"p": [
+34,
+47,
+48
+],
+"q": [
+"It's **diastolic plus one third of pulse pressure**.",
+"The difference between SP and DP is the **pulse pressure (PP)**."
+]
+},
+"phys_hd1_10": {
+"s": [
+32
+],
+"p": [
+111,
+112
+],
+"q": [
+"With normal compliance, it raises aortic pressure from 80 to 120 mmHg, so ΔP is 40.",
+"In the other condition, the same stroke volume entering the aorta creates a much larger ΔP, from 60 to 140, which is 80 mmHg for the same ΔV."
+]
+},
+"phys_hd1_11": {
+"s": [
+28
+],
+"p": [
+98,
+99
+],
+"q": [
+"The **total resistance is the sum of the resistances** of the individual segments: R total = R1 + R2 + R3.",
+"What goes in comes out, so the **flow through R1, R2, and R3 is the same**.",
+"So the pressure drops across each segment, adding up to the pressure gradient across the entire system."
+]
+},
+"phys_hd1_12": {
+"s": [
+18,
+19
+],
+"p": [
+70,
+72,
+75
+],
+"q": [
+"Wall tension is the product of ΔP, the transmural pressure (P inside minus zero outside), and the vessel's radius."
+]
+},
+"phys_hd1_13": {
+"s": [
+24,
+25
+],
+"p": [
+88,
+92,
+86
+],
+"q": [
+"So **resistance is proportional to the length of the vessel and the viscosity of the blood, and inversely proportional to the fourth power of the radius**.",
+"If the diameter is reduced by half, what happens to flow? It's reduced 16-fold, because resistance increased 16-fold.",
+"Flow is proportional to ΔP, the same as before, but flow is also proportional to the **fourth power of the radius**."
+]
+},
+"phys_hd1_14": {
+"s": [
+17,
+18,
+20
+],
+"p": [
+62,
+63,
+70
+],
+"q": [
+"This is the pressure difference between the inside and outside of the vessel, across the vascular wall, perpendicular to the vessel's length.",
+"So transmural pressure is affected by the blood pressure in the vessel and also by hydrostatic pressure.",
+"The transmural pressure, the difference between inside and outside, tends to stretch the vascular wall in the circumferential direction."
+]
+},
+"phys_hd1_15": {
+"s": [
+34
+],
+"p": [
+110
+],
+"q": [
+"So **large-artery compliance is reduced with aging**, and systolic pressure and pulse pressure increase in the aging population."
+]
+},
+"phys_hd1_16": {
+"s": [
+10,
+9
+],
+"p": [
+31,
+32,
+30
+],
+"q": [
+"If we apply Ohm's law to the systemic circulation, flow is now cardiac output, and cardiac output equals heart rate times stroke volume.",
+"CVP is central venous pressure, and we mostly use right atrial pressure (RAP) as CVP.",
+"If we move TPR to the other side, the pressure gradient across the systemic circulation equals cardiac output times TPR.",
+"But **resistance has to be calculated**."
+]
+},
+"phys_hd1_17": {
+"s": [
+22,
+10
+],
+"p": [
+79,
+81
+],
+"q": [
+"Aortic pressure is 100, central venous pressure is 0, and flow is 5, so the calculated resistance is **20 mmHg·min/L**."
+]
+},
+"phys_hd1_18": {
+"s": [
+38,
+29,
+28
+],
+"p": [
+102,
+98
+],
+"q": [
+"To calculate the total resistance of a parallel arrangement, the **reciprocal of the total resistance equals the sum of the reciprocals** of each resistance.",
+"The **total resistance is the sum of the resistances** of the individual segments: R total = R1 + R2 + R3."
+]
+},
+"phys_hd1_19": {
+"s": [
+6,
+7
+],
+"p": [
+16,
+19,
+21
+],
+"q": [
+"**Flow** is volume moved per unit of time.",
+"The relationship is shown here: flow is the product of velocity and cross-sectional area.",
+"Flow is the same through the entire systemic circulation, whether through the aorta or through all the capillaries together (the aggregate)."
+]
+},
+"phys_hd1_20": {
+"s": [
+3
+],
+"p": [
+4,
+5
+],
+"q": [
+"In arterial blood, PO2 is **100 mmHg**.",
+"In venous blood, after oxygen is used by the tissues, PO2 drops from 100 to **40 mmHg**.",
+"But CO2 accumulates in the blood, so PCO2 is around **40 mmHg** in arterial blood and slightly higher in venous blood, **46 mmHg**."
+]
+},
+"phys_hd1_21": {
+"s": [
+33
+],
+"p": [],
+"q": []
+},
+"phys_hd1_22": {
+"s": [
+23
+],
+"p": [
+83
+],
+"q": [
+"**Conductance is the reciprocal of resistance.**"
+]
+},
+"phys_hd1_23": {
+"s": [
+5,
+35
+],
+"p": [
+15,
+14
+],
+"q": [
+"So the lungs receive 100% of cardiac output."
+]
+},
+"phys_hd1_24": {
+"s": [
+29
+],
+"p": [
+102,
+101
+],
+"q": [
+"To calculate the total resistance of a parallel arrangement, the **reciprocal of the total resistance equals the sum of the reciprocals** of each resistance."
+]
+},
+"phys_hd1_25": {
+"s": [
+24,
+16
+],
+"p": [
+90
+],
+"q": [
+"So a tiny change in arteriolar diameter can create a big change in resistance, and therefore a big change in TPR and its effect on mean arterial pressure.",
+"If the arterioles narrow, as in arteriolar constriction, blood flow to these organs and tissues is reduced, but pressure is increased."
+]
+},
+"phys_hd2_01": {
+"s": [
+12,
+13
+],
+"p": [
+39,
+42
+],
+"q": [
+"Here the particles flow in different directions and with different magnitudes.",
+"When the calculated Reynolds number is greater than **2000**, turbulent flow may occur even in a straight vessel."
+]
+},
+"phys_hd2_02": {
+"s": [
+7
+],
+"p": [
+23,
+55,
+24
+],
+"q": [
+"The **aorta has the smallest cross-sectional area and the highest velocity**.",
+"Which has the highest velocity? The aorta.",
+"Flow is the same everywhere, which is the concept of cardiac output equals venous return, but velocity depends on cross-sectional area.",
+"The **capillaries have the largest cross-sectional area and the lowest velocity**.",
+"Which segment has the highest resistance? Small arteries and arterioles."
+]
+},
+"phys_hd2_03": {
+"s": [
+15
+],
+"p": [
+34,
+48
+],
+"q": [
+"It's **diastolic plus one third of pulse pressure**.",
+"The difference between SP and DP is the **pulse pressure (PP)**."
+]
+},
+"phys_hd2_04": {
+"s": [
+3
+],
+"p": [
+8,
+7
+],
+"q": [
+"Blood flow through the systemic circulation has to equal blood flow through the pulmonary circulation.",
+"In a steady state, meaning a few minutes after something changes and the system rebalances, cardiac output has to equal venous return, because there is no blood loss in the systemic circulation."
+]
+},
+"phys_hd2_05": {
+"s": [
+24,
+25
+],
+"p": [
+86,
+92,
+88
+],
+"q": [
+"Flow is proportional to ΔP, the same as before, but flow is also proportional to the **fourth power of the radius**.",
+"If the diameter is reduced by half, what happens to flow? It's reduced 16-fold, because resistance increased 16-fold.",
+"So **resistance is proportional to the length of the vessel and the viscosity of the blood, and inversely proportional to the fourth power of the radius**."
+]
+},
+"phys_hd2_06": {
+"s": [
+31
+],
+"p": [
+108,
+109
+],
+"q": [
+"During ventricular diastole, the **recoil** of the expanded aorta and large arteries keeps blood flowing from the large arteries to the periphery and **maintains diastolic blood pressure**."
+]
+},
+"phys_hd2_07": {
+"s": [
+13,
+11
+],
+"p": [
+39,
+42,
+38
+],
+"q": [
+"Turbulent flow generates vibration, and in the heart it generates murmurs.",
+"That's why atherosclerotic plaque mostly occurs at places like the aortic arch or the bifurcations of large vessels, such as the carotid arteries.",
+"Most blood flow in our circulation is laminar."
+]
+},
+"phys_hd2_08": {
+"s": [
+29
+],
+"p": [
+102,
+101
+],
+"q": [
+"To calculate the total resistance of a parallel arrangement, the **reciprocal of the total resistance equals the sum of the reciprocals** of each resistance.",
+"The flow divides among the three resistances, so total flow is Q1 + Q2 + Q3."
+]
+},
+"phys_hd2_09": {
+"s": [
+36,
+29,
+28
+],
+"p": [
+102,
+98
+],
+"q": [
+"Once you've calculated the total resistance and know ΔP, you can calculate the flow."
+]
+},
+"phys_hd2_10": {
+"s": [
+16,
+22
+],
+"p": [
+57,
+58,
+80,
+56
+],
+"q": [
+"The mean pulmonary arterial pressure is only **15 mmHg**.",
+"For the pulmonary circulation, mean pulmonary arterial pressure is 15 mmHg, and left atrial pressure is higher than right atrial pressure, so the pressure gradient is 10.",
+"systemic blood flow and pulmonary blood flow are the same.",
+"the resistance of the pulmonary circulation must be much, much less than that of the systemic circulation.",
+"That's why the pressure gradient across the systemic circulation is 10 times higher than across the pulmonary circulation."
+]
+},
+"phys_hd2_11": {
+"s": [
+20
+],
+"p": [
+66,
+67
+],
+"q": [
+"When you calculate it, the hydrostatic pressure from 130 cm of height is equivalent to **95 mmHg**.",
+"So when this person stands up, the transmural pressure at the foot increases from 90 to **185 mmHg**, because 90 + 95 = 185."
+]
+},
+"phys_hd2_12": {
+"s": [
+4
+],
+"p": [
+11,
+55
+],
+"q": [
+"**More than 60% of circulating blood volume is in the venous vessels.**"
+]
+},
+"phys_hd2_13": {
+"s": [
+4
+],
+"p": [
+10
+],
+"q": [
+"I highlighted it in red: it's **7% of body weight**.",
+"Take body weight and multiply by 0.07."
+]
+},
+"phys_hd2_14": {
+"s": [
+5
+],
+"p": [
+14,
+15,
+101,
+1,
+99
+],
+"q": [
+"The splanchnic organs (liver, stomach, spleen, pancreas, intestines) receive 25% of cardiac output at rest, and the two kidneys receive another 25%.",
+"So the lungs receive 100% of cardiac output.",
+"By resistance: the higher the resistance, the less flow that segment receives.",
+"This oxygenated blood passes through the arteries into the different tissues and organs, which are arranged in parallel.",
+"What goes in comes out, so the **flow through R1, R2, and R3 is the same**."
+]
+},
+"phys_hd2_15": {
+"s": [
+26
+],
+"p": [
+95,
+94
+],
+"q": [
+"Here's the graphic evidence: increasing hematocrit increases the viscosity of whole blood, and increasing viscosity increases resistance, because resistance is proportional to viscosity.",
+"In polycythemia, hematocrit is increased, so viscosity increases and resistance increases.",
+"So in polycythemia blood pressure can increase, and it's more difficult for the blood to carry oxygen to the different tissues."
+]
+},
+"phys_hd2_16": {
+"s": [
+33,
+15,
+32
+],
+"p": [
+48,
+112
+],
+"q": [
+"The difference between SP and DP is the **pulse pressure (PP)**.",
+"This represents, for example, the aging population: compliance is reduced, so for the same stroke volume ΔP is increased."
+]
+},
+"phys_hd2_17": {
+"s": [
+18,
+19
+],
+"p": [
+72,
+73,
+75
+],
+"q": [
+"Capillary diameter is about 6 µm, so the radius is 3 µm.",
+"When we calculate it, we find that wall tension in the capillary is much lower than in the vena cava because of the capillary's small size."
+]
+},
+"phys_hd2_18": {
+"s": [
+30
+],
+"p": [
+105,
+107
+],
+"q": [
+"It's the **change in volume per unit change in pressure**."
+]
+},
+"phys_hd2_19": {
+"s": [
+3
+],
+"p": [
+2,
+4,
+5
+],
+"q": [
+"The pressure gradient determines the direction of flow, as we've already emphasized.",
+"In arterial blood, PO2 is **100 mmHg**.",
+"But CO2 accumulates in the blood, so PCO2 is around **40 mmHg** in arterial blood and slightly higher in venous blood, **46 mmHg**."
+]
+},
+"phys_hd2_20": {
+"s": [
+28
+],
+"p": [
+99,
+98
+],
+"q": [
+"What goes in comes out, so the **flow through R1, R2, and R3 is the same**.",
+"So the pressure drops across each segment, adding up to the pressure gradient across the entire system."
+]
+},
+"phys_hd2_21": {
+"s": [
+6
+],
+"p": [
+18,
+19
+],
+"q": [
+"So flow is the same, and velocity changes with cross-sectional area.",
+"The relationship is shown here: flow is the product of velocity and cross-sectional area."
+]
+},
+"phys_hd2_22": {
+"s": [
+17,
+18
+],
+"p": [
+62,
+70
+],
+"q": [
+"This is the pressure difference between the inside and outside of the vessel, across the vascular wall, perpendicular to the vessel's length.",
+"The wall itself creates a force opposing this deformation, opposing the stretch."
+]
+},
+"phys_hd2_23": {
+"s": [
+10
+],
+"p": [
+35
+],
+"q": [
+"If you have vasoconstriction, TPR increases, and even without a change in cardiac output, mean arterial blood pressure increases.",
+"That's why hypertensive patients are treated with vasodilators, calcium channel blockers, or angiotensin receptor blockers."
+]
+},
+"phys_hd2_24": {
+"s": [
+34
+],
+"p": [
+110
+],
+"q": [
+"In aging, which we'll discuss on one slide, the elastic components of the large arteries, such as elastin, decrease, while fibrosis and collagen increase.",
+"So **large-artery compliance is reduced with aging**, and systolic pressure and pulse pressure increase in the aging population."
+]
+},
+"phys_hd2_25": {
+"s": [
+22
+],
+"p": [
+80,
+81
+],
+"q": [
+"For the pulmonary circulation, mean pulmonary arterial pressure is 15 mmHg, and left atrial pressure is higher than right atrial pressure, so the pressure gradient is 10.",
+"Divide by 5 L/min, because systemic blood flow is the same as pulmonary blood flow."
+]
+},
+"phys_hd3_01": {
+"s": [
+26
+],
+"p": [
+94,
+95,
+96
+],
+"q": [
+"**Hematocrit.** What is hematocrit? It's the ratio of red blood cell volume to total blood volume.",
+"Fewer RBCs means lower viscosity, so resistance is lower.",
+"In polycythemia, hematocrit is increased, so viscosity increases and resistance increases."
+]
+},
+"phys_hd3_02": {
+"s": [
+7
+],
+"p": [
+23,
+24,
+55
+],
+"q": [
+"The **capillaries have the largest cross-sectional area and the lowest velocity**.",
+"Flow is the same everywhere, which is the concept of cardiac output equals venous return, but velocity depends on cross-sectional area.",
+"Which holds the most circulating blood volume? The venous vessels.",
+"Which segment has the highest resistance? Small arteries and arterioles."
+]
+},
+"phys_hd3_03": {
+"s": [
+18,
+19
+],
+"p": [
+70,
+73
+],
+"q": [
+"The wall itself creates a force opposing this deformation, opposing the stretch.",
+"Wall tension is the product of ΔP, the transmural pressure (P inside minus zero outside), and the vessel's radius.",
+"Even though the transmural pressure is higher in the capillary, the wall tension is much lower, so the very thin capillary wall can withstand a relatively higher pressure than the vena cava."
+]
+},
+"phys_hd3_04": {
+"s": [
+10,
+22,
+33
+],
+"p": [
+31,
+35
+],
+"q": [
+"R is resistance, but for the entire systemic circulation we give it another name: **total peripheral resistance (TPR)**.",
+"CVP is central venous pressure, and we mostly use right atrial pressure (RAP) as CVP.",
+"If you have vasoconstriction, TPR increases, and even without a change in cardiac output, mean arterial blood pressure increases."
+]
+},
+"phys_hd3_05": {
+"s": [
+25,
+24
+],
+"p": [
+92,
+86
+],
+"q": [
+"**Doubling the diameter increases flow 16-fold** with the same ΔP, which means resistance decreased 16-fold.",
+"Flow is proportional to ΔP, the same as before, but flow is also proportional to the **fourth power of the radius**."
+]
+},
+"phys_hd3_06": {
+"s": [
+19,
+18
+],
+"p": [
+72,
+73,
+75
+],
+"q": [
+"When we calculate it, we find that wall tension in the capillary is much lower than in the vena cava because of the capillary's small size."
+]
+},
+"phys_hd3_07": {
+"s": [
+3,
+4
+],
+"p": [
+7,
+11,
+5,
+2
+],
+"q": [
+"In a steady state, meaning a few minutes after something changes and the system rebalances, cardiac output has to equal venous return, because there is no blood loss in the systemic circulation.",
+"**More than 60% of circulating blood volume is in the venous vessels.**",
+"But CO2 accumulates in the blood, so PCO2 is around **40 mmHg** in arterial blood and slightly higher in venous blood, **46 mmHg**.",
+"The pressure gradient determines the direction of flow, as we've already emphasized."
+]
+},
+"phys_hd3_08": {
+"s": [
+20
+],
+"p": [
+66,
+67
+],
+"q": [
+"In the horizontal position, the blood pressure measured at the head or at the foot should be similar to the pressure measured at heart level, because there's no hydrostatic pressure.",
+"the hydrostatic pressure from 130 cm of height is equivalent to **95 mmHg**",
+"the transmural pressure at the foot increases from 90 to **185 mmHg**, because 90 + 95 = 185",
+"the driving pressure between the artery and the vein is still **85 mmHg**, even though hydrostatic pressure increased in both the arterial and the venous vessels."
+]
+},
+"phys_hd3_09": {
+"s": [
+13
+],
+"p": [
+40,
+42
+],
+"q": [
+"The Reynolds number is proportional to velocity (v) and vessel diameter (d).",
+"When the calculated Reynolds number is greater than **2000**, turbulent flow may occur even in a straight vessel."
+]
+},
+"phys_hd3_10": {
+"s": [
+3,
+7
+],
+"p": [
+22
+],
+"q": [
+"The aorta, large arteries, small arteries, capillaries, and venous vessels are connected in series, and the capillaries are all parallel to each other."
+]
+},
+"phys_hd3_11": {
+"s": [
+33,
+32
+],
+"p": [
+112
+],
+"q": [
+"This represents, for example, the aging population: compliance is reduced, so for the same stroke volume ΔP is increased."
+]
+},
+"phys_hd3_12": {
+"s": [
+16
+],
+"p": [
+54
+],
+"q": [
+"Then the pulsatile pressure keeps decreasing."
+]
+},
+"phys_hd3_13": {
+"s": [
+16,
+15
+],
+"p": [
+57,
+58
+],
+"q": [
+"The mean pulmonary arterial pressure is only **15 mmHg**."
+]
+},
+"phys_hd3_14": {
+"s": [
+24
+],
+"p": [
+88,
+87
+],
+"q": [
+"So **resistance is proportional to the length of the vessel and the viscosity of the blood, and inversely proportional to the fourth power of the radius**.",
+"In the denominator, flow is inversely related to the length of the vessel, L, and inversely related to the viscosity."
+]
+},
+"phys_hd3_15": {
+"s": [
+31,
+34
+],
+"p": [
+108,
+110
+],
+"q": [
+"Because of the high compliance of the large arteries, they're stretchable, so they expand as the stroke volume enters the aorta.",
+"During ventricular diastole, the **recoil** of the expanded aorta and large arteries keeps blood flowing from the large arteries to the periphery and **maintains diastolic blood pressure**.",
+"So **large-artery compliance is reduced with aging**, and systolic pressure and pulse pressure increase in the aging population."
+]
+},
+"phys_hd3_16": {
+"s": [
+6,
+30,
+22,
+14
+],
+"p": [
+16,
+106,
+78
+],
+"q": [
+"**Flow** is volume moved per unit of time."
+]
+},
+"phys_hd3_17": {
+"s": [
+16
+],
+"p": [
+56
+],
+"q": [
+"If flow is the same and pressure in the pulmonary artery is lower than in the aorta, the resistance of the pulmonary circulation must be much, much less than that of the systemic circulation."
+]
+},
+"phys_hd3_18": {
+"s": [
+10,
+22
+],
+"p": [
+32,
+33
+],
+"q": [
+"If we move TPR to the other side, the pressure gradient across the systemic circulation equals cardiac output times TPR."
+]
+},
+"phys_hd3_19": {
+"s": [
+10
+],
+"p": [
+35,
+32
+],
+"q": [
+"If heart rate increases, as during exercise, mean arterial blood pressure may increase if the other two factors don't change.",
+"Mean arterial blood pressure is the product of three factors, so changing any of them changes it."
+]
+},
+"phys_hd3_20": {
+"s": [
+36,
+28,
+29
+],
+"p": [
+99,
+102
+],
+"q": [
+"So the pressure drops across each segment, adding up to the pressure gradient across the entire system."
+]
+},
+"phys_hd3_21": {
+"s": [
+15,
+16
+],
+"p": [
+48,
+52,
+53
+],
+"q": [
+"**Systolic pressure (SP)** is the highest pressure you can measure in the aorta during ventricular systole.",
+"The same idea for diastolic: **diastolic pressure (DP)** is the lowest pressure measured in the aorta during ventricular diastole.",
+"When you find the notch, you know the aortic valve has closed.",
+"Aortic pressure never, ever falls to zero."
+]
+},
+"phys_hd3_22": {
+"s": [
+16
+],
+"p": [
+54
+],
+"q": [
+"So the larger ΔP across the arterioles means the arterioles have higher resistance.",
+"Here's the conclusion: **small arteries and arterioles are the major component of TPR**."
+]
+},
+"phys_hd3_23": {
+"s": [
+29
+],
+"p": [
+101
+],
+"q": [
+"By resistance: the higher the resistance, the less flow that segment receives."
+]
+},
+"phys_hd3_24": {
+"s": [
+23,
+24
+],
+"p": [
+83,
+88
+],
+"q": [
+"**Conductance is the reciprocal of resistance.**"
+]
+},
+"phys_hd3_25": {
+"s": [
+4
+],
+"p": [
+12
+],
+"q": [
+"By shrinking this reservoir, we can move blood back to the heart, which increases venous return.",
+"So my venous return while standing is lower than when I'm lying down."
+]
+}
+}

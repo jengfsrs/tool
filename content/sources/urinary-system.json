@@ -1,0 +1,450 @@
+{
+"lecture": "Urinary System",
+"paras": [
+{
+"h": "Introduction and objectives (slides 1-2)",
+"t": "Today's lecture is on the urinary system. Some weeks ago I gave you a lecture on the respiratory system, and you've since heard about the digestive system. These are systems where we bring together different tissues to form a functional unit."
+},
+{
+"h": "Introduction and objectives (slides 1-2)",
+"t": "I'll tell you up front that for me the urinary system is the most complicated of all the systems. It's a tubular system, and it's the **organization of these tubes** that gives rise to both the complexity and the specialness of it. So I'm going to take a linear structure and fold it up to make it look functional, and give you the domains that are important, so that you'll be able to think about it and not have to remember details, just the overall architecture."
+},
+{
+"h": "Introduction and objectives (slides 1-2)",
+"t": "Here are the objectives. It's a long list, but if you can answer those questions, you'll be fine on an exam. Describe the general structure of the kidney and its functions; the structure of the nephron, the uriniferous tubules and ducts; the vasculature of the kidney; the ultrastructure and function of the tubule system; the molecular structure and function of the filtration apparatus; the structure of the juxtaglomerular apparatus; the renin-angiotensin-aldosterone system for regulating blood pressure and sodium uptake; ADH (antidiuretic hormone) control and the role of aquaporins in regulating ductal function; and the morphology of the extrarenal collecting system, the ureter and the bladder. That's the excretory part, and we're not going to spend a lot of time on it."
+},
+{
+"h": "Three tube systems that guard the circulation (slide 3)",
+"t": "I want to go back to the schematic I gave you for the respiratory system. The whole principle is that we have a **closed tubular system, the circulatory system**, and that is what maintains the homeostasis of all the parts of our body. But we have to get things in and regulate them, and we can't let the outside world in in an uncontrolled way. So we have other systems that interface with it and protect that closed system from being contaminated by the outside world."
+},
+{
+"h": "Three tube systems that guard the circulation (slide 3)",
+"t": "The respiratory system is what we call a **blind-end tube system**. At the alveoli we protected the circulatory system with a very elaborate, very fine structure, so oxygen could diffuse in and carbon dioxide out, and nothing from the outside world got in. The digestive system is an **open-end tube system**: food goes in one end, it gets digested, and the things we need get transported in through very special interfaces between the epithelium and the capillaries under it. Only the things we allow get in."
+},
+{
+"h": "Three tube systems that guard the circulation (slide 3)",
+"t": "The urinary system again interfaces with the systemic circulation, and it does a lot more than bring goodies in. It is again a **blind-end tube**. There's an interface between the circulatory system and this epithelial tube at the blind end, and the waste comes out the other end. But the major part of this talk is that interface: how we **select what we want to leave our body and what will be allowed back into our body**, and only that."
+},
+{
+"h": "Functions of the urinary system (slide 4)",
+"t": "First, it's an **exocrine organ**: we **eliminate waste and toxins**. That's critical, because our metabolism produces a lot of waste, usually as acidic components, and those are lost in the urine. But there's other stuff we want to keep in, and we'll talk about that."
+},
+{
+"h": "Functions of the urinary system (slide 4)",
+"t": "Second, it's an **endocrine organ**. It produces **erythropoietin**, which regulates red blood cell production (you heard in the recorded lecture how erythropoietin drives the expansion of the erythroblasts). It releases an enzyme called **renin**, which is part of regulating **blood pressure**. It produces **prostaglandins**, and it handles the metabolism of **vitamin D3**. There are a few other things too."
+},
+{
+"h": "Functions of the urinary system (slide 4)",
+"t": "But what we normally think about is the urinary system **maintaining the homeostasis of the blood**, and so of all our tissues, because everything is in equilibrium or steady state with the blood. It regulates the **volume of water** in all our tissues, **blood pressure**, the **ion composition** of all our tissues, and the **pH**. If you don't have your kidneys, you can't do this, and you're going to die. That's why it's so critical."
+},
+{
+"h": "Gross organization: the lobe, cortex and medulla (slides 5-6)",
+"t": "This is a figure I call a wet-meat figure. It's not histology; it's a chunk of kidney, not stained. What's been stripped off the outside is the **capsule**, a **dense irregular connective tissue** with contractile cells that give a counterpressure to the blood pressure forced through the kidney. [Editor's note: he said \"myoepithelial cells\"; the capsule's contractile cells are usually described as myofibroblasts. He said he would not cover the capsule's structure.]"
+},
+{
+"h": "Gross organization: the lobe, cortex and medulla (slides 5-6)",
+"t": "What you're seeing is the blood. Remember, this is an organ built to interface with the circulatory system, and here is that interface in real tissue. This triangle would be a pyramid in three dimensions, and that's what we call the **lobe of the kidney**. We treat the lobe as a **functional unit**, and there are many per kidney (about 18)."
+},
+{
+"h": "Gross organization: the lobe, cortex and medulla (slides 5-6)",
+"t": "Look at how the blood is distributed in the pyramid. The outer region is the **cortex**, and **most of the blood is in the cortex**, circulating through the cortex and the outer part of the medulla. The inner region is the **medulla**, which has an **outer medulla** and an **inner medulla**. The outer medulla has a lot of blood, the cortex even more, but the **inner medulla has very little blood**. So most of the work of modifying the blood is done in the cortex and the outer medulla; the inner medulla serves a totally different function. You also see striations in the cortex. These are called **medullary rays**: the blood vessels and other structures are arranged in organized tubes or segments coming down, and that's very important to how the kidney works."
+},
+{
+"h": "Gross organization: the lobe, cortex and medulla (slides 5-6)",
+"t": "What you can't see here, but I want you to remember as the base for this lecture, is that the kidney can be thought of as **two parts**. The **cortex** is not only where the blood is; it is **iso-osmotic**, in equilibrium with the osmolarity of our system, about **300 milliosmolar**. As you go into the medulla, below this line, it becomes **hyperosmotic** (the physiologists can measure it). So think of the kidney as a **two-chamber compartment: an iso-osmotic compartment, the cortex, and a hyperosmotic environment, the medulla**. It's a simplification, but it lets you think about structure and function. The blood is primarily in the cortex, and the hyperosmolarity is primarily in the medulla."
+},
+{
+"h": "Gross organization: the lobe, cortex and medulla (slides 5-6)",
+"t": "Here's a schematic. Blood comes in through the **renal artery**, which branches, and a branch goes **between the lobes**: that's the **interlobar artery**. That branches into the **arcuate artery**, with arcuate veins tracking along, and the arcuate vessels run **at the border between the cortex and the medulla**. Then they branch to distribute blood throughout the system. So you can see the lobe, or pyramid, with the medulla below the arcuate vessels and the cortex above them."
+},
+{
+"h": "Gross organization: the lobe, cortex and medulla (slides 5-6)",
+"t": "When we're done processing what we want from the blood and getting it all back into the blood, the waste is eliminated through the **extrarenal system**: it's captured in a cup called the **calyx**, which collects into the **ureter**, and the waste comes out as urine. We're going to focus mostly on what goes on in the lobe, not on the waste. **The function of the kidney is not to regulate the waste. The function of the kidney is to regulate the blood.** Waste is just waste. When I talk about capture, it's all about the blood, not about what happens in the filtrate."
+},
+{
+"h": "Renal cortex vs medulla in section (slide 7)",
+"t": "This is an H&E section of part of a kidney lobe. The capsule has been removed, so this is the outer surface, and the apex of the pyramid would be below the figure. There's a line where the staining changes, and below that line is the **medulla**, where everything looks like **straight, hollow tubes** coming down. Above it, in the cortex, those straight tubes extend up as the **medullary rays**, so there are straight tubes in continuity all the way through."
+},
+{
+"h": "Renal cortex vs medulla in section (slide 7)",
+"t": "Between the medullary rays is something **found only in the cortex and not in the medulla**: the little structures labeled RC, the **renal corpuscles**. This is the **blind end of each of these tubes**, where **filtration starts** and the processing begins. They're about 200 micrometers in diameter. So, a simple rule: **if you see renal corpuscles, you know you're in the cortex; if you don't, you know you're in the medulla.**"
+},
+{
+"h": "Renal cortex vs medulla in section (slide 7)",
+"t": "The border is where the vasculature comes in as the **arcuate arteries (AA) and arcuate veins (AV)**. The vessels come in there and branch up and down. No renal corpuscles below, renal corpuscles above."
+},
+{
+"h": "The nephron (slide 8)",
+"t": "The structure forming this blind-end tube is repeated an enormous number of times in the kidney, and they all assemble into one excretory unit eventually, but let's look at one. It's like one alveolus out of many. The fundamental blind-end tube is called the **nephron**, and it has **four parts**."
+},
+{
+"h": "The nephron (slide 8)",
+"t": "We start with a cup-like structure called **Bowman's capsule**. This is **all epithelial tissue**. Connected to it is another epithelial tube, the **proximal tubule**; the capsule is like a bulb at its end. Next comes the third segment, the **loop of Henle**, which does something different from the others. And the fourth segment is the **distal tubule**, \"distal\" meaning farthest from the start, which is Bowman's capsule."
+},
+{
+"h": "The nephron (slide 8)",
+"t": "What makes it all difficult is that this thing is **folded up**, and it's the **geometry of the folding between the cortex and the medulla** that gives rise to how the system works. The structure of the cells in the epithelium differs depending on the segment, and **the cells will reflect the function** of where they are. If you think about the architecture, it should all be easy; you won't have to memorize anything."
+},
+{
+"h": "The folded nephron (slide 9)",
+"t": "Here's how it's folded in the cortex and medulla of a lobe. Bowman's capsule is in blue, then the proximal tubule, which has **two parts**. The part **in the cortex** is the **proximal convoluted tubule (PCT)**. That tube then **descends into the medulla** (think hyperosmolarity; the cortex is all iso-osmotic), and as it comes down it becomes **straight**, so we call it the **proximal straight tubule (PST)**."
+},
+{
+"h": "The folded nephron (slide 9)",
+"t": "That goes into the **loop of Henle**, which has a different structure and function, and **all of it occurs in the medulla**. We have a **descending thin limb**, it makes a bend, and it comes back up as the **ascending thin limb**, still in the medulla. That then differentiates into the distal tubule: the **distal straight tubule (DST)** comes straight back up to **its own Bowman's capsule**, and as it leaves that, it becomes the **distal convoluted tubule (DCT)**."
+},
+{
+"h": "The folded nephron (slide 9)",
+"t": "So the proximal and distal tubules each have a **convoluted part and a straight part**. The **straight parts go in and out of the medulla**, and the **convoluted parts wander around in the cortex**. That's a nephron, and there are a huge number of them in the body. [Editor's note: he said \"10 to the 8th\"; the number was not stressed.]"
+},
+{
+"h": "The uriniferous tubule and the ducts (slide 10)",
+"t": "That nephron has to go somewhere, and it feeds into another set of tubules that eventually gather and lead to the excretory system. Each nephron is connected to the **collecting ducts** by a **connecting tubule**. It's given a different name because it has **different structure and function**, and **embryologically it develops from a different source**, even though it all looks like one continuous tube. The connecting tubule is in the cortex."
+},
+{
+"h": "The uriniferous tubule and the ducts (slide 10)",
+"t": "**The connecting tubule plus the nephron is called the uriniferous tubule.** It makes life difficult, but that's how they named it. Each uriniferous tubule is connected to a **duct**, and **many uriniferous tubules connect to the same duct** (the little yellow arrows show the others). That duct is where the filtrate goes as it gets processed."
+},
+{
+"h": "The uriniferous tubule and the ducts (slide 10)",
+"t": "Many of these ducts then come together into a bigger duct, and an even bigger duct. The big duct that leaves the kidney lobe is called the **duct of Bellini**; it's just bringing lots of ducts together. These ducts can be **cortical or medullary**, which means a duct sits either in an **iso-osmotic environment (cortex)** or a **hyperosmotic environment (medulla)**, and that's one of the functions of the system that will be important in a minute. The geometry has gotten complicated, but we can still think of two compartments."
+},
+{
+"h": "The vascular interface (slide 11)",
+"t": "Now, how does it interface with the circulatory system? That's the business end of all this. The blood comes to the interface in a special small artery called the **afferent arteriole**. There's **one afferent arteriole for every nephron**. It enters Bowman's capsule, where it forms a special type of capillary, a **fenestrated capillary** with huge fenestrae, big pores. **That capillary network is called the glomerulus.**"
+},
+{
+"h": "The vascular interface (slide 11)",
+"t": "People are pretty sloppy about naming these. Sometimes they call the renal corpuscle the glomerulus. No: **the glomerulus refers to the capillary. Bowman's capsule is the epithelium surrounding it. The renal corpuscle is the two together.** The capillary is the interface, equivalent to the lung capillaries where gas exchange occurs with the alveoli, but these are very different, specialized capillaries."
+},
+{
+"h": "The vascular interface (slide 11)",
+"t": "The blood leaves Bowman's capsule as the **efferent arteriole**, and depending on where the nephron sits, it branches. One branch forms another capillary network surrounding the tubes, especially the **convoluted tubes in the cortex**: the **peritubular capillaries**. **All nephrons have this peritubular capillary from the efferent arteriole**, because when we **recapture things from the filtrate and put them back into the blood**, this is the blood they go into. Everything in the tube that we selectively transport has to go back into the blood through these peritubular capillaries."
+},
+{
+"h": "The vascular interface (slide 11)",
+"t": "The thin loop of Henle and the straight tubules have blood vessels running along with them too. Those are also branches of the efferent arteriole, **straight blood vessels called the vasa recta** (\"straight vessels\"). They all come back up and enter the **arcuate vein**, and join the rest of the circulation."
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "Let's break the tube down and see what each stage does."
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "At the **renal corpuscle**, which contains Bowman's capsule and the glomerulus, **filtration begins**. That's where we start processing our bodily fluids.",
+"li": true
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "The **proximal tubule**, convoluted and straight parts, is primarily involved in **reabsorption**. Whatever gets through the filtration system that we want, we recapture: amino acids, sugars, salts, water. The **bulk** of it, about 80% (90% of things like glucose we get from our food), gets transported back into the blood, and that occurs **solely in the proximal tubule**. So there's going to be a lot of transport activity there.",
+"li": true
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "The **loop of Henle**, the straight structure down in the medulla, **sets up the hyperosmotic gradient**, which you've learned about in physiology. We won't talk about the mechanism, but that's its function.",
+"li": true
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "The **distal tubule** is primarily involved in **regulating salt**: recapturing sodium, potassium, magnesium. It spends energy doing it, but it's **only salt, not nutrients or metabolites**.",
+"li": true
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "The **connecting tubule** is where we **adjust the pH and the sodium recapture** into the blood.",
+"li": true
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "Finally, the **cortical ducts** are primarily involved in **recapturing sodium**, and the **medullary ducts** sit in the hyperosmotic region to **recapture water**.",
+"li": true
+},
+{
+"h": "Tubes and their functions (slide 12)",
+"t": "That's it."
+},
+{
+"h": "Juxtamedullary and superficial nephrons; zones of the medulla (slides 13-14)",
+"t": "Here's a schematic of a series of nephrons feeding one of the big collecting ducts; the little branches show lots of ducts coming together into one big duct, and the big one at the end before it leaves the lobe is the duct of Bellini. The medulla is down here, so think hyperosmolarity; up here, think iso-osmolarity."
+},
+{
+"h": "Juxtamedullary and superficial nephrons; zones of the medulla (slides 13-14)",
+"t": "There's a distribution of nephrons. Nephrons sitting **close to the border between the cortex and the medulla** tend to have **very long thin loops of Henle**, and they're the ones involved in **setting up the osmotic gradient**: the **juxtamedullary nephrons**. Nephrons farther out are the **superficial nephrons**, and they **don't have much of a loop of Henle** at all, so they're **not involved in setting up the hyperosmotic gradient**. The rest of their structure works the same. I'll talk about all nephrons as though they were juxtamedullary, with a significant thin loop."
+},
+{
+"h": "Juxtamedullary and superficial nephrons; zones of the medulla (slides 13-14)",
+"t": "Look at the zones. As the straight parts go down into the very outer part of the medulla, they're all fairly big tubes: the **proximal straight tubule, the distal straight tubule and the collecting duct**. Where the thin loop of Henle starts, coming off the proximal straight tubule in the juxtamedullary nephrons, you get another zone. These zones stain a little differently and are called the **outer stripe** and the **inner stripe**. So we can tell what kind of tube it is just by its position."
+},
+{
+"h": "Juxtamedullary and superficial nephrons; zones of the medulla (slides 13-14)",
+"t": "In the **inner stripe** we see the **distal straight tubule, the descending thin limb and collecting ducts, but not the proximal straight tubule**.",
+"li": true
+},
+{
+"h": "Juxtamedullary and superficial nephrons; zones of the medulla (slides 13-14)",
+"t": "In the **outer stripe** there are **no thin loops of Henle**, just the **proximal straight tubule, the distal straight tubule and the collecting ducts**.",
+"li": true
+},
+{
+"h": "Juxtamedullary and superficial nephrons; zones of the medulla (slides 13-14)",
+"t": "Once we get down into the **inner medulla**, it's **all either thin loops of Henle or ducts**.",
+"li": true
+},
+{
+"h": "Juxtamedullary and superficial nephrons; zones of the medulla (slides 13-14)",
+"t": "So you can use that as an index to figure out where you are in a histological section."
+},
+{
+"h": "The renal corpuscle and Bowman's capsule (slides 15-18)",
+"t": "The renal corpuscle is **where the vascular part, the glomerular capillary, meets the nephron tube**, and it's **where filtration begins**."
+},
+{
+"h": "The renal corpuscle and Bowman's capsule (slides 15-18)",
+"t": "Here's the **afferent arteriole** coming in, the glomerular capillary with its very large fenestrae, and the **efferent arteriole** coming out. How does it interface with the blind end of the nephron? Here's the wall of Bowman's capsule, its epithelial layer, called the **parietal (wall) layer**, and it's just a **simple squamous epithelium**. As the capsule approaches the glomerular capillary bed, the epithelium changes and becomes the **visceral layer** of Bowman's capsule, made of very special epithelial cells, the **podocytes**."
+},
+{
+"h": "The renal corpuscle and Bowman's capsule (slides 15-18)",
+"t": "So again we have an interface: here's the blood, and here's the epithelium surrounding it. We don't want anything to cross that can't be transported selectively. What's in the capillary goes through the fenestrae, gets pushed out **through the junctions between the epithelial cells** into the space called the **urinary space, or Bowman's space**. As the filtrate leaves Bowman's capsule, the **proximal convoluted tubule** begins, and that's where we start absorbing what we want back into the blood, because that's where the peritubular capillaries surround it."
+},
+{
+"h": "The renal corpuscle and Bowman's capsule (slides 15-18)",
+"t": "Remember in the respiratory system I drew the type I alveolar cells sitting on the capillary, making a sandwich in the septum. Here, the capillary is **totally surrounded by epithelium**. There's no way you can get leakage through it; it has to be specific."
+},
+{
+"h": "The renal corpuscle and Bowman's capsule (slides 15-18)",
+"t": "So Bowman's capsule has a **parietal layer, simple squamous**, and a **visceral epithelium of podocytes**, a special type of epithelial cell with very specialized junctions. Passage of material is regulated by how it can go through those junctional complexes, which are called **slit diaphragms**."
+},
+{
+"h": "The renal corpuscle and Bowman's capsule (slides 15-18)",
+"t": "In this schematic, the afferent arteriole comes in and branches into the capillary; you can see the fenestrae, surrounded by the bodies of the podocytes. These other cells are the **intraglomerular mesangial cells**, and outside are the **extraglomerular mesangial cells**. They do different functions; we'll come to them. But the filtration barrier is this: fluid passes through the fenestrae, through a basement membrane, between the junctions of the podocytes, and is collected in the urinary space. Then it goes into the proximal tubule, where the things we want are recaptured, and the things we don't want get pissed out, literally."
+},
+{
+"h": "Podocytes and the filtration slits (slides 19-24)",
+"t": "[Editor's note: here he used a student, Sam, as a model: an outstretched arm as the glomerular capillary, fingers of two people interdigitating as podocyte foot processes.] The capillary is covered by the basement membrane, and on it sit processes called **pedicels**, the foot processes of the podocytes. An epithelium is a continuity, so the next cell over forms junctions with this one. The **pedicels of neighboring podocytes interdigitate**, and anything that leaves has to go **between the fingers. That's where the filtration slits are.** The capillary is **entirely covered by an epithelium**, but the junctional complexes are specialized so that **only certain things** get through, and then what gets out, we recapture what we want."
+},
+{
+"h": "Podocytes and the filtration slits (slides 19-24)",
+"t": "So if I'm looking down from the urinary space, **I'd never see the capillary**. It's totally surrounded, just like in the alveoli."
+},
+{
+"h": "Podocytes and the filtration slits (slides 19-24)",
+"t": "This is a scanning EM looking down from the urinary space onto the interdigitating podocytes surrounding the capillary. You can't see the capillary, and if you could, you'd be leaking: you'd have a kidney dysfunction, what we call **proteinuria**. You'd never get effective filtration, and if it's severely damaged you would die. So **the integrity of these junctional complexes is critical** to how this all works."
+},
+{
+"h": "Podocytes and the filtration slits (slides 19-24)",
+"t": "At higher magnification, looking from the urinary space, here's one cell body and another, with processes coming off; **a pedicel here comes from one cell and the next from another cell**, so they interdigitate. This freeze-fracture scanning micrograph shows the pedicels around the capillary, the fenestrae as little holes inside it, and a blood cell. The plasma can only get out through the holes, through the basement membrane, between the pedicels, into the urinary space. That's the architecture."
+},
+{
+"h": "Podocytes and the filtration slits (slides 19-24)",
+"t": "With transmission EM: here's the urinary space, the parietal wall of Bowman's capsule with the nucleus of one of its squamous cells, the capillary with a red cell and a platelet, the fenestrae, a very defined basement membrane, and the interdigitating pedicels of the podocytes."
+},
+{
+"h": "Podocytes and the filtration slits (slides 19-24)",
+"t": "At higher magnification: here's a fenestra of the endothelial cell. Here's what they call the basement membrane, but **it's not a real basement membrane; it's a fused basal lamina**. Why? Because the **only cells creating this structure are the epithelial cells and the endothelial cells themselves**. The material on one side is **type IV collagen made by the epithelial cell (podocyte)**, and on the other side type IV collagen made by the **endothelial cell**. So it's a fused basal lamina, and it's **not a thin fused basal lamina like in the respiratory system; it's a very thick one**, made exclusively by the epithelial and endothelial cells of this unit. **In the lung we want the barrier as thin as possible. Here we're making it as complicated as possible for things to get across, so it can be selective.**"
+},
+{
+"h": "Podocytes and the filtration slits (slides 19-24)",
+"t": "At even higher magnification you see attachments: the epithelial cells are attached to the lamina by **hemidesmosomes**, and other junctional complexes hold the cells together to form a continuous epithelium. Farther along you'll even see some **tight junctions, but not at the filtration site, because that would prevent filtration**."
+},
+{
+"h": "The filtration unit (slide 25)",
+"t": "So what creates the filtration unit? Try to remember this part."
+},
+{
+"h": "The filtration unit (slide 25)",
+"t": "The **glomerular endothelial cell** has **very large fenestrae**, and over those windows is a **glycocalyx** containing **highly negatively charged proteoglycans**. The reason for the negative charge is that **most proteins released from cells are negatively charged**, so they'll be **repelled by the electric charge**. It's an electric field. But small molecules can get through the holes, because the holes are huge, about 90 nanometers. **Cells can't get through, but molecules can.**"
+},
+{
+"h": "The filtration unit (slide 25)",
+"t": "The **basement membrane is really a fused basal lamina**. It's **very thick, 300 to 400 nanometers**, mostly **type IV collagen**, and it also contains **negatively charged proteoglycans**, synthesized by the epithelial and endothelial cells."
+},
+{
+"h": "The filtration unit (slide 25)",
+"t": "The **podocytes** are specialized epithelial cells whose **pedicels are connected by special junctional complexes**. One of the proteins involved is **nephrin**; there's a series of others, including some **cadherins**, and they form the **filtration diaphragm**. I won't go into the biochemistry, but the integrity of that arrangement means **only molecules smaller than about 70,000 can get through**. **70,000 is the size of serum albumin**, which maintains the osmolarity within our circulatory system, so we don't want it to leave. We don't want immunoglobulins to leave either. Only a small fraction of albumin leaks through the filtration barrier, and that gets **picked up in the proximal convoluted tubule, digested into amino acids**, and the amino acids are used again to make proteins. Bigger proteins won't get through; small things will, and the small things we want get recaptured by transport."
+},
+{
+"h": "The filtration unit (slide 25)",
+"t": "If there's a defect: there are **mutations in nephrin**, which can be **lethal** if you don't form that filtration unit. More common are **mutations in type IV collagen**, leading to diseases called **Alport syndrome** and **Goodpasture syndrome**. In these, the **type IV collagen is recognized by autoantibodies**, so there's an **inflammatory response and then destruction**. If you destroy the base to which the epithelial and endothelial cells attach, you get **leakage, and kidney failure**. The antibodies attack it, you can't attach in the right geometry, and filtration doesn't work."
+},
+{
+"h": "Mesangial cells (slides 26-27)",
+"t": "I mentioned other cells in there: the **extraglomerular mesangial cells** and the **intraglomerular mesangial cells**. The intraglomerular mesangial cells serve really interesting functions, and people are still figuring out what they do. They may be a **reservoir of stem cells** that could replace some of the tissue there. But their major function, as histologists have observed for many years, is that some of them are **phagocytic, like macrophages**: they send out processes to **scarf up denatured proteins or junk that would trap and clog the filtration unit**, so they help **clean the filtration unit**. They help **stabilize and repair the basement membrane** if it's damaged and help **replace basement membrane**, so we can re-establish a continuous filtration barrier."
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "What came through the filtration unit is what we call the **filtrate**, and the first place it gets processed is the **proximal tubule**. It starts with the **convoluted part, which is cortical**, then the **straight part, which goes into the medulla**."
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "The cells are **cuboidal epithelial cells**. They have **tight junctions** that seal them off, so nothing can leak between the cells. How do you know you're looking at a proximal tubule? The **apical surface, facing the lumen, has lots of microvilli: a brush border**, and it's **the only place in the nephron where you see this brush border**. So **the brush border is the dead giveaway** that you're looking at a proximal tubule."
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "It has **basally located nuclei** rather than central ones, and that's **unique** too. The rest is not unique. It has **basally located mitochondria, and many of them**. Why? Because you need **a lot of energy to transport** everything you want back into the blood. And it has a **highly folded basolateral plasma membrane**, so the transport systems have **a lot of surface area**. What's captured at the apical surface gets transported out the other side and back into the blood, so you need a large surface area on both sides."
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "The whole purpose is to take things from the filtrate and put them back into the blood. In the cortex that blood is in the **peritubular capillary network**; along the straight tubules it's in the **vasa recta**. Every one of these epithelia sits on a basement membrane, and under that is the vasculature. The transport is for **salts, water, nutrients**, and anything else we need, with transporters for each. Proteins, like the bit of albumin that leaks through, get **captured and degraded into free amino acids**, and the amino acids are transported back into the blood. **Proteins don't get transported back, but metabolites do.**"
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "In this diagram, the proximal convoluted and proximal straight tubule basically look the same. By the time you get down to the straight part, almost all the work has been done, so the cells are less elaborate, but the same structure is there."
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "In this schematic, the filtrate is in the lumen above. Here's the brush border. The cells are **highly interdigitated**, so you **can't really make out where one cell begins and another ends**; they don't stand out the way they will in the ducts. Then the mitochondria, the basal nuclei, the basement membrane, and under that the capillary it sits on."
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "Here's a scanning micrograph with the capillary and basement membrane ripped off: the brush border above, and the **infolding of the basolateral plasma membrane** below. In transmission EM: the lumen with the filtrate, the brush border, all those mitochondria, occasionally a few lysosomes (no nucleus in this plane, don't worry about that). You can see junctions between cells but not the borders between them. Then the basement membrane, and under it the **peritubular capillary** with its fenestrae. At higher magnification you see the **folding of the basolateral plasma membrane** back and forth: a huge surface area to transport things out of the cell and back into the circulation. **The mitochondria are lined up along those folds, because that's where the ATP is needed for transport.**"
+},
+{
+"h": "Proximal tubules (slides 28-35)",
+"t": "At lower power: here's the lumen and the brush border. How do we know where we are? **Brush border, basally located nucleus: proximal tubule.** Underneath is the vasculature, peritubular if we're in the convoluted part, vasa recta if we're in the straight part. This should be a no-brainer by now. As you go farther down to the straight part, the work has pretty much been done, so **the cells get a little shorter, but they still look the same**. You **can't morphologically tell a proximal straight tubule from a proximal convoluted tubule**. [Editor's note: he said \"a proximal distal tubule\"; from context he meant the proximal convoluted tubule.]"
+},
+{
+"h": "Thin loop of Henle (slides 36-40)",
+"t": "Now the **thin loop of Henle**, down in the medulla. \"Thin\" means it's **not a cuboidal epithelium; it's a squamous epithelium**. It has two parts, a **descending thin limb** and an **ascending thin limb**. There are **few mitochondria and few microvilli**. Its function is **not absorption; it's exchange**."
+},
+{
+"h": "Thin loop of Henle (slides 36-40)",
+"t": "What's the difference between the descending and ascending thin limbs? **Morphologically, histologically, you can't tell the difference.** A thin loop of Henle is a thin loop of Henle. But at the molecular level they're very different. The **descending thin limb has aquaporins on its apical surface**, so **water can exchange** between the medulla and the filtrate, back and forth. The **ascending thin limb has no apically located aquaporins**, so **water can never leave the filtrate there, but salt can be transported** back and forth."
+},
+{
+"h": "Thin loop of Henle (slides 36-40)",
+"t": "So what does that mean? Water leaves and equilibrates going down into the hyperosmotic medulla, but on the way back up you're **taking more salt out than water**, and that's how you **create the hyperosmotic gradient**: the **asymmetry in the distribution of those aquaporins**."
+},
+{
+"h": "Thin loop of Henle (slides 36-40)",
+"t": "Here's a transition at the border of the inner stripe, from the **proximal straight tubule** (how do you know? **basal nuclei, brush border**) to the **descending thin limb, a squamous cell**. Nice capture. I included this one to show you the **vasa recta are always there**. Here's a section through one of the thin loops. **I can't tell from the EM whether it's ascending or descending. But if I used an antibody that binds aquaporins on the apical surface, and they were there, it would be the descending thin limb; if not, the ascending thin limb.** That's all you need to know."
+},
+{
+"h": "Thin loop of Henle (slides 36-40)",
+"t": "So the critical distinction: **descending, aquaporins; ascending, no aquaporins on the apical surface**, and that sets up the gradient."
+},
+{
+"h": "Distal tubules (slides 41-46)",
+"t": "Now we go back up toward the cortex and form the **distal tubule**. There are two parts. The **straight part** starts in the medulla and goes **all the way up to its own renal corpuscle**, where it started from. [Editor's note: the slides call the straight part the distal straight tubule, or thick ascending limb (TAL), and place it in the medulla and cortex.] At that point it becomes the **distal convoluted tubule, which is solely cortical**. The distal straight tubule **also has no aquaporins on its apical surface**; only once it leaves contact with its renal corpuscle and becomes the distal convoluted tubule does it get aquaporins, and at that point you get equilibration."
+},
+{
+"h": "Distal tubules (slides 41-46)",
+"t": "What are the cells like? **Cuboidal, but with no brush border.** Proximal and distal are both cuboidal, so what's the difference? **No brush border: that tells you it's a distal tubule, not a proximal tubule.** And it has **apically positioned nuclei**, where the proximal tubule's are basally located. **Those are the two features you should be able to recognize.** The rest is the same: **basally located mitochondria, many of them, and a highly infolded basolateral plasma membrane**. Its whole function at this point is **salt recapture and balance**, and it uses **ATP to transport salt**."
+},
+{
+"h": "Distal tubules (slides 41-46)",
+"t": "So here's the straight part coming back up to its renal corpuscle and then becoming the distal convoluted tubule. Down in the medulla we see the straight part. How do we tell? Over here is a proximal tubule, straight part since we're in the medulla: **basal nuclei, lots of brush border**. Here's a distal tubule: **no brush border, apical nuclei**. You should be able to look at a figure of this and immediately know. **Brush border, proximal. No brush border, distal. Basal nuclei, proximal. Apical nuclei, distal.** That's it. Otherwise, tons of mitochondria and tons of infolding in both, so **it's not the mitochondria that tell the difference**; it's that structure."
+},
+{
+"h": "Distal tubules (slides 41-46)",
+"t": "What's in between all of this? The **vasa recta, the vasculature**, because whatever's happening here is going back into the blood. In this transmission EM: no brush border, apical nuclei, but lots of mitochondria, and a blood vessel, which would be **vasa recta in the straight part** or a **peritubular capillary in the cortex**. At higher magnification we can't see the nucleus, but there's **no brush border, so it's a distal tubule**, with mitochondria and the wonderful infolding of the basal membrane, and under it the peritubular capillary. Have I beaten it to death enough? Good. Part of why I keep showing you these is the capillary underneath."
+},
+{
+"h": "Connecting tubules (slides 47-50)",
+"t": "Now the **connecting tubule**, the **transition from the distal convoluted tubule to the cortical collecting ducts**. It has **two types of cells**."
+},
+{
+"h": "Connecting tubules (slides 47-50)",
+"t": "The **intercalated cells, or dark cells**, **adjust the pH of the blood**, and they're **cuboidal**. The **principal cells, or light cells**, have regulated transport for **sodium and potassium recapture under the control of aldosterone**, and they have **aquaporins regulated by ADH**, and they're **cuboidal** too. So **morphologically it's really hard to tell them apart**, except by some peculiar staining properties."
+},
+{
+"h": "Connecting tubules (slides 47-50)",
+"t": "Here's a dark cell, and here's a light cell, and this one with the nucleus is probably a light cell as well. They're cuboidal, the nucleus is **central**, the apical surface is indistinct. They look the same, but they do different things. **The intercalated cell pumps protons into the blood if the blood is too basic, and puts bicarbonate in if it's too acidic.** **The principal cell recaptures sodium from the filtrate and puts it back into the blood.** And here's a **peritubular capillary**. In this scanning EM through a connecting tubule, again the morphology is indistinct: cuboidal epithelium doing two different functions."
+},
+{
+"h": "Collecting ducts (slides 51-54)",
+"t": "Quickly, the collecting ducts. The **cortical collecting ducts**, the ones in the **iso-osmotic environment**, are **mostly principal cells with just a few intercalated cells** up in the cortex. They're **cuboidal**, and **many nephrons come together into one of these collecting ducts**."
+},
+{
+"h": "Collecting ducts (slides 51-54)",
+"t": "The **medullary collecting ducts are solely principal cells**, and they **become columnar**, bigger and bigger, as they approach the apex. Many ducts join to form what we call the **papillary duct, the duct of Bellini**."
+},
+{
+"h": "Collecting ducts (slides 51-54)",
+"t": "Here's one of the collecting ducts: cuboidal, not a lot of mitochondria. This is a principal cell, and it can **respond to aldosterone if it's in the cortex, but not in the medulla. In the medulla, it responds to ADH.** Centrally located nucleus. As you get closer to the apex, these cells get really tall, **huge columnar cells**. Once you're in the medulla, their **whole function is to transport water, and that's all they do**."
+},
+{
+"h": "ADH regulation of water recapture (slide 55)",
+"t": "How do they do that? They're regulated by the hormone **ADH, sometimes called vasopressin**, which **regulates water recapture**. ADH is a **peptide hormone made in the hypothalamus and released by the posterior pituitary**. **ADH binds receptors on the ductal cells, increasing the synthesis and recruitment of aquaporin 2 to the apical surface.**"
+},
+{
+"h": "ADH regulation of water recapture (slide 55)",
+"t": "What's the big deal? Remember these ducts run **through a hyperosmotic environment**. So **the more pores we have, the more water can leave**. Why does it leave? Because it's moving **from an iso-osmotic environment toward a hyperosmotic one**, so the water is going downhill and gets recaptured into the blood. **The more aquaporins we have, the more concentrated the filtrate is and the less water we lose.** That's why it's called **antidiuretic hormone**. The water goes into the blood through the **vasa recta**, which are down in that region."
+},
+{
+"h": "The duct of Bellini and the papilla (slides 56-57)",
+"t": "Here the **ducts of Bellini** finally come out at the **apex of the pyramid**. A duct of Bellini represents **many, many ducts coming together**, representing thousands of nephrons connected to it, ultimately as one excretory unit, and there are many of them per lobe. Once you're out here it's **no longer filtrate; it's urine, it's waste**. We don't want to do anything more with it."
+},
+{
+"h": "The blood supply (slides 58-62)",
+"t": "Let's go back to the blood supply, because that's the whole business. **The arrangement of the collecting ducts creates the medullary rays.** The **interlobular arteries** and returning veins **arise from the arcuate arteries** (and return to the arcuate veins), and they're **arranged in parallel to the medullary rays**."
+},
+{
+"h": "The blood supply (slides 58-62)",
+"t": "The **peritubular capillary network in the cortex returns to the arcuate vein**, through the interlobular veins, back to the circulation. The **vasa recta in the medulla return directly to the arcuate vein**. So **they don't mix until they get into the arcuate vein**, and you're **not reprocessing the same blood**. It's basically **two independent circulations**."
+},
+{
+"h": "The blood supply (slides 58-62)",
+"t": "Here's a medullary ray; we've stained mostly the ducts, but tracking along them would be the blood vessels feeding the capillaries. And here's the schematic: the artery comes in **between the lobes, the interlobar artery**. The **arcuate artery** crosses the top of the lobe **between the cortex and medulla**. That branches into **interlobular arteries**. Then the **afferent arteriole** comes off into a **glomerular capillary** and leaves as the **efferent arteriole** into the **peritubular capillary network**, or, if the nephron is **juxtamedullary**, it goes down as the straight **vasa recta**. On return, the vasa recta come back into the arcuate vein, and the cortical vessels come back into the interlobular veins, which then join up. **So these are really two separate circulations, the cortex and the medulla.** That's all you need to know."
+},
+{
+"h": "Juxtaglomerular apparatus (slides 63-65)",
+"t": "A couple more things. Coming back up along the ascending thick limb, it returns to **its own renal corpuscle** and forms a regulatory structure called the **juxtaglomerular apparatus**."
+},
+{
+"h": "Juxtaglomerular apparatus (slides 63-65)",
+"t": "The **macula densa** cells are specialized cells in the **straight part of the distal tubule**. They have **sensors for the sodium chloride concentration in the filtrate, not in the blood, in the filtrate**. The **juxtaglomerular (JG) cells are actually smooth muscle cells**, primarily of the **afferent arteriole**, and they store **granules containing an enzyme called renin**. Release of renin into the blood, an endocrine release, is responsible for converting **angiotensinogen** into **angiotensin**, which regulates **aldosterone**, which regulates sodium uptake. The system also involves the **extraglomerular mesangial cells**, sometimes called **Lacis cells** histologically."
+},
+{
+"h": "Juxtaglomerular apparatus (slides 63-65)",
+"t": "Here's the distal straight tubule meeting its own renal corpuscle. These specialized cells at the junction are the **macula densa** cells. They're called macula densa because they're **columnar and their nuclei are closer together**, so in an **H&E stain they look like a dense spot**; you'll see that in slides. Here are the **extraglomerular mesangial cells**, and here are the **JG cells**, ready to release renin."
+},
+{
+"h": "Renin-angiotensin-aldosterone system (slide 66)",
+"t": "You've already been through the renin-angiotensin-aldosterone system in physiology. Simply: **low sodium in the filtrate is sensed by the macula densa cells, which send a signal (through the extraglomerular mesangial cells) to the JG cells. The JG cells release the enzyme renin into the blood. Renin converts angiotensinogen**, a large serum protein, **into angiotensin I, 10 amino acids**. Then a **converting enzyme (ACE) converts angiotensin I to angiotensin II. Angiotensin II binds receptors in the adrenal gland, releasing aldosterone.** Aldosterone then acts as a hormone to **increase the activity of the sodium-potassium ATPase pump in the collecting ducts, to recapture sodium in the cortex**, so we raise the sodium in our blood."
+},
+{
+"h": "Renin-angiotensin-aldosterone system (slide 66)",
+"t": "So the signal is: **if there's low sodium in our filtrate, it means we're not recapturing enough, so we pump more and do more recapture.** That's the whole system, and it **increases the blood pressure**. That's it. [Editor's note: he said angiotensinogen is about 25,000 in molecular weight; not stressed.]"
+},
+{
+"h": "Transport along the tubule (slides 67-69)",
+"t": "I like this figure; it's a review of what transporters are where. The key thing to remember: in the **proximal tubule we transport pretty much everything**: salt, water, nutrients. In the **descending thin limb, water can exchange**, and sodium and other things can too. But in the **ascending thin limb and up through the thick distal straight tubule there are no aquaporins**, so ions can equilibrate or be pumped out but **water can't leave**, and this **sets up and maintains the hyperosmotic gradient**. Once you get into the **distal tubule in the cortex, you recapture sodium**. Once you're in the **medulla, you regulate water recapture by the availability of aquaporins on the apical surface**, using the **driving force of the hyperosmotic gradient** to recapture the water."
+},
+{
+"h": "Transport along the tubule (slides 67-69)",
+"t": "So **water is handled by one engine, the hyperosmotic gradient. Salt and nutrient recapture is handled by pumping, spending a lot of energy.** Those are the two functions."
+},
+{
+"h": "Transport along the tubule (slides 67-69)",
+"t": "This is a cool summary of where the osmolarity is in the various tubules. If you look at the little box score, if you start with 100% filtrate in Bowman's capsule, **essentially 80% of it gets recaptured by the time you leave the proximal tubule**. The rest gets processed for salt and so on. By the time you leave, if everything's working right, you've recaptured **99.5% of the water** and everything else you need, and what's left is just waste. It's an old figure, but it works."
+},
+{
+"h": "The excretory passage (slides 70-73)",
+"t": "Quickly, the excretory passage. Once you've formed the urine, we don't want to do anything with it. **All of the epithelium lining the excretory system is the same.** The epithelium lining the tube (**calyx, ureter, bladder**) is a **transitional epithelium**, now given the name **urothelium**. Depending on when you take your exams, the names may change, but **transitional epithelium is the same as urothelium**."
+},
+{
+"h": "The excretory passage (slides 70-73)",
+"t": "The excretory passage has the **same basic structure** throughout. The epithelium sits on a **lamina propria, which here is a dense irregular connective tissue**, and together they form the **mucosa**. The **muscularis** is a little different from any of the other tissues: it has an **inner longitudinal and an outer circular layer**, and **sometimes a third, outer layer of longitudinal fibers**. The reason is the way **peristalsis** works in the excretory system: the contraction is **not a twisting motion but a wringing motion, like squeezing out a toothpaste tube**, so the muscles are arranged to send a wave pushing things out. In the **digestive system it's reversed**."
+},
+{
+"h": "The excretory passage (slides 70-73)",
+"t": "Here is the lumen of the ureter and the urothelium. Under it is a **dense irregular connective tissue**, and outside that are **bundles of smooth muscle**: longitudinal, circular, and occasionally an outer longitudinal layer. **Sometimes there's a serosa, sometimes an adventitia**; we don't make a big distinction, it depends on where you are in the body. At higher magnification you see the transitional epithelium, the dense irregular connective tissue, and the smooth muscle **bundles, not sheets**, which contract a little differently."
+},
+{
+"h": "The excretory passage (slides 70-73)",
+"t": "Here's the **bladder**: the **same epithelium lines everything, starting in the calyces**, and again layers of smooth muscle. Around the bladder it's a little different: **you can't see the layers distinctly** because it's a round structure, kind of like putting papier-mâché around a balloon. You can't see the order, but it's the **same basic principle of three layers**."
+},
+{
+"h": "The urothelium (slides 74-77)",
+"t": "Here's the dense irregular connective tissue and some bundles of smooth muscle, but look at the epithelium, because there are a lot of cells here. **This has to expand and contract.** It's a **stratified epithelium**, but organized a little differently: the nuclei of the surface cells are arranged differently, and **they don't look really squamous**. So the **urothelium is a special type of stratified epithelium**."
+},
+{
+"h": "The urothelium (slides 74-77)",
+"t": "The **top cells are special cells called umbrella cells**. The umbrella cells have a **special apical membrane composed of a special protein complex called uroplakin**. The apical membrane is **dynamically regulated by fusion and folding of an intracellular set of vesicles called fusiform vesicles**. And **the umbrella cells lining all of this are impermeable to any components of the urine**. Remember that."
+},
+{
+"h": "The urothelium (slides 74-77)",
+"t": "You normally think of a plasma membrane as just a lipid bilayer, but this is a very special protein structure that is literally **sealing things off**. And here are the **fusiform vesicles**. You can think of these cells like an **accordion**: the membrane folds in and out, so they **expand or contract depending on the pressure**. This is regulated by **filaments in the cell**, which also contribute to the movement and **refolding when the pressure goes down** and the bladder contracts. So that's it."
+}
+]
+}

@@ -1,0 +1,1684 @@
+{
+"phys_pg_d1_01": {
+"s": [
+4
+],
+"p": [
+5
+],
+"q": [
+"Fertilization happens in the **ampulla of one of the fallopian tubes**"
+]
+},
+"phys_pg_d1_02": {
+"s": [
+4
+],
+"p": [
+5,
+4
+],
+"q": [
+"and this division is **mitosis**, cell proliferation, not meiosis",
+"and every cell contains 46 chromosomes"
+]
+},
+"phys_pg_d1_03": {
+"s": [
+6
+],
+"p": [
+8
+],
+"q": [
+"At that time the uterus is in the **secretory phase**, in response to the corpus luteum releasing large amounts of progesterone and estrogen."
+]
+},
+"phys_pg_d1_04": {
+"s": [
+6
+],
+"p": [
+9,
+7
+],
+"q": [
+"these cells secrete **proteolytic enzymes that digest the adjacent cells of the uterine endometrium**"
+]
+},
+"phys_pg_d1_05": {
+"s": [
+6
+],
+"p": [
+10
+],
+"q": [
+"the endometrial stromal cells become large, swollen cells",
+"**the decidua forms the maternal portion of the placenta.**",
+"**protein, glycogen, lipids and minerals**"
+]
+},
+"phys_pg_d1_06": {
+"s": [
+7
+],
+"p": [
+11
+],
+"q": [
+"begin secreting **human chorionic gonadotropin (HCG) at about eight days after ovulation**"
+]
+},
+"phys_pg_d1_07": {
+"s": [
+7
+],
+"p": [
+12
+],
+"q": [
+"HCG has **biological activity like LH**",
+"**informs the corpus luteum that the blastocyst has implanted**"
+]
+},
+"phys_pg_d1_08": {
+"s": [
+7
+],
+"p": [
+13,
+15
+],
+"q": [
+"so there is no FSH release, no follicle development and no menstrual cycle",
+"which prevents new follicles from developing in the ovary"
+]
+},
+"phys_pg_d1_09": {
+"s": [
+7
+],
+"p": [
+14
+],
+"q": [
+"**The most common cause of early miscarriage is HCG release that is not early enough or not sufficient.**"
+]
+},
+"phys_pg_d1_10": {
+"s": [
+7
+],
+"p": [
+16
+],
+"q": [
+"because it rises very fast, very suddenly and very high"
+]
+},
+"phys_pg_d1_11": {
+"s": [
+7
+],
+"p": [
+16
+],
+"q": [
+"HCG is also responsible for **morning sickness**"
+]
+},
+"phys_pg_d1_12": {
+"s": [
+13
+],
+"p": [
+41,
+13
+],
+"q": [
+"the hormones released from the corpus luteum are **replaced by the placenta**"
+]
+},
+"phys_pg_d1_13": {
+"s": [
+13,
+12
+],
+"p": [
+41,
+38
+],
+"q": [
+"**The placenta can synthesize progesterone by itself**",
+"the hormones released from the corpus luteum are **replaced by the placenta**"
+]
+},
+"phys_pg_d1_14": {
+"s": [
+13,
+11
+],
+"p": [
+41,
+36
+],
+"q": [
+"from the corpus luteum it is **17β-estradiol, E2**, and from the placenta it is **estriol, E3**"
+]
+},
+"phys_pg_d1_15": {
+"s": [
+12
+],
+"p": [
+37,
+39
+],
+"q": [
+"**However, these three enzymes are not present in the placenta.**",
+"**placental synthesis of E3 needs to work together with the fetal adrenal gland and liver.**"
+]
+},
+"phys_pg_d1_16": {
+"s": [
+11
+],
+"p": [
+29,
+39
+],
+"q": [
+"**stimulates maturation of the fetal adrenal gland and liver**"
+]
+},
+"phys_pg_d1_17": {
+"s": [
+13
+],
+"p": [
+43
+],
+"q": [
+"serves as an **index of fetal health**"
+]
+},
+"phys_pg_d1_18": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"That is what we call the **increased E/P ratio**.",
+"Estrogen's action to promote uterine contraction becomes greater than progesterone's action to suppress it."
+]
+},
+"phys_pg_d1_19": {
+"s": [
+13,
+11
+],
+"p": [
+42,
+35
+],
+"q": [
+"That is easy to understand: progesterone suppresses uterine contraction",
+"**suppress uterine contraction**"
+]
+},
+"phys_pg_d1_20": {
+"s": [
+11
+],
+"p": [
+29
+],
+"q": [
+"**maintain corpus luteum function, releasing progesterone and estrogen in the first trimester**",
+"**promotes the testes' release of testosterone and antimüllerian hormone**",
+"**stimulates maturation of the fetal adrenal gland and liver**",
+"**immunosuppressive effect prevents the embryo from being rejected by the mother's immune system.**"
+]
+},
+"phys_pg_d1_21": {
+"s": [
+11
+],
+"p": [
+29
+],
+"q": [
+"The embryo is half from the father and half from the mother, so the mother's immune system could reject the embryo"
+]
+},
+"phys_pg_d1_22": {
+"s": [
+11,
+15
+],
+"p": [
+30,
+48
+],
+"q": [
+"**reduces insulin sensitivity**",
+"is the **major cause of the diabetogenicity of pregnancy.**"
+]
+},
+"phys_pg_d1_23": {
+"s": [
+11
+],
+"p": [
+31,
+26
+],
+"q": [
+"the **glucose concentration gradient becomes greater**",
+"**facilitates fetal use of glucose by increasing fetal glucose uptake**"
+]
+},
+"phys_pg_d1_24": {
+"s": [
+11
+],
+"p": [
+32
+],
+"q": [
+"usually causes **hypoglycemia in the newborn**"
+]
+},
+"phys_pg_d1_25": {
+"s": [
+9
+],
+"p": [
+22
+],
+"q": [
+"**there are no structurally based capillaries**",
+"**intervillous space, filled with maternal blood, serves as the functional capillary.**"
+]
+},
+"phys_pg_d1_26": {
+"s": [
+8,
+9
+],
+"p": [
+19,
+22
+],
+"q": [
+"**intervillous space serves as the maternal placental capillary**"
+]
+},
+"phys_pg_d1_27": {
+"s": [
+9
+],
+"p": [
+24,
+23
+],
+"q": [
+"**it is the umbilical vein.**",
+"**umbilical vein carries oxygenated blood with nutrients**"
+]
+},
+"phys_pg_d1_28": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"The second is **facilitated diffusion**",
+"**carrier molecules located on the syncytiotrophoblasts**"
+]
+},
+"phys_pg_d1_29": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"The third is **active transport**, which is **energy-dependent**, mainly for **amino acids**"
+]
+},
+"phys_pg_d1_30": {
+"s": [
+10
+],
+"p": [
+27
+],
+"q": [
+"The other, especially for fetal renal metabolites, is discharge into the **amniotic fluid**"
+]
+},
+"phys_pg_d1_31": {
+"s": [
+14
+],
+"p": [
+45
+],
+"q": [
+"**protein, peptides, glycogen and iron**",
+"One important reason is the nutrition stored in the placenta"
+]
+},
+"phys_pg_d1_32": {
+"s": [
+14
+],
+"p": [
+46
+],
+"q": [
+"**the mother's blood and the baby's blood do not mix**",
+"one is within the villus, the other is in the intervillous space"
+]
+},
+"phys_pg_d1_33": {
+"s": [
+8,
+6
+],
+"p": [
+20,
+7
+],
+"q": [
+"it provides the **proteolytic enzymes for implantation**",
+"it forms the **fetal portion of the placenta**",
+"it **releases HCG**",
+"contains **carrier molecules**",
+"whose major function is to provide a feeding layer for cell proliferation"
+]
+},
+"phys_pg_d1_34": {
+"s": [
+16
+],
+"p": [
+52,
+53
+],
+"q": [
+"**increases the sensitivity of the respiratory center to carbon dioxide**",
+"which leads to **over-exhalation**"
+]
+},
+"phys_pg_d1_35": {
+"s": [
+16
+],
+"p": [
+54
+],
+"q": [
+"**presses the diaphragm upward**",
+"**increased respiratory rate, but the breathing is quite shallow**"
+]
+},
+"phys_pg_d1_36": {
+"s": [
+15
+],
+"p": [
+49
+],
+"q": [
+"**maternal cardiac output, by about 40%**",
+"cardiac output starts to fall and returns close to normal before parturition"
+]
+},
+"phys_pg_d1_37": {
+"s": [
+15
+],
+"p": [
+50
+],
+"q": [
+"**estrogen and aldosterone, which enhance fluid retention by the kidneys**",
+"**bone marrow becomes more active**",
+"**1 to 2 liters**",
+"**otherwise it would cause anemia**"
+]
+},
+"phys_pg_d1_38": {
+"s": [
+16
+],
+"p": [
+55
+],
+"q": [
+"**glomerular filtration also increases by about 50%**, to maintain the body volume level."
+]
+},
+"phys_pg_d1_39": {
+"s": [
+15,
+16
+],
+"p": [
+48,
+51,
+52
+],
+"q": [
+"The **basal metabolic rate increases by about 15%**",
+"so pregnant mothers are usually **heat sensitive**",
+"with **increased oxygen consumption but reduced PCO₂**",
+"**the increase in insulin resistance, as a function of hPL, is the most important pathophysiological change during gestation.**"
+]
+},
+"phys_pg_d1_40": {
+"s": [
+17
+],
+"p": [
+62
+],
+"q": [
+"**prostaglandins serve as the initiator.**",
+"**cervical softening and thinning**",
+"**prerequisite for normal labor to start**"
+]
+},
+"phys_pg_d1_41": {
+"s": [
+17
+],
+"p": [
+64,
+61
+],
+"q": [
+"**PGF₂α causes uterine contraction**",
+"**PGE₂ and PGI₂ are dilator prostaglandins.**"
+]
+},
+"phys_pg_d1_42": {
+"s": [
+17
+],
+"p": [
+61
+],
+"q": [
+"Their function depends on their receptors"
+]
+},
+"phys_pg_d1_43": {
+"s": [
+17
+],
+"p": [
+67,
+68,
+69,
+70
+],
+"q": [
+"**progesterone directly suppresses uterine contraction, but estrogen does not directly contract the uterus**",
+"**upregulates gap junction components**",
+"**upregulates prostaglandin synthases**",
+"**upregulates the oxytocin receptor**"
+]
+},
+"phys_pg_d1_44": {
+"s": [
+17
+],
+"p": [
+66,
+70
+],
+"q": [
+"**functional progesterone withdrawal**",
+"Notice that estrogen activity increases while progesterone is still increasing"
+]
+},
+"phys_pg_d1_45": {
+"s": [
+18
+],
+"p": [
+73
+],
+"q": [
+"It is released from the **fetal hypothalamus**, and the placenta also releases CRH."
+]
+},
+"phys_pg_d1_46": {
+"s": [
+18
+],
+"p": [
+74
+],
+"q": [
+"**increases progesterone degradation or downregulates progesterone receptors**"
+]
+},
+"phys_pg_d1_47": {
+"s": [
+18
+],
+"p": [
+72
+],
+"q": [
+"**oxytocin serves as the potentiator; prostaglandins serve as the initiator.**"
+]
+},
+"phys_pg_d1_48": {
+"s": [
+18
+],
+"p": [
+71
+],
+"q": [
+"**oxytocin receptor is overexpressed on the uterus**",
+"Because their receptors are expressed in the whole body."
+]
+},
+"phys_pg_d1_49": {
+"s": [
+19,
+18
+],
+"p": [
+75,
+72
+],
+"q": [
+"the **baby's head stretches the cervix**",
+"**Oxytocin release increases during the entire labor, caused by cervical stretch**"
+]
+},
+"phys_pg_d1_50": {
+"s": [
+20
+],
+"p": [
+77
+],
+"q": [
+"**high levels of progesterone and estrogen block the actions of prolactin in the breasts.**",
+"**hypothalamus releases prolactin-inhibitory hormone**"
+]
+},
+"phys_pg_d1_51": {
+"s": [
+20
+],
+"p": [
+78
+],
+"q": [
+"**after parturition, estrogen and progesterone fall, their inhibitory effects on the breast are removed, PIH release is reduced, and lactation can proceed.**"
+]
+},
+"phys_pg_d1_52": {
+"s": [
+21,
+22
+],
+"p": [
+81
+],
+"q": [
+"these cells contain the **prolactin receptor**",
+"**milk is stored in the alveolar lumen.**"
+]
+},
+"phys_pg_d1_53": {
+"s": [
+21,
+22
+],
+"p": [
+82,
+81
+],
+"q": [
+"Outside is the other type of cell, the **myoepithelial cell**.",
+"The myoepithelial cell contains the **oxytocin receptor**",
+"**ejects the milk into the duct structure**"
+]
+},
+"phys_pg_d1_54": {
+"s": [
+21,
+22
+],
+"p": [
+82
+],
+"q": [
+"This activity we call **milk let-down**.",
+"**milk let-down is performed by oxytocin.**"
+]
+},
+"phys_pg_d1_55": {
+"s": [
+21,
+22
+],
+"p": [
+83,
+84
+],
+"q": [
+"The **nipple is highly innervated**",
+"**prolactin from the anterior pituitary and oxytocin from the posterior pituitary**"
+]
+},
+"phys_pg_d1_56": {
+"s": [
+22
+],
+"p": [
+85
+],
+"q": [
+"**prolactin and oxytocin inhibit the hypothalamus's release of GnRH**"
+]
+},
+"phys_pg_d1_57": {
+"s": [
+22
+],
+"p": [
+86
+],
+"q": [
+"**lactation is not an effective contraceptive method**",
+"**nurses only some of the time**"
+]
+},
+"phys_pg_d1_58": {
+"s": [
+22
+],
+"p": [
+87
+],
+"q": [
+"can **inhibit prolactin and oxytocin release**"
+]
+},
+"phys_pg_d1_59": {
+"s": [
+11
+],
+"p": [
+36
+],
+"q": [
+"**promote uterine growth and breast development**"
+]
+},
+"phys_pg_d1_60": {
+"s": [
+11
+],
+"p": [
+35
+],
+"q": [
+"Progesterone first **facilitates implantation**",
+"it inhibits premature uterine contraction"
+]
+},
+"phys_pg_d1_61": {
+"s": [
+11
+],
+"p": [
+31
+],
+"q": [
+"**conversion of glucose to fatty acids and ketones**",
+"**additional energy sources for the fetus**"
+]
+},
+"phys_pg_d2_01a": {
+"s": [
+7
+],
+"p": [
+14,
+13
+],
+"q": [
+"That regression is **not reversible**",
+"In either situation the result is **miscarriage**."
+]
+},
+"phys_pg_d2_01b": {
+"s": [
+7
+],
+"p": [
+14
+],
+"q": [
+"Or if HCG release is **not high enough**, it still cannot fully support the corpus luteum.",
+"**The most common cause of early miscarriage is HCG release that is not early enough or not sufficient.**"
+]
+},
+"phys_pg_d2_02a": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"oxygen moves by passive diffusion",
+"**carrier molecules located on the syncytiotrophoblasts**"
+]
+},
+"phys_pg_d2_02b": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"The third is **active transport**, which is **energy-dependent**, mainly for **amino acids**"
+]
+},
+"phys_pg_d2_03": {
+"s": [
+11,
+10
+],
+"p": [
+31,
+26
+],
+"q": [
+"the **glucose concentration gradient becomes greater**",
+"The second is **facilitated diffusion**"
+]
+},
+"phys_pg_d2_04a": {
+"s": [
+11
+],
+"p": [
+32
+],
+"q": [
+"the baby takes up too much glucose and becomes a **huge baby**, which causes complications during parturition"
+]
+},
+"phys_pg_d2_04b": {
+"s": [
+11
+],
+"p": [
+32
+],
+"q": [
+"that high-sugar environment is suddenly terminated, which usually causes **hypoglycemia in the newborn**"
+]
+},
+"phys_pg_d2_05a": {
+"s": [
+12
+],
+"p": [
+38,
+39
+],
+"q": [
+"**The placenta can synthesize progesterone by itself**",
+"the **fetal adrenal gland provides two of the enzymes**"
+]
+},
+"phys_pg_d2_05b": {
+"s": [
+12
+],
+"p": [
+37,
+38
+],
+"q": [
+"**Cholesterol** is the precursor, and the first product is **progesterone**",
+"from cholesterol"
+]
+},
+"phys_pg_d2_06": {
+"s": [
+13,
+12
+],
+"p": [
+43,
+39
+],
+"q": [
+"because only a healthy enough fetus can provide the enzymes that support placental synthesis of E3."
+]
+},
+"phys_pg_d2_07a": {
+"s": [
+13,
+17
+],
+"p": [
+42,
+67
+],
+"q": [
+"Estrogen's action to promote uterine contraction becomes greater than progesterone's action to suppress it."
+]
+},
+"phys_pg_d2_07b": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"However, at the beginning the rise in progesterone is greater than the rise in estrogen.",
+"which keeps the fetus in the uterus"
+]
+},
+"phys_pg_d2_08": {
+"s": [
+17
+],
+"p": [
+63,
+62
+],
+"q": [
+"give her exogenous prostaglandin E₂, applied topically, to increase the softening of the cervix",
+"Because the **cervix contains PGE₂ and PGI₂ receptors**"
+]
+},
+"phys_pg_d2_09a": {
+"s": [
+17,
+18
+],
+"p": [
+70,
+72
+],
+"q": [
+"**upregulates the oxytocin receptor**",
+"The **oxytocin receptor is upregulated by prostaglandins and estrogen.**"
+]
+},
+"phys_pg_d2_09b": {
+"s": [
+17
+],
+"p": [
+65
+],
+"q": [
+"**potentiate oxytocin-induced uterine contraction, because prostaglandins upregulate the oxytocin receptor.**"
+]
+},
+"phys_pg_d2_10": {
+"s": [
+17
+],
+"p": [
+68
+],
+"q": [
+"That is what we call **synchronous contraction**.",
+"**upregulates gap junction components**"
+]
+},
+"phys_pg_d2_11a": {
+"s": [
+18
+],
+"p": [
+73,
+74
+],
+"q": [
+"**CRH is responsible for the increased E/P ratio.**",
+"**Cortisol increases estrogen production**"
+]
+},
+"phys_pg_d2_11b": {
+"s": [
+18
+],
+"p": [
+73
+],
+"q": [
+"**Cortisol increases estrogen production**",
+"**ACTH can also directly stimulate the placenta to release estrogen.**"
+]
+},
+"phys_pg_d2_12": {
+"s": [
+17,
+18
+],
+"p": [
+62,
+72
+],
+"q": [
+"Cervical softening happens earliest, even before formal parturition starts.",
+"**Oxytocin release increases during the entire labor, caused by cervical stretch**"
+]
+},
+"phys_pg_d2_13a": {
+"s": [
+19
+],
+"p": [
+75
+],
+"q": [
+"it initiates a **neurogenic signal** sent to the pituitary to stimulate release of oxytocin",
+"This is also a **positive feedback**."
+]
+},
+"phys_pg_d2_13b": {
+"s": [
+17,
+19
+],
+"p": [
+57
+],
+"q": [
+"once labor starts, the cycle becomes stronger and stronger until the baby comes out"
+]
+},
+"phys_pg_d2_14a": {
+"s": [
+22,
+21
+],
+"p": [
+84,
+82
+],
+"q": [
+"is responsible for **milk ejection from the alveolar lumen into the duct system**",
+"Even if milk is present in the alveolus, without let-down the milk cannot get into the duct system."
+]
+},
+"phys_pg_d2_14b": {
+"s": [
+22,
+21
+],
+"p": [
+84,
+81
+],
+"q": [
+"**prolactin** is responsible for **milk synthesis**",
+"these cells contain the **prolactin receptor**"
+]
+},
+"phys_pg_d2_15": {
+"s": [
+20,
+21,
+22
+],
+"p": [
+78,
+81,
+83
+],
+"q": [
+"**after parturition, estrogen and progesterone fall, their inhibitory effects on the breast are removed, PIH release is reduced, and lactation can proceed.**",
+"these cells contain the **prolactin receptor**",
+"**prolactin from the anterior pituitary and oxytocin from the posterior pituitary**"
+]
+},
+"phys_pg_d2_16a": {
+"s": [
+22
+],
+"p": [
+85
+],
+"q": [
+"**prolactin and oxytocin inhibit the hypothalamus's release of GnRH**",
+"With no FSH there is no follicle development and no menstrual cycle."
+]
+},
+"phys_pg_d2_16b": {
+"s": [
+22
+],
+"p": [
+86
+],
+"q": [
+"the inhibitory effect of prolactin and oxytocin can decline",
+"**nurses only some of the time**"
+]
+},
+"phys_pg_d2_17a": {
+"s": [
+16
+],
+"p": [
+52
+],
+"q": [
+"But why is PCO₂ reduced? That is due to **progesterone**.",
+"**increases the sensitivity of the respiratory center to carbon dioxide**"
+]
+},
+"phys_pg_d2_17b": {
+"s": [
+16
+],
+"p": [
+53
+],
+"q": [
+"pregnant mothers usually have a **mild respiratory alkalosis**",
+"**A question could come in different ways: which hormone is responsible for the mild respiratory alkalosis in a pregnant woman? Progesterone. Why can progesterone cause mild respiratory alkalosis? Because it increases the sensitivity of the respiratory center to carbon dioxide, leading to over-exhalation of carbon dioxide, so PCO₂ falls**"
+]
+},
+"phys_pg_d2_18": {
+"s": [
+15
+],
+"p": [
+50
+],
+"q": [
+"**otherwise it would cause anemia**, because the blood would become diluted."
+]
+},
+"phys_pg_d2_19": {
+"s": [
+15
+],
+"p": [
+49
+],
+"q": [
+"cardiac output starts to fall and returns close to normal before parturition"
+]
+},
+"phys_pg_d2_20": {
+"s": [
+14
+],
+"p": [
+46
+],
+"q": [
+"**before the placenta is fully established**",
+"some virus can indeed get from the maternal circulation into the fetal circulation"
+]
+},
+"phys_pg_d2_21": {
+"s": [
+9
+],
+"p": [
+23
+],
+"q": [
+"The **umbilical arteries carry deoxygenated blood containing fetal metabolites**"
+]
+},
+"phys_pg_d2_22": {
+"s": [
+9
+],
+"p": [
+22
+],
+"q": [
+"carbon dioxide and metabolites from the fetal circulation diffuse into the intervillous space and drain into the mother's venules"
+]
+},
+"phys_pg_d2_23": {
+"s": [
+7,
+13
+],
+"p": [
+16,
+41
+],
+"q": [
+"why morning sickness subsides after the first trimester, together with the fall in HCG",
+"when the placenta can release these hormones, HCG starts to fall"
+]
+},
+"phys_pg_d2_24": {
+"s": [
+11
+],
+"p": [
+29
+],
+"q": [
+"**promotes the testes' release of testosterone and antimüllerian hormone**",
+"both essential for forming the **male phenotype**"
+]
+},
+"phys_pg_d2_25": {
+"s": [
+7
+],
+"p": [
+12,
+13
+],
+"q": [
+"HCG has **biological activity like LH**",
+"These continued hormones still provide **negative feedback on the pituitary**"
+]
+},
+"phys_pg_d2_26": {
+"s": [
+18
+],
+"p": [
+71
+],
+"q": [
+"Because their receptors are expressed in the whole body.",
+"**oxytocin receptor is overexpressed on the uterus**"
+]
+},
+"phys_pg_d2_27": {
+"s": [
+17,
+18
+],
+"p": [
+66,
+74,
+68
+],
+"q": [
+"Notice that estrogen activity increases while progesterone is still increasing",
+"**increases progesterone degradation or downregulates progesterone receptors**",
+"**upregulates gap junction components**"
+]
+},
+"phys_pg_d2_28": {
+"s": [
+11
+],
+"p": [
+30,
+31,
+32
+],
+"q": [
+"**reduces insulin sensitivity**",
+"the **glucose concentration gradient becomes greater**",
+"**conversion of glucose to fatty acids and ketones**",
+"becomes a **huge baby**"
+]
+},
+"phys_pg_d3_01a": {
+"s": [
+7
+],
+"p": [
+2,
+12
+],
+"q": [
+"when LH is inhibited by the high progesterone and estrogen, is there any way to **replace the effect of LH**",
+"HCG has **biological activity like LH**"
+],
+"x": [
+{
+"k": "reproduction",
+"n": "Reproduction",
+"s": [
+20
+],
+"p": [
+88,
+89
+],
+"q": [
+"**the corpus luteum loses its LH support.**",
+"**the uterus loses its hormonal support and the endometrium degenerates and detaches, leading to menstrual bleeding.**",
+"**the fall of these two hormones removes their inhibitory effect on the pituitary, allowing the pituitary to release FSH and LH again.**"
+]
+}
+]
+},
+"phys_pg_d3_01b": {
+"s": [
+7,
+13
+],
+"p": [
+13,
+41
+],
+"q": [
+"the first **10 weeks** of gestation",
+"the hormones released from the corpus luteum are **replaced by the placenta**"
+]
+},
+"phys_pg_d3_02a": {
+"s": [
+11,
+12,
+13
+],
+"p": [
+29,
+39,
+43
+],
+"q": [
+"**stimulates maturation of the fetal adrenal gland and liver**",
+"**placental synthesis of E3 needs to work together with the fetal adrenal gland and liver.**",
+"serves as an **index of fetal health**"
+]
+},
+"phys_pg_d3_02b": {
+"s": [
+13,
+12
+],
+"p": [
+43,
+37
+],
+"q": [
+"because only a healthy enough fetus can provide the enzymes that support placental synthesis of E3.",
+"**However, these three enzymes are not present in the placenta.**"
+]
+},
+"phys_pg_d3_03a": {
+"s": [
+11,
+10
+],
+"p": [
+30,
+31,
+26
+],
+"q": [
+"**reduces insulin sensitivity**",
+"the **glucose concentration gradient becomes greater**"
+]
+},
+"phys_pg_d3_03b": {
+"s": [
+11
+],
+"p": [
+30,
+31
+],
+"q": [
+"**increases insulin resistance**",
+"promotes the **conversion of glucose to fatty acids and ketones**",
+"**additional energy sources for the fetus**"
+]
+},
+"phys_pg_d3_04a": {
+"s": [
+16
+],
+"p": [
+52,
+53,
+54
+],
+"q": [
+"**increases the sensitivity of the respiratory center to carbon dioxide**",
+"**mild respiratory alkalosis**",
+"**increased respiratory rate, but the breathing is quite shallow**"
+]
+},
+"phys_pg_d3_04b": {
+"s": [
+16
+],
+"p": [
+52,
+53
+],
+"q": [
+"It is due to the increased metabolic rate, increased metabolism and the circulatory load.",
+"But why is PCO₂ reduced? That is due to **progesterone**."
+]
+},
+"phys_pg_d3_05a": {
+"s": [
+15
+],
+"p": [
+50
+],
+"q": [
+"**estrogen and aldosterone, which enhance fluid retention by the kidneys**",
+"**bone marrow becomes more active**"
+]
+},
+"phys_pg_d3_05b": {
+"s": [
+15,
+16
+],
+"p": [
+50,
+56
+],
+"q": [
+"**otherwise it would cause anemia**, because the blood would become diluted.",
+"**protein, minerals, iron, calcium**"
+]
+},
+"phys_pg_d3_06a": {
+"s": [
+18
+],
+"p": [
+73,
+74
+],
+"q": [
+"**CRH is responsible for the increased E/P ratio.**",
+"functional progesterone withdrawal happens, the E/P ratio rises, and parturition is initiated."
+]
+},
+"phys_pg_d3_06b": {
+"s": [
+18
+],
+"p": [
+73,
+74
+],
+"q": [
+"**Cortisol increases estrogen production**",
+"**increases progesterone degradation or downregulates progesterone receptors**"
+]
+},
+"phys_pg_d3_07a": {
+"s": [
+17
+],
+"p": [
+68,
+69,
+70
+],
+"q": [
+"That is what we call **synchronous contraction**.",
+"that is a valid uterine contraction."
+]
+},
+"phys_pg_d3_07b": {
+"s": [
+17
+],
+"p": [
+62,
+64
+],
+"q": [
+"**prerequisite for normal labor to start**",
+"**PGF₂α causes uterine contraction**"
+]
+},
+"phys_pg_d3_08a": {
+"s": [
+17,
+18
+],
+"p": [
+62,
+63,
+72
+],
+"q": [
+"if uterine contractions have already started but the cervix is still closed very tight, that causes a problem",
+"**oxytocin serves as the potentiator; prostaglandins serve as the initiator.**"
+]
+},
+"phys_pg_d3_08b": {
+"s": [
+18,
+17
+],
+"p": [
+71,
+64
+],
+"q": [
+"**oxytocin receptor is overexpressed on the uterus**",
+"**PGF₂α causes uterine contraction**"
+]
+},
+"phys_pg_d3_09a": {
+"s": [
+19,
+18
+],
+"p": [
+72,
+75
+],
+"q": [
+"The **oxytocin receptor is upregulated by prostaglandins and estrogen.**",
+"The oxytocin receptor is upregulated by estrogen and prostaglandins, but oxytocin release happens during labor."
+]
+},
+"phys_pg_d3_09b": {
+"s": [
+19,
+18
+],
+"p": [
+75,
+72,
+59
+],
+"q": [
+"These two work together **synergistically**",
+"The **oxytocin receptor is upregulated by prostaglandins and estrogen.**"
+]
+},
+"phys_pg_d3_10a": {
+"s": [
+22
+],
+"p": [
+88,
+87
+],
+"q": [
+"So **in this situation the mother may be deficient in oxytocin.**",
+"There is milk in the breast; it just cannot be let down."
+]
+},
+"phys_pg_d3_10b": {
+"s": [
+22
+],
+"p": [
+88,
+87
+],
+"q": [
+"If I didn't say the breasts were still engorged, both could be involved.",
+"If prolactin is deficient, of course there is no milk"
+]
+},
+"phys_pg_d3_11a": {
+"s": [
+20
+],
+"p": [
+78
+],
+"q": [
+"as soon as we clamp the umbilical cord, the placental circulation ends",
+"**after parturition, estrogen and progesterone fall, their inhibitory effects on the breast are removed, PIH release is reduced, and lactation can proceed.**"
+]
+},
+"phys_pg_d3_11b": {
+"s": [
+20,
+22
+],
+"p": [
+77,
+84
+],
+"q": [
+"**hypothalamus releases prolactin-inhibitory hormone**",
+"**prolactin** is responsible for **milk synthesis**"
+],
+"x": [
+{
+"k": "gh-prl",
+"n": "Growth Hormone and Prolactin",
+"s": [
+29
+],
+"p": [
+65,
+58
+],
+"q": [
+"**Dopamine antagonists block dopamine's action and can stimulate prolactin release. Dopamine agonists, like bromocriptine, inhibit the pituitary's prolactin release.**",
+"**We now know that at least one of these is dopamine. So by reducing the inhibitor we get stimulation: withdrawing the inhibitory factor allows the pituitary to increase prolactin secretion**"
+]
+}
+]
+},
+"phys_pg_d3_12a": {
+"s": [
+22
+],
+"p": [
+86
+],
+"q": [
+"the inhibitory effect of prolactin and oxytocin can decline",
+"**lactation is not an effective contraceptive method**"
+],
+"x": [
+{
+"k": "reproduction",
+"n": "Reproduction",
+"s": [
+20
+],
+"p": [
+85,
+86
+],
+"q": [
+"**the LH surge is caused by estrogen-initiated positive feedback**",
+"**the LH surge is essential for ovulation. Without the LH surge, there is no ovulation.**"
+]
+}
+]
+},
+"phys_pg_d3_12b": {
+"s": [
+22,
+20
+],
+"p": [
+85,
+78
+],
+"q": [
+"**prolactin and oxytocin inhibit the hypothalamus's release of GnRH**",
+"With GnRH reduced, **FSH and LH** are also reduced"
+]
+},
+"phys_pg_d3_13a": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"The first is **passive diffusion**, the main mechanism for **oxygen**.",
+"The third is **active transport**, which is **energy-dependent**, mainly for **amino acids**"
+]
+},
+"phys_pg_d3_13b": {
+"s": [
+10,
+8
+],
+"p": [
+26,
+20
+],
+"q": [
+"**carrier molecules located on the syncytiotrophoblasts**",
+"The first is **passive diffusion**, the main mechanism for **oxygen**."
+]
+},
+"phys_pg_d3_14a": {
+"s": [
+11
+],
+"p": [
+29
+],
+"q": [
+"**promotes the testes' release of testosterone and antimüllerian hormone**",
+"both essential for forming the **male phenotype**"
+]
+},
+"phys_pg_d3_14b": {
+"s": [
+11
+],
+"p": [
+29
+],
+"q": [
+"**immunosuppressive effect prevents the embryo from being rejected by the mother's immune system.**"
+]
+}
+}

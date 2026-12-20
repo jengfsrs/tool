@@ -1,0 +1,333 @@
+{
+"lecture": "Blood Cell Formation",
+"paras": [
+{
+"h": "Objectives (slides 1-2)",
+"t": "Good afternoon again, and happy post-exam. Today we're going to talk about blood cell formation. You already had the lecture on the blood cells themselves, so you know that if you look in the blood at any one time there's a whole variety of cells: the erythrocytes, the platelets, the granulocytic cells, the agranulocytic cells and others wandering around. Dr. Lerea talked to you about their structure and function last time."
+},
+{
+"h": "Objectives (slides 1-2)",
+"t": "Our objectives today: describe the **sites where all those different blood cells form, from fetal development to adults**; describe the **evidence that a common pluripotent stem cell, or hematopoietic stem cell (HSC), can give rise to all the blood cells**; describe the **sequence of events in erythropoiesis, granulopoiesis and platelet formation**; and describe the properties of where this all happens, which is the **bone marrow, whose stroma creates a niche** for the development of all these cells."
+},
+{
+"h": "Objectives (slides 1-2)",
+"t": "That's kind of an amazing thing. You have all these different kinds of cells. Where do they come from? They **come from one common stem cell**, and I'll tell you how that happens."
+},
+{
+"h": "Blood cell turnover (slide 3)",
+"t": "In the case of red blood cells there are about **5 × 10^12 red blood cells per liter**. A normal person has about **6 liters of blood**, which gives you about **3 × 10^13 red blood cells**."
+},
+{
+"h": "Blood cell turnover (slide 3)",
+"t": "Here's where the interesting part comes in. Red blood cells have a lifetime. It creates a problem if you're trying to do blood banking. **Red blood cells last 120 days.** It's not a half-life like radioactive decay; they actually **live for 120 days and then they die**. In fact, all the cells in the blood have a lifetime and then they disappear."
+},
+{
+"h": "Blood cell turnover (slide 3)",
+"t": "Because red cells last 120 days from the time they're born, every day you lose 1/120th of them. Divide the numbers and you end up with about **2.5 × 10^11 cells that die every day**, which means that to maintain homeostasis you have to **make 2.5 × 10^11 red cells every day**. If you calculate it, you have to make about **10^10 red blood cells every hour** that you're alive."
+},
+{
+"h": "Blood cell turnover (slide 3)",
+"t": "Now, the **neutrophils**, the most abundant of the leukocytes, are present at about **one-thousandth the number of erythrocytes**. But their **lifetime in the blood is about 8 hours**. So even though they're less abundant, you're making them at an incredibly high rate: you lose one every 8 hours from the time it's born, so they're being made at about **10^10 granulocytic cells every hour**. [Editor's note: the Lecture 24 summary gives about 1 × 10^11 neutrophils per hour; the lecturer said 10^10.]"
+},
+{
+"h": "Blood cell turnover (slide 3)",
+"t": "So where is this happening, and how is it controlled? I'm going to tell you not only how you get the diversity of cells, but how you get this huge number of cells made all the time."
+},
+{
+"h": "Sites of hematopoiesis (slide 4)",
+"t": "Where is all this done? This is my map of fetal development: the first, second and third trimesters. In the very beginning you don't really have the different blood cells formed. You have **primitive forms of red blood cells, oxygen-carrying cells**, and they develop in **little islands around the yolk sac** in early embryonic development. [Editor's note: the slide labels this the mesoblastic phase.]"
+},
+{
+"h": "Sites of hematopoiesis (slide 4)",
+"t": "As the embryo develops, one of the first things to develop is the liver and spleen, and **blood cell formation starts occurring in the liver and spleen. That's called the hepatic phase** of blood cell formation."
+},
+{
+"h": "Sites of hematopoiesis (slide 4)",
+"t": "Meanwhile you're also making new bone. About the **middle of the second trimester**, the bone forms its **marrow cavity**, through endochondral and intramembranous bone formation, and that's where **all of blood formation, hematopoiesis, is going to occur**."
+},
+{
+"h": "Sites of hematopoiesis (slide 4)",
+"t": "It starts out in all the bones, but in humans, by the time you're your age, **the long bones have stopped. Their marrow has turned pretty much to adipose, or fat**, and **almost all of the blood formation is occurring in your flat bones**, mostly the pelvis, the clavicle, the ribs and so on. So the long bones are dormant; other animals continue to use them. It's all going to be marrow, and that's called the **myeloid phase** of hematopoiesis."
+},
+{
+"h": "The monophyletic theory (slides 5-6)",
+"t": "There are two issues here: where do all these cells come from, and how do we get the large number made in such a short period of time?"
+},
+{
+"h": "The monophyletic theory (slides 5-6)",
+"t": "The understanding now is the **monophyletic theory of hematopoiesis**, which means that **all the blood cells can arise from one common type of stem cell, the hematopoietic stem cell**, sometimes called the **pluripotent stem cell**. **Pluripotent means it can give rise to all of the cells that ever appear in the blood.**"
+},
+{
+"h": "The monophyletic theory (slides 5-6)",
+"t": "Here's a map with the hematopoietic, or pluripotent, stem cell in the middle. The mast cells, neutrophils, basophils, eosinophils, red blood cells, the platelets coming from the megakaryocytes, the lymphocytes (both B and T cells), and the monocytes and macrophages: **all of those arise from the differentiation of a common stem cell**, and it does it quickly."
+},
+{
+"h": "Stem cells and progenitor cells (slides 7-9)",
+"t": "Stem cells and progenitor cells are two different kinds of things. **A stem cell is a cell that, on division at mitosis, always gives rise to a daughter cell that is the same as itself and a daughter cell that can be different.** Because one daughter becomes itself, the stem cell is **self-renewing**. Every time it divides it makes another one of itself, and nothing changes in that cell. The **other daughter becomes a progenitor cell**, which is **committed to a pathway**."
+},
+{
+"h": "Stem cells and progenitor cells (slides 7-9)",
+"t": "The other thing about stem cells, and this is important for how you control making all these cells, is that **their mitosis can't occur very frequently**. Why? Because **every time a cell undergoes mitosis and replicates its DNA, there's a good chance it will make a mistake**, and in a stem cell that would be potentially catastrophic. You have to generate a lot of cells, which means a lot of dividing, but the stem cell isn't going to do that. **We want the stem cell to be quiescent, to not divide very often.** One of its daughters, the one that goes on to differentiate, divides rapidly, and **if something goes wrong in it, it's done and dealt with, because that cell won't last forever.** That's the rationale."
+},
+{
+"h": "Stem cells and progenitor cells (slides 7-9)",
+"t": "The daughter that can divide rapidly, can't renew itself, but can go on and differentiate is a **common progenitor cell**. It's a **daughter of the hematopoietic stem cell**. When it formed there was a change in its genetic program, the arrangement of its chromatin and so on, so it **expresses genetic programs leading to committed lineages**. The other daughter, the one that stayed a stem cell, stays in the generalized pathway."
+},
+{
+"h": "Stem cells and progenitor cells (slides 7-9)",
+"t": "Part of that genetic program is that the progenitor **expresses a series of receptors on its membrane surface that respond to certain ligands present in the environment**, which allow the cell either to **continue on its pathway or to get out of the pathway and die**. It continues to **divide very rapidly**, which is how you can get 10^11 cells per hour. **The stem cell is not doing that; it's the progenitor cells that are expanding.**"
+},
+{
+"h": "Stem cells and progenitor cells (slides 7-9)",
+"t": "Somewhere along that pathway, one of the daughters of a common progenitor cell makes a commitment to become just one thing. That's a **committed progenitor cell**. It **expresses the genetic program of a specific lineage**, and its receptors are characteristic of red blood cells or neutrophils or basophils or eosinophils or macrophages, whatever it's going to be. It **continues to undergo rapid but limited numbers of mitotic cycles**, and it's **not self-renewing either. The only one that is, is the stem cell.**"
+},
+{
+"h": "Stem cells and progenitor cells (slides 7-9)",
+"t": "Here's the map. Here's the hematopoietic stem cell. One of its daughters becomes a common progenitor cell that gives rise either to **T cells and B cells (the lymphoid lineage)** or to the **myeloid cells**, the other blood cells. I'm not going to talk about the lymphoid pathway here. On the myeloid side, the common progenitor leads to a series of **committed progenitor cells that become erythrocytes, the granulocytic cells or macrophages**. **Every step means the program has expressed a new set of receptors responsible for getting the signals that let that lineage continue.** The cells that are rapidly dividing are the progenitors. **The stem cell divides once or twice, and the rest of the cells expand.**"
+},
+{
+"h": "Evidence from radiation and marrow transfusion (slide 10)",
+"t": "Where did this model come from? There was a big debate, because the other model would be that you have a separate stem cell committed to each lineage, as many stem cells as you have lineages."
+},
+{
+"h": "Evidence from radiation and marrow transfusion (slide 10)",
+"t": "It really started in World War II. On August 6, 1945, the United States dropped an atomic bomb on Hiroshima, and on August 9 on Nagasaki. In Hiroshima approximately 70,000 people were killed immediately. But **another 70,000 died over a long period of time who did not appear to have anything physically wrong with them**: no burns, no trauma. When medical teams examined them weeks later, **they were losing their blood cells. They had no hematocrit, no white cells, they couldn't fight off infections, and they died of what we call radiation sickness.**"
+},
+{
+"h": "Evidence from radiation and marrow transfusion (slide 10)",
+"t": "From those observations people realized that **high-energy radiation wasn't affecting all cells, just some sensitive cell that gave rise to the blood cells**, maybe a common cell that gave rise to all of them, because they all disappeared while the rest of the body's cells looked fine."
+},
+{
+"h": "Evidence from radiation and marrow transfusion (slide 10)",
+"t": "In the late 1940s and early 1950s they did experiments in animals. Here's my cartoon of a happy mouse. They figured out what level of radiation would recapitulate what was seen in humans: **a mouse that looked fine except that it couldn't make any blood cells**, so ultimately it was very unhappy. Then, as an experiment, they **took blood, or more efficiently marrow, from a littermate and transfused it into the irradiated mouse** that was otherwise going to die. **The mouse survived.**"
+},
+{
+"h": "Evidence from radiation and marrow transfusion (slide 10)",
+"t": "What happened in that mouse after the transfusion? In areas around the **liver and the spleen**, remember the site of hematopoiesis in early development, they saw **little islands of cellular development**. Some had only **red blood cell precursors**. Some had cells that looked like they would become eosinophils or basophils or neutrophils. And some were **mixtures** of the granulocytic cells. But **they grew to a limited number; they didn't grow indefinitely**."
+},
+{
+"h": "Evidence from radiation and marrow transfusion (slide 10)",
+"t": "So maybe **each colony was seeded by one cell** that could go through maybe five or six divisions before it ran out. **Those were called colony-forming cells, or CFCs**, sometimes colony-forming units. They **couldn't divide indefinitely but were already committed**: that was the **committed progenitor cell**. And the cell that gave rise to a **mixture of granulocytes** was perhaps a **common progenitor cell that hadn't made a commitment yet**; its colonies were bigger because it could go on and create more."
+},
+{
+"h": "Retroviral marking: one stem cell for everything (slide 11)",
+"t": "But where did the progenitor cells come from? One stem cell, or each from its own stem cell? It matters for therapy: if you have a disease, you want to know where these cells come from. **The idea of progenitor cells was established in the 1950s, but it took until the late 1980s to figure out the rest of the story.**"
+},
+{
+"h": "Retroviral marking: one stem cell for everything (slide 11)",
+"t": "In the late 1980s researchers developed **retroviruses** as tools; they were studying them because they cause cancer. **A retrovirus inserts at random into the chromosomes of a cell and then gets replicated along with the DNA**, so it stays with the cell and all its descendants. So they took a neutral retrovirus, not one that causes cancer, and **infected cells from the bone marrow** where they knew the stem cells were. Because the virus inserts at random, **each infected cell carries the virus at its own position**, which marks that cell line."
+},
+{
+"h": "Retroviral marking: one stem cell for everything (slide 11)",
+"t": "The logic: if the marker sits in one position in one lineage and a different position in a different lineage, those lineages came from different stem cells. **If the retrovirus was in exactly the same position in all the different cell types, they all had to come from one cell.**"
+},
+{
+"h": "Retroviral marking: one stem cell for everything (slide 11)",
+"t": "So they did the same experiment as before: **irradiate the recipient mouse to kill its stem cells, then transfuse the marked stem cells** and see what comes out. Lo and behold, **the same marker in the same position was found in the lymphocytes, neutrophils, basophils, in all the cells that ever came out of the bone marrow. They could all have come from just one common stem cell.**"
+},
+{
+"h": "Retroviral marking: one stem cell for everything (slide 11)",
+"t": "That says **all you need is one stem cell to repopulate everything**. We've since been able to **isolate a single stem cell, put it back and regenerate all the blood cells**, so it isn't an artifact of the method."
+},
+{
+"h": "HSC transplantation (slide 12)",
+"t": "The other interesting thing is that we have a lot of stem cells, all in our bone marrow, all the time, and **any one of them can give rise to all of the blood cells**. About **one in every 10^5 nucleated cells in your bone marrow is a stem cell**. So we have many stem cells, and they're all potentially different."
+},
+{
+"h": "HSC transplantation (slide 12)",
+"t": "What does that mean? If I have a disease, say a **leukemia due to a mutation at the hereditary, genome level**, then **all my stem cells have it**. How do I deal with it? **Radiation kills the stem cells, because they're very sensitive to radiation**, and then **I can't replace them with anything but a donor's stem cells.** All those old experiments were really stem cell transplantation experiments; they just didn't know it at the time. When we treat leukemia that way, we do **whole-body radiation to get rid of all your stem cells and give you healthy stem cells from a donor.**"
+},
+{
+"h": "HSC transplantation (slide 12)",
+"t": "But because there's a diversity of stem cells in you, **if a mutation arises in just one of your stem cells and gives rise to leukemia, the other stem cells may be perfectly fine.** So you can **recover stem cells from your own bone marrow in the laboratory, identify which are defective and which are good, grow up the good ones, irradiate to get rid of all the stem cells in your system, and transplant the good ones back. That's called an autologous transplant.** You don't need a donor; you're your own donor. So: **any HSC can give rise to all of the blood cell types; somatic mutations in an HSC can give rise to a subpopulation of HSCs that causes disease; and autologous transplantation of isolated normal HSCs can be used therapeutically**, and it's becoming common."
+},
+{
+"h": "HSC transplantation (slide 12)",
+"t": "Before I leave this, an important concept. Radiation kills the stem cells, and giving fresh stem cells recovers the hematopoietic system. **But it doesn't always work. If you give too much radiation**, whether therapeutic whole-body radiation or a nuclear exposure, **you kill something else.** Other cells are sensitive to radiation too, and at a higher dose **you kill other cells that the stem cells need in order to grow. Then the recovery doesn't work.** So there's only a window. We'll talk about what those cells are in a minute."
+},
+{
+"h": "Mitotic expansion and growth factors (slides 13-16)",
+"t": "Each line on this map represents a committed progenitor cell: one gives rise to the red blood cells, another to the granulocytic lineages, neutrophil, basophil or eosinophil. Even though the cartoon shows one, **each lineage has its own committed progenitor cell. They all look the same histologically**, so it's hard to see. There are two parts: how you get that commitment and follow through, and what morphological changes occur."
+},
+{
+"h": "Mitotic expansion and growth factors (slides 13-16)",
+"t": "**Mitotic expansion and differentiation require a specific ensemble of receptors** on the progenitor cell, **the availability of specific ligands for those receptors**, and **chromatin accessibility for responding to the signal transduction pathways.**"
+},
+{
+"h": "Mitotic expansion and growth factors (slides 13-16)",
+"t": "The receptors are mostly of two types: **kinase receptors**, which you've heard about in cell signaling, and **cytokine receptors**. There's a huge list driving the whole system, hundreds of them. **You don't have to know hundreds, and you don't have to know all the ones on this list either.** But pay attention to three that I'll talk about: **erythropoietin**, which I told you about in gene expression, regulated by oxygen levels; **interleukin-3**; and **steel factor, or stem cell factor**. Each has its own receptor. **If a cell has those receptors, it can respond to those signals. If it doesn't have them, it can't.** That's the switching that's going on."
+},
+{
+"h": "Erythropoiesis and erythropoietin (slides 17-18)",
+"t": "Let's look at the formation of red blood cells, which we're making at about 10^10 every hour. **The key regulator for forming red blood cells is the cytokine erythropoietin (EPO).** EPO needs to bind its receptor, the **EPO receptor**, for the target cell to respond."
+},
+{
+"h": "Erythropoiesis and erythropoietin (slides 17-18)",
+"t": "**EPO is a mitogenic and differentiation factor produced in the kidney.** I'll show you that in two or three weeks when we talk about the kidney. **The kidney makes this hormone and releases it into the blood, so it's in constant circulation. Everybody sees EPO, but only a cell with the receptor can respond to it**, and here that's the committed progenitor cell."
+},
+{
+"h": "Erythropoiesis and erythropoietin (slides 17-18)",
+"t": "**EPO levels are regulated by oxygen.** **If there's high oxygen, we don't make a lot of EPO, and we have fewer red blood cells. If oxygen levels are low, we make lots of EPO, and we make lots of red blood cells.** That's how we keep the number of red blood cells in our body constant."
+},
+{
+"h": "Erythropoiesis and erythropoietin (slides 17-18)",
+"t": "Here's a map. The hematopoietic stem cell created a common progenitor cell, and at one point that became a committed progenitor cell. That committed progenitor would be responding to **interleukin-3**, for example, and **as long as it has interleukin-3, because it has the IL-3 receptor, it continues to divide**. But while it's dividing, **it starts making new gene products, one of which is the receptor for erythropoietin.** After about five or six divisions **all of the cells contain the EPO receptor, and the only way they can go on and divide is if they see EPO. If they don't, they die.**"
+},
+{
+"h": "Erythropoiesis and erythropoietin (slides 17-18)",
+"t": "**Starting with just one committed progenitor cell, after a total of about 11 divisions, you get about 2,000 cells**, over a very rapid period of time. That's how we control the expansion. **The same principle occurs for all the other lineages; they just use other ligands and other receptors.** That's the general principle for how you get specificity and how you get expansion."
+},
+{
+"h": "EPO receptor signaling and apoptosis (slide 19)",
+"t": "**If EPO is there, the receptor signals mitosis and the cell survives.** Remember the lecture on apoptosis and the **BH3-domain proteins**: if they're active, the cell undergoes apoptosis. **As long as EPO is there, the signal phosphorylates the BH3-domain protein Bad and keeps it inactive. If EPO isn't there and the receptor is, Bad doesn't get phosphorylated, and the intrinsic apoptotic pathway is activated.** That's why **the cell either divides or dies**, and that's why you get a large number or a small number of cells at the end."
+},
+{
+"h": "EPO receptor signaling and apoptosis (slide 19)",
+"t": "A student asked whether this is about the erythrocytes going into apoptosis. No: **it's the committed precursor cell**, about five divisions upstream of the red blood cell. **The same thing happens in all the other lineages: each has a ligand and a receptor, and if that receptor isn't activated, the apoptotic pathway is triggered.** So **numbers are regulated by whether the cells are allowed to divide or are triggered to die**, upstream. **Red blood cells, once they're made, still live 120 days**, all other things being equal."
+},
+{
+"h": "Erythroid maturation (slides 20-21)",
+"t": "Let's assume EPO is present and we're going down the divisions. As Dr. Lerea told you, **the goal of a red blood cell is to be a shell of membrane filled with hemoglobin** so it can carry oxygen and carbon dioxide. So the committed progenitor, responding to EPO, is going to **turn on the production of hemoglobin.**"
+},
+{
+"h": "Erythroid maturation (slides 20-21)",
+"t": "**Before you make hemoglobin, you have to make the machinery to make hemoglobin: ribosomes, tRNA, mRNA.** That's **lots of RNA**, so with hematoxylin and eosin **the cytoplasm stains blue: it binds hematoxylin, so it's basophilic. We call it a basophilic erythroblast.**"
+},
+{
+"h": "Erythroid maturation (slides 20-21)",
+"t": "**Then it starts making hemoglobin, which is protein, and protein stains eosinophilic.** In between, until it's all hemoglobin, it's changing color, going from purple to pink, so we call it **polychromatophilic: not a uniform color.** That's a developmental stage as protein accumulates alongside the RNA."
+},
+{
+"h": "Erythroid maturation (slides 20-21)",
+"t": "**At the end, it's uniformly pink: orthochromatophilic, uniformly colored.** The cell loses its nucleus and becomes a **reticulocyte**, which is just making hemoglobin. [Editor's note: the slides put the orthochromatophilic erythroblast before nuclear loss: proerythroblast, basophilic erythroblast, polychromatophilic erythroblast, orthochromatophilic erythroblast, reticulocyte, erythrocyte.] It's a continuum, so the names depend on how sensitive you are to color. For me, being colorblind, they probably all look the same."
+},
+{
+"h": "Erythroid maturation (slides 20-21)",
+"t": "On this chart, **at the beginning, in the basophilic stage, you're making lots of RNA. Then you start making hemoglobin, so there's a lot more protein and less message needed, which is why the cell becomes pinker and loses the blue.** That's where the names come from."
+},
+{
+"h": "Nuclear extrusion and the reticulocyte (slides 22-24)",
+"t": "To get to the biconcave disc, **the cell has to get rid of the nucleus. The nucleus gets pinched off, and macrophages in the marrow gobble it up.** These are classic pictures. Here's the stage called a **normoblast, where the DNA is all condensed**. Here's the rest of the cell, just making hemoglobin, and **the nucleus gets spit out and processed by macrophages.** Here's the beginning of a **reticulocyte**: it **still has some organelles left, and those get excluded**, and you end up with **a shell of a cell that's just making hemoglobin**. Then it becomes a **biconcave disc and goes into circulation.**"
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "**Granulopoiesis, the formation of neutrophils, basophils and eosinophils, does the same thing with different signals.** But because it's not hemoglobin, instead of cytoplasm color **you're making specific granules.** What's the difference between a neutrophil, a basophil and an eosinophil? **The granules.** How you tell them apart histologically is by **the shape and lobulation of the nucleus, and the granules**. So instead of hemoglobin accumulating, think about **granules accumulating**."
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "That's again under the control of a cytokine and a receptor, just like EPO, but specific for each lineage. **You don't have to remember what those are; just remember that there's a pathway.** It **requires lineage-specific receptors and ligands, and individual lineages have unique histological traits that define their stages**, which is how we name them."
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "On this picture, the eosinophil came from its own committed progenitor cell; the **neutrophil came from a committed progenitor cell that can also give rise to the macrophages**; and the basophil came from its own committed progenitor. Each has its own receptor and ligands."
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "What's bad about the color figure is that **the precursors of all the granulocytes look the same.** That's the committed progenitor cell, and it **looks the same histologically because it doesn't have any specific granules, so a histologist can't tell one from another.** A molecular biologist could, by looking at the genes expressed. **Histologists called it by one common name, the promyelocyte, but each lineage actually has its own promyelocyte**, because the promyelocyte is the committed progenitor cell. We can't tell them apart because **it's making only azurophilic granules, which are common to all of them. Those are lysosomes.** So you can't tell them apart, but the cell knows what it's going to be."
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "In the presence of its receptor and ligand it follows the same story: **if the ligand is there, it divides; if the ligand isn't there, it dies by apoptosis.** That's how you get the numbers."
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "How do you tell the development? Not by cytoplasm color, but by **the color of the granules**. **The first time you can see a colored granule that tells you basophil, neutrophil or eosinophil, you can name it: it's a myelocyte** of that name. A **basophilic myelocyte** has basophilic granules, a **neutrophilic myelocyte** neutrophilic granules, and an **eosinophilic myelocyte** eosinophilic granules."
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "That lineage goes on making more granules. At the same time, remember that **each granulocyte is a dead-end cell with a deformed, lobulated nucleus. It won't ever divide again. It doesn't spit out its nucleus the way the erythrocyte does; it pinches it into lobes.** It **stops dividing once the nucleus starts deforming.**"
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "**When the nucleus starts to deform, we give it another name: the metamyelocyte.** We know which kind from its granules, and the distorted nucleus tells us **it has entered the maturing phase and won't divide anymore.** So **the last cell that can divide is somewhere between the myelocyte and the beginning of the metamyelocyte.** **The expansion of the population happens while the cells are dividing through the myelocyte stage**, and **the rest of maturation is the pinching and segmenting of the nucleus.**"
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "Let me draw it. Here's the **promyelocyte, with no specific granules, just azurophilic granules**. Then it **makes specific granules and we call it a myelocyte, which divides several times.** Then **the nucleus starts indenting, and it's a metamyelocyte, still making granules, and no more mitosis: the number you have at this point is the number you get.** We usually call it a metamyelocyte **when the nucleus is indented about halfway.** Then **the nucleus elongates, and we call that a band cell**; we still know which kind from its specific granules. The next stage is **segmentation of the nucleus into lobes**, a different number for neutrophils, basophils and eosinophils, and that's the **mature granulocyte**. [Editor's note: the lecturer said \"mature myelocyte\"; the slides show the mature basophil, neutrophil and eosinophil.]"
+},
+{
+"h": "Granulopoiesis (slides 25-28)",
+"t": "It's the same system, driven by different signaling factors. **The commitments are made essentially at random, genetically, at the common progenitor cell stage.** Macrophages don't segment their nucleus, but otherwise it's a common story, so you don't have to remember a lot."
+},
+{
+"h": "Thrombopoiesis (slides 29-32)",
+"t": "Platelets are a little bit different. **Platelets are fragments of a very large cell called the megakaryocyte.** The megakaryocyte comes from a progenitor of the myeloid lineage, but **instead of dividing when it gets the signal, it gets bigger and bigger. It undergoes endomitosis. You don't get more of them; you get a larger one.**"
+},
+{
+"h": "Thrombopoiesis (slides 29-32)",
+"t": "**The cytokine driving it is thrombopoietin, and the megakaryocyte lineage has a receptor for thrombopoietin.** **Thrombopoietin is a hormone produced in the liver and also in the kidney**, like erythropoietin. It's **released into the systemic circulation, and it regulates the number of platelets by regulating the number and maturation of the megakaryocytes.** As long as the thrombopoietin receptor is there and thrombopoietin is available, you get endomitosis; **if not, the megakaryocyte dies**, the same as in the other stories."
+},
+{
+"h": "Thrombopoiesis (slides 29-32)",
+"t": "**The megakaryocyte sits next to the sinus, where the blood from the marrow is being dumped, and pinches off platelets from its processes.** Here, looking into a blood sinus, is a **megakaryocyte process with little platelets being pinched off**. We won't talk about the actual mechanism, but it's continuous, so **the more megakaryocytes you have, the more processes, and the more platelets you get.**"
+},
+{
+"h": "Thrombopoiesis (slides 29-32)",
+"t": "How do you regulate platelet number? To regulate red cell number we change the amount of erythropoietin, so you'd think we'd change the amount of thrombopoietin. **But thrombopoietin is made all the time. It's constitutively made; it doesn't respond to oxygen or anything like that.** So how does its level change?"
+},
+{
+"h": "Thrombopoiesis (slides 29-32)",
+"t": "This is really cool. **The platelets, of which there are many, still have the thrombopoietin receptor. They can't respond to thrombopoietin, but they can bind it.** So **if you have lots of platelets, the thrombopoietin that's made all the time is sucked up by the platelets, and there isn't enough left to stimulate the megakaryocytes.** **If you lose a lot of platelets, say from clotting, the thrombopoietin level goes up because the platelets that were binding it are gone, and now it drives the megakaryocytes** to make more platelets. Again, you're regulating the amount of ligand that drives the differentiation, the same story for all these lineages."
+},
+{
+"h": "Bone marrow: the hematopoietic niche (slides 33-36)",
+"t": "So I've told you how we get the diversity and how we get the numbers. Where does all of this occur? This is the part I like best: the bone marrow. **The bone marrow is where all hematopoiesis occurs, and we call it the hematopoietic niche.** It's **the most metabolically active organ in your body**: it's making 10^10 cells every hour, so there's a lot of metabolism and **the concentration of nutrients there is very high.**"
+},
+{
+"h": "Bone marrow: the hematopoietic niche (slides 33-36)",
+"t": "Remember that **with too much radiation the transplant doesn't work, so there are other cells that have to be there. Those cells are in the marrow, and they create the niche you need** to drive everything else. So everything ties together."
+},
+{
+"h": "Bone marrow: the hematopoietic niche (slides 33-36)",
+"t": "Here's a bone; this one is a long bone, but it's true for a flat bone too. We need lots of nutrients, so **lots of blood comes in to bring food and oxygen through the nutrient artery.** All the blood elements we make have to get back into the blood, so they **leave through a venous system**. Where the arteries turn to veins are **special capillaries called sinuses**, where the cells cross into the blood. **Between the sinuses and the bone is the marrow: the hematopoietic space, bounded on one side by the vasculature and on the other by the bone.** All the development happens in between, and the products, erythrocytes, platelets and the rest, are released into the blood there."
+},
+{
+"h": "Bone marrow: the hematopoietic niche (slides 33-36)",
+"t": "Here's the marrow, what we call the **hematopoietic cords**. You'll see **lots of fat**, and you'll see **megakaryocytes**, this big cell here, pinching off platelets in response to thrombopoietin. **All the other space is where the cells of all the lineages are dividing and differentiating in one place, and that's also where the stem cells, common progenitor cells and committed progenitor cells are.** If you look carefully in the hematopoietic cords you can see the different stages of development we just mapped out, especially easily for neutrophils, with the nucleus indenting and the granules forming."
+},
+{
+"h": "Bone marrow: the hematopoietic niche (slides 33-36)",
+"t": "So outside is the bone, and the other surface is the sinus, the blood. **Everything is made in the space between, and released into the blood across the endothelium, which sits on a basement membrane**, the way most blood vessels do. Here **the endothelial cells are connected to each other with no spaces between them, but there are spaces in the basement membrane, so it's called a discontinuous capillary, or discontinuous sinus.** [Editor's note: the lecturer called the endothelium \"continuous\" because its cells are joined; the gaps are in the basement membrane.] The development of all these cells occurs on the other side of the basement membrane, in the cords. There's lots of adipose, for energy, and here's a megakaryocyte with its processes getting pinched off."
+},
+{
+"h": "Adventitial (CAR) cells and the sinus wall (slides 37-38)",
+"t": "What occupies the space between the vasculature and the bone? **A type of reticular cell, sometimes called an adventitial cell, and now called a CAR cell.** **CAR cells are named chemokine abundant cells. They send out signals that attract the stem cells so they can bind there, and that's where development occurs.** **They form a network between the sinusoids and the bone (the endosteum)** that creates the structure where all of this development happens. **On their surface are special ligands that direct the development of the stem cells and progenitor cells in this niche**, controlling **how the hematopoietic stem cells divide and how they become common progenitor cells. It's all through paracrine regulation.**"
+},
+{
+"h": "Adventitial (CAR) cells and the sinus wall (slides 37-38)",
+"t": "Here's a cartoon. Down here is the sinus, where the blood is. Here's the **endothelium, whose cells are connected to each other**, and here's the **basement membrane**, the blue line, **which has spaces in it.** Why do you need spaces? **You've made all these cells and they have to get out through the basement membrane**; you can't push them through a network of collagen."
+},
+{
+"h": "Adventitial (CAR) cells and the sinus wall (slides 37-38)",
+"t": "**But how do they get across the endothelium, with no holes in it? When the cells reach the endothelium they're physically pushed through the endothelial cell itself**, like a fenestra in a capillary, **but it's not permanent.** It's like the Terminator going from one space to another. **The new red blood cell or neutrophil is pushed through the endothelial cell and comes out the other side, in the blood. There's never an open channel; it's always sealed.**"
+},
+{
+"h": "Adventitial (CAR) cells and the sinus wall (slides 37-38)",
+"t": "**These adventitial cells attach to the basement membrane and form a network out to the bone, and the hematopoietic stem cells are associated with them.** That's why all of this occurs in the marrow: **they have special ligands on their surface that hold the stem cells in position.**"
+},
+{
+"h": "c-Kit and stem cell factor (slide 39)",
+"t": "Here's our **hematopoietic stem cell, the cell that divides infrequently and gives a daughter that becomes the common progenitor cell.** It has many kinds of receptors on its surface, but the one we want is **c-Kit, a tyrosine kinase receptor.** **c-Kit binds a ligand called steel factor, or stem cell factor**, and that ligand is **normally free (soluble)**. **If you bind free stem cell factor to a cell with c-Kit on it, the receptor is activated and the cell divides and differentiates.**"
+},
+{
+"h": "c-Kit and stem cell factor (slide 39)",
+"t": "**But that's not what happens to the stem cell. The stem cell is quiescent.** Why? **Because another form of the ligand is anchored to the membrane of the adventitial cell in the niche.** **The stem cell binds that membrane-bound ligand, and while it's physically associated with the adventitial cell it can't divide, so it stays dormant, or quiescent.** **Only when it's released for a moment can it divide; one daughter rebinds and stays the hematopoietic stem cell, and the other daughter, which doesn't bind, becomes a common progenitor cell.** So it's this **paracrine signal between the adventitial cell and the stem cell that maintains the stem cell population.**"
+},
+{
+"h": "c-Kit and stem cell factor (slide 39)",
+"t": "That's also why, when you do a **bone marrow transplant, you get the stem cells from the bone marrow but you put them right back into the blood.** **The stem cells migrate through the blood and get signals from the adventitial cells to enter the marrow space and associate with them. That's how they home in**, and that's why they're called **chemokine abundant cells**."
+},
+{
+"h": "Summary: controlling numbers and specificity (slides 40-41)",
+"t": "Here are the adventitial or CAR cells forming the network: the bone on one side, the sinus on the other, the endothelial cell and the basement membrane. **The stem cells associated with them stay stem cells. A daughter that comes off can develop into a progenitor cell, either lymphoid or erythroid lineage, continue developing in this space, and then be released** into the blood."
+},
+{
+"h": "Summary: controlling numbers and specificity (slides 40-41)",
+"t": "The bottom line is control. **The stem cell divides infrequently and always makes itself. One of its daughters, by genetic fluctuation, becomes a common progenitor cell. Depending on the receptors it has and the ligands available, like EPO and the EPO receptor, it either continues to divide and differentiate or, if it doesn't get the ligand, it dies.** **So we get both the number of cells, regulated by receptor-ligand interaction, and the specificity of what kind of cell we get, depending on the receptor and ligand.** That's the bottom line."
+},
+{
+"h": "Summary: controlling numbers and specificity (slides 40-41)",
+"t": "We won't go into how erythropoietin is made; I'll show you where it's made and why it's released when we do the kidney, because **its production is sensitive to the amount of oxygen, which is how you regulate red cell number.** **Thrombopoietin is made in the same places, but it's constitutively made, and it's regulated by its own product, the platelets, as a negative feedback loop.** That's it. We're done."
+}
+]
+}

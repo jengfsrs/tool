@@ -1,0 +1,269 @@
+{
+"lecture": "Control of Digestion",
+"paras": [
+{
+"h": "Outline (slides 1-2)",
+"t": "Good morning. Today we have two sections. Section one is an overview and the three important control mechanisms in the GI tract, in two parts: part one is the overview, part two is the basic motility pattern of the GI tract. Section two covers part of the cephalic, oral and esophageal phase of digestion."
+},
+{
+"h": "Outline (slides 1-2)",
+"t": "As we know, the major function of the GI tract is to provide nutrients to the body. This function involves four important processes: **motility, secretion, digestion and absorption**. These four form the basis of GI physiology, and they will be the major topics of our course."
+},
+{
+"h": "Characteristics of the GI tract (slide 3)",
+"t": "The GI tract is a long system that starts at the mouth and ends at the anus. The first characteristic: it is associated with multiple **exocrine glands**. Exocrine glands are different from endocrine glands. Endocrine glands release their materials into the blood circulation, but exocrine glands secrete into the GI tract. In this course we will discuss the salivary, gastric, pancreatic and hepatic glands; they all release their secretions into the GI tract."
+},
+{
+"h": "Characteristics of the GI tract (slide 3)",
+"t": "The second and third characteristics involve the muscle types and their innervation. There are two types of muscle in the GI tract, **striated muscle and smooth muscle**. Striated muscle is at the beginning and at the end of the tract. At the beginning, it is the **upper one third of the esophagus**, including the upper esophageal sphincter, pharynx, larynx and oral muscles; at the end, it is the **external anal sphincter**. So striated muscle contributes only about **2%** of the muscle of the GI tract. The rest is smooth muscle, from the middle portion of the esophagus through the stomach, duodenum, small intestine and colon to the rectum: about **98%** of the muscle in the GI tract."
+},
+{
+"h": "Characteristics of the GI tract (slide 3)",
+"t": "Because the muscle types are different, their innervation is different. **Striated muscle is innervated by the somatic nervous system, and smooth muscle by the autonomic nervous system (ANS)**, which includes the parasympathetic and sympathetic nerves. In addition, the autonomic nervous system has to **synapse with another nervous system, the enteric nervous system (ENS), to be functional**. So the smooth muscle of the GI tract is innervated by two sets of nervous system, the ANS and the ENS. We will discuss that in detail later."
+},
+{
+"h": "Characteristics of the GI tract (slide 3)",
+"t": "The fourth characteristic: in the GI tract, **parasympathetic nerves stimulate GI activity and sympathetic nerves inhibit it**. That covers what we just listed: motility, secretion, digestion, absorption. This is different from the cardiovascular system, right? There, sympathetic nerves increase the heart rate and myocardial contraction and parasympathetic nerves inhibit them. In the GI tract it is the opposite. For example, the exocrine glands are all stimulated by parasympathetic nerves and inhibited by sympathetic nerves, **except one: the salivary glands, which are stimulated by both parasympathetic and sympathetic nerves**. For the dental students, I always ask you to memorize the features of the salivary glands; they are important for dental students, so you need to know them. We will talk about them later today; they have a lot of characteristics that are unique in the entire GI tract."
+},
+{
+"h": "Characteristics of the GI tract (slide 3)",
+"t": "The fifth characteristic: there are **seven sphincters** [marked on the slide: upper esophageal, lower esophageal, pyloric, sphincter of Oddi, ileocecal, internal anal and external anal]. Their function, first, is to separate different organs; for example, the pyloric sphincter separates the stomach and the small intestine. But basically their function is to **regulate the flow of contents**: more specifically, they **control forward movement and restrict backward movement** of the contents in the GI tract. For example, the physiological function of the lower esophageal sphincter (LES) is to **prevent gastric reflux**. If for some reason the LES tone is reduced, gastric reflux into the esophagus is facilitated. So their basic function is to restrict backward movement of the contents."
+},
+{
+"h": "Characteristics of the GI tract (slide 3)",
+"t": "The final characteristic is **venous return**, which is specific to the GI tract. In other systems, take the cardiovascular system, venous blood returns through the vena cava to the heart, so the heart is the first stop for venous blood. In the GI tract the heart is not. All the venous blood from the GI tract has to **enter the portal vein into the liver first**. So the **liver is the first stop** for gastrointestinal venous blood; from the liver it enters the hepatic vein, then the vena cava, then returns to the heart. The heart is the second stop. These characteristics will come up again and again in the rest of the course."
+},
+{
+"h": "Layers of the gut wall (slide 4)",
+"t": "This is the general structure, using the intestine as the example. From the esophagus to the rectum the wall has four layers: **mucosa, submucosa, muscular layer and serosa**."
+},
+{
+"h": "Layers of the gut wall (slide 4)",
+"t": "In the small intestine the mucosa is further divided into three layers. The first is the **epithelial cells**, which for the small intestine are most important. They include the enteric cells (ECs) and **enteroendocrine cells (EECs)**, and they are responsible for digestion and absorption. Just below the epithelium is the **lamina propria**, which contains **capillaries and lymphatics**. When the epithelial cells absorb nutrients from the intestinal lumen, they transport them into the lamina propria to be taken up by the capillaries and lymphatics, and the nutrients enter the blood or lymphatic circulation. The third layer is the thin muscle we call the **muscularis mucosae**, which separates the mucosa and submucosa. In the small intestine the mucosa is arranged in finger-like projections, the villi, to increase the surface area. The colon has no villi, but it still has crypts. The crypts in the small intestine hold mostly the EECs, the enteroendocrine cells, which we will talk about later."
+},
+{
+"h": "Layers of the gut wall (slide 4)",
+"t": "The second layer is the submucosa. One important component in the submucosa is the **submucosal plexus**. We said before that the smooth muscle is innervated by two nervous systems, and the autonomic nervous system has to synapse with the ENS. The submucosal plexus is one of the most important components of the ENS."
+},
+{
+"h": "Layers of the gut wall (slide 4)",
+"t": "The third layer is the muscular layer. There are **circular and longitudinal muscle** layers from the esophagus to the colon [she added that the rectum has only longitudinal muscle; the slides do not say this]. Between them lies another important ENS plexus, the **myenteric plexus**."
+},
+{
+"h": "Layers of the gut wall (slide 4)",
+"t": "The final layer is the serosa, which extends from the mesentery. It releases a very thin fluid that lubricates the organs in the abdominal cavity so they can move."
+},
+{
+"h": "Three regulatory pathways (slide 5)",
+"t": "Now a very brief introduction to the three important regulatory pathways in the GI tract: the **neurocrine pathway**, the **endocrine pathway** and the **paracrine pathway**. We will go through each in detail later."
+},
+{
+"h": "Three regulatory pathways (slide 5)",
+"t": "The neurocrine pathway involves a sensory neuron that receives a message and passes it to an interneuron; the interneuron passes it to a motor neuron; and the motor neuron releases a neurotransmitter onto the target organ, tissue or cells. Sensory neuron, interneuron, motor neuron, neurotransmitter to the target: this is an **intact reflex circuit** of neurotransmission. The major neurotransmitters include **acetylcholine, nitric oxide, VIP, serotonin and substance P**. Their specific functions are on slide 9."
+},
+{
+"h": "Three regulatory pathways (slide 5)",
+"t": "The second is the endocrine pathway. It mainly involves release of materials from the **EECs, the enteroendocrine cells**. Because they are endocrine cells, what they release has to **get into the blood circulation before it reaches the target cells**. What is released into the circulation we call a **GI hormone**. There are **six important GI hormones: gastrin, secretin, CCK, GIP, GLP-1 and motilin**. This is also something students need to know: their basic functions, their stimuli and their sources. I always say: a GI hormone is an endocrine-mediated pathway, so **even when the source cell and the target cell are in the same organ, the hormone does not diffuse locally; it still has to enter the blood circulation to reach the target cells**."
+},
+{
+"h": "Three regulatory pathways (slide 5)",
+"t": "The third is the **paracrine-mediated pathway**. The difference from the endocrine pathway is only that, when the mediator is released, it does not get into the blood circulation; it **diffuses locally to the target cell**. The chemical nature can be the same in both, lipid or protein or whatever. The only difference is the way they reach their target: one has to go through the blood circulation, the other just diffuses locally. So the paracrine pathway usually works within the same organ. There are five important paracrine mediators. We don't call them hormones; we call them paracrine mediators. The most important are **histamine and somatostatin**, and I hope students know those two."
+},
+{
+"h": "The enteric nervous system (slide 6)",
+"t": "Now we go through the three pathways one by one, starting with the neurocrine pathway. In the smooth muscle there are two sets of innervation: the **intrinsic** one, the **enteric nervous system (ENS)**, and the **extrinsic** one, the **autonomic nervous system**."
+},
+{
+"h": "The enteric nervous system (slide 6)",
+"t": "1a is the intrinsic nervous system, the ENS. The definition: the **ENS has nerve cell bodies, or ganglia, within the wall of the gut**, for example the submucosal plexus and the myenteric plexus. There are two important ENS components. One is the **submucosal plexus**, which in textbooks is also called **Meissner's plexus**. It is located **only in the small intestine and colon**: not in the esophagus, not in the stomach. The other is the **myenteric plexus**, also called **Auerbach's plexus**, which is located in the **entire GI tract, from the esophagus to the rectum**."
+},
+{
+"h": "The enteric nervous system (slide 6)",
+"t": "Look at this sentence: **the myenteric plexus is synapsed with most extrinsic efferents**. Extrinsic means the autonomic nervous system, both parasympathetic and sympathetic efferents. In the figure you see the mucosa, the submucosa containing the submucosal plexus, and the muscle layer, where the myenteric plexus sits between the circular and longitudinal muscle. The parasympathetic efferent synapses with the ENS, and the sympathetic efferent synapses with the ENS. So most extrinsic efferents synapse on the myenteric plexus."
+},
+{
+"h": "Types of neurons in the ENS: extrinsic inputs (slide 7)",
+"t": "Now the types of neurons in the ENS. Number one is the parasympathetic efferent. The preganglionic neurons of the parasympathetic nerves are in the center, in two parts: one in the **dorsal vagal complex** and one in the **sacral spinal cord**, the **cranio-sacral** region. These preganglionic neurons give off the preganglionic efferent, and in the parasympathetic system **the preganglionic efferent is quite long**, so it can reach its **postganglionic neuron directly, within the wall of the gut**: that postganglionic neuron is the ENS. So we say the parasympathetic input to the ENS is a **preganglionic efferent**."
+},
+{
+"h": "Types of neurons in the ENS: extrinsic inputs (slide 7)",
+"t": "The sympathetic is different. Its preganglionic neurons are in the spinal cord, **T5 to L2** [she said \"T1 to L2\" here but T5 to L2 later, as on the slide]. They give off the preganglionic efferent, and the **sympathetic preganglionic efferent is quite short**. It cannot reach the ENS directly; it has to synapse with its **postganglionic neuron outside the wall of the gut**, not in the ENS itself. That postganglionic neuron then sends its efferent to synapse with the ENS. So in the ENS, the sympathetic input is a **postganglionic efferent**. Parasympathetic: preganglionic efferent. Sympathetic: postganglionic efferent."
+},
+{
+"h": "Types of neurons in the ENS: the intrinsic reflex (slide 8)",
+"t": "Neuron types one and two both come from the extrinsic nervous system. Three, four and five are within the wall of the gut: the ENS itself contains them."
+},
+{
+"h": "Types of neurons in the ENS: the intrinsic reflex (slide 8)",
+"t": "Number three is the **sensory neuron**, which can be located in the submucosa. Sensory neurons serve as **mechanoreceptors and chemoreceptors**. What does that mean? Take the small intestine: when something enters the lumen, or motility happens there, those chemical and mechanical changes are sensed by the sensory neurons. The sensory neurons then send the message **two ways**. One is to the **central nervous system**, the extrinsic nervous system, which then acts back through the parasympathetic and sympathetic efferents that synapse with the ENS. The other is **locally, to the ENS itself**: to an **interneuron** (number four). The interneuron passes the message to number five, the **motor neuron**. There are different motor neurons: **stimulatory motor neurons, inhibitory motor neurons and secretomotor neurons**. In response, the motor neuron releases its neurotransmitter, which reaches its target cell, the **effector cell**. Effector cells include the visceral smooth muscle (circular and longitudinal), the vascular smooth muscle, and the mucosal cells that secrete."
+},
+{
+"h": "Types of neurons in the ENS: the intrinsic reflex (slide 8)",
+"t": "So how do the ENS and the extrinsic nervous system interact? The conclusion is this. Leave the extrinsic nervous system aside for a moment. **The ENS can direct most functions of the GI tract** (motility, secretion, digestion and absorption) and control motility, secretory and endocrine events, **even without the extrinsic nervous system**. If for any reason the extrinsic nervous system is impaired, for example the parasympathetic efferents or even the central nervous system have a problem and those pathways are blocked, the **intact reflex pathway inside the gut wall is still there**: the sensory neuron gives input to the interneuron, the interneuron passes the message to the motor neuron, and the motor neuron releases its neurotransmitter onto the target cells, causing, for smooth muscle, relaxation or contraction. I need to emphasize this: the two nervous systems interact with each other, but they are quite separate. **Even without the extrinsic nervous system, the intrinsic nervous system can still direct most of the functions.**"
+},
+{
+"h": "Neurotransmitters of the ENS (slide 9)",
+"t": "These are the neurotransmitters of the ENS; we will go through them quickly. The motor neurons are basically located in the myenteric plexus, while the sensory neurons, some interneurons and the secretomotor neurons are in the submucosal plexus."
+},
+{
+"h": "Neurotransmitters of the ENS (slide 9)",
+"t": "**Acetylcholine**: if ACh is released from a **stimulatory motor neuron**, it causes **smooth muscle contraction**, because it is the parasympathetic neurotransmitter. If ACh is released from a **secretomotor neuron**, it **stimulates gland secretion**: salivary, gastric and pancreatic secretion."
+},
+{
+"h": "Neurotransmitters of the ENS (slide 9)",
+"t": "Second, **VIP and nitric oxide**. If they are released from an **inhibitory motor neuron**, they cause **relaxation**, the opposite of acetylcholine. Nitric oxide may also relax vascular smooth muscle, and VIP can relax visceral smooth muscle, for example the longitudinal muscle of the GI tract. So for motility, muscle contraction or relaxation, acetylcholine and VIP have opposite effects. However, for secretion, **VIP released from a secretomotor neuron also stimulates secretion, the same as acetylcholine**."
+},
+{
+"h": "Neurotransmitters of the ENS (slide 9)",
+"t": "**Substance P** is usually co-released with acetylcholine, and it also causes **smooth muscle contraction**. Importantly, **substance P is a major neurotransmitter that stimulates salivary secretion**."
+},
+{
+"h": "The extrinsic nervous system (slide 10)",
+"t": "Then the extrinsic nervous system, which we have already mentioned, so I will go through it quickly. The parasympathetic preganglionic neurons are in the dorsal vagal complex and the sacral spinal cord; their preganglionic efferents go directly to the postganglionic neurons within the wall of the gut, in the ENS. The sympathetic preganglionic neurons, from **T5 to L2**, give off a preganglionic efferent that is quite short, so they synapse with postganglionic neurons outside the wall of the gut, and the postganglionic efferent goes to the ENS."
+},
+{
+"h": "The extrinsic nervous system (slide 10)",
+"t": "This is the typical autonomic nervous system scheme: a preganglionic neuron in the center sends its preganglionic efferent to synapse with a postganglionic neuron, and the postganglionic neuron sends its efferent to the target. In the GI tract, **the only difference is the position of the postganglionic neuron: within or outside the wall of the gut**. The parasympathetic postganglionic neuron is within the wall of the gut; the sympathetic postganglionic neuron is outside it."
+},
+{
+"h": "Interactions between the ENS and the ANS (slide 11)",
+"t": "Again, the interactions between the two: the ANS, the extrinsic nervous system, and the ENS. Any chemical or mechanical change in the stomach or small intestine is sensed by sensory neurons. The sensory neuron sends two messages: one to the central nervous system, which then acts through efferents that synapse with the ENS; the other directly to the interneurons and motor neurons, which finally release the neurotransmitter onto the effector cells."
+},
+{
+"h": "Interactions between the ENS and the ANS (slide 11)",
+"t": "So the extrinsic nervous system synapses with the ENS, and it also receives messages from the intrinsic nervous system. But is that necessary? Maybe not. Suppose **extrinsic denervation** happens: for example, we **cut the vagus, a vagotomy**. Which pathways are blocked? First, the sensory neurons can no longer send their message to the autonomic nervous system. Second, without the vagus nerves, the central nervous system cannot send its efferents to synapse with the ENS. Those pathways are blocked by the denervation. But **the local pathways are still present**. That is why we say the ENS can direct most functions even without the extrinsic nervous system. That is the first pathway, the neurocrine pathway."
+},
+{
+"h": "The endocrine pathway and how GI hormones travel (slide 12)",
+"t": "Now the endocrine pathway: the source cell, the EEC, releases its material into the blood circulation, and it reaches the target cell. The six important GI hormones are in detail on slide 13."
+},
+{
+"h": "The endocrine pathway and how GI hormones travel (slide 12)",
+"t": "What pathway do GI hormones take through the circulation to reach their target cells? **The same as the venous return** we mentioned. When the source cell releases a hormone, it enters the lamina propria and the capillaries and returns in the venous blood, as part of the gastrointestinal venous blood. So the hormone released from the GI tract goes through the **mesenteric and portal veins into the liver**; the **liver is the first stop**. Then from the hepatic vein to the vena cava and to the **heart**; from the heart, the aorta and the arteries carry it to the target cells. For example, **gastrin is released from the stomach and its target is also in the stomach, but it still has to travel this whole way**, then come back through the gastric artery to its target cell, the parietal cell."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "These are the important GI hormones. I know there are a lot, and at the beginning it feels like so many things. But I believe after you finish the whole course you will have a general idea of each hormone's major function. Here I give you a very brief summary to help you understand and memorize them."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "There are six. In older textbooks, from when I started teaching the GI tract, GLP-1 was not yet an established hormone, so there were five established GI hormones. But GLP-1 has become more and more important, especially since it has been used for the treatment of metabolic syndrome and diabetes, so we now consider it established: six of them."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "To summarize: **five of them are released from the small intestine; only gastrin is released from the stomach**."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "**Gastrin** first. Gastrin is released from **G cells**, and most G cells are located in the **gastric antrum**. Because it is the major GI hormone released from the stomach, any chemical or mechanical change in the stomach stimulates the G cells to release gastrin: chemical changes from food and nutrients (peptides, amino acids), and mechanical changes like **gastric distension** when food enters the stomach. When gastrin is released, it always has a **promoting effect: it stimulates gastric secretion and promotes stomach motility**. That is the simple summary."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "The rest are released from the small intestine. **GIP and GLP-1** are both released from the small intestine: GIP from the **duodenum** [and jejunum, K cells], GLP-1 from the **ileum and colon** (L cells). GIP is released earlier than GLP-1. What stimulates the K cells and L cells to release GIP and GLP-1? Of the three nutrients (carbohydrate, fat and protein), **carbohydrate is the major stimulus**. Why? Because of the function of these two hormones. Another name for them is **incretins: both stimulate insulin secretion**. Think about it this way: the final product of carbohydrate is glucose, and glucose has the strongest and fastest glycemic effect; it raises blood sugar the fastest of the three nutrients. So carbohydrate stimulates release of the two incretins, and the incretins stimulate insulin secretion to keep the blood sugar level under control. Sometimes, when we know the stimulus, we can predict the function: sugar stimulates incretin release, and the function of the incretins is to stimulate insulin secretion to control blood sugar."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "The other important nutrients are **fat and protein, which stimulate CCK release**. CCK is very interesting; it is involved in all of digestion and absorption. Fat, protein, peptides and amino acids all stimulate the **I cells** to release CCK. CCK has two big stimuli: one is food (**fat and protein**); the other is the **CCK-releasing peptides**, the pancreatic releasing peptides, which include CCK-releasing peptide and monitor peptide; we will cover those with pancreatic secretion. So think about it: fat and protein in the small intestine stimulate the I cells to release CCK, so what do you expect CCK to do? CCK **stimulates the pancreatic acinar cells to release digestive enzymes**."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "Another interesting thing about CCK comes from its name, chole-cysto-kinin: it has a **direct effect to stimulate gallbladder contraction**. The function of the gallbladder is to store bile. When the gallbladder contracts, the bile has to get into the small intestine through the common bile duct, and that entry is controlled by the **sphincter of Oddi**. So when the gallbladder contracts, the sphincter of Oddi has to relax, and **both are mediated by CCK**. Otherwise, if the gallbladder contracted but the sphincter of Oddi did not relax, that would be a problem. So CCK relaxes the sphincter of Oddi, but **CCK contracts the pyloric sphincter**. That is quite specific for CCK; when we talk about it in detail later, I hope you can memorize it [she put it as \"CCK relaxes all the sphincters but contracts the pyloric sphincter\"]. What is the function of the pyloric sphincter? It separates the stomach and the small intestine. When the pyloric sphincter contracts, the contents of the stomach cannot get into the small intestine, so gastric emptying is reduced, slowed down. If I ask a question about gastric emptying (we will talk about it tomorrow): **CCK inhibits, slows down, gastric emptying, because CCK contracts the pyloric sphincter**."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "So of the three nutrients, carbohydrate stimulates the incretins, and protein and fat stimulate CCK. What about **secretin**? Release of secretin is **not stimulated by nutrients, only by acid**. Secretin is released from **S cells**, most of them located in the **duodenum**. When gastric secretion increases (and gastric secretion is mainly acid) and the acid enters the duodenum, too much acid stimulates the release of secretin. And what is the function of secretin? It **stimulates bicarbonate secretion in order to neutralize the acid**. That is a natural feedback. Secretin receives only one stimulus, the **acidic duodenum**; it reaches the pancreatic duct system and stimulates bicarbonate secretion, the bicarbonate enters the duodenum and neutralizes the acid, keeping the small intestine at its optimal pH, not too acidic. So these five GI hormones are all involved in digestion and absorption."
+},
+{
+"h": "The six established GI hormones (slide 13)",
+"t": "Finally, **motilin**. Motilin is the only hormone that is **released only in the fasted state**. During a meal motilin is not released. Two or three hours after a meal, most digestion and absorption have been completed, and the whole GI tract is at rest. At that time motilin is released, and when you start to eat, its release is immediately terminated. So motilin is released only in the fasted state, and it **initiates a specific motility pattern in the stomach and small intestine called the MMC**, the migrating myoelectric complex. What the MMC is and what it does we will cover tomorrow. Just know that motilin is released only in the fasted state and is responsible for initiating the MMC."
+},
+{
+"h": "The paracrine pathway (slides 14-15)",
+"t": "Finally, the paracrine pathway. Cells release their mediators and these **diffuse locally to the target cells**. There are five, and I ask students to know these two at least: **histamine and somatostatin**. **Histamine stimulates acid secretion; somatostatin inhibits acid secretion.**"
+},
+{
+"h": "The paracrine pathway (slides 14-15)",
+"t": "Here I introduce some terms you will see in the textbook. If the source cell and the target cell are different cells, that is a regular paracrine mediator. If the source cell and the target cell are the **same cell**, it is called an **autocrine** mediator. If the source cell belongs to the **immune system**, we call it a **juxtacrine** mediator. For example, histamine released from **ECL cells** that reaches the parietal cells is a regular paracrine mediator; histamine released from a **mast cell** we call a juxtacrine mediator. Just another term."
+},
+{
+"h": "The paracrine pathway (slides 14-15)",
+"t": "Most important are these two. Histamine stimulates acid secretion, and somatostatin inhibits acid secretion. **Histamine directly stimulates the parietal cell, but somatostatin does not directly inhibit acid secretion: it inhibits the G cell to reduce gastrin release.** When gastrin release is reduced, acid secretion is reduced, because the major function of gastrin is to stimulate acid secretion."
+},
+{
+"h": "Summary of part 1 (slide 16)",
+"t": "Now a summary for part one. First, the characteristics of the GI system. Second, the ENS, the enteric nervous system, is an **integrated, semi-independent nervous system** that exerts complex control over GI functions and **can direct most GI activities even in the absence of the autonomic nervous system**. For the most part, the ANS inputs, parasympathetic (preganglionic efferents) and sympathetic (postganglionic efferents), synapse with the ENS. We also covered the three important pathways (endocrine, paracrine and neurocrine) and the six important GI hormones. Later in the course we will keep coming back to the characteristics and materials from part one."
+},
+{
+"h": "Slow waves, the basic electrical rhythm (slides 17-18)",
+"t": "In part two we talk about the general motility pattern of the GI tract, and we focus on the **slow waves**. **Slow waves are the basis of motility in the GI tract.** What is a slow wave? Another term for it is the **basic electrical rhythm (BER)**."
+},
+{
+"h": "Slow waves, the basic electrical rhythm (slides 17-18)",
+"t": "The definition: a **cyclic variation of the membrane potential** of the smooth muscle cells. If we record the membrane potential in the smooth muscle, the slow wave shows a **regular, spontaneous, rhythmic cycle of depolarization and repolarization**. Depolarization makes the membrane potential less negative; repolarization brings it back. First, it is **regular**: the frequency basically does not change, and the interval stays the same. Second, it is **spontaneous**: it happens without any stimulation, just like pacemaker cells. Because it happens spontaneously, without stimulation, we consider this membrane potential change a change in the **resting membrane potential**, which is different from an **action potential**. An action potential is usually caused by stimulation."
+},
+{
+"h": "Slow waves, the basic electrical rhythm (slides 17-18)",
+"t": "Where do slow waves come from? **Not directly from the smooth muscle**, but from other important cells, the **interstitial cells of Cajal (ICCs)**. The ICCs are located in the muscular layer, **between the longitudinal and circular muscle**. They generate the slow waves, which then spread into the longitudinal and circular smooth muscle **through gap junctions**: electrical signaling through gap junctions, which increases calcium in the smooth muscle. When depolarization happens, **calcium enters the smooth muscle and develops muscle tone**, because the depolarization itself is a **calcium-dependent response**. Because the slow wave is a change in the resting membrane potential, the tone it develops we call the **basal tone**: not active smooth muscle contraction, but basal muscular tone."
+},
+{
+"h": "Slow waves, the basic electrical rhythm (slides 17-18)",
+"t": "So the first function of the slow wave is to **establish the basal tone of the smooth muscle**. Basal tone is not active contraction; we keep the two separate. Active contraction also increases muscle tone (more calcium, more tone), but to separate them: changes in the resting membrane potential cause the basal tone, and action potentials cause smooth muscle contraction. The second function of the slow waves is to be the **basis of active smooth muscle contraction**, which is caused by **E-C coupling**: the slow waves form the basis of, or trigger, E-C coupling."
+},
+{
+"h": "E-C coupling in smooth muscle (slide 19)",
+"t": "What is E-C coupling? It is what causes smooth muscle contraction. The definition is the **transduction between the generation of an action potential and the start of a muscle contraction**. Some textbooks just say excitation-contraction, but I prefer \"generation of an action potential\", because the action potential is the electrical signal, the E. How that action potential goes on to initiate smooth muscle contraction is the coupling."
+},
+{
+"h": "E-C coupling in smooth muscle (slide 19)",
+"t": "I will review this very fast; I think Dr. Walen talked about smooth muscle [name unclear in the recording]. In smooth muscle there are many filaments; I just focus on two, the thin and thick filaments, **actin and myosin**. When the distance between them is reduced, that is smooth muscle contraction. Here is the scheme: **any factor that increases calcium in the cell**, either by opening calcium channels so extracellular calcium enters, or by releasing calcium from stores within the cell, increases the binding of **calcium with calmodulin** in the presence of **myosin light chain kinase (MLCK)**. These three form a complex, and the complex activates myosin; that activation we call **phosphorylation**. Phosphorylated myosin binds with actin to cause contraction. That is E-C coupling, smooth muscle contraction."
+},
+{
+"h": "E-C coupling in smooth muscle (slide 19)",
+"t": "On the other hand, there is another enzyme, **myosin light chain phosphatase (MLCP)**, which **dephosphorylates myosin**; when myosin is dephosphorylated, its link with actin is removed and the muscle relaxes [the recording says \"myosin light chain kinase\" for both enzymes; the slide shows MLCP as the phosphatase]. So if myosin light chain kinase is impaired, smooth muscle contraction is impaired; if the phosphatase is impaired, smooth muscle relaxation is impaired."
+},
+{
+"h": "E-C coupling in smooth muscle (slide 19)",
+"t": "As we said, slow waves happen all the time, automatically, without any stimulation. But smooth muscle contraction does not happen all the time. So the question is: what are the slow waves doing here? We said they form the basal tone and also trigger E-C coupling. How do slow waves trigger E-C coupling? **Only one factor: remember, this is calcium.**"
+},
+{
+"h": "Slow waves and muscle tone (slide 20)",
+"t": "This figure shows the relationship between the slow waves and smooth muscle E-C coupling. At rest, without stimulation, the slow waves depolarize and repolarize, and during depolarization calcium increases, which increases the muscle tone: that is the **basal tone**, without stimulation. If more calcium enters, the slow wave amplitude becomes greater and the duration longer; all of this depends on calcium. If little calcium enters during the slow wave, the slow waves are smaller, the depolarization is reduced and the tone is reduced. So the conclusion: **the duration and amplitude of the slow waves determine the muscular tone in a calcium-dependent manner.** That is at rest, without stimulation."
+},
+{
+"h": "Slow waves and muscle tone (slide 20)",
+"t": "Now in response to stimulation, for example we give acetylcholine. What does acetylcholine do? It **increases calcium within the cells**. With more calcium entering, the slow waves become a bit greater than without stimulation, but they still have not reached an action potential. **When the stimulation is strong enough that calcium rises to a threshold, it can initiate a true action potential.** The true action potential happens **at the peak of the depolarization, superimposed on the slow wave**. When the action potential happens, E-C coupling happens and smooth muscle contraction happens. So: when stimulation is strong enough to raise intracellular calcium to a threshold, it may elicit a true action potential during the depolarizing phase of the slow wave, followed by activation of E-C coupling and smooth muscle contraction."
+},
+{
+"h": "Slow waves and muscle tone (slide 20)",
+"t": "Because **both the slow waves and the action potentials are calcium-dependent responses**, what happens if we **block calcium**? We **block the basal tone and block the active contraction**. The key point is calcium."
+},
+{
+"h": "Slow waves and peristalsis (slide 21)",
+"t": "Here is another example to show the correlation: smooth muscle contraction, through E-C coupling, is indeed based on the slow waves. This is a dog stomach. On the outside, the serosa, we put probes at different positions to record the slow waves."
+},
+{
+"h": "Slow waves and peristalsis (slide 21)",
+"t": "First, without stimulation, the **interval between slow waves is the same, not changing**. Second, the slow waves **spread along the length of the organ**, from position 3 to position 8. During spreading, the **amplitude of the slow waves increases**: at position 3 the depolarization is this size, but at position 8 it is significantly larger. And the **spreading speed also increases**: from position 3 to 4 it takes maybe about 5 seconds, but from 7 to 8 maybe only 1 or 2 seconds. So the conclusion: the slow wave interval does not change (regular); they spread; and during spreading both the amplitude and the spreading speed increase. Remember these four characteristics."
+},
+{
+"h": "Slow waves and peristalsis (slide 21)",
+"t": "Then what happens with E-C coupling? Also in the dog, we put a probe within the gastric lumen and record pressure changes. When smooth muscle contraction happens, the pressure increases. This kind of motility in the stomach we call **peristalsis**. What is the definition of peristalsis? **Alternating smooth muscle contraction and relaxation.** That matches the definition of the slow waves: alternating depolarization and repolarization. Now compare the characteristics. First, the interval: **12 to 20 seconds, the same as the slow waves**. Second, the contractions spread along the length of the stomach. During spreading, the amplitude increases (the contraction pressure is larger at position 8 than at position 2), matching the increase in depolarization amplitude, and the spreading speed increases. All these characteristics match the slow waves."
+},
+{
+"h": "Slow waves and peristalsis (slide 21)",
+"t": "So we conclude: **slow waves form the basis of the basic motility pattern of the GI tract, which is peristalsis**, defined as alternating smooth muscle contraction and relaxation."
+},
+{
+"h": "Types of motility in the GI tract (slide 22)",
+"t": "Why do we say peristalsis is the basic motility pattern? Look at the types of motility in the GI tract. The esophagus, the stomach, the small intestine and the colon each have different motility patterns. However, **peristalsis is present in all of these organs**. Therefore peristalsis is the basic motility pattern of the GI tract, and it is based on the slow waves, because they share the same characteristics."
+},
+{
+"h": "Summary of part 2 (slide 23)",
+"t": "So the basic motility pattern of the GI tract is initiated by the slow waves. They happen automatically, without stimulation. But when stimulation is present and calcium reaches a threshold, action potentials are initiated and cause muscle contraction, at the peak of the depolarization, the peak of the slow wave."
+},
+{
+"h": "Summary of part 2 (slide 23)",
+"t": "**Slow waves are generated from the ICCs, the interstitial cells of Cajal. They are transmitted through gap junctions to the smooth muscle and propagate along the GI tract.** Slow waves are regular waves of oscillating depolarization and repolarization with a **relatively unchanging frequency**. **The major inward currents are carried by calcium**: depolarization is a calcium-dependent response, and the increased calcium links the electrical wave to smooth muscle contraction through E-C coupling. That is also calcium: only when it reaches a threshold is E-C coupling activated. So the conclusion here, which we also emphasize in the review questions: **factors that enhance the slow waves (larger amplitude or longer duration) allow more calcium to enter the smooth muscle cells, eliciting action potentials** (I don't know exactly where the threshold is, but once it is reached) **and therefore triggering E-C coupling, resulting in phasic contractions** on the depolarization phase, based on the slow waves. That is section one."
+}
+]
+}

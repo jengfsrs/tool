@@ -1,0 +1,2183 @@
+{
+"hist_sklab_d1_01": {
+"s": [
+19,
+1
+],
+"p": [
+5,
+13,
+20
+],
+"q": [
+"define regions of epidermis, dermis and hypodermis"
+]
+},
+"hist_sklab_d1_02": {
+"s": [
+1
+],
+"p": [
+5
+],
+"q": [
+"View the slide at low power first and define regions of epidermis, dermis and hypodermis."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+4
+],
+"p": [
+8,
+9
+],
+"q": [
+"Below that you have the **hypodermis**, which is a lot of **adipose tissue**."
+]
+}
+]
+},
+"hist_sklab_d1_03": {
+"s": [
+6,
+5,
+1
+],
+"p": [
+28,
+6,
+7,
+8,
+10
+],
+"q": [
+"Identify the regions indicated by each arrow."
+]
+},
+"hist_sklab_d1_04": {
+"s": [
+6,
+5,
+1
+],
+"p": [
+28,
+10
+],
+"q": [
+"Indicate whether this is thick or thin skin."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**",
+"**There are no hair follicles in thick skin.**"
+]
+}
+]
+},
+"hist_sklab_d1_05": {
+"s": [
+19,
+1
+],
+"p": [
+6,
+7,
+8,
+10,
+21
+],
+"q": [
+"What are the five strata which compose the epidermis"
+]
+},
+"hist_sklab_d1_06": {
+"s": [
+1
+],
+"p": [
+6
+],
+"q": [
+"basal layer, cells are cuboidal in shape. Look for dividing cells."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+9,
+14
+],
+"p": [
+24,
+42
+],
+"q": [
+"**Stratum basale: typically a single layer of cells. It's the niche for stem cells.**"
+]
+}
+]
+},
+"hist_sklab_d1_07": {
+"s": [
+1
+],
+"p": [
+7
+],
+"q": [
+"Cells of this layer are often described as \"prickle\" cells."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+9,
+10,
+11
+],
+"p": [
+24,
+27,
+29
+],
+"q": [
+"Since they're still holding on, little spines appear."
+]
+}
+]
+},
+"hist_sklab_d1_08": {
+"s": [
+1
+],
+"p": [
+8
+],
+"q": [
+"the intensely basophilic inclusions within cells of this layer represent keratohyalin granules"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+19,
+20
+],
+"p": [
+44,
+45
+],
+"q": [
+"**The two types of granules are keratohyalin granules and lamellar bodies**"
+]
+}
+]
+},
+"hist_sklab_d1_09": {
+"s": [
+1,
+2
+],
+"p": [
+9,
+14
+],
+"q": [
+"appears as clear staining layer. May not be apparent on your slide."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8,
+11
+],
+"p": [
+20,
+29
+],
+"q": [
+"The bottom part, right above the stratum granulosum, is called the **stratum lucidum**."
+]
+}
+]
+},
+"hist_sklab_d1_10": {
+"s": [
+1
+],
+"p": [
+10
+],
+"q": [
+"thick layer of flat cornified cells which lack nuclei"
+]
+},
+"hist_sklab_d1_11": {
+"s": [
+19,
+2
+],
+"p": [
+14,
+15,
+16
+],
+"q": [
+"Identify the arrector pili muscle and the sebaceous glands associated with the hair follicle."
+]
+},
+"hist_sklab_d1_12": {
+"s": [
+2
+],
+"p": [
+14
+],
+"q": [
+"The stratum lucidum is missing"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**",
+"**There are no hair follicles in thick skin.**"
+]
+}
+]
+},
+"hist_sklab_d1_13": {
+"s": [
+21,
+3
+],
+"p": [
+18,
+30
+],
+"q": [
+"Look for Pacinian corpuscles deep to the dermis of the thick skin."
+]
+},
+"hist_sklab_d1_14": {
+"s": [
+10,
+9,
+3
+],
+"p": [
+30,
+18
+],
+"q": [
+"Within the hypodermis, structures indicated by the arrows can be found."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36,
+37
+],
+"p": [
+65,
+67,
+68
+],
+"q": [
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+}
+]
+},
+"hist_sklab_d1_15": {
+"s": [
+9
+],
+"p": [
+30
+],
+"q": [
+"Define their functions."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36,
+37
+],
+"p": [
+65,
+67,
+68
+],
+"q": [
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+}
+]
+},
+"hist_sklab_d1_16": {
+"s": [
+8,
+7,
+1
+],
+"p": [
+29,
+12,
+11
+],
+"q": [
+"Indicate what structures each arrow is pointing to."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36
+],
+"p": [
+62,
+65,
+67
+],
+"q": [
+"This is a **Meissner corpuscle within a dermal papilla**."
+]
+}
+]
+},
+"hist_sklab_d1_17": {
+"s": [
+1
+],
+"p": [
+12
+],
+"q": [
+"These structures are located in dermal papillae"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36
+],
+"p": [
+62,
+65,
+67
+],
+"q": [
+"This is a **Meissner corpuscle within a dermal papilla**."
+]
+}
+]
+},
+"hist_sklab_d1_18": {
+"s": [
+7,
+1
+],
+"p": [
+29,
+12
+],
+"q": [
+"Define a dermal papilla."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+34
+],
+"p": [
+62,
+63
+],
+"q": [
+"**The papillary layer is the most superficial layer, more of a loose connective tissue**"
+]
+}
+]
+},
+"hist_sklab_d1_19": {
+"s": [
+1
+],
+"p": [
+11,
+13
+],
+"q": [
+"note the extensive distribution of capillaries in the superficial papillary layer"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+34
+],
+"p": [
+62,
+63
+],
+"q": [
+"**The papillary layer is the most superficial layer, more of a loose connective tissue**"
+]
+}
+]
+},
+"hist_sklab_d1_20": {
+"s": [
+12,
+11
+],
+"p": [
+31
+],
+"q": [
+"Explain, using this cartoon, how one can distinguish eccrine sweat glands from apocrine sweat glands from sebaceous glands."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+38
+],
+"p": [
+70
+],
+"q": [
+"notice where the duct goes: **right to the epidermis itself**"
+]
+}
+]
+},
+"hist_sklab_d1_21": {
+"s": [
+12,
+11
+],
+"p": [
+31
+],
+"q": [
+"how one can distinguish eccrine sweat glands from apocrine sweat glands from sebaceous glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+38
+],
+"p": [
+70
+],
+"q": [
+"notice where the duct goes: **right to the epidermis itself**"
+]
+}
+]
+},
+"hist_sklab_d1_22": {
+"s": [
+18,
+17,
+2
+],
+"p": [
+34,
+16
+],
+"q": [
+"Be sure to explain C, D, and E."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+77,
+78,
+79,
+80
+],
+"q": [
+"**If you hear the term holocrine, you know you're talking about a sebaceous gland.**"
+]
+}
+]
+},
+"hist_sklab_d1_23": {
+"s": [
+2
+],
+"p": [
+16
+],
+"q": [
+"Identify the cells in the various stages of the holocrine secretory process"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+77,
+78,
+79,
+80
+],
+"q": [
+"**If you hear the term holocrine, you know you're talking about a sebaceous gland.**"
+]
+}
+]
+},
+"hist_sklab_d1_24": {
+"s": [
+2
+],
+"p": [
+16
+],
+"q": [
+"find the duct of a sebaceous alveolus emptying into the neck of hair follicle"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+38
+],
+"p": [
+70
+],
+"q": [
+"notice where the duct goes: **right to the epidermis itself**"
+]
+}
+]
+},
+"hist_sklab_d1_25": {
+"s": [
+2
+],
+"p": [
+15
+],
+"q": [
+"Note the continuation of the surface epidermal layer with the outer root sheath of the hair follicle."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+22
+],
+"q": [
+"the hair shaft is basically an **invagination of the epidermis**"
+]
+}
+]
+},
+"hist_sklab_d1_26": {
+"s": [
+2
+],
+"p": [
+15
+],
+"q": [
+"Pigment granules occur within the cortical layer of the hair shaft."
+]
+},
+"hist_sklab_d1_27": {
+"s": [
+20,
+3
+],
+"p": [
+20
+],
+"q": [
+"The spiraling excretory duct is lined by a double layer of deeply staining cuboidal cells."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+39
+],
+"p": [
+72,
+73,
+74
+],
+"q": [
+"The **ductal system** is a **stratified cuboidal epithelium**, with **no myoepithelial cells**"
+]
+}
+]
+},
+"hist_sklab_d1_28": {
+"s": [
+3,
+2
+],
+"p": [
+20,
+17
+],
+"q": [
+"What type of epithelium lines ducts of eccrine and apocrine sweat glands?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+39
+],
+"p": [
+72,
+73,
+74
+],
+"q": [
+"The **ductal system** is a **stratified cuboidal epithelium**, with **no myoepithelial cells**"
+]
+}
+]
+},
+"hist_sklab_d1_29": {
+"s": [
+14,
+13,
+3
+],
+"p": [
+32,
+20
+],
+"q": [
+"identify distinguishing features"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+39
+],
+"p": [
+72,
+73,
+74
+],
+"q": [
+"The **ductal system** is a **stratified cuboidal epithelium**, with **no myoepithelial cells**"
+]
+}
+]
+},
+"hist_sklab_d1_30": {
+"s": [
+3
+],
+"p": [
+20
+],
+"q": [
+"The secretory portion of these unbranched, coiled tubular glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+39
+],
+"p": [
+72
+],
+"q": [
+"It's a **simple coiled tubular gland**, for **temperature regulation**."
+]
+}
+]
+},
+"hist_sklab_d1_31": {
+"s": [
+20,
+2
+],
+"p": [
+17,
+33
+],
+"q": [
+"Compare eccrine sweat glands to apocrine sweat glands and to sebaceous glands."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+75,
+76
+],
+"q": [
+"**These are the lumens of the secretory portions of apocrine sweat glands.**"
+]
+}
+]
+},
+"hist_sklab_d1_32": {
+"s": [
+16,
+15
+],
+"p": [
+33
+],
+"q": [
+"the histological image identified by the arrows are eccrine sweat glands, apocrine sweat glands, or sebaceous glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+75,
+76
+],
+"q": [
+"**These are the lumens of the secretory portions of apocrine sweat glands.**"
+]
+}
+]
+},
+"hist_sklab_d1_33": {
+"s": [
+16,
+15
+],
+"p": [
+33
+],
+"q": [
+"Are myoepithelial cells present? If so, where?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+75,
+76
+],
+"q": [
+"**These are the lumens of the secretory portions of apocrine sweat glands.**"
+]
+}
+]
+},
+"hist_sklab_d1_34": {
+"s": [
+3
+],
+"p": [
+20
+],
+"q": [
+"Observe the myoepithelial cells. What function do they perform?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+39
+],
+"p": [
+73
+],
+"q": [
+"**Myoepithelial cells are important for contractile activity, to expel the product into the ductal system.**"
+]
+}
+]
+},
+"hist_sklab_d1_35": {
+"s": [
+4
+],
+"p": [
+24
+],
+"q": [
+"What is the function of melanocytes?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+24,
+26,
+27
+],
+"p": [
+53,
+55
+],
+"q": [
+"where they **cap the nucleus to absorb the UV and prevent DNA damage**"
+]
+}
+]
+},
+"hist_sklab_d1_36": {
+"s": [
+19,
+3
+],
+"p": [
+18
+],
+"q": [
+"Note the pigment granules in the basal layers of the epidermis."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+24,
+26,
+27
+],
+"p": [
+53,
+55
+],
+"q": [
+"where they **cap the nucleus to absorb the UV and prevent DNA damage**"
+]
+}
+]
+},
+"hist_sklab_d1_37": {
+"s": [
+3
+],
+"p": [
+18
+],
+"q": [
+"the lack of hair follicles in the skin of the palmar surface of the finger"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**",
+"**There are no hair follicles in thick skin.**"
+]
+}
+]
+},
+"hist_sklab_d2_01": {
+"s": [
+2,
+3
+],
+"p": [
+14,
+18
+],
+"q": [
+"the depth of the various strata within thin skin is markedly reduced"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**",
+"**There are no hair follicles in thick skin.**"
+]
+}
+]
+},
+"hist_sklab_d2_02": {
+"s": [
+19,
+1
+],
+"p": [
+7,
+8,
+21
+],
+"q": [
+"Cells of this layer are flatter than those within the spinosum layer."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+9,
+10,
+11
+],
+"p": [
+24,
+27,
+29
+],
+"q": [
+"Since they're still holding on, little spines appear."
+]
+}
+]
+},
+"hist_sklab_d2_03": {
+"s": [
+1
+],
+"p": [
+6,
+7,
+10,
+21
+],
+"q": [
+"what are the identifying histologic features of each one?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+9,
+10,
+11
+],
+"p": [
+24,
+27,
+29
+],
+"q": [
+"Since they're still holding on, little spines appear."
+]
+}
+]
+},
+"hist_sklab_d2_04": {
+"s": [
+1,
+2,
+4
+],
+"p": [
+11,
+13,
+23
+],
+"q": [
+"What are the histologic characteristics of the papillary and reticular layers of the dermis?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+34
+],
+"p": [
+62,
+63
+],
+"q": [
+"**The papillary layer is the most superficial layer, more of a loose connective tissue**"
+]
+}
+]
+},
+"hist_sklab_d2_05a": {
+"s": [
+1,
+3,
+9
+],
+"p": [
+12,
+18,
+30
+],
+"q": [
+"The nerve endings encapsulated within them transmit tactile stimuli."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36,
+37
+],
+"p": [
+65,
+67,
+68
+],
+"q": [
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+}
+]
+},
+"hist_sklab_d2_05b": {
+"s": [
+1,
+3,
+10,
+8
+],
+"p": [
+12,
+18
+],
+"q": [
+"Look for Pacinian corpuscles deep to the dermis of the thick skin."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36,
+37
+],
+"p": [
+65,
+67,
+68
+],
+"q": [
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+}
+]
+},
+"hist_sklab_d2_06": {
+"s": [
+21,
+9
+],
+"p": [
+30,
+4
+],
+"q": [
+"Identify Meissner's and Pacinian corpuscles."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+37
+],
+"p": [
+68
+],
+"q": [
+"You also have an **unmyelinated axon coming into the center**, with a **capsule ring around it** and **lamellar cells** flanking it."
+]
+}
+]
+},
+"hist_sklab_d2_07": {
+"s": [
+12,
+11,
+2
+],
+"p": [
+31,
+16
+],
+"q": [
+"how one can distinguish eccrine sweat glands from apocrine sweat glands from sebaceous glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+38
+],
+"p": [
+70
+],
+"q": [
+"notice where the duct goes: **right to the epidermis itself**"
+]
+}
+]
+},
+"hist_sklab_d2_08a": {
+"s": [
+11,
+2,
+3
+],
+"p": [
+31,
+17,
+20
+],
+"q": [
+"Morphologically, are the ducts of the eccrine sweat glands and apocrine sweat glands similar or different?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+76
+],
+"q": [
+"The **ductal system is very similar to the eccrine sweat gland's, though it empties into a different region (the hair follicle), and it does not reabsorb ions**"
+]
+}
+]
+},
+"hist_sklab_d2_08b": {
+"s": [
+11,
+2
+],
+"p": [
+31,
+17
+],
+"q": [
+"If the same, what features would you need to know to distinguish them?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+76
+],
+"q": [
+"The **ductal system is very similar to the eccrine sweat gland's, though it empties into a different region (the hair follicle), and it does not reabsorb ions**"
+]
+}
+]
+},
+"hist_sklab_d2_09a": {
+"s": [
+20,
+2
+],
+"p": [
+17,
+33
+],
+"q": [
+"Compare eccrine sweat glands to apocrine sweat glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+75,
+76
+],
+"q": [
+"**These are the lumens of the secretory portions of apocrine sweat glands.**"
+]
+}
+]
+},
+"hist_sklab_d2_09b": {
+"s": [
+20,
+15
+],
+"p": [
+33,
+17
+],
+"q": [
+"eccrine sweat glands, apocrine sweat glands, or sebaceous glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+80
+],
+"q": [
+"Around it you see these **large, pale staining cells: those are the cells of your sebaceous glands**."
+]
+}
+]
+},
+"hist_sklab_d2_10": {
+"s": [
+3,
+13,
+15,
+16
+],
+"p": [
+20,
+32,
+33
+],
+"q": [
+"Are myoepithelial cells present? If so, where?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+80
+],
+"q": [
+"So the key is: **no myoepithelial cells, and they release by a holocrine mechanism.**"
+]
+}
+]
+},
+"hist_sklab_d2_11a": {
+"s": [
+18,
+2
+],
+"p": [
+16,
+34
+],
+"q": [
+"as you scan from the periphery to the center of the alveolus"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+77,
+78,
+79,
+80
+],
+"q": [
+"**If you hear the term holocrine, you know you're talking about a sebaceous gland.**"
+]
+}
+]
+},
+"hist_sklab_d2_11b": {
+"s": [
+18,
+2
+],
+"p": [
+16,
+34
+],
+"q": [
+"Do you see any dividing cells?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+79
+],
+"q": [
+"these **nuclei on the perimeter are the nuclei of the basal cells that replenish the gland**"
+]
+}
+]
+},
+"hist_sklab_d2_12": {
+"s": [
+18,
+17,
+2
+],
+"p": [
+16,
+34
+],
+"q": [
+"Identify the arrector pili muscle and the sebaceous glands associated with the hair follicle."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+79
+],
+"q": [
+"**nestled between the arrector pili muscle and the hair follicle is the sebaceous gland**"
+]
+}
+]
+},
+"hist_sklab_d2_13": {
+"s": [
+3
+],
+"p": [
+20
+],
+"q": [
+"How do you account for the clustered appearance and the numerous cross and oblique sections?"
+]
+},
+"hist_sklab_d2_14": {
+"s": [
+4,
+1
+],
+"p": [
+22,
+8
+],
+"q": [
+"Describe how the keratinocyte produces keratin and is responsible for the creation of an extracellular water barrier."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+19,
+20,
+21,
+22,
+23
+],
+"p": [
+45,
+47,
+48
+],
+"q": [
+"**The lamellar bodies have lipids in them, and they serve as a water barrier.**"
+]
+}
+]
+},
+"hist_sklab_d2_15": {
+"s": [
+2
+],
+"p": [
+17
+],
+"q": [
+"Compare eccrine sweat glands to apocrine sweat glands and to sebaceous glands."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+23
+],
+"q": [
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**"
+]
+}
+]
+},
+"hist_sklab_d2_16": {
+"s": [
+1,
+2
+],
+"p": [
+3,
+15
+],
+"q": [
+"Identify hair follicles in transverse and longitudinal sections."
+],
+"c": [
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Integumentary System chapter)"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+43
+],
+"p": [
+80
+],
+"q": [
+"This is a cross-section of hair follicles."
+]
+}
+]
+},
+"hist_sklab_d3_01a": {
+"s": [
+19,
+3
+],
+"p": [
+18,
+14
+],
+"q": [
+"the lack of hair follicles in the skin of the palmar surface of the finger"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+21,
+22
+],
+"q": [
+"**thick skin is the palms of the hands, the soles of the feet, your digits**"
+]
+}
+]
+},
+"hist_sklab_d3_01b": {
+"s": [
+19,
+3
+],
+"p": [
+20,
+18
+],
+"q": [
+"Sweat Glands - The secretory portion of these unbranched, coiled tubular glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**",
+"**There are no hair follicles in thick skin.**"
+]
+}
+]
+},
+"hist_sklab_d3_02a": {
+"s": [
+19,
+2
+],
+"p": [
+14,
+15,
+18
+],
+"q": [
+"Note the presence of hair follicles within thin skin"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+8
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**",
+"**There are no hair follicles in thick skin.**"
+]
+}
+]
+},
+"hist_sklab_d3_02b": {
+"s": [
+19,
+2
+],
+"p": [
+16,
+2
+],
+"q": [
+"Distinguish between sebaceous glands and sweat glands (eccrine and apocrine)."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+79
+],
+"q": [
+"You see these **really pale staining cells**? These are cells of the sebaceous gland."
+]
+}
+]
+},
+"hist_sklab_d3_03a": {
+"s": [
+6,
+4
+],
+"p": [
+22,
+8,
+28
+],
+"q": [
+"responsible for the creation of an extracellular water barrier"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+19,
+20,
+21,
+22,
+23
+],
+"p": [
+45,
+47,
+48
+],
+"q": [
+"**The lamellar bodies have lipids in them, and they serve as a water barrier.**"
+]
+}
+]
+},
+"hist_sklab_d3_03b": {
+"s": [
+6,
+1
+],
+"p": [
+10,
+28
+],
+"q": [
+"thick layer of flat cornified cells which lack nuclei"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+6
+],
+"p": [
+17
+],
+"q": [
+"In an **ortho-keratinized epithelium**, the **outer surface is dead cells that lack nuclei**."
+]
+}
+]
+},
+"hist_sklab_d3_04a": {
+"s": [
+21,
+1
+],
+"p": [
+12,
+4
+],
+"q": [
+"The nerve endings encapsulated within them transmit tactile stimuli."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36
+],
+"p": [
+65
+],
+"q": [
+"The **Meissner corpuscle** is important for **light touch**."
+]
+}
+]
+},
+"hist_sklab_d3_04b": {
+"s": [
+21,
+1,
+3
+],
+"p": [
+12,
+18
+],
+"q": [
+"These structures are located in dermal papillae"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36
+],
+"p": [
+62,
+65,
+67
+],
+"q": [
+"This is a **Meissner corpuscle within a dermal papilla**."
+]
+}
+]
+},
+"hist_sklab_d3_05a": {
+"s": [
+21,
+9
+],
+"p": [
+30,
+18
+],
+"q": [
+"Name these structures. Define their functions."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36,
+37
+],
+"p": [
+65,
+67,
+68
+],
+"q": [
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+}
+]
+},
+"hist_sklab_d3_05b": {
+"s": [
+21,
+3
+],
+"p": [
+18,
+4
+],
+"q": [
+"Look for Pacinian corpuscles deep to the dermis of the thick skin."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+35,
+36,
+37
+],
+"p": [
+65,
+67,
+68
+],
+"q": [
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+}
+]
+},
+"hist_sklab_d3_06a": {
+"s": [
+14,
+3
+],
+"p": [
+20,
+32
+],
+"q": [
+"The spiraling excretory duct is lined by a double layer of deeply staining cuboidal cells."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+38,
+39
+],
+"p": [
+71,
+74
+],
+"q": [
+"**the sweat from an eccrine sweat gland, the initial product that's created, is different from what's put on the surface of the skin. It's remodeled**, and **the remodeling occurs within the ductal system**."
+]
+}
+]
+},
+"hist_sklab_d3_06b": {
+"s": [
+14,
+13,
+3
+],
+"p": [
+32,
+20
+],
+"q": [
+"Are myoepithelial cells present? If so, where?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+39
+],
+"p": [
+72,
+73,
+74
+],
+"q": [
+"The **ductal system** is a **stratified cuboidal epithelium**, with **no myoepithelial cells**"
+]
+}
+]
+},
+"hist_sklab_d3_07a": {
+"s": [
+16,
+12,
+2
+],
+"p": [
+33,
+31,
+17
+],
+"q": [
+"how one can distinguish eccrine sweat glands from apocrine sweat glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+75
+],
+"q": [
+"that ductal system again **goes right to the hair shaft**"
+]
+}
+]
+},
+"hist_sklab_d3_07b": {
+"s": [
+16,
+3
+],
+"p": [
+33,
+18
+],
+"q": [
+"identified by the arrows are eccrine sweat glands, apocrine sweat glands, or sebaceous glands"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+76
+],
+"q": [
+"you have **limited distribution: the axillary region, regions of the breast, the eyelids, the perianal region**"
+]
+}
+]
+},
+"hist_sklab_d3_08a": {
+"s": [
+18,
+2
+],
+"p": [
+16,
+34
+],
+"q": [
+"the holocrine secretory process"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+77,
+78,
+79,
+80
+],
+"q": [
+"**If you hear the term holocrine, you know you're talking about a sebaceous gland.**"
+]
+}
+]
+},
+"hist_sklab_d3_08b": {
+"s": [
+18,
+12
+],
+"p": [
+34,
+31
+],
+"q": [
+"Feel free to bring back the cartoon discussed in image 4."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+77,
+78,
+79,
+80
+],
+"q": [
+"**If you hear the term holocrine, you know you're talking about a sebaceous gland.**"
+]
+}
+]
+},
+"hist_sklab_d3_09a": {
+"s": [
+16,
+15,
+3
+],
+"p": [
+33,
+20
+],
+"q": [
+"Observe the myoepithelial cells. What function do they perform?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+40,
+41
+],
+"p": [
+75,
+76
+],
+"q": [
+"**These are the lumens of the secretory portions of apocrine sweat glands.**"
+]
+}
+]
+},
+"hist_sklab_d3_09b": {
+"s": [
+16,
+15
+],
+"p": [
+33,
+32
+],
+"q": [
+"Are myoepithelial cells present? If so, where?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+42,
+43
+],
+"p": [
+80
+],
+"q": [
+"**No myoepithelial cells around them.**"
+]
+}
+]
+},
+"hist_sklab_d3_10a": {
+"s": [
+19,
+3,
+4
+],
+"p": [
+18,
+24
+],
+"q": [
+"Note the pigment granules in the basal layers of the epidermis."
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+24,
+26,
+27
+],
+"p": [
+53,
+55
+],
+"q": [
+"where they **cap the nucleus to absorb the UV and prevent DNA damage**"
+]
+}
+]
+},
+"hist_sklab_d3_10b": {
+"s": [
+19,
+3
+],
+"p": [
+18,
+24
+],
+"q": [
+"What is the function of melanocytes?"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [
+26,
+27
+],
+"p": [
+55
+],
+"q": [
+"The melanocytes **inject these melanosomes, pigmented granules, into neighboring keratinocytes**"
+]
+}
+]
+}
+}

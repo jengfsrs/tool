@@ -1,0 +1,1334 @@
+{
+ "hist_nt_lab1_01": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   2,
+   3,
+   9,
+   41
+  ],
+  "q": [
+   "the inner H-shaped region is gray matter and is surrounded by white matter."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27,
+     26
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_02": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   1,
+   9
+  ],
+  "q": [
+   "VH, ventral horn; DH, dorsal horn; GC, gray commissure"
+  ]
+ },
+ "hist_nt_lab1_03": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   3,
+   41
+  ],
+  "q": [
+   "The cell bodies of neurons are restricted to gray matter."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_04": {
+  "s": [
+   2,
+   3
+  ],
+  "p": [
+   4,
+   5,
+   6,
+   41
+  ],
+  "q": [
+   "At low power they stand out due to their basophilia and their \"odd\" shapes"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     14,
+     16,
+     3
+    ],
+    "p": [
+     45,
+     2
+    ],
+    "q": [
+     "There is **one single nucleus** somewhere in the middle of the cell with **one nucleolus** next to it."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_05": {
+  "s": [
+   3
+  ],
+  "p": [
+   6,
+   41
+  ],
+  "q": [
+   "Define Nissl bodies also known as Nissl substance."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     16
+    ],
+    "p": [
+     51
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_nt_lab1_06": {
+  "s": [
+   3
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "The granular nature of the cytoplasm, reflecting Nissl bodies, should be evident."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     16
+    ],
+    "p": [
+     51,
+     49
+    ],
+    "q": [
+     "Only **neurons** contain Nissl substance."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_07": {
+  "s": [
+   3
+  ],
+  "p": [
+   6,
+   41
+  ],
+  "q": [
+   "Define neuropil."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     25
+    ],
+    "q": [
+     "In fresh tissue, gray matter really is gray and white matter really is white."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_08": {
+  "s": [
+   3
+  ],
+  "p": [
+   7,
+   41
+  ],
+  "q": [
+   "The nuclei of the neuroglia are stained blue. The extent of their cytoplasm cannot be discerned."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     12,
+     14,
+     16
+    ],
+    "p": [
+     36,
+     45
+    ],
+    "q": [
+     "Silver makes neurons appear dark brown to black."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_09": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   7,
+   8,
+   27,
+   28
+  ],
+  "q": [
+   "Note the ependymal cells (a type of glial cell) lining the central canal."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     6,
+     23,
+     24
+    ],
+    "p": [
+     13,
+     89
+    ],
+    "q": [
+     "[Editor's note: slide 24 adds that radial glia are **progenitor cells** that go dormant after development and can give rise to **glioblastoma, oligodendroglioma and ependymoma**, and that ependymal cells line the ventricles and central canal and have **cilia**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_10": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   8,
+   9,
+   41
+  ],
+  "q": [
+   "Note the ependymal cells (a type of glial cell) lining the central canal."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     24,
+     6,
+     4
+    ],
+    "p": [
+     89,
+     7
+    ],
+    "q": [
+     "[Editor's note: slide 24 adds that radial glia are **progenitor cells** that go dormant after development and can give rise to **glioblastoma, oligodendroglioma and ependymoma**, and that ependymal cells line the ventricles and central canal and have **cilia**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_11": {
+  "s": [
+   3
+  ],
+  "p": [
+   8,
+   41
+  ],
+  "q": [
+   "C (in image 3) is pointing to connective tissue septa from the pia-arachnoid (meninges) into the cord."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27,
+     29
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_12": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   10,
+   17,
+   42
+  ],
+  "q": [
+   "Darker staining regions are granular layers."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27,
+     25
+    ],
+    "q": [
+     "In the **brain**, the **gray matter is outside** and the white matter inside."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_13": {
+  "s": [
+   5
+  ],
+  "p": [
+   12,
+   41,
+   42
+  ],
+  "q": [
+   "How does the orientation of the gray and white matter (relative to the outer surface of the brain) of the cerebellum compare to that of the gray and white matter of the spinal cord?"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_14": {
+  "s": [
+   6
+  ],
+  "p": [
+   17,
+   42
+  ],
+  "q": [
+   "the large Purkinje neurons are located between the molecular and granular layers."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     10,
+     12
+    ],
+    "p": [
+     32,
+     36
+    ],
+    "q": [
+     "The cerebellum is phylogenetically old, so it has fewer layers: **3 layers** in older structures like the cerebellum, and **6 layers in the neocortex** (\"new cortex\"), which is most of the brain."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   15,
+   17,
+   43
+  ],
+  "q": [
+   "Note the thorn-like array of processes (dendritic spines) of Purkinje cell branchlets."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     8,
+     9
+    ],
+    "p": [
+     26,
+     25
+    ],
+    "q": [
+     "On the stained slide, the cell bodies take up the stain; the white matter, with no cell bodies, stays unstained."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_16": {
+  "s": [
+   7
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "What are the functions of the spines?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     14,
+     13,
+     26
+    ],
+    "p": [
+     47,
+     96
+    ],
+    "q": [
+     "Since the dendrites are mostly the receivers of information from other neurons, they need more surface area."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_17": {
+  "s": [
+   7
+  ],
+  "p": [
+   16,
+   17,
+   44
+  ],
+  "q": [
+   "this method reveals the delicate spidery processes of astrocytes"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     6,
+     23,
+     12
+    ],
+    "p": [
+     13,
+     36
+    ],
+    "q": [
+     "But that helped Cajal draw: in his silver-stained slices he could see what a single neuron looks like, a cell body with processes on both sides."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_18": {
+  "s": [
+   8
+  ],
+  "p": [
+   18,
+   21,
+   22,
+   45
+  ],
+  "q": [
+   "Present are lipofuscin granules. Define."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ]
+ },
+ "hist_nt_lab1_19": {
+  "s": [
+   8
+  ],
+  "p": [
+   18,
+   19,
+   20,
+   22
+  ],
+  "q": [
+   "Many of the neuronal cell bodies in the sympathetic ganglion (section on right of slide) contain lipofuscin granules. These neurons are multipolar."
+  ]
+ },
+ "hist_nt_lab1_20": {
+  "s": [
+   9
+  ],
+  "p": [
+   23,
+   27,
+   29,
+   45
+  ],
+  "q": [
+   "Define the function of satellite cells."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ]
+ },
+ "hist_nt_lab1_21": {
+  "s": [
+   9
+  ],
+  "p": [
+   23,
+   25,
+   45
+  ],
+  "q": [
+   "The single process of the pseudo-unipolar sensory cell can rarely be seen attached to the perikaryon."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     22,
+     9,
+     8
+    ],
+    "p": [
+     80,
+     27
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_22": {
+  "s": [
+   9
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "Would the cell responsible for myelination be Schwann cells or oligodendrocytes?"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     20,
+     25,
+     6
+    ],
+    "p": [
+     70,
+     13
+    ],
+    "q": [
+     "In the peripheral nervous system, each myelinated segment has its **own Schwann cell**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_23": {
+  "s": [
+   11
+  ],
+  "p": [
+   32,
+   35,
+   46
+  ],
+  "q": [
+   "Identify endoneurium, perineurium and epineurium."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     5,
+     9
+    ],
+    "p": [
+     11
+    ],
+    "q": [
+     "**Epineurium**: the outer layer of the whole cable."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab1_24": {
+  "s": [
+   10,
+   12
+  ],
+  "p": [
+   34,
+   36
+  ],
+  "q": [
+   "Why can't myelin sheaths be seen in these preparations?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ]
+ },
+ "hist_nt_lab1_25": {
+  "s": [
+   12,
+   13
+  ],
+  "p": [
+   36,
+   37,
+   39,
+   47
+  ],
+  "q": [
+   "Central cores of these sections are not fully penetrated by osmic acid."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     33,
+     19
+    ],
+    "p": [
+     62
+    ],
+    "q": [
+     "Myelin has interruptions called the **nodes of Ranvier**, which are the electrically sensitive parts of the axon."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_01": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   2,
+   3,
+   9,
+   41
+  ],
+  "q": [
+   "the inner H-shaped region is gray matter and is surrounded by white matter."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_02": {
+  "s": [
+   2
+  ],
+  "p": [
+   8,
+   9,
+   41
+  ],
+  "q": [
+   "Follow connective tissue septa from the pia-arachnoid (meninges) into the cord."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     4,
+     9,
+     8
+    ],
+    "p": [
+     7,
+     27
+    ],
+    "q": [
+     "**Pia mater**: the layer that **can't be detached from the brain**; it sits right on the brain and spinal cord."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_03": {
+  "s": [
+   3
+  ],
+  "p": [
+   2,
+   3,
+   9
+  ],
+  "q": [
+   "Point to regions of gray matter and white matter in images 1 and 3."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27,
+     25
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_04": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   1,
+   8,
+   9
+  ],
+  "q": [
+   "Image 4 is an H&E-stained preparation of region D in image 3."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_05": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   8,
+   41
+  ],
+  "q": [
+   "Note the ependymal cells (a type of glial cell) lining the central canal."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     4,
+     24,
+     6
+    ],
+    "p": [
+     7,
+     89
+    ],
+    "q": [
+     "**Pia mater**: the layer that **can't be detached from the brain**; it sits right on the brain and spinal cord."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_06": {
+  "s": [
+   3
+  ],
+  "p": [
+   5,
+   41
+  ],
+  "q": [
+   "At higher magnification you will see the prominent nucleolus within the large nucleus."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     14,
+     16
+    ],
+    "p": [
+     45
+    ],
+    "q": [
+     "Neurons have just one nucleus, and it is inside the cell body."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_07": {
+  "s": [
+   3
+  ],
+  "p": [
+   6,
+   41
+  ],
+  "q": [
+   "The granular nature of the cytoplasm, reflecting Nissl substance, should be evident."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ]
+ },
+ "hist_nt_lab2_08": {
+  "s": [
+   3
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "Point to the nuclei of the neuroglia, and define neuroglia."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     6
+    ],
+    "p": [
+     12
+    ],
+    "q": [
+     "Neurons have a lot of work to do, so they need **supporting cells**, which have slightly different names in each part of the nervous system."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_09": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   3,
+   41
+  ],
+  "q": [
+   "Explain where axons and supporting cells would be present."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_10": {
+  "s": [
+   6
+  ],
+  "p": [
+   17,
+   42
+  ],
+  "q": [
+   "Image 6 is a drawing of the cerebellar layers from the surface inward"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     4,
+     9,
+     8
+    ],
+    "p": [
+     7,
+     25
+    ],
+    "q": [
+     "**Pia mater**: the layer that **can't be detached from the brain**; it sits right on the brain and spinal cord."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_11": {
+  "s": [
+   6
+  ],
+  "p": [
+   17,
+   42
+  ],
+  "q": [
+   "Darker staining regions are granular layers."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     12,
+     8
+    ],
+    "p": [
+     36,
+     35
+    ],
+    "q": [
+     "If every neuron were stained, they'd be packed and overlapping and he couldn't have made such nice drawings."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_12": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   13,
+   42
+  ],
+  "q": [
+   "Nuclei in the white matter belong to neuroglia."
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     29,
+     25
+    ],
+    "q": [
+     "In fresh tissue, gray matter really is gray and white matter really is white."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_13": {
+  "s": [
+   7
+  ],
+  "p": [
+   15,
+   17,
+   42
+  ],
+  "q": [
+   "Image 7 marks a Purkinje cell dendrite with dendritic spines, the molecular layer and the granular layer."
+  ]
+ },
+ "hist_nt_lab2_14": {
+  "s": [
+   7
+  ],
+  "p": [
+   16,
+   44
+  ],
+  "q": [
+   "Where are these glial cells located, in the white matter or gray matter?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     9,
+     8
+    ],
+    "p": [
+     27,
+     25
+    ],
+    "q": [
+     "In the **brain**, the **gray matter is outside** and the white matter inside."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_15": {
+  "s": [
+   8
+  ],
+  "p": [
+   18,
+   19,
+   20,
+   45
+  ],
+  "q": [
+   "Many of the neuronal cell bodies in the sympathetic ganglion (section on right of slide) contain lipofuscin granules. These neurons are multipolar."
+  ]
+ },
+ "hist_nt_lab2_16": {
+  "s": [
+   8
+  ],
+  "p": [
+   22
+  ],
+  "q": [
+   "Image 9 marks the processes of a neuronal cell body, lipofuscin, the nucleus and the nucleolus."
+  ]
+ },
+ "hist_nt_lab2_17": {
+  "s": [
+   9
+  ],
+  "p": [
+   23,
+   26,
+   29
+  ],
+  "q": [
+   "Can you give an example of the function of these neurons?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     8,
+     17
+    ],
+    "p": [
+     35,
+     53
+    ],
+    "q": [
+     "The cord receives different information, like pain, touch, and temperature, and each function has its own small nucleus that passes it on to the brain, so you respond when you step on something sharp or hard."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_18": {
+  "s": [
+   9
+  ],
+  "p": [
+   23,
+   45
+  ],
+  "q": [
+   "The large cell bodies of the dorsal root ganglion have shrunken away from surrounding structures during preparation."
+  ]
+ },
+ "hist_nt_lab2_19": {
+  "s": [
+   11
+  ],
+  "p": [
+   32,
+   35,
+   46
+  ],
+  "q": [
+   "Identify endoneurium, perineurium and epineurium."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     5,
+     9
+    ],
+    "p": [
+     9
+    ],
+    "q": [
+     "**Endoneurium**: wraps each individual **nerve fiber**, the axon of a neuron."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_20": {
+  "s": [
+   11
+  ],
+  "p": [
+   32,
+   35,
+   46
+  ],
+  "q": [
+   "Slide 12 (H&E) marks cross-sectional profiles of nerve, perineurium, epineurium and longitudinal profiles of nerve."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     5,
+     9,
+     4
+    ],
+    "p": [
+     10,
+     6
+    ],
+    "q": [
+     "Fibers with the **same function** are wrapped together by the perineurium into a unit, separated from fibers with other functions."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_21": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   30,
+   46
+  ],
+  "q": [
+   "Because of the wavy course of fiber bundles, oblique and even longitudinal sections of nerve fibers can be found, as well as cross sections."
+  ]
+ },
+ "hist_nt_lab2_22": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   31,
+   33
+  ],
+  "q": [
+   "What is being highlighted using a trichrome stain?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ]
+ },
+ "hist_nt_lab2_23": {
+  "s": [
+   13
+  ],
+  "p": [
+   37,
+   40,
+   47
+  ],
+  "q": [
+   "Central cores of these sections are not fully penetrated by osmic acid."
+  ]
+ },
+ "hist_nt_lab2_24": {
+  "s": [
+   13
+  ],
+  "p": [
+   39,
+   40,
+   47
+  ],
+  "q": [
+   "Find nodes of Ranvier in areas where nerve fibers are seen in longitudinal sections."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     33,
+     19
+    ],
+    "p": [
+     62,
+     117
+    ],
+    "q": [
+     "Myelin has interruptions called the **nodes of Ranvier**, which are the electrically sensitive parts of the axon."
+    ]
+   }
+  ]
+ },
+ "hist_nt_lab2_25": {
+  "s": [
+   12,
+   13
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "Find nodes of Ranvier in areas where nerve fibers are seen in longitudinal sections."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Nervous Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "nervous-tissue",
+    "n": "Nervous Tissue",
+    "s": [
+     33,
+     19
+    ],
+    "p": [
+     117
+    ],
+    "q": []
+   }
+  ]
+ }
+}

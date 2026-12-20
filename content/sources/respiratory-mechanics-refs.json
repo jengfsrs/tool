@@ -1,0 +1,3032 @@
+{
+"phys_rm1_01": {
+"s": [
+6
+],
+"p": [
+7,
+12,
+6
+],
+"q": [
+"the right and left heart are **in series, not in parallel**",
+"So the lung filters small clots, air and fat emboli.",
+"Nothing is special about lung endothelium: most endothelial cells have ACE.",
+"so they're easy to distend and they pool blood"
+]
+},
+"phys_rm1_02": {
+"s": [
+13,
+15,
+14
+],
+"p": [
+31,
+38,
+33
+],
+"q": [
+"**A spirometer only measures the movement of air**",
+"**A spirometer cannot measure FRC**, because it includes residual volume.",
+"**We cannot measure residual volume**"
+]
+},
+"phys_rm1_03": {
+"s": [
+19,
+17
+],
+"p": [
+51,
+49,
+50
+],
+"q": [
+"So the whole cardiac output flows with about **one-ninth of the pressure gradient**.",
+"Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm1_04": {
+"s": [
+30
+],
+"p": [
+68,
+18
+],
+"q": [
+"A **respirator's long connecting tube is dead space** too, and respirators have to allow for it.",
+"If disease or a respirator increases dead space, you have to increase ventilation to compensate."
+]
+},
+"phys_rm1_05": {
+"s": [
+45,
+43
+],
+"p": [
+93,
+90
+],
+"q": [
+"**most negative about halfway through inspiration**",
+"**Before inspiration, at the end of inspiration and at the end of expiration, alveolar pressure equals atmospheric.**"
+]
+},
+"phys_rm1_06": {
+"s": [
+40
+],
+"p": [
+86,
+85,
+84
+],
+"q": [
+"**as lung volume increases, airway resistance decreases**",
+"**parasympathetics constrict** bronchial smooth muscle; **sympathetics cause bronchodilation**",
+"An asthma inhaler holds **albuterol**, a sympathetic (sympathomimetic) **bronchodilator**."
+]
+},
+"phys_rm1_07": {
+"s": [
+14,
+15,
+24
+],
+"p": [
+38,
+36,
+40,
+58
+],
+"q": [
+"**Functional residual capacity (FRC) = ERV + RV**: the starting point of normal breathing, where your lungs sit after you breathe out passively.",
+"**Inspiratory capacity (IC) = VT + IRV**: the total amount you can breathe in.",
+"**Forced vital capacity (FVC)**: the total volume you can move, starting at total lung capacity and ending at residual volume",
+"The sweet spot, **minimum pulmonary vascular resistance, is at functional residual capacity**, where you end a passive breath."
+]
+},
+"phys_rm1_08": {
+"s": [
+26
+],
+"p": [
+60
+],
+"q": [
+"In most systemic beds, **hypoxia causes dilation**.",
+"In the lung, a **hypoxic area constricts**: if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**."
+]
+},
+"phys_rm1_09": {
+"s": [
+24
+],
+"p": [
+58
+],
+"q": [
+"Inspiring expands the alveoli, which **compresses the capillaries around them**, so resistance goes up.",
+"Forcing air out makes the alveoli smaller, which removes that compression but **increases compression on the vessels leading into and out of the capillaries** (small arterioles and venules), so resistance goes up again."
+]
+},
+"phys_rm1_10": {
+"s": [
+35,
+36,
+32
+],
+"p": [
+75,
+76,
+74
+],
+"q": [
+"**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.**"
+]
+},
+"phys_rm1_11": {
+"s": [
+11,
+10
+],
+"p": [
+26,
+89,
+23
+],
+"q": [
+"It's **dome-shaped and flattens when it contracts**; losing the dome increases chest volume.",
+"At rest it's the only thing you use.",
+"**Quiet expiration is passive**",
+"In a sealed container, **bigger volume means lower pressure**"
+]
+},
+"phys_rm1_12": {
+"s": [
+19,
+20
+],
+"p": [
+51,
+54,
+52,
+50
+],
+"q": [
+"So the whole cardiac output flows with about **one-ninth of the pressure gradient**.",
+"It is **the only artery with relatively low O2 and high CO2**",
+"**Right ventricular pressure is about 25/0**"
+]
+},
+"phys_rm1_13": {
+"s": [
+29,
+30
+],
+"p": [
+16,
+17,
+15
+],
+"q": [
+"From the nose down to the start of the lungs there is **no gas exchange**; the walls are too thick.",
+"The airway is **not a circuit, it's a blind sac**.",
+"The **trachea is lined by cartilage**: very stiff, like a metal tube, hard to crush, so it's rarely rate-limiting.",
+"So at the end of inspiration the conducting tubes hold atmospheric air, and at the end of expiration they hold alveolar air, and the two intermix."
+]
+},
+"phys_rm1_14": {
+"s": [
+45,
+44,
+46
+],
+"p": [
+88,
+89,
+96
+],
+"q": [
+"**at the end of inspiration alveolar pressure is back to atmospheric**",
+"**Quiet expiration is passive**",
+"It starts negative because the lungs are being held out a little so they don't collapse.",
+"**It doesn't take much of a gradient**, about **2 mmHg**, because airway resistance is so low."
+]
+},
+"phys_rm1_15": {
+"s": [
+39
+],
+"p": [
+80
+],
+"q": [
+"**Velocity depends on flow and cross-sectional area**: huge cross-sectional area means very low velocity, so in the terminal airways **gas moves essentially all by diffusion**",
+"Going down the generations, **resistance goes down**, because of all the parallel branches."
+]
+},
+"phys_rm1_16": {
+"s": [
+33,
+34
+],
+"p": [
+72,
+68,
+77,
+33
+],
+"q": [
+"Normally **physiological = anatomical**",
+"Example: a **clot lodges in the blood supply** around some alveoli; they still get air, but there's no exchange with blood, so they've become dead space.",
+"**Dead space is anywhere there's no gas exchange.**",
+"**Dead space is unchanged** (150, it's anatomical)"
+]
+},
+"phys_rm1_17": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Going from apex to base, **blood flow increases**, because at the base total pressure is highest (right ventricular pressure plus hydrostatic pressure) and keeps vessels dilated.",
+"the **height of lung tissue above the heart becomes significant**"
+]
+},
+"phys_rm1_18": {
+"s": [
+13,
+14,
+15
+],
+"p": [
+33,
+41,
+38,
+36
+],
+"q": [
+"It is never zero.",
+"In disease, residual volume can change (lungs become very stiff, highly elastant)",
+"**collapsed alveoli are very difficult to reinflate**",
+"**Functional residual capacity (FRC) = ERV + RV**",
+"**Inspiratory capacity (IC) = VT + IRV**"
+]
+},
+"phys_rm1_19": {
+"s": [
+27
+],
+"p": [
+62
+],
+"q": [
+"**Nitric oxide relaxes smooth muscle**",
+"NO is a gas, so it can be **added to inhaled air** to deliver it straight to pulmonary smooth muscle and dilate it: used in the hospital to **treat pulmonary hypertension**."
+]
+},
+"phys_rm1_20": {
+"s": [
+21
+],
+"p": [
+55
+],
+"q": [
+"The **bronchial arteries** come from the **aorta** and supply the lung tissue itself with nutrients and oxygen: a few percent of cardiac output.",
+"Bronchial flow is part of the **normal shunt**: blood that goes through the lungs but **does not take part in gas exchange**.",
+"The pulmonary circulation gets about **95% of the flow**."
+]
+},
+"phys_rm1_21": {
+"s": [
+41
+],
+"p": [
+82,
+81
+],
+"q": [
+"**double the flow and it takes about four times the pressure gradient**",
+"**fluid narrows the airways, velocity goes up, and you get turbulence**"
+]
+},
+"phys_rm1_22": {
+"s": [
+37
+],
+"p": [
+77,
+78
+],
+"q": [
+"Total ventilation the same, **alveolar ventilation up**.",
+"A big tidal volume means contracting a lot of skeletal muscle, and as the chest expands it gets **stiffer (more elastant)**, like a balloon getting harder to blow up.",
+"**Dead space is unchanged** (150, it's anatomical)"
+]
+},
+"phys_rm1_23": {
+"s": [
+6
+],
+"p": [
+8
+],
+"q": [
+"Air: pressure in the veins of the neck can be **below zero** (zero = atmospheric), because hydrostatic pressure is ρgh relative to the heart and the neck is above it.",
+"Central venous pressure is usually a little above zero."
+]
+},
+"phys_rm1_24": {
+"s": [],
+"p": [
+42,
+22
+],
+"q": [
+"So **the time to expire is primarily a measure of airway resistance**.",
+"The total volume moved gives an idea of **restrictive** disease; **the rate of forced expiration gives an idea of obstructive** disease.",
+"**Asthma is obstructive**"
+]
+},
+"phys_rm1_25": {
+"s": [
+23,
+25
+],
+"p": [
+57,
+47
+],
+"q": [
+"Two ways to lower resistance: **recruit** under-perfused vessels, or **dilate** (distend) the ones already open.",
+"Because the lungs are very compliant (low elastance), increasing flow raises pressure a little, the vessels **dilate passively**, and resistance falls: almost autoregulatory."
+]
+},
+"phys_rm2_01": {
+"s": [
+19,
+23,
+24
+],
+"p": [
+51,
+47,
+58,
+46
+],
+"q": [
+"**pulmonary vascular resistance is about one-ninth of systemic**",
+"Because the lungs are very compliant (low elastance), increasing flow raises pressure a little, the vessels **dilate passively**, and resistance falls: almost autoregulatory.",
+"The sweet spot, **minimum pulmonary vascular resistance, is at functional residual capacity**, where you end a passive breath.",
+"**doubling the radius changes resistance 16-fold**"
+]
+},
+"phys_rm2_02": {
+"s": [
+45
+],
+"p": [
+96,
+65
+],
+"q": [
+"**Intrapleural pressure** is **not zero at the start of inspiration**: it **starts negative and gets more negative** during inspiration.",
+"It starts negative because the lungs are being held out a little so they don't collapse.",
+"**Pressures are measured relative to atmospheric, which is zero.**"
+]
+},
+"phys_rm2_03": {
+"s": [
+35,
+30
+],
+"p": [
+68,
+75,
+74
+],
+"q": [
+"A **respirator's long connecting tube is dead space** too, and respirators have to allow for it.",
+"**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.**"
+]
+},
+"phys_rm2_04": {
+"s": [
+12,
+13,
+14
+],
+"p": [
+31,
+36,
+43,
+40
+],
+"q": [
+"**A spirometer only measures the movement of air**",
+"**Inspiratory capacity (IC) = VT + IRV**",
+"**Size determines lung function**: mainly **height**, plus a **sex difference**",
+"starting at total lung capacity and ending at residual volume"
+]
+},
+"phys_rm2_05": {
+"s": [
+26
+],
+"p": [
+60,
+61
+],
+"q": [
+"we **shunt blood to better-ventilated areas**",
+"In most systemic beds, **hypoxia causes dilation**.",
+"The problem: if the **whole lung is hypoxic**, the whole lung constricts, resistance rises, and you get **pulmonary hypertension**."
+]
+},
+"phys_rm2_06": {
+"s": [
+39
+],
+"p": [
+80,
+69,
+46
+],
+"q": [
+"Going down the generations, **resistance goes down**, because of all the parallel branches.",
+"The airways get smaller at every level, and we keep airflow going by putting a huge number of them **in parallel**, like capillaries.",
+"**Adding parallel pathways always decreases resistance**"
+]
+},
+"phys_rm2_07": {
+"s": [
+11,
+10
+],
+"p": [
+27,
+89,
+26,
+24
+],
+"q": [
+"**External intercostals**: inspiratory; contract to **raise the ribs**.",
+"**Quiet expiration is passive**",
+"It's **dome-shaped and flattens when it contracts**",
+"Think of a **bucket handle**: raising the handle sweeps out a bigger volume."
+]
+},
+"phys_rm2_08": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"When you need more gas exchange, **raising arterial pressure a little opens these vessels**, which is like recruiting new vessels.",
+"In most normal lungs apical flow is **not zero**: the vessels are greatly narrowed, not completely collapsed."
+]
+},
+"phys_rm2_09": {
+"s": [
+38
+],
+"p": [
+79
+],
+"q": [
+"**Rapid breathing is very inefficient.**",
+"**Rapid, shallow**: double the rate to **30/min**, halve tidal volume to **250 mL**: total ventilation the same, but dead space is still 150, so only 100 mL per breath reaches alveoli (100 × 30 = 3,000 mL/min)."
+]
+},
+"phys_rm2_10": {
+"s": [
+17,
+19
+],
+"p": [
+45,
+51,
+50
+],
+"q": [
+"**flow is proportional to the pressure gradient and inversely proportional to resistance**",
+"Resistance = pressure gradient / flow"
+]
+},
+"phys_rm2_11": {
+"s": [
+6
+],
+"p": [
+12
+],
+"q": [
+"Nothing is special about lung endothelium: most endothelial cells have ACE.",
+"It happens in the lung **only because of the anatomy**: the entire blood supply passes through it, so it's the blood's first real chance to meet endothelium."
+]
+},
+"phys_rm2_12": {
+"s": [
+45,
+43
+],
+"p": [
+88,
+96,
+95
+],
+"q": [
+"**at the end of inspiration alveolar pressure is back to atmospheric**",
+"it **starts negative and gets more negative** during inspiration",
+"At the end of inspiration the inspiratory muscles are **held**, not contracted more, so volume stays up while pressure returns to 0."
+]
+},
+"phys_rm2_13": {
+"s": [
+13,
+15
+],
+"p": [
+31,
+33
+],
+"q": [
+"The key point: **the zero is arbitrary**.",
+"**A spirometer only measures the movement of air**",
+"**We cannot measure residual volume**"
+]
+},
+"phys_rm2_14": {
+"s": [
+41,
+42
+],
+"p": [
+81,
+82,
+83
+],
+"q": [
+"**Big airways with high velocity are more likely to be turbulent.**",
+"**double the flow and it takes about four times the pressure gradient**",
+"A stethoscope listens for turbulence, which sets up audible vibrations.",
+"except **heliox** (helium-oxygen mixture) in the hospital, which lowers density and reduces turbulence"
+]
+},
+"phys_rm2_15": {
+"s": [
+40
+],
+"p": [
+86
+],
+"q": [
+"**Mechanical**: **as lung volume increases, airway resistance decreases**; expanding the chest stretches the airways open.",
+"The slide also plots **conductance**, the reciprocal of resistance, which rises with lung volume and is roughly linear."
+]
+},
+"phys_rm2_16": {
+"s": [
+5
+],
+"p": [
+4,
+3,
+2
+],
+"q": [
+"**Oxygen is carried mostly on hemoglobin**",
+"What we're going to see is that **the ventilation to perfusion ratio is the key to lung function**.",
+"Over the next four days I'll try to convince you that **CO2 is probably the major regulated variable**.",
+"Perfusion is the blood flow coming into the lung; it's how CO2 made in the body gets to the lung and how oxygen gets from the lung into the body."
+]
+},
+"phys_rm2_17": {
+"s": [
+35,
+33
+],
+"p": [
+67,
+75,
+72,
+77
+],
+"q": [
+"**The important volume is not what enters the respiratory system but what enters the alveoli**",
+"It's the important number, because it determines gas exchange.",
+"With **alveolar dead space** (alveoli ventilated but not participating), **physiological dead space is greater than anatomical**.",
+"Total ventilation the same, **alveolar ventilation up**."
+]
+},
+"phys_rm2_18": {
+"s": [
+23,
+24,
+27
+],
+"p": [
+57,
+58,
+62,
+61
+],
+"q": [
+"Two ways to lower resistance: **recruit** under-perfused vessels, or **dilate** (distend) the ones already open.",
+"The sweet spot, **minimum pulmonary vascular resistance, is at functional residual capacity**, where you end a passive breath.",
+"**Nitric oxide relaxes smooth muscle**",
+"The problem: if the **whole lung is hypoxic**, the whole lung constricts, resistance rises, and you get **pulmonary hypertension**."
+]
+},
+"phys_rm2_19": {
+"s": [
+22,
+21
+],
+"p": [
+56
+],
+"q": [
+"Pulmonary lymphatics remove excess extravascular fluid and also defend the lung: inhaled particles and infectious agents dumped into the interstitial fluid outside the alveoli are removed by lymph, not by the capillaries."
+]
+},
+"phys_rm2_20": {
+"s": [],
+"p": [
+22,
+42,
+41
+],
+"q": [
+"Two basic disease states: **restrictive** (something makes the lung stiff, so you can't expand it to take in air)",
+"The total volume moved gives an idea of **restrictive** disease",
+"**in emphysema the chest wall and lungs become very compliant** (non-elastic) and stretch out"
+]
+},
+"phys_rm2_21": {
+"s": [
+21,
+20
+],
+"p": [
+54,
+52
+],
+"q": [
+"It is **the only artery with relatively low O2 and high CO2**: it carries **systemic venous blood**.",
+"**Pulmonary artery pressure is about 25/10**, versus **120/80** systemic."
+]
+},
+"phys_rm2_22": {
+"s": [
+47
+],
+"p": [
+99,
+70
+],
+"q": [
+"**Frequency also increases**, so ventilation increases.",
+"Light exercise: tidal volume increases **mostly by using the inspiratory reserve**, with a little from the expiratory reserve.",
+"It's **tidal volume × breaths per minute**"
+]
+},
+"phys_rm2_23": {
+"s": [
+44,
+43
+],
+"p": [
+66,
+88
+],
+"q": [
+"The gradient for inflow comes from **expansion of the thoracic cavity**: bigger volume, sealed, pressure goes down.",
+"Expand the sealed chest; the alveoli are one cell thick and very distensible, so the fall in pressure passes almost immediately to the alveoli."
+]
+},
+"phys_rm2_24": {
+"s": [
+24
+],
+"p": [
+58
+],
+"q": [
+"Forcing air out makes the alveoli smaller, which removes that compression but **increases compression on the vessels leading into and out of the capillaries** (small arterioles and venules), so resistance goes up again."
+]
+},
+"phys_rm2_25": {
+"s": [
+34
+],
+"p": [
+73
+],
+"q": [
+"Air left in the dead space at the end of inspiration is atmospheric air, with essentially **zero CO2**.",
+"Mixing it with alveolar gas lowers the average expired CO2."
+]
+},
+"phys_rm3_01": {
+"s": [
+30,
+36
+],
+"p": [
+68,
+77,
+17,
+76
+],
+"q": [
+"Normally all dead space is **anatomical** (the conducting pathways).",
+"**Dead space is unchanged** (150, it's anatomical)",
+"So at the end of inspiration the conducting tubes hold atmospheric air, and at the end of expiration they hold alveolar air, and the two intermix.",
+"**Anatomical dead space about 150 mL**"
+]
+},
+"phys_rm3_02": {
+"s": [
+13,
+14,
+15
+],
+"p": [
+43,
+38,
+39
+],
+"q": [
+"The asterisk marks the ones you **can't measure with a spirometer**, because those capacities contain the residual volume.",
+"**A spirometer cannot measure FRC**, because it includes residual volume.",
+"**Not measurable by spirometry** (includes RV)"
+]
+},
+"phys_rm3_03": {
+"s": [
+19
+],
+"p": [
+51,
+50,
+49
+],
+"q": [
+"So the whole cardiac output flows with about **one-ninth of the pressure gradient**.",
+"Pulmonary: mean pulmonary arterial pressure about **15 mmHg**, left atrial pressure about **5**, so the gradient is about **10 mmHg**."
+]
+},
+"phys_rm3_04": {
+"s": [
+45,
+43
+],
+"p": [
+90,
+93,
+89,
+88
+],
+"q": [
+"**Before inspiration, at the end of inspiration and at the end of expiration, alveolar pressure equals atmospheric.**",
+"**most negative about halfway through inspiration**",
+"That compresses the alveoli, pressure goes **above atmospheric**, and air flows out.",
+"**It doesn't take much of a gradient**, about **2 mmHg**, because airway resistance is so low."
+]
+},
+"phys_rm3_05": {
+"s": [
+23
+],
+"p": [
+57,
+46
+],
+"q": [
+"Two ways to lower resistance: **recruit** under-perfused vessels, or **dilate** (distend) the ones already open.",
+"Both happen in the lung; recruitment improves perfusion especially near the apex.",
+"**Adding parallel pathways always decreases resistance**"
+]
+},
+"phys_rm3_06": {
+"s": [
+26,
+27
+],
+"p": [
+60,
+61,
+62
+],
+"q": [
+"In the lung, a **hypoxic area constricts**",
+"In most systemic beds, **hypoxia causes dilation**.",
+"The problem: if the **whole lung is hypoxic**, the whole lung constricts, resistance rises, and you get **pulmonary hypertension**.",
+"**Nitric oxide relaxes smooth muscle**"
+]
+},
+"phys_rm3_07": {
+"s": [
+36,
+38,
+35
+],
+"p": [
+79,
+75,
+74
+],
+"q": [
+"**Rapid, shallow**: double the rate to **30/min**, halve tidal volume to **250 mL**: total ventilation the same, but dead space is still 150, so only 100 mL per breath reaches alveoli (100 × 30 = 3,000 mL/min).",
+"**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.**"
+]
+},
+"phys_rm3_08": {
+"s": [
+40
+],
+"p": [
+84,
+85,
+86,
+42
+],
+"q": [
+"Airway resistance depends mainly on **1/radius⁴** (**Poiseuille's equation**).",
+"**parasympathetics constrict** bronchial smooth muscle",
+"**as lung volume increases, airway resistance decreases**",
+"So **the time to expire is primarily a measure of airway resistance**."
+]
+},
+"phys_rm3_09": {
+"s": [
+6
+],
+"p": [
+13,
+12
+],
+"q": [
+"None of these are rate-limiting at rest.",
+"In extreme conditions they can become rate-limiting.",
+"Nothing is special about lung endothelium: most endothelial cells have ACE."
+]
+},
+"phys_rm3_10": {
+"s": [
+47
+],
+"p": [
+100
+],
+"q": [
+"Untrained vs trained: the **untrained** person got a big tidal volume with a **big decrease in expiratory reserve**; the **trained** person had an equally large tidal volume but **relied more on inspiratory reserve**."
+]
+},
+"phys_rm3_11": {
+"s": [
+19,
+20,
+21
+],
+"p": [
+52,
+50,
+48,
+56
+],
+"q": [
+"**Right ventricular pressure is about 25/0**",
+"Pulmonary: mean pulmonary arterial pressure about **15 mmHg**, left atrial pressure about **5**, so the gradient is about **10 mmHg**.",
+"The pulmonary and systemic circulations are **in series**, so anything that interferes with the right ventricle eventually affects the left; pulmonary obstruction and congestion back up.",
+"The lungs have a **very dense lymphatic system**."
+]
+},
+"phys_rm3_12": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Higher up the hydrostatic pressure is much less; high enough, **alveolar pressure (atmospheric) exceeds arterial and venous pressure and the vessels collapse**, so flow at the apex is quite low."
+]
+},
+"phys_rm3_13": {
+"s": [
+14,
+13
+],
+"p": [
+36,
+40,
+43
+],
+"q": [
+"**A capacity always includes at least two volumes.**",
+"**Inspiratory capacity (IC) = VT + IRV**: the total amount you can breathe in.",
+"In theory it's the **maximum tidal volume**",
+"**Size determines lung function**: mainly **height**, plus a **sex difference**"
+]
+},
+"phys_rm3_14": {
+"s": [
+46
+],
+"p": [
+98
+],
+"q": [
+"**Summary**: the **increase in thoracic (pleural) volume** increases the **distending (transmural) pressure**, the difference between the pressure inside the alveoli and outside them, and that produces the tidal volume.",
+"**Larger distension, larger tidal volume.**"
+]
+},
+"phys_rm3_15": {
+"s": [
+42
+],
+"p": [
+83,
+81
+],
+"q": [
+"except **heliox** (helium-oxygen mixture) in the hospital, which lowers density and reduces turbulence",
+"Turbulent vs laminar flow is predicted by the **Reynolds number**."
+]
+},
+"phys_rm3_16": {
+"s": [
+33,
+34
+],
+"p": [
+72
+],
+"q": [
+"With **alveolar dead space** (alveoli ventilated but not participating), **physiological dead space is greater than anatomical**.",
+"Example: a **clot lodges in the blood supply** around some alveoli; they still get air, but there's no exchange with blood, so they've become dead space."
+]
+},
+"phys_rm3_17": {
+"s": [
+6
+],
+"p": [
+7,
+11,
+6,
+12
+],
+"q": [
+"The lungs receive, for practical purposes, the **entire cardiac output**",
+"**Epithelial barrier.** The epithelium lining the airways, with tight junctions, is a barrier against everything nasty you inhale.",
+"so they're easy to distend and they pool blood",
+"It happens in the lung **only because of the anatomy**"
+]
+},
+"phys_rm3_18": {
+"s": [
+11
+],
+"p": [
+27,
+28,
+29
+],
+"q": [
+"**External intercostals**: inspiratory; contract to **raise the ribs**.",
+"**Internal intercostals**: **bring the ribs back down**. Muscles can only shorten, so you need one set to raise and one to lower.",
+"With exercise you go to active breathing: you raise the ribs and also force them down."
+]
+},
+"phys_rm3_19": {
+"s": [
+19
+],
+"p": [
+51
+],
+"q": [
+"So the whole cardiac output flows with about **one-ninth of the pressure gradient**.",
+"Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm3_20": {
+"s": [
+45
+],
+"p": [
+96,
+65
+],
+"q": [
+"it **starts negative and gets more negative** during inspiration",
+"It starts negative because the lungs are being held out a little so they don't collapse.",
+"**Pressures are measured relative to atmospheric, which is zero.**"
+]
+},
+"phys_rm3_21": {
+"s": [
+42
+],
+"p": [
+81
+],
+"q": [
+"Normally there's almost no turbulence, so the lungs are quiet.",
+"A stethoscope listens for turbulence, which sets up audible vibrations."
+]
+},
+"phys_rm3_22": {
+"s": [],
+"p": [
+42,
+33
+],
+"q": [
+"The pressure gradient for expiration is essentially fixed: you can't exceed a certain value however hard you try, because, as with venous return, overdoing it just collapses the airways.",
+"It is never zero."
+]
+},
+"phys_rm3_23": {
+"s": [
+24
+],
+"p": [
+58
+],
+"q": [
+"Inspiring expands the alveoli, which **compresses the capillaries around them**, so resistance goes up.",
+"The sweet spot, **minimum pulmonary vascular resistance, is at functional residual capacity**, where you end a passive breath."
+]
+},
+"phys_rm3_24": {
+"s": [
+37
+],
+"p": [
+78,
+76
+],
+"q": [
+"A big tidal volume means contracting a lot of skeletal muscle, and as the chest expands it gets **stiffer (more elastant)**, like a balloon getting harder to blow up.",
+"More efficient for gas exchange, much **less efficient for work**.",
+"12–20 is normal"
+]
+},
+"phys_rm3_25": {
+"s": [
+6
+],
+"p": [
+10
+],
+"q": [
+"It's a matter of size. A large clot, usually from the leg, lodging in the lung (**pulmonary embolism**) can be devastating.",
+"Most clots that form and break off are small, get trapped in the lung and are degraded."
+]
+},
+"phys_rm_d1_01": {
+"s": [],
+"p": [
+1
+],
+"q": [
+"**Elastance is the reciprocal of compliance.** High compliance means it's not stiff, it's easy to stretch."
+]
+},
+"phys_rm_d1_02": {
+"s": [
+5
+],
+"p": [
+4
+],
+"q": [
+"**Oxygen is carried mostly on hemoglobin**; **CO2 is mostly converted to bicarbonate** and carried as a dissolved solute."
+]
+},
+"phys_rm_d1_03": {
+"s": [
+6
+],
+"p": [
+7,
+12,
+6
+],
+"q": [
+"**Blood filter.** The lungs receive, for practical purposes, the **entire cardiac output**, because the right and left heart are **in series, not in parallel**.",
+"So the lung filters small clots, air and fat emboli.",
+"**Angiotensin I is converted to angiotensin II by ACE mainly in the lung.** Nothing is special about lung endothelium: most endothelial cells have ACE. It happens in the lung **only because of the anatomy**: the entire blood supply passes through it, so it's the blood's first real chance to meet endothelium."
+]
+},
+"phys_rm_d1_04": {
+"s": [
+29
+],
+"p": [
+16,
+18
+],
+"q": [
+"From the nose down to the start of the lungs there is **no gas exchange**; the walls are too thick."
+]
+},
+"phys_rm_d1_05": {
+"s": [
+29
+],
+"p": [
+15
+],
+"q": [
+"The **trachea is lined by cartilage**: very stiff, like a metal tube, hard to crush, so it's rarely rate-limiting."
+]
+},
+"phys_rm_d1_06": {
+"s": [
+10,
+11
+],
+"p": [
+26,
+27,
+28
+],
+"q": [
+"**Diaphragm.** At rest it's the only thing you use. It's **dome-shaped and flattens when it contracts**; losing the dome increases chest volume.",
+"**External intercostals**: inspiratory; contract to **raise the ribs**."
+]
+},
+"phys_rm_d1_07": {
+"s": [
+47
+],
+"p": [
+99
+],
+"q": [
+"tidal volume increases **mostly by using the inspiratory reserve**, with a little from the expiratory reserve."
+]
+},
+"phys_rm_d1_08": {
+"s": [
+12,
+13
+],
+"p": [
+31
+],
+"q": [
+"**A spirometer only measures the movement of air**, not the volume of air in the lungs."
+]
+},
+"phys_rm_d1_09": {
+"s": [
+13,
+14
+],
+"p": [
+33
+],
+"q": [
+"**Residual volume (RV)**: air left after a maximal exhalation. It is never zero."
+]
+},
+"phys_rm_d1_10": {
+"s": [
+14,
+15
+],
+"p": [
+36,
+33,
+39
+],
+"q": [
+"**A capacity always includes at least two volumes.**",
+"It is never zero. Like the heart, which can't collapse its walls against each other at maximal contractility, you can contract the internal intercostals as hard as you like and not get all the air out."
+]
+},
+"phys_rm_d1_11": {
+"s": [
+14,
+15
+],
+"p": [
+38
+],
+"q": [
+"**Functional residual capacity (FRC) = ERV + RV**: the starting point of normal breathing, where your lungs sit after you breathe out passively."
+]
+},
+"phys_rm_d1_12": {
+"s": [
+14,
+15
+],
+"p": [
+32,
+38,
+33
+],
+"q": [
+"**Functional residual capacity (FRC) = ERV + RV**: the starting point of normal breathing, where your lungs sit after you breathe out passively."
+]
+},
+"phys_rm_d1_13": {
+"s": [
+15,
+14
+],
+"p": [
+43,
+33
+],
+"q": [
+"**We cannot measure residual volume** with a spirometer."
+]
+},
+"phys_rm_d1_14": {
+"s": [
+14
+],
+"p": [
+40
+],
+"q": [
+"**Forced vital capacity (FVC)**: the total volume you can move, starting at total lung capacity and ending at residual volume, with a maximal inspiration and then forcing air out with the internal intercostals."
+]
+},
+"phys_rm_d1_15": {
+"s": [
+15
+],
+"p": [
+43
+],
+"q": [
+"**Size determines lung function**: mainly **height**, plus a **sex difference** (for the same height, females differ slightly from males)."
+]
+},
+"phys_rm_d1_16": {
+"s": [
+17
+],
+"p": [
+46
+],
+"q": [
+"**doubling the radius changes resistance 16-fold**."
+]
+},
+"phys_rm_d1_17": {
+"s": [
+17
+],
+"p": [
+46
+],
+"q": [
+"**Adding parallel pathways always decreases resistance**; how much depends on the resistance of the new pathway."
+]
+},
+"phys_rm_d1_18": {
+"s": [
+21,
+22
+],
+"p": [
+54,
+55,
+56
+],
+"q": [
+"It is **the only artery with relatively low O2 and high CO2**: it carries **systemic venous blood**.",
+"The lungs have a **very dense lymphatic system**. The lungs are very distensible, and we don't want fluid building up outside the cells."
+]
+},
+"phys_rm_d1_19": {
+"s": [
+17,
+19
+],
+"p": [
+45,
+51
+],
+"q": [
+"**flow is proportional to the pressure gradient and inversely proportional to resistance**."
+]
+},
+"phys_rm_d1_20": {
+"s": [
+19
+],
+"p": [
+51
+],
+"q": [
+"Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm_d1_21": {
+"s": [
+23
+],
+"p": [
+57
+],
+"q": [
+"**recruit** under-perfused vessels, or **dilate** (distend) the ones already open."
+]
+},
+"phys_rm_d1_22": {
+"s": [
+24
+],
+"p": [
+58
+],
+"q": [
+"The sweet spot, **minimum pulmonary vascular resistance, is at functional residual capacity**, where you end a passive breath."
+]
+},
+"phys_rm_d1_23": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Going from apex to base, **blood flow increases**, because at the base total pressure is highest (right ventricular pressure plus hydrostatic pressure) and keeps vessels dilated."
+]
+},
+"phys_rm_d1_24": {
+"s": [
+26
+],
+"p": [
+60
+],
+"q": [
+"In most systemic beds, **hypoxia causes dilation**. In the lung, a **hypoxic area constricts**: if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**."
+]
+},
+"phys_rm_d1_25": {
+"s": [
+27
+],
+"p": [
+62
+],
+"q": [
+"**Nitric oxide relaxes smooth muscle** (\"this I know is on the exam on Friday because Dr."
+]
+},
+"phys_rm_d1_26": {
+"s": [
+30,
+32
+],
+"p": [
+68
+],
+"q": [
+"**Dead space is anywhere there's no gas exchange.** Normally all dead space is **anatomical** (the conducting pathways)."
+]
+},
+"phys_rm_d1_27": {
+"s": [
+33,
+34
+],
+"p": [
+72
+],
+"q": [
+"Normally **physiological = anatomical**; you can't change the volume of the trachea and bronchi."
+]
+},
+"phys_rm_d1_28": {
+"s": [
+35
+],
+"p": [
+70
+],
+"q": [
+"It's **tidal volume × breaths per minute**, just like **cardiac output = stroke volume × heart rate**."
+]
+},
+"phys_rm_d1_29": {
+"s": [
+35,
+36
+],
+"p": [
+75
+],
+"q": [
+"**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.** It's the important number, because it determines gas exchange."
+]
+},
+"phys_rm_d1_30": {
+"s": [
+39
+],
+"p": [
+80,
+69
+],
+"q": [
+"Going down the generations, **resistance goes down**, because of all the parallel branches."
+]
+},
+"phys_rm_d1_31": {
+"s": [
+40
+],
+"p": [
+84,
+85,
+86
+],
+"q": [
+"**parasympathetics constrict** bronchial smooth muscle; **sympathetics cause bronchodilation**.",
+"**as lung volume increases, airway resistance decreases**; expanding the chest stretches the airways open."
+]
+},
+"phys_rm_d1_32": {
+"s": [
+40
+],
+"p": [
+86
+],
+"q": [
+"**as lung volume increases, airway resistance decreases**; expanding the chest stretches the airways open."
+]
+},
+"phys_rm_d1_33": {
+"s": [
+41
+],
+"p": [
+83
+],
+"q": [
+"**Velocity is generally the most important factor for predicting turbulence.**"
+]
+},
+"phys_rm_d1_34": {
+"s": [
+39
+],
+"p": [
+80
+],
+"q": [
+"huge cross-sectional area means very low velocity, so in the terminal airways **gas moves essentially all by diffusion** (from the pre-alveolar segments into the alveoli)."
+]
+},
+"phys_rm_d1_35": {
+"s": [
+45
+],
+"p": [
+90
+],
+"q": [
+"**Before inspiration, at the end of inspiration and at the end of expiration, alveolar pressure equals atmospheric.** \"This is really a key point..."
+]
+},
+"phys_rm_d1_36": {
+"s": [
+44,
+45
+],
+"p": [
+89,
+96,
+91,
+92
+],
+"q": [
+"**Quiet expiration is passive**: stop contracting the diaphragm (and any intercostals) and the **elastance (recoil) of the chest wall** brings it back, like a stretched rubber band you simply stop stretching.",
+"It starts negative because the lungs are being held out a little so they don't collapse.",
+"Pressures are given in **cm H2O**, not mmHg. Mercury is about 13 times denser than water, so **1 mmHg ≈ 13 mm H2O** (1.3 cm H2O)."
+]
+},
+"phys_rm_d1_37": {
+"s": [
+45
+],
+"p": [
+93,
+90
+],
+"q": [
+"starts at 0, goes **negative during inspiration**, **most negative about halfway through inspiration** (only about **1 cm H2O**), back to 0 at the end of inspiration; positive during expiration, then back to 0."
+]
+},
+"phys_rm_d2_01a": {
+"s": [
+6
+],
+"p": [
+10,
+7
+],
+"q": [
+"It's a matter of size. A large clot, usually from the leg, lodging in the lung (**pulmonary embolism**) can be devastating."
+]
+},
+"phys_rm_d2_01b": {
+"s": [
+6
+],
+"p": [
+9,
+7
+],
+"q": [
+"Fat doesn't dissolve in the liquid phase of blood, so fat emboli get filtered too."
+]
+},
+"phys_rm_d2_02a": {
+"s": [
+6
+],
+"p": [
+8
+],
+"q": [
+"pressure in the veins of the neck can be **below zero** (zero = atmospheric), because hydrostatic pressure is ρgh relative to the heart and the neck is above it."
+]
+},
+"phys_rm_d2_02b": {
+"s": [
+6
+],
+"p": [
+8
+],
+"q": [
+"Central venous pressure is usually a little above zero."
+]
+},
+"phys_rm_d2_03a": {
+"s": [
+29,
+30
+],
+"p": [
+16,
+17,
+15
+],
+"q": [
+"From the nose down to the start of the lungs there is **no gas exchange**; the walls are too thick.",
+"The airway is **not a circuit, it's a blind sac**. You breathe in and out along the same pathway."
+]
+},
+"phys_rm_d2_03b": {
+"s": [
+30,
+29
+],
+"p": [
+17
+],
+"q": [
+"The airway is **not a circuit, it's a blind sac**. You breathe in and out along the same pathway."
+]
+},
+"phys_rm_d2_04": {
+"s": [
+6
+],
+"p": [
+13,
+11,
+7
+],
+"q": [
+"None of these are rate-limiting at rest. You get along fine with half a lung (the Pope had part of a lung removed)."
+]
+},
+"phys_rm_d2_05a": {
+"s": [
+10,
+9
+],
+"p": [
+24,
+23
+],
+"q": [
+"Both moves make the thorax bigger; it's sealed, so pressure inside falls, and that gradient draws air in. **Expiration** reverses it: the diaphragm relaxes and comes back up, and muscles can pull the ribs back down."
+]
+},
+"phys_rm_d2_05b": {
+"s": [
+10,
+11
+],
+"p": [
+24
+],
+"q": [
+"Think of a **bucket handle**: raising the handle sweeps out a bigger volume."
+]
+},
+"phys_rm_d2_06a": {
+"s": [
+47
+],
+"p": [
+99
+],
+"q": [
+"**Frequency also increases**, so ventilation increases. Don't forget frequency; like heart rate alongside stroke volume."
+]
+},
+"phys_rm_d2_06b": {
+"s": [
+47
+],
+"p": [
+99
+],
+"q": [
+"**Frequency also increases**, so ventilation increases. Don't forget frequency; like heart rate alongside stroke volume."
+]
+},
+"phys_rm_d2_06c": {
+"s": [
+47
+],
+"p": [
+100
+],
+"q": [
+"the **untrained** person got a big tidal volume with a **big decrease in expiratory reserve**; the **trained** person had an equally large tidal volume but **relied more on inspiratory reserve**."
+]
+},
+"phys_rm_d2_07a": {
+"s": [
+15
+],
+"p": [
+42
+],
+"q": [
+"The total volume moved gives an idea of **restrictive** disease; **the rate of forced expiration gives an idea of obstructive** disease."
+]
+},
+"phys_rm_d2_07b": {
+"s": [
+15
+],
+"p": [
+42,
+22
+],
+"q": [
+"The total volume moved gives an idea of **restrictive** disease; **the rate of forced expiration gives an idea of obstructive** disease."
+]
+},
+"phys_rm_d2_08a": {
+"s": [
+15,
+14
+],
+"p": [
+43,
+38
+],
+"q": [
+"The asterisk marks the ones you **can't measure with a spirometer**, because those capacities contain the residual volume."
+]
+},
+"phys_rm_d2_08b": {
+"s": [
+15,
+14
+],
+"p": [
+43
+],
+"q": [
+"The asterisk marks the ones you **can't measure with a spirometer**, because those capacities contain the residual volume."
+]
+},
+"phys_rm_d2_09": {
+"s": [
+12,
+13
+],
+"p": [
+31
+],
+"q": [
+"**the zero is arbitrary**."
+]
+},
+"phys_rm_d2_10a": {
+"s": [
+15
+],
+"p": [
+41,
+42,
+22
+],
+"q": [
+"The total volume moved gives an idea of **restrictive** disease; **the rate of forced expiration gives an idea of obstructive** disease."
+]
+},
+"phys_rm_d2_10b": {
+"s": [
+15
+],
+"p": [
+41
+],
+"q": [
+"**in emphysema the chest wall and lungs become very compliant** (non-elastic) and stretch out."
+]
+},
+"phys_rm_d2_11a": {
+"s": [
+19,
+17
+],
+"p": [
+51,
+49,
+50
+],
+"q": [
+"So the whole cardiac output flows with about **one-ninth of the pressure gradient**. Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm_d2_11b": {
+"s": [
+17,
+19
+],
+"p": [
+50,
+51
+],
+"q": [
+"Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm_d2_12a": {
+"s": [
+19,
+23,
+24
+],
+"p": [
+51,
+47,
+58,
+61
+],
+"q": [
+"Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm_d2_12b": {
+"s": [
+23
+],
+"p": [
+47,
+20
+],
+"q": [
+"Because the lungs are very compliant (low elastance), increasing flow raises pressure a little, the vessels **dilate passively**, and resistance falls: almost autoregulatory."
+]
+},
+"phys_rm_d2_13": {
+"s": [
+19,
+20,
+26
+],
+"p": [
+48,
+51,
+60
+],
+"q": [
+"The pulmonary and systemic circulations are **in series**, so anything that interferes with the right ventricle eventually affects the left; pulmonary obstruction and congestion back up."
+]
+},
+"phys_rm_d2_14": {
+"s": [
+21
+],
+"p": [
+55
+],
+"q": [
+"blood that goes through the lungs but **does not take part in gas exchange**."
+]
+},
+"phys_rm_d2_15a": {
+"s": [
+24
+],
+"p": [
+58
+],
+"q": [
+"Inspiring expands the alveoli, which **compresses the capillaries around them**, so resistance goes up."
+]
+},
+"phys_rm_d2_15b": {
+"s": [
+24
+],
+"p": [
+58
+],
+"q": [
+"Forcing air out makes the alveoli smaller, which removes that compression but **increases compression on the vessels leading into and out of the capillaries** (small arterioles and venules), so resistance goes up again."
+]
+},
+"phys_rm_d2_16a": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Going from apex to base, **blood flow increases**, because at the base total pressure is highest (right ventricular pressure plus hydrostatic pressure) and keeps vessels dilated."
+]
+},
+"phys_rm_d2_16b": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Higher up the hydrostatic pressure is much less; high enough, **alveolar pressure (atmospheric) exceeds arterial and venous pressure and the vessels collapse**, so flow at the apex is quite low."
+]
+},
+"phys_rm_d2_16c": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Going from apex to base, **blood flow increases**, because at the base total pressure is highest (right ventricular pressure plus hydrostatic pressure) and keeps vessels dilated."
+]
+},
+"phys_rm_d2_17a": {
+"s": [
+23,
+24,
+27
+],
+"p": [
+57,
+58,
+62
+],
+"q": [
+"**recruit** under-perfused vessels, or **dilate** (distend) the ones already open.",
+"**Nitric oxide relaxes smooth muscle** (\"this I know is on the exam on Friday because Dr."
+]
+},
+"phys_rm_d2_17b": {
+"s": [
+25,
+23
+],
+"p": [
+59
+],
+"q": [
+"When you need more gas exchange, **raising arterial pressure a little opens these vessels**, which is like recruiting new vessels."
+]
+},
+"phys_rm_d2_18a": {
+"s": [
+26
+],
+"p": [
+60
+],
+"q": [
+"if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**."
+]
+},
+"phys_rm_d2_18b": {
+"s": [
+26
+],
+"p": [
+60
+],
+"q": [
+"In most systemic beds, **hypoxia causes dilation**. In the lung, a **hypoxic area constricts**: if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**."
+]
+},
+"phys_rm_d2_19a": {
+"s": [
+26
+],
+"p": [
+60,
+61
+],
+"q": [
+"The problem: if the **whole lung is hypoxic**, the whole lung constricts, resistance rises, and you get **pulmonary hypertension**."
+]
+},
+"phys_rm_d2_19b": {
+"s": [
+26
+],
+"p": [
+61
+],
+"q": [
+"At **altitude**, the whole lung sees low O2 and you get altitude hypoxic vasoconstriction, part of **altitude sickness**."
+]
+},
+"phys_rm_d2_20": {
+"s": [
+27
+],
+"p": [
+62
+],
+"q": [
+"NO is a gas, so it can be **added to inhaled air** to deliver it straight to pulmonary smooth muscle and dilate it: used in the hospital to **treat pulmonary hypertension**."
+]
+},
+"phys_rm_d2_21a": {
+"s": [
+35,
+37
+],
+"p": [
+75,
+77,
+18
+],
+"q": [
+"**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.** It's the important number, because it determines gas exchange."
+]
+},
+"phys_rm_d2_21b": {
+"s": [
+37,
+36
+],
+"p": [
+77
+],
+"q": [
+"**Dead space is unchanged** (150, it's anatomical), so alveolar volume is 850 per breath; 850 × 7.5 ≈ **6,375 mL/min**."
+]
+},
+"phys_rm_d2_21c": {
+"s": [
+38
+],
+"p": [
+79
+],
+"q": [
+"**Rapid breathing is very inefficient.** At around 40 breaths/min (hysterical breathing) almost no air reaches the alveoli and CO2 builds up [as spoken]; breathing into a bag raises CO2 and slows the rate."
+]
+},
+"phys_rm_d2_22a": {
+"s": [
+30
+],
+"p": [
+68,
+18
+],
+"q": [
+"A **respirator's long connecting tube is dead space** too, and respirators have to allow for it."
+]
+},
+"phys_rm_d2_22b": {
+"s": [
+35,
+30
+],
+"p": [
+75,
+68
+],
+"q": [
+"**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.** It's the important number, because it determines gas exchange."
+]
+},
+"phys_rm_d2_23a": {
+"s": [
+33,
+34
+],
+"p": [
+72,
+68
+],
+"q": [
+"**ventilation without gas exchange is dead space**."
+]
+},
+"phys_rm_d2_23b": {
+"s": [
+33,
+34
+],
+"p": [
+72,
+68
+],
+"q": [
+"Normally **physiological = anatomical**; you can't change the volume of the trachea and bronchi."
+]
+},
+"phys_rm_d2_24": {
+"s": [
+34
+],
+"p": [
+73
+],
+"q": [
+"Air left in the dead space at the end of inspiration is atmospheric air, with essentially **zero CO2**."
+]
+},
+"phys_rm_d2_25a": {
+"s": [
+41,
+42
+],
+"p": [
+81,
+82,
+83
+],
+"q": [
+"**Big airways with high velocity are more likely to be turbulent.** Normally there's almost no turbulence, so the lungs are quiet."
+]
+},
+"phys_rm_d2_25b": {
+"s": [
+41,
+42
+],
+"p": [
+81
+],
+"q": [
+"With a bad cold or the flu, **fluid narrows the airways, velocity goes up, and you get turbulence** and breath sounds."
+]
+},
+"phys_rm_d2_25c": {
+"s": [
+41
+],
+"p": [
+81
+],
+"q": [
+"**Big airways with high velocity are more likely to be turbulent.** Normally there's almost no turbulence, so the lungs are quiet. A stethoscope listens for turbulence, which sets up audible vibrations."
+]
+},
+"phys_rm_d2_26a": {
+"s": [
+41
+],
+"p": [
+82
+],
+"q": [
+"**double the flow and it takes about four times the pressure gradient** (a square function, rule of thumb)."
+]
+},
+"phys_rm_d2_26b": {
+"s": [
+42
+],
+"p": [
+83
+],
+"q": [
+"In the Reynolds number, **velocity and diameter** are the things that change; we don't change air **density or viscosity** meaningfully, except **heliox** (helium-oxygen mixture) in the hospital, which lowers density and reduces turbulence."
+]
+},
+"phys_rm_d2_27": {
+"s": [
+40
+],
+"p": [
+86
+],
+"q": [
+"The slide also plots **conductance**, the reciprocal of resistance, which rises with lung volume and is roughly linear."
+]
+},
+"phys_rm_d2_28": {
+"s": [
+40
+],
+"p": [
+84,
+45
+],
+"q": [
+"Airway resistance depends mainly on **1/radius⁴** (**Poiseuille's equation**)."
+]
+},
+"phys_rm_d2_29a": {
+"s": [
+45
+],
+"p": [
+90,
+93,
+95,
+96
+],
+"q": [
+"**Before inspiration, at the end of inspiration and at the end of expiration, alveolar pressure equals atmospheric.** \"This is really a key point..."
+]
+},
+"phys_rm_d2_29b": {
+"s": [
+45,
+44
+],
+"p": [
+88
+],
+"q": [
+"How do we know? At the end of inspiration **airflow is zero**, and zero flow means zero gradient."
+]
+},
+"phys_rm_d2_29c": {
+"s": [
+45
+],
+"p": [
+95
+],
+"q": [
+"At the end of inspiration the inspiratory muscles are **held**, not contracted more, so volume stays up while pressure returns to 0."
+]
+},
+"phys_rm_d2_30a": {
+"s": [
+46
+],
+"p": [
+98
+],
+"q": [
+"**Larger distension, larger tidal volume.** The flow traces at rest and with bigger tidal volumes (mild exercise) are **symmetrical**: everything that comes in has to go out, or you'd blow up or collapse."
+]
+},
+"phys_rm_d2_30b": {
+"s": [
+46
+],
+"p": [
+98
+],
+"q": [
+"There are **two ways to distend the lung: lower the pressure outside, or raise the pressure inside** (more on Thursday)."
+]
+},
+"phys_rm_d2_31a": {
+"s": [
+45,
+43
+],
+"p": [
+93,
+88
+],
+"q": [
+"starts at 0, goes **negative during inspiration**, **most negative about halfway through inspiration** (only about **1 cm H2O**), back to 0 at the end of inspiration; positive during expiration, then back to 0.",
+"**It doesn't take much of a gradient**, about **2 mmHg**, because airway resistance is so low."
+]
+},
+"phys_rm_d2_31b": {
+"s": [
+44
+],
+"p": [
+88
+],
+"q": [
+"**It doesn't take much of a gradient**, about **2 mmHg**, because airway resistance is so low."
+]
+},
+"phys_rm_d2_32": {
+"s": [
+44
+],
+"p": [
+89
+],
+"q": [
+"That compresses the alveoli, pressure goes **above atmospheric**, and air flows out. As air leaves, the pressure comes back to 760."
+]
+},
+"phys_rm_d3_01a": {
+"s": [
+35,
+36,
+38
+],
+"p": [
+75,
+79
+],
+"q": [
+"**Alveolar ventilation is tidal volume minus dead space, times breaths per minute.** It's the important number, because it determines gas exchange."
+]
+},
+"phys_rm_d3_01b": {
+"s": [
+30,
+35
+],
+"p": [
+68,
+18
+],
+"q": [
+"A **respirator's long connecting tube is dead space** too, and respirators have to allow for it."
+]
+},
+"phys_rm_d3_01c": {
+"s": [
+38,
+36
+],
+"p": [
+79
+],
+"q": [
+"**Rapid breathing is very inefficient.** At around 40 breaths/min (hysterical breathing) almost no air reaches the alveoli and CO2 builds up [as spoken]; breathing into a bag raises CO2 and slows the rate."
+]
+},
+"phys_rm_d3_01d": {
+"s": [
+37
+],
+"p": [
+77,
+78
+],
+"q": [
+"[He said \"6300\".] Total ventilation the same, **alveolar ventilation up**. Slow deep breathing is more efficient for gas exchange.",
+"More efficient for gas exchange, much **less efficient for work**."
+]
+},
+"phys_rm_d3_02a": {
+"s": [
+33,
+34
+],
+"p": [
+72,
+73
+],
+"q": [
+"Example: a **clot lodges in the blood supply** around some alveoli; they still get air, but there's no exchange with blood, so they've become dead space."
+]
+},
+"phys_rm_d3_02b": {
+"s": [
+33,
+34
+],
+"p": [
+72,
+68
+],
+"q": [
+"With **alveolar dead space** (alveoli ventilated but not participating), **physiological dead space is greater than anatomical**. Example: a **clot lodges in the blood supply** around some alveoli; they still get air, but there's no exchange with blood, so they've become dead space."
+]
+},
+"phys_rm_d3_02c": {
+"s": [
+30,
+34
+],
+"p": [
+68,
+73
+],
+"q": [
+"Mixing it with alveolar gas lowers the average expired CO2. Measuring expired CO2 and blood CO2 gives the **ratio of dead space to tidal volume**; tidal volume is easy to measure, so you get dead space."
+]
+},
+"phys_rm_d3_03a": {
+"s": [
+26
+],
+"p": [
+60
+],
+"q": [
+"if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**."
+]
+},
+"phys_rm_d3_03b": {
+"s": [
+26
+],
+"p": [
+61
+],
+"q": [
+"if the **whole lung is hypoxic**, the whole lung constricts, resistance rises, and you get **pulmonary hypertension**."
+]
+},
+"phys_rm_d3_03c": {
+"s": [
+26
+],
+"p": [
+60,
+61
+],
+"q": [
+"if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**.",
+"The problem: if the **whole lung is hypoxic**, the whole lung constricts, resistance rises, and you get **pulmonary hypertension**."
+]
+},
+"phys_rm_d3_04a": {
+"s": [
+27
+],
+"p": [
+62
+],
+"q": [
+"used in the hospital to **treat pulmonary hypertension**."
+]
+},
+"phys_rm_d3_04b": {
+"s": [
+26
+],
+"p": [
+60,
+61
+],
+"q": [
+"In the lung, a **hypoxic area constricts**: if an alveolus isn't working we don't want to send blood there; we **shunt blood to better-ventilated areas**."
+]
+},
+"phys_rm_d3_04c": {
+"s": [
+27
+],
+"p": [
+62
+],
+"q": [
+"NO is a gas, so it can be **added to inhaled air** to deliver it straight to pulmonary smooth muscle and dilate it: used in the hospital to **treat pulmonary hypertension**."
+]
+},
+"phys_rm_d3_05a": {
+"s": [
+23
+],
+"p": [
+47,
+57
+],
+"q": [
+"Both happen in the lung; recruitment improves perfusion especially near the apex."
+]
+},
+"phys_rm_d3_05b": {
+"s": [
+23,
+25
+],
+"p": [
+57,
+59,
+47
+],
+"q": [
+"Both happen in the lung; recruitment improves perfusion especially near the apex.",
+"When you need more gas exchange, **raising arterial pressure a little opens these vessels**, which is like recruiting new vessels."
+]
+},
+"phys_rm_d3_05c": {
+"s": [
+23,
+17
+],
+"p": [
+47,
+45
+],
+"q": [
+"Because the lungs are very compliant (low elastance), increasing flow raises pressure a little, the vessels **dilate passively**, and resistance falls: almost autoregulatory."
+]
+},
+"phys_rm_d3_05d": {
+"s": [
+23
+],
+"p": [
+47
+],
+"q": [
+"almost autoregulatory."
+]
+},
+"phys_rm_d3_06a": {
+"s": [
+24,
+40
+],
+"p": [
+58,
+86
+],
+"q": [
+"**as lung volume increases, airway resistance decreases**; expanding the chest stretches the airways open.",
+"Inspiring expands the alveoli, which **compresses the capillaries around them**, so resistance goes up."
+]
+},
+"phys_rm_d3_06b": {
+"s": [
+24,
+40
+],
+"p": [
+58,
+86
+],
+"q": [
+"Forcing air out makes the alveoli smaller, which removes that compression but **increases compression on the vessels leading into and out of the capillaries** (small arterioles and venules), so resistance goes up again."
+]
+},
+"phys_rm_d3_06c": {
+"s": [
+24,
+40
+],
+"p": [
+58,
+86
+],
+"q": [
+"The sweet spot, **minimum pulmonary vascular resistance, is at functional residual capacity**, where you end a passive breath."
+]
+},
+"phys_rm_d3_07a": {
+"s": [
+25,
+23
+],
+"p": [
+59,
+46
+],
+"q": [
+"When you need more gas exchange, **raising arterial pressure a little opens these vessels**, which is like recruiting new vessels."
+]
+},
+"phys_rm_d3_07b": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Because pulmonary pressures are so low (maximum only about 25), the **height of lung tissue above the heart becomes significant**."
+]
+},
+"phys_rm_d3_07c": {
+"s": [
+25
+],
+"p": [
+59
+],
+"q": [
+"Higher up the hydrostatic pressure is much less; high enough, **alveolar pressure (atmospheric) exceeds arterial and venous pressure and the vessels collapse**, so flow at the apex is quite low."
+]
+},
+"phys_rm_d3_08a": {
+"s": [
+41
+],
+"p": [
+81,
+82
+],
+"q": [
+"You don't need more oxygen; you need a bigger gradient to move the same air."
+]
+},
+"phys_rm_d3_08b": {
+"s": [
+42
+],
+"p": [
+83,
+82
+],
+"q": [
+"In the Reynolds number, **velocity and diameter** are the things that change; we don't change air **density or viscosity** meaningfully, except **heliox** (helium-oxygen mixture) in the hospital, which lowers density and reduces turbulence."
+]
+},
+"phys_rm_d3_08c": {
+"s": [
+41
+],
+"p": [
+82
+],
+"q": [
+"**double the flow and it takes about four times the pressure gradient** (a square function, rule of thumb)."
+]
+},
+"phys_rm_d3_08d": {
+"s": [
+41,
+39
+],
+"p": [
+83,
+80
+],
+"q": [
+"Any change in diameter changes cross-sectional area by the square (πr²), so small decreases in diameter raise velocity a lot."
+]
+},
+"phys_rm_d3_09a": {
+"s": [
+15,
+40
+],
+"p": [
+22,
+42
+],
+"q": [
+"**Asthma is obstructive**: nothing wrong with the lungs per se, it's an airway resistance problem.",
+"So **the time to expire is primarily a measure of airway resistance**. The total volume moved gives an idea of **restrictive** disease; **the rate of forced expiration gives an idea of obstructive** disease."
+]
+},
+"phys_rm_d3_09b": {
+"s": [
+40,
+15
+],
+"p": [
+85,
+42
+],
+"q": [
+"An asthma inhaler holds **albuterol**, a sympathetic (sympathomimetic) **bronchodilator**. Other drugs: take pharmacology."
+]
+},
+"phys_rm_d3_09c": {
+"s": [
+40
+],
+"p": [
+84,
+45
+],
+"q": [
+"Airway resistance depends mainly on **1/radius⁴** (**Poiseuille's equation**)."
+]
+},
+"phys_rm_d3_10a": {
+"s": [
+15,
+14
+],
+"p": [
+39,
+43,
+41
+],
+"q": [
+"**Not measurable by spirometry** (includes RV)."
+]
+},
+"phys_rm_d3_10b": {
+"s": [
+15
+],
+"p": [
+42
+],
+"q": [
+"\"This would be question 22 on the exam Friday, I think.\" The pressure gradient for expiration is essentially fixed: you can't exceed a certain value however hard you try, because, as with venous return, overdoing it just collapses the airways."
+]
+},
+"phys_rm_d3_10c": {
+"s": [
+15
+],
+"p": [
+42,
+22
+],
+"q": [
+"The total volume moved gives an idea of **restrictive** disease; **the rate of forced expiration gives an idea of obstructive** disease."
+]
+},
+"phys_rm_d3_11a": {
+"s": [
+15,
+14
+],
+"p": [
+38,
+33
+],
+"q": [
+"**A spirometer cannot measure FRC**, because it includes residual volume."
+]
+},
+"phys_rm_d3_11b": {
+"s": [
+14
+],
+"p": [
+40,
+36,
+37
+],
+"q": [
+"**Inspiratory capacity (IC) = VT + IRV**: the total amount you can breathe in."
+]
+},
+"phys_rm_d3_11c": {
+"s": [
+13,
+15
+],
+"p": [
+33,
+31,
+41
+],
+"q": [
+"**We cannot measure residual volume** with a spirometer.",
+"In disease, residual volume can change (lungs become very stiff, highly elastant), and total lung capacity can change: **in emphysema the chest wall and lungs become very compliant** (non-elastic) and stretch out."
+]
+},
+"phys_rm_d3_12a": {
+"s": [
+20,
+6
+],
+"p": [
+48,
+10
+],
+"q": [
+"The pulmonary and systemic circulations are **in series**, so anything that interferes with the right ventricle eventually affects the left; pulmonary obstruction and congestion back up."
+]
+},
+"phys_rm_d3_12b": {
+"s": [
+20
+],
+"p": [
+48
+],
+"q": [
+"The pulmonary and systemic circulations are **in series**, so anything that interferes with the right ventricle eventually affects the left; pulmonary obstruction and congestion back up."
+]
+},
+"phys_rm_d3_12c": {
+"s": [
+20,
+33
+],
+"p": [
+48,
+72,
+46
+],
+"q": [
+"Example: a **clot lodges in the blood supply** around some alveoli; they still get air, but there's no exchange with blood, so they've become dead space.",
+"**Adding parallel pathways always decreases resistance**; how much depends on the resistance of the new pathway."
+]
+},
+"phys_rm_d3_13a": {
+"s": [
+19
+],
+"p": [
+51,
+50
+],
+"q": [
+"Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm_d3_13b": {
+"s": [
+17,
+19
+],
+"p": [
+45,
+51
+],
+"q": [
+"**flow is proportional to the pressure gradient and inversely proportional to resistance**."
+]
+},
+"phys_rm_d3_13c": {
+"s": [
+17,
+19
+],
+"p": [
+45,
+51
+],
+"q": [
+"Resistance = pressure gradient / flow, same flow, so **pulmonary vascular resistance is about one-ninth of systemic**."
+]
+},
+"phys_rm_d3_14a": {
+"s": [
+6
+],
+"p": [
+8,
+7
+],
+"q": [
+"A puncture there can suck air into the vasculature. Central venous pressure is usually a little above zero."
+]
+},
+"phys_rm_d3_14b": {
+"s": [
+6
+],
+"p": [
+12
+],
+"q": [
+"It happens in the lung **only because of the anatomy**: the entire blood supply passes through it, so it's the blood's first real chance to meet endothelium."
+]
+},
+"phys_rm_d3_14c": {
+"s": [
+6
+],
+"p": [
+13
+],
+"q": [
+"In extreme conditions they can become rate-limiting."
+]
+},
+"phys_rm_d3_15a": {
+"s": [
+45
+],
+"p": [
+95,
+96,
+88
+],
+"q": [
+"At the end of inspiration the inspiratory muscles are **held**, not contracted more, so volume stays up while pressure returns to 0."
+]
+},
+"phys_rm_d3_15b": {
+"s": [
+46,
+45
+],
+"p": [
+98
+],
+"q": [
+"**Larger distension, larger tidal volume.** The flow traces at rest and with bigger tidal volumes (mild exercise) are **symmetrical**: everything that comes in has to go out, or you'd blow up or collapse."
+]
+},
+"phys_rm_d3_15c": {
+"s": [
+45,
+44
+],
+"p": [
+88,
+64
+],
+"q": [
+"**Airflow is gradient-driven**, just like blood flow."
+]
+},
+"phys_rm_d3_16a": {
+"s": [
+44,
+45
+],
+"p": [
+89,
+90
+],
+"q": [
+"**Quiet expiration is passive**: stop contracting the diaphragm (and any intercostals) and the **elastance (recoil) of the chest wall** brings it back, like a stretched rubber band you simply stop stretching."
+]
+},
+"phys_rm_d3_16b": {
+"s": [
+45,
+44
+],
+"p": [
+90,
+96,
+89
+],
+"q": [
+"**Before inspiration, at the end of inspiration and at the end of expiration, alveolar pressure equals atmospheric.** \"This is really a key point..."
+]
+},
+"phys_rm_d3_16c": {
+"s": [
+46
+],
+"p": [
+98
+],
+"q": [
+"everything that comes in has to go out, or you'd blow up or collapse."
+]
+},
+"phys_rm_d3_17a": {
+"s": [
+47,
+14
+],
+"p": [
+99,
+100,
+40
+],
+"q": [
+"With maximal inspiration and expiration there's no reserve left, and that's the **maximum possible tidal volume**."
+]
+},
+"phys_rm_d3_17b": {
+"s": [
+47,
+35
+],
+"p": [
+99,
+75
+],
+"q": [
+"Don't forget frequency; like heart rate alongside stroke volume."
+]
+},
+"phys_rm_d3_17c": {
+"s": [
+38,
+47
+],
+"p": [
+79,
+78
+],
+"q": [
+"**Rapid breathing is very inefficient.** At around 40 breaths/min (hysterical breathing) almost no air reaches the alveoli and CO2 builds up [as spoken]; breathing into a bag raises CO2 and slows the rate."
+]
+},
+"phys_rm_d3_18a": {
+"s": [
+11,
+44
+],
+"p": [
+28,
+89,
+29
+],
+"q": [
+"**Internal intercostals**: **bring the ribs back down**."
+]
+},
+"phys_rm_d3_18b": {
+"s": [
+10,
+11
+],
+"p": [
+26,
+27,
+29
+],
+"q": [
+"**Diaphragm.** At rest it's the only thing you use. It's **dome-shaped and flattens when it contracts**; losing the dome increases chest volume."
+]
+},
+"phys_rm_d3_18c": {
+"s": [
+10,
+11
+],
+"p": [
+24,
+27
+],
+"q": [
+"Think of a **bucket handle**: raising the handle sweeps out a bigger volume."
+]
+},
+"phys_rm_d3_19a": {
+"s": [
+5
+],
+"p": [
+2
+],
+"q": [
+"But we make CO2 by consuming oxygen, so when we regulate one, we're regulating the other."
+]
+},
+"phys_rm_d3_19b": {
+"s": [
+30
+],
+"p": [
+18
+],
+"q": [
+"If disease or a respirator increases dead space, you have to increase ventilation to compensate. The alveoli are completely surrounded by pulmonary capillaries; that's where O2 comes in and CO2 leaves."
+]
+},
+"phys_rm_d3_19c": {
+"s": [
+5
+],
+"p": [
+3
+],
+"q": [
+"What we're going to see is that **the ventilation to perfusion ratio is the key to lung function**."
+]
+},
+"phys_rm_d1_38": {
+"s": [
+5
+],
+"p": [
+3
+],
+"q": [
+"**the ventilation to perfusion ratio is the key to lung function**"
+]
+}
+}

@@ -1,0 +1,385 @@
+{
+"lecture": "Insulin and Glucagon",
+"paras": [
+{
+"h": "Overview (slides 1-4)",
+"t": "Today we're going to talk about the endocrine pancreas. Before we do that, we're going to talk about why hormonal control of metabolic processes is so necessary. I call the first part integrated metabolism. I'm not going to tell you much biochemistry, but we'll talk about the hormonal responses that maintain the general balance, and then we'll get into insulin and glucagon as specific topics."
+},
+{
+"h": "Overview (slides 1-4)",
+"t": "We'll look at energy sources: how do we meet our energy demands? Then the hormones involved in energy balance. Remember, **we only eat occasionally, but we need energy all the time.** So there's always this coordination between putting things into storage and taking them out. Then we'll look at the specifics of insulin and glucagon."
+},
+{
+"h": "Hormonal regulation of fuel metabolites (slide 5)",
+"t": "Sitting here in this chair, the typical person burns about 1,800 Calories a day. Smaller people burn less and bigger people burn more: your resting energy use depends largely on body size. I want to be a little careful, because lean body mass (muscle) has a higher resting energy consumption than fat mass, but in general bigger people, certainly taller people, use more."
+},
+{
+"h": "Hormonal regulation of fuel metabolites (slide 5)",
+"t": "We use the term **resting metabolic rate** because it's just that. You'll hear the other term, basal metabolic rate. **Basal metabolic rate really is the bare minimum**, as if you were approaching a coma or sleeping. Even sitting here in the chair, you walked in and you have some energy use. So **resting is basically the minimum caloric requirement while being alert and active.**"
+},
+{
+"h": "Hormonal regulation of fuel metabolites (slide 5)",
+"t": "Our total requirement for a day is something like 2,500 Calories. The other 700 Calories account for activity, walking and doing things, and also things like eating: **there is a significant calorie requirement just to digest and absorb food.**"
+},
+{
+"h": "Hormonal regulation of fuel metabolites (slide 5)",
+"t": "**The major dietary source for all of this is carbohydrate.** You can do okay without any fat or protein in the diet for short periods of time, but you have to have carbohydrate for normal metabolism."
+},
+{
+"h": "Hormonal regulation of fuel metabolites (slide 5)",
+"t": "**Fat is our secondary source.** The big difference between fat and carbohydrate is that fat is much more efficient: the energy you can derive from a gram of fat is much greater than from a gram of carbohydrate. But while you can meet essentially all of your energy demands from carbohydrate, **about the best you can do with fat is 70% of your energy demands.** So you always need some carbohydrate."
+},
+{
+"h": "Hormonal regulation of fuel metabolites (slide 5)",
+"t": "**Protein is very expensive as a fuel.** You can't turn amino acids directly into energy sources. **They first have to be converted essentially to carbohydrate, to glucose, and then they can be burned.** If you're starving to death, protein breakdown becomes a big deal, but it has to be an extreme situation like starvation or long-term fasting before proteins are needed as a fuel. You need proteins for other things; normal nutrition certainly requires amino acids for function."
+},
+{
+"h": "Energy balance (slide 6)",
+"t": "This is just the general energy balance. Food comes in from the diet when you eat, and there is also storage of the fuels, in the form of glucose, free fatty acids and some amino acids. We then oxidize those: glycolysis and the Krebs cycle feeding electron transport, oxidative metabolism, which you had in biochemistry."
+},
+{
+"h": "Energy balance (slide 6)",
+"t": "**About 60% or more of the energy you take in actually goes off as heat.** It doesn't produce useful mechanical or chemical work. The other 40% produces ATP, and we need a constant amount of that all the time. Even breathing uses skeletal muscles. That ATP provides for structural integrity, differentiated function, growth and division. Of that, about 60 to 70% is resting use and the other 30 to 40% is movement. We're not going to talk about it here, but if you think about controlling body weight, everybody says all you need is to exercise more. If you're going to consume significantly more, you have to exercise a lot more, because the additional energy consumption is really pretty small."
+},
+{
+"h": "Three forms of energy storage (slide 7)",
+"t": "There are three forms of energy storage. **Glycogen** is the one we think about. **Most glycogen is stored in the liver and in muscle.** If you used all of your glycogen, you could meet your energy demands for about a day. We're not talking a lot."
+},
+{
+"h": "Three forms of energy storage (slide 7)",
+"t": "Does anybody here run marathons? There is this whole glycogen loading practice: first you deplete glucose, then you pig out on carbohydrates, and you can actually bring the stores above typical levels, 110% or something like that. The reason you need that is you can't consume only fat. You always need glucose. Normally you can go for about a day, but running at the level of a marathon you go through glycogen really fast. That's number one. Number two, **the glycogen that's in muscle is only a source of energy for that muscle.** **The liver can put glucose into storage and release it back to the circulation**, where it can meet the demands of the brain, the kidneys, the muscle and so on. **But what is stored in the muscle stays in the muscle.**"
+},
+{
+"h": "Three forms of energy storage (slide 7)",
+"t": "The second is **triglyceride, mostly stored in adipose tissue.** It is a much denser form of energy, and **by far it is the largest reservoir.** When you get tired, it's not because you ran out of fuel. **It's because you ran out of the right fuel.** Running your marathon, you might run out of glycogen and get fatigued, but you still have a lot of fuel. Some of us have a larger triglyceride store than others, but even a very lean person probably has several weeks' worth of energy. Because they can't burn only fat, they'll begin to break down protein and turn some of that into glucose, and that's how they make up the deficit."
+},
+{
+"h": "Three forms of energy storage (slide 7)",
+"t": "That's the role of the last one, **protein. It is a very large reservoir, but very costly.** When people die of starvation, what do they actually die of? Respiratory failure. If you start breaking down the proteins in your diaphragm and chest muscles, you can't breathe. So breaking down muscle really is a last effort to meet your energy demands."
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "So the key thing is that we need glucose. **Glucose is the most important fuel and the most tightly regulated.** The glucose we're talking about is in the extracellular space, and it eventually has to be supplied by the diet; de novo synthesis of glucose is not an efficient mechanism. **Some tissues, like the central nervous system and red blood cells, have an obligatory requirement for glucose. They can't consume fat, so they always need a source.** If you don't have sufficient glucose in the blood, you go into a coma, and this happens quite fast. If you interrupt blood supply to the brain, you faint in seconds, and the main thing is you're not supplying glucose to meet the demands."
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "During the digestive phase, the rest of the glucose goes into one of three places: **skeletal muscle, the liver and adipocytes.** **We can turn glucose into fat. We can't turn fat into glucose.** Once you break glucose down because you had excess over needs and turn it into fat, it stays as fatty acid. So free fatty acids are not a source of glucose. In both skeletal muscle and the liver, the excess glucose is converted into glycogen. The liver can also turn some glucose into triglyceride, and these form the major storage depots."
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "**In adipose tissue, glucose itself is also required, because you store fat as a triglyceride.** You have a three-carbon backbone that you attach the free fatty acids to, and **that three-carbon glycerol comes from glucose.** When you want to use it, you break the triglyceride down and release the free fatty acids to the circulation, with a little glycerol that can be consumed. Interestingly, **the adipose tissue can't take up free glycerol; it has to start with glucose.**"
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "Now the fasting phase. I'm not talking about days, just the post-absorptive phase: from a couple of hours after a meal until the next one is all part of fasting. We have sort of the reverse going on. We still need glucose to meet the demands of red blood cells. **Red blood cells don't have mitochondria, so they only use glycolysis.** It also meets the demands of the central nervous system. So the question is where the glucose comes from now. It's not coming from the diet. **It's coming from the liver.** It can be derived from converting amino acids, an expensive process metabolically, but **most of it is supplied from glycogen stores in the liver.** The liver has very little fat stored; a fatty liver is a clear sign of a metabolic disorder. **We convert mostly glycogen into glucose 6-phosphate, and a phosphatase takes the phosphate off and releases glucose back into the circulation.**"
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "**In skeletal muscle there is no release of glucose 6-phosphate.** **There is no phosphatase in skeletal muscle that can convert glucose 6-phosphate to glucose**, so it can't cross the cell membrane. Muscle can break down protein and release some amino acids, but that is a dire situation, a week of fasting or something. **Those amino acids can then be delivered to the liver and turned into glucose.**"
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "**Adipose tissue becomes a major source during the fasting phase.** Triglycerides are turned back into free fatty acids, which can be taken up by the liver or go directly into skeletal muscle and be oxidized through beta oxidation into the citric acid cycle. Free fatty acids can only be consumed oxidatively, which requires oxygen. You can think of adipose tissue as **glucose sparing: the more free fatty acid you can use, the less glucose you need**, so you spare the reserves. When you're running a marathon, one strategy is to use as much fat as possible to conserve glycogen as long as possible."
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "I have a great story about true fatigue. In an Olympic marathon, maybe in the early 1980s, a runner in about 15th place came back into the stadium for the final lap, the crowd went wild, and he broke into a faster trot. About 200 meters from the finish line he collapsed: **true fatigue, unable to make a voluntary contraction.** **You only have enough glucose for about 10 or 20 seconds of sprint**, and he had been running for two hours with almost no glycogen left, using mostly free fatty acids. Another runner a few meters behind stopped, helped him to his feet, and they crossed the line together. The consequence? Both were disqualified, one for getting help and the other for giving it. [Editor's note: an aside; the point is that a glycogen-depleted runner can't sprint.] That's one of the biggest mistakes people make: they see the finish line and break into a sprint with no glycogen stores left."
+},
+{
+"h": "Essential requirements for glucose (slides 8-10)",
+"t": "So free fatty acids are really good, because they reduce the requirement for so much glucose, and the brain, red blood cells and some other tissues have an obligatory requirement for glucose."
+},
+{
+"h": "Anabolic and catabolic hormones (slides 11-12)",
+"t": "There are two processes. **One is anabolic: putting things into storage and building up the supplies. That is mostly effected by insulin.** The other side is **catabolic: taking fuel out of stores.** On that side, first of all, we can decrease insulin, so we stop storing, which helps supply. But even more, **we have a lot of redundancy on the catabolic side. Insulin is all by itself on the anabolic side.** So it is not surprising that **disorders of insulin are severe. We call those disorders diabetes, and diabetes is so serious because there's no redundancy.** We need insulin to direct the normal storage of fuel. On the other side, if you lack growth hormone, you put greater dependence on epinephrine and the others. In fact, lacking growth hormone gives something like a 5 or 10% decrease in exercise tolerance, a very small effect."
+},
+{
+"h": "Anabolic and catabolic hormones (slides 11-12)",
+"t": "On the catabolic side we have glucagon, which we'll do today, epinephrine, which you'll hear about tomorrow in the adrenal lecture, growth hormone, which we already talked about, and cortisol from the adrenal gland and thyroid hormone. **Cortisol and thyroid hormone really have permissive roles.**"
+},
+{
+"h": "Anabolic and catabolic hormones (slides 11-12)",
+"t": "So **the dominant regulator is insulin.** The others are good and they help out, but you have to have insulin. **Insulin responds to increases in glucose, when it's released and puts things into storage, but it also responds to a decrease in glucose, when its levels go down.** **The decrease in storage can be just as important as the hormones promoting release from storage.** As the quote on the slide says, insulin effects encourage the synthesis of carbohydrate, fat and protein, so **insulin can be considered an anabolic hormone.**"
+},
+{
+"h": "Glucagon, epinephrine and growth hormone (slides 13-15)",
+"t": "**Glucagon is the counterregulator of insulin. Insulin is increased when glucose goes up; glucagon is increased when glucose goes down.** So they are counter-regulatory. **Insulin protects against hyperglycemia; glucagon protects against hypoglycemia.** What's the first thing measured if you're diabetic and have inappropriate insulin? They take a blood sample and measure your glucose. **When you lose insulin, the first thing we look for is excess glucose.**"
+},
+{
+"h": "Glucagon, epinephrine and growth hormone (slides 13-15)",
+"t": "**Glucagon acts almost exclusively on the liver.** While insulin works on skeletal muscle, adipose tissue and the liver, glucagon is restricted to the liver. That's not surprising: the liver stores glycogen and releases glucose, and that's what glucagon drives. It has some other actions we'll talk about, but at the end of the day **glucagon increases plasma glucose.**"
+},
+{
+"h": "Glucagon, epinephrine and growth hormone (slides 13-15)",
+"t": "Then there is epinephrine. What does epinephrine do in the heart? Makes it more better, the technical term we physiologists use. **Epinephrine is important in exercise and stress. It acts on muscle and adipose tissue, and it stimulates glycogen breakdown.** How good is it to release glucose from the liver if you can't get it to the active skeletal muscle? Not that useful. **The beauty of epinephrine is that it not only promotes the metabolic release of glucose, it speeds up the delivery system.** Glucose is delivered by bulk flow, and epinephrine increases heart contractile force and rate. **So the catecholamines supply the substrate and get it to where it's needed.** Epinephrine comes from the adrenal gland; norepinephrine is mostly from nerves. **It stimulates fat breakdown as well, which is glucose sparing, and it stimulates delivery, mostly by increasing cardiac output.**"
+},
+{
+"h": "Glucagon, epinephrine and growth hormone (slides 13-15)",
+"t": "**Growth hormone increases lean body mass**, as we talked about, and the biggest part of that is through IGF-1 promoting uptake, so it is mostly anabolic, although it does supply free fatty acids. **The other part is that it decreases insulin sensitivity.** You'd say that can't be good. But think about skeletal muscle: the only time we need extra glucose uptake is when muscles are active, exercising. Sitting in this chair you don't need much. What's clever is that **exercise stimulates glucose uptake independent of insulin**, by a different mechanism. **So growth hormone doesn't affect the active muscle, but it prevents the sedentary muscles in the body from taking up excess glucose.** That is a glucose-sparing effect. **It doesn't affect the brain, because the brain is not sensitive to insulin to begin with.**"
+},
+{
+"h": "Glucagon, epinephrine and growth hormone (slides 13-15)",
+"t": "There are also renal metabolic effects I won't go into much. **Growth hormone can stimulate the kidney to produce ammonia.** What do you use ammonia for in the kidney? It's a way to trap hydrogen, as a buffer. You generate the ammonia from amino acids, and **the byproduct of breaking down the amino acid is alpha-ketoglutarate, essentially a glucose precursor. So in the process of combating acidosis, glucose is a byproduct.** In severe fasting I think it can produce maybe 30% of the glucose that enters the blood."
+},
+{
+"h": "Cortisol and thyroid hormone (slides 16-17)",
+"t": "**Cortisol from the adrenal gland is absolutely essential for life: 24 hours without cortisol and you are dead.** But it doesn't have to go up. **It is permissive: it allows other factors, including hormones, to have their normal action.** Remember, cortisol is a steroid that acts in the nucleus. Basically **it promotes gluconeogenesis in the liver**; it's also called a glucocorticoid because of that. **By itself cortisol doesn't do much, but if cortisol is present, epinephrine and glucagon have something like 10 times their effect alone.** It also promotes the breakdown of protein, again in severe stress; the body interprets long-term fasting as a stress. [Editor's note: he mentioned the \"buffalo hump\" fat redistribution of cortisol excess for the adrenal lecture.]"
+},
+{
+"h": "Cortisol and thyroid hormone (slides 16-17)",
+"t": "**Thyroid hormone is a lot like cortisol: it is also permissive.** If you were going to assign one metabolic role to thyroid hormone, **it is the major determinant of your basal metabolic rate.** It sets up the baseline cellular metabolism that these other things act on."
+},
+{
+"h": "Hormone interactions (slide 18)",
+"t": "This is what I mean by hormone interactions and permissive. Three hormones, epinephrine, glucagon and cortisol, are given one at a time, two at a time, and then all three. **Cortisol alone doesn't do much: a pretty small increase in plasma glucose.** **Glucagon gives an immediate rise that fades a little over time, because it takes glucose almost completely from glycogen stores.** Epinephrine I would have thought would go straight up, but it takes time, and it produces a significant rise."
+},
+{
+"h": "Hormone interactions (slide 18)",
+"t": "**If you add glucagon and epinephrine together, that curve is really just the sum of the two:** the rapid part dominated by glucagon, then the slower part, a sustained and fairly quick response. Now what happens if you put all three together? **This is way more than the sum of the three. That's the potentiated response, a synergistic one.** People say that cortisol puts the enzymes in place, and then the other hormones activate them. So you get a greatly potentiated response."
+},
+{
+"h": "Fuel stores and energy expenditure (slides 19-20)",
+"t": "**I do not want you to memorize any of these numbers**, but just to give you an idea: **adipose triglycerides are by far the largest store in the body.** Glycogen is pretty big in muscle, but remember we can't get it out of the muscle. On triglyceride alone you could sustain walking for 15,000 minutes. You could run at the level of a marathon for about 4,000 minutes. A world-class marathon is a little over two hours. **So you don't normally run out of fuel. You run out of the right fuel, because the liver only has enough stores to meet the demands for about 20 minutes** at marathon pace. That's what we're trying to preserve, and we spare it by consuming more and more free fatty acids. **Within the skeletal muscle itself you have about an hour's worth of stored glycogen.** This is why you do glycogen loading: first deplete the glycogen by eating no carbohydrate, then a day or two before, pig out on pasta, and you get a greater glycogen store. **The glucose in your plasma is pretty wimpy: you couldn't make it a minute on it.** So the key is that we have to coordinate all of these stores, and that is the role of the hormones."
+},
+{
+"h": "Fuel stores and energy expenditure (slides 19-20)",
+"t": "Energy expenditure is really not very different in males and females. What's different is the size of the person; normalized, they're similar for the same activity. Not surprisingly, the highest levels of metabolism occur in activities like cross-country skiing and swimming, where heat dissipation is relatively easy. Remember, 60% of the energy goes off as heat, and a lot of people think that what limits exercise for most people is getting rid of that excess heat. It's much better to run a marathon on a 10 °C day than on a 27 °C day [Editor's note: he said 50 and 80 degrees Fahrenheit], when you can't get rid of the heat and heat exhaustion sets in."
+},
+{
+"h": "Exercise: plasma glucose and insulin (slides 21-23)",
+"t": "Again males and females, no difference. They are exercising at about 60% of VO₂ max [Editor's note: the slide says 50%], which for those of us who don't exercise much is pretty intense, about the maximum you can sustain for long periods. **Notice that plasma glucose is rock solid.** You might say it's stable because you're not using glucose, but intuitively we know we're using much more. **What this tells us is that when we remove glucose, we have to put it back. Glucose is the homeostatic variable here: we maintain it within very narrow limits**, and we have all these hormones to do that."
+},
+{
+"h": "Exercise: plasma glucose and insulin (slides 21-23)",
+"t": "Now plasma insulin in the same exercise: **pretty shortly after you start exercising, insulin levels go down.** **A fall in insulin can be just as important as a rise in glucagon or epinephrine.** We are stopping the anabolic process, the storage, and that allows the glucose that's released to meet energy demands. So put the two together: **glucose levels are very stable, and insulin levels are actually decreasing.**"
+},
+{
+"h": "Exercise: plasma glucose and insulin (slides 21-23)",
+"t": "By the way, how do you increase cardiac output in exercise? Even more than epinephrine, the sympathetics: they vasoconstrict, they stimulate the heart. And we'll see that **sympathetics inhibit insulin, through alpha-adrenergic receptors.** Great system."
+},
+{
+"h": "Meeting energy needs (slides 24-25)",
+"t": "**The body meets energy demands by regulating the expenditure of energy.** **If you do only fat metabolism, at best you can get about 50% of maximal intensity.** Apparently running fat through oxidative phosphorylation at maximum demand requires the presence of glucose."
+},
+{
+"h": "Meeting energy needs (slides 24-25)",
+"t": "**You have to be careful about taking in glucose while running, because that increase in glucose can stimulate insulin release. If you stimulate insulin release, you stop releasing the energy stores and start being anabolic.** Elite runners used to try eating glucose as they ran, and it made things worse, not better. Then somebody said, I'll use fructose, because fructose doesn't stimulate insulin much. **But fructose leaves the gut, goes right into the liver, and comes out the other side as glucose**, so that didn't work. It does help to take in glucose while you're running, but **you have to moderate it: replace what you use without stimulating insulin.**"
+},
+{
+"h": "Meeting energy needs (slides 24-25)",
+"t": "**Muscle fatigue is the inability to produce a voluntary contraction.** Interestingly, in fatigue you're not totally out. In some old studies, a man rode a bicycle ergometer to fatigue, and when they stimulated the muscle electrically, it still contracted. So fatigue may well involve the central nervous system or something like the neuromuscular junction. **But the onset of fatigue correlates with the fall in muscle glycogen.**"
+},
+{
+"h": "Nutrient repletion (slide 26)",
+"t": "When you finish any of these races, the problem is how to get the stores back. This slide shows intramuscular lipid, the fatty acids stored within the muscle cell, and glycogen. After exercise the levels are low; they've been depleted, which is how you met the demands of exercise. **The trick is how to replete them, and this process is also directed by hormones**, for glycogen as well as fat, on a high-fat or low-fat diet, trained or untrained. All I want you to understand is that in all of these conditions you have to replete the stores you used up, and **this repletion, just like meeting the demands, is hormone driven. After you stop exercising, the role of the hormones is not over.**"
+},
+{
+"h": "The endocrine pancreas and the islets (slides 27-28)",
+"t": "Hopefully I've convinced you that you need hormones to coordinate storage and release. That brings us to the endocrine pancreas. There are two functions of the pancreas, endocrine and exocrine. The exocrine actions are mostly with the digestive tract, which you'll learn about in GI physiology. **The endocrine functions are carried out by the islets of Langerhans.**"
+},
+{
+"h": "The endocrine pancreas and the islets (slides 27-28)",
+"t": "There are four major cell types. **The alpha cells produce glucagon, the beta cells produce insulin, the delta cells produce somatostatin, and the F cells produce pancreatic polypeptide.** [Editor's note: he said \"gamma cell\" for somatostatin and was unsure of the PP cell's letter; the slide gives δ-cell and F-cell.] I don't really know what pancreatic polypeptide does, so I'm not going to talk about it. Somatostatin I'll say very little about. **Somatostatin is inhibitory**: in the gut, in the central nervous system, and on growth hormone, as you know. **It probably acts within the islets to balance out the glucagon and insulin.**"
+},
+{
+"h": "The endocrine pancreas and the islets (slides 27-28)",
+"t": "These pictures were done in rats, where the islets are really organized: mostly beta cells with the alpha cells lined up on the outside. One of the lessons we learned is that humans are not rats. **In humans, the alpha cells are intermixed with the beta cells**, and one of the reasons is that **the alpha cells with glucagon and the beta cells with insulin interact with one another.** **Insulin inhibits glucagon:** if you have enough insulin released to put things in storage, you don't need glucagon making even more glucose. **And glucagon stimulates insulin.** That seems unfair, but **glucagon acts only on the liver, so in the liver, with both glucagon and insulin, you get the glucagon effects, and in the periphery you get the insulin effects.** So say you sprinted over to class and depleted the glycogen in your skeletal muscle. Glucagon takes some glycogen out of the liver, it also stimulates insulin, and the insulin puts the glucose into the skeletal muscle. It often seems non-intuitive."
+},
+{
+"h": "Circulating forms (slide 29)",
+"t": "**Most insulin circulates as a monomer, the active form.** It can combine into dimers and hexamers. I only put this in because it becomes really important in pharmacology: **these different forms have different half-lives in the body.** If you need insulin replacement, you don't want a shot every five minutes; you want one injection that releases over a long period. Nowadays a lot of it is done with an insulin pump, and with continuous glucose monitors connected to the pump, so the treatment mimics the physiology to some degree. The old problem was timing: physiologically glucose rises and then insulin is released, but with injections you take the insulin and then you have to eat. Mimicking the physiological release is the goal of the pharmacology."
+},
+{
+"h": "Synthesis and C-peptide (slides 30-31)",
+"t": "**Insulin is synthesized as a big long polypeptide, a typical peptide, and packaged into secretory granules. In the granules the connecting peptide, the C-peptide, is clipped off.** That's important, because it means **the secretory granule holds free insulin and C-peptide, released together. So we can use C-peptide as a surrogate for measuring insulin secretion.** Why bother, why not just measure insulin? **Often you want to know how much insulin the body itself is producing. If someone is taking insulin injections, monitoring C-peptide separates their own production and release from the injected insulin.**"
+},
+{
+"h": "Synthesis and C-peptide (slides 30-31)",
+"t": "Insulin secretion is controlled by nutrients, other hormones and sympathetic nerves, through a cAMP and calcium process in the beta cell. **The venous outflow from the pancreas is directed right to the liver, so the liver is exposed to much higher insulin levels than the general circulation.** That's good: the liver is the metabolic center governing all these processes. **In the liver, something like 50% of the insulin is extracted on a single pass, but almost none of the C-peptide is removed.** **So measuring C-peptide in plasma gives a better idea of how much insulin was actually secreted.** Also, I believe **the half-life of C-peptide is longer than that of insulin.** And insulin secretion is biphasic, so a single blood sample can catch the peak or the trough, whereas **C-peptide gives a much more uniform picture.**"
+},
+{
+"h": "The beta cell: glucose and the K-ATP channel (slides 32-33)",
+"t": "**Glucose is the primary stimulator of insulin secretion.** Lots of other factors modify it. Glucose enters the beta cell and is metabolized. **The glucose transporter here is a very high Km transporter, which for our purposes means the beta cell is ideally set up to monitor plasma glucose: if plasma glucose goes up, entry into the cell goes up**, and it starts the process. [Editor's note: the slides name it GLUT-2, insulin-independent; the recording garbled \"high Km\".] **The metabolism of glucose produces ATP, which acts on a specific potassium channel, which leads to a rise in calcium, and the preformed storage granules fuse with the plasma membrane and undergo exocytosis.** So at the end of the day, **in the beta cell, the uptake of glucose and its metabolism is the major controller of insulin secretion.**"
+},
+{
+"h": "The beta cell: glucose and the K-ATP channel (slides 32-33)",
+"t": "This slide has lots of pretty colors; don't get freaked out. Glucose goes into the cell, gets phosphorylated and metabolized as in glycolysis, and **the ATP produced binds the potassium channel and inhibits it.** Why is the inside of a cell normally negative? **At rest, potassium is leaving the cell. That potassium conductance keeps it polarized. If I shut off that channel, the cell can no longer stay polarized and begins to depolarize, and the depolarization opens voltage-dependent calcium channels. As calcium comes in, that triggers exocytosis.** Voilà, insulin release."
+},
+{
+"h": "The beta cell: glucose and the K-ATP channel (slides 32-33)",
+"t": "Why torture you with all that? **One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.** That was one of the first treatments."
+},
+{
+"h": "Incretins and GLP-1 (slides 33-35)",
+"t": "There are lots of other factors, and the big ones we hear about are the **incretins: hormones released by the GI tract** that affect insulin secretion. The hot topic is GLP-1. What do you think GLP-1 is good for? Weight loss. But we're talking about insulin secretion, and insulin promotes the anabolic processes. Why would you take something that promotes weight retention when you're trying to lose weight? We've known about incretins and GLP-1 for 20 years. Then somebody realized that people given GLP-1 don't gain weight, they lose it. **That's because GLP-1 has other actions: it suppresses appetite and promotes satiety, and that's its weight effect.**"
+},
+{
+"h": "Incretins and GLP-1 (slides 33-35)",
+"t": "Notice that **the incretins work through an entirely different pathway, not the direct glucose one.** **The GLP-1 effect on insulin really only occurs in the presence of glucose. It potentiates the glucose effect.**"
+},
+{
+"h": "Incretins and GLP-1 (slides 33-35)",
+"t": "If we've known about it for 20 years, what took so long? **GLP-1 has about a two-minute half-life in blood.** Then somebody figured out they could block **DPP-4, the enzyme that breaks it down**, which got the half-life up to a couple of hours. Then they looked for analogs [Editor's note: one came from Gila monster venom, with about a 7-hour half-life]. The pharmaceutical industry improved the drugs by increasing the half-life, so now there are once-a-week injections and even a pill. So **we have two pathways: the direct glucose pathway, and the potentiating incretin pathway.**"
+},
+{
+"h": "Secondary secretagogues and integrated control (slides 34-35)",
+"t": "This shows all these different factors. **Parasympathetics stimulate insulin release, and sympathetics inhibit it.** **Amino acids also stimulate insulin**, and **insulin promotes amino acid uptake** as part of its anabolic process. **Stress factors tend to inhibit insulin.** The body thinks exercise is a stress, but there's mental stress, emotional stress, cold stress, all of these. **In general this is sympathetic, and it makes insulin go down.**"
+},
+{
+"h": "Secondary secretagogues and integrated control (slides 34-35)",
+"t": "**The number one stimulus is glucose. In the absence of glucose, these other factors don't do as much. Insulin is the hormone of plenty.** When we have excess glucose, the other stimulators are all things associated with a meal: **glucose, amino acids, parasympathetics** (associated with activation of the GI tract, as you'll find out in GI), **GIP** (glucose-dependent insulinotropic polypeptide; the acronym stayed and the name changed) and **GLP-1.** **Glucagon itself stimulates the beta cell.** **The sympathetics inhibit it, so the fall in insulin during exercise is probably sympathetic.** And **insulin inhibits glucagon secretion.** So glucagon stimulates insulin and insulin inhibits glucagon: a counter-regulatory process."
+},
+{
+"h": "Secondary secretagogues and integrated control (slides 34-35)",
+"t": "[Editor's note: a six-minute break followed.]"
+},
+{
+"h": "GLP-1: oral versus intravenous glucose (slides 36-37)",
+"t": "This is GLP-1, the hot topic of today. **We can take glucose in by eating it, orally, or give the same amount IV.** In a glucose tolerance test they give you a big glass of sugary juice to drink. In this experiment the plasma glucose level is controlled to be the same. **With IV glucose we get a fairly wimpy insulin release; with oral glucose, a greatly potentiated response. That is the role of the incretins.** **We need the glucose, but the same glucose gives a much greater response taken orally.** The C-peptide follows the insulin very nicely."
+},
+{
+"h": "GLP-1: oral versus intravenous glucose (slides 36-37)",
+"t": "At the same time, GIP (the other incretin) and GLP-1 are measured, with glucose held constant: **little release when glucose is given IV, but a greatly increased release when it's taken orally.** **The incretins are secreted from the GI tract, so oral ingestion of glucose potentiates insulin.** That's why you have to be careful during a marathon: **glucose taken orally can trigger insulin and shut off release from the stores.**"
+},
+{
+"h": "Biphasic secretion (slide 38)",
+"t": "**Insulin is normally released in two phases: an initial burst followed by a second, longer release.** This is an IV infusion of glucose. **The initial burst is preformed insulin already present in secretory granules. The slower-developing phase comes from increased synthesis of insulin and its secretion.** **Glucose stimulates release, and it also tells the cell to start making more insulin.** From a pathological standpoint, you could have problems with the second phase but not the first, or vice versa, so there are different dysfunctions of the beta cell. Interestingly, **if you give the same glucose as part of a meal, you get a very nice sustained increase in insulin**, because now we're getting the incretins, amino acids, a bit of free fatty acids, all of these together."
+},
+{
+"h": "Glucose plus potentiators; summary of secretion (slides 39-41)",
+"t": "The yellow curve is insulin secretion with glucose by itself. **At the same level of plasma glucose, in the presence of incretins or another potentiator, we get a much greater insulin release.** [Editor's note: he did not go over the threshold, half-maximal and maximal glucose values on slide 39.] The response to glucose is pretty much the same in rats and humans; insulin is evolutionarily long-lasting, even though the islet arrangement differs."
+},
+{
+"h": "Glucose plus potentiators; summary of secretion (slides 39-41)",
+"t": "To summarize: these are all things that stimulate insulin secretion. On the other side are the inhibitors. **Somatostatin acts as a paracrine within the pancreas, but the major inhibitor is the alpha-adrenergic response. Sympathetic adrenergic activity inhibits insulin.** You want to run away from the tiger; the last thing you want is insulin putting things into storage. You want fuel available for release."
+},
+{
+"h": "Actions of insulin (slides 42-43)",
+"t": "**At the end of the day, insulin lowers blood glucose and free fatty acids** [Editor's note: the slide adds amino acids], **acting on skeletal muscle, liver and adipose tissue.** The things in green are stimulated by insulin: **glucose uptake, glycolysis** (remember glucose 6-phosphate is what goes to glycogen), **glycogen synthesis, protein synthesis.** [Editor's note: the slide's stop signs are gluconeogenesis, glycogenolysis, lipolysis, ketogenesis and proteolysis.]"
+},
+{
+"h": "Actions of insulin (slides 42-43)",
+"t": "The one that's not so obvious is that **insulin promotes the uptake of potassium.** Where's most of the potassium you get in a meal? In the cells of the things you eat. **So at the same time glucose is rising, so is potassium intake, and it is very useful that insulin promotes potassium uptake.** **You show up in the emergency room hyperkalemic. What do they give you? Glucose. The glucose stimulates insulin.** **If you just gave insulin by itself, it would lower plasma glucose: you'd fix the hyperkalemia but put the patient into a coma.** Actually, first they check your wrist to see if you're a diabetic before giving any of this. But it's an important treatment to control potassium."
+},
+{
+"h": "Skeletal muscle (slide 44)",
+"t": "**In skeletal muscle, insulin stimulates glucose uptake. That's its major effect.** **It does that through the insulin-sensitive glucose transporter, GLUT-4** (there are something like 13 glucose transporters). What's really clever from Mother Nature is that **there is insulin-independent glucose transport with increased muscle activity.** Apparently stretch or mechanoreceptors open channels and lead to the same cell signaling pathway insulin uses, so you don't need insulin. **So in exercise, insulin levels are inhibited by the sympathetics, but the exercising muscle still takes up glucose just fine, because it's an insulin-independent mechanism.** Other effects stimulate glucose utilization, mostly glycogen synthesis."
+},
+{
+"h": "Skeletal muscle (slide 44)",
+"t": "**Insulin inhibits ketone body formation.** Ketone bodies are produced from free fatty acids. **That's why diabetics often produce keto acids: diabetic ketoacidosis develops when you lose insulin.**"
+},
+{
+"h": "Liver (slide 45)",
+"t": "**In the liver there is also insulin-independent glucose transport, but unlike skeletal muscle, it's a different transporter that's not affected by insulin** [Editor's note: GLUT-2 on the slide]. That's good: **the more glucose there is in blood, the more the liver takes up, without requiring insulin.** **Once inside, the glucose is utilized primarily to produce glycogen.** **Insulin decreasing ketone body formation is really important, and most ketone bodies are generated from free fatty acids in the liver.**"
+},
+{
+"h": "Adipose tissue (slides 46-47)",
+"t": "**In adipose tissue, insulin stimulates glucose uptake through GLUT-4.** By the way, **while exercising muscle doesn't need insulin, at rest insulin is a major effector on skeletal muscle glucose uptake. That's part of the repletion of glycogen stores.** It's the same in adipose tissue. **Because of the increased glucose uptake, insulin increases free fatty acid storage.**"
+},
+{
+"h": "Adipose tissue (slides 46-47)",
+"t": "**There is some increased activity of lipoprotein lipase.** Lipoproteins in the bloodstream carry the triglycerides. [Editor's note: he said \"high-density lipoproteins\"; the slide shows VLDL.] **Lipoprotein lipase degrades the triglyceride into free fatty acids, which are transported into the cell by the fatty acid transporter, FAT.** You know a physiologist named it: the transporter called FAT takes up fatty acids. **As far as I know there's no direct insulin effect on the transporter, but there is some stimulation of lipoprotein lipase activity. Glucose uptake through GLUT-4, on the other hand, is directly stimulated by insulin.** **Glucose in the cell forms the glycerol that's required, and glycerol combines with free fatty acids to make triglyceride.** And there it sits."
+},
+{
+"h": "Adipose tissue (slides 46-47)",
+"t": "**When you need free fatty acids, there is a separate lipase called hormone-sensitive lipase, and this enzyme is normally inhibited by insulin.** **So insulin prevents the breakdown, the lipolysis, the freeing of the free fatty acids.** **In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.** **There are always basal levels of insulin, and we can go down or up from those basal levels.**"
+},
+{
+"h": "Diabetes: types (slide 48)",
+"t": "The big reason we look at all this is diabetes, which develops with inappropriate insulin. There are two major types, cleverly named type 1 and type 2. **In type 1 you're not producing insulin; it's probably an autoimmune disease.** [Editor's note: the slide's treatment is insulin replacement.] **Type 2 is largely insulin independent, with a couple of mechanisms. You can have sufficient synthesis but somehow the downstream mechanism isn't working**, from binding the receptor to giving a response. **That decreased sensitivity to insulin is what we mean by relative resistance: we produce and secrete insulin but don't get the normal actions. By far, that is what most type 2 diabetics have.** [Editor's note: the slide also lists impaired release, treated with sulfonylureas.]"
+},
+{
+"h": "Diabetes: types (slide 48)",
+"t": "That's also why you can treat it. **If you have desensitization, just release more insulin. Insulin has about 90% spare receptors: you can get a maximum response with only 10% of the receptors.** So releasing more insulin gives you plenty of spare receptors to use."
+},
+{
+"h": "Diabetes mellitus: acute effects (slide 49)",
+"t": "With insulin deficiency there are problems in muscle, adipose tissue and liver, all the things you would predict. **At the end of the day you become hyperglycemic. If you had to pick one thing insulin really does, it promotes the storage of glucose. If insulin is deficient, you're not storing glucose and plasma glucose is high.**"
+},
+{
+"h": "Diabetes mellitus: acute effects (slide 49)",
+"t": "**You also get glucose in the urine. There is a transport maximum for glucose in the proximal tubule, and these high plasma glucose levels exceed it, so glucose spills into the urine. That generates a diuresis. What kind? Osmotic: the excess glucose in the urine obligates the loss of water.** **You also get ketone bodies. Remember, insulin inhibits ketone production in the liver, so we free that up, plasma ketones rise, and this can lead to diabetic ketoacidosis.** So you get polyuria and glucosuria. **You can also get hyperlipidemia.** These are the acute effects, which would happen within a couple of weeks if you lost insulin."
+},
+{
+"h": "Prolonged insulin deficiency and chronic effects (slides 50-51)",
+"t": "With prolonged insulin deficiency you get sustained free fatty acids and sustained hyperglycemia. **With sustained hyperglycemia you get glycosylation. You've all heard of hemoglobin A1C: glycosylated hemoglobin. As far as I know it carries oxygen okay, but it's a marker that glucose has been high for a long period.** Other proteins get glycosylated too, and this leads to all kinds of problems with reactive oxygen species and increased sorbitol, believed to affect the eye. **The key thing is that the free fatty acids and hyperglycemia lead to insulin resistance, beta cell dysfunction and diabetic complications.**"
+},
+{
+"h": "Prolonged insulin deficiency and chronic effects (slides 50-51)",
+"t": "**In the chronic effects, we get weight loss: we can't store fat as well and we don't store glycogen. It's one of the first symptoms.** **You get a shorter life expectancy**, which should be enough to make you want treatment. **You get atherosclerotic plaques**, possibly associated with the high lipid levels, leading to **macrovascular cardiovascular disease, and microvascular disease. The microvascular lesions are probably really key: they affect the basement membrane in the microcirculation.** **You get renal disease, renal failure, which may well be because the microcirculation of the glomerulus is affected.** **You get neuropathies: the big nerves have their own blood flow, a microcirculation.** **Diabetics often don't respond to sensory input from the periphery, so they get burns and small injuries because they don't notice them.**"
+},
+{
+"h": "Glucagon actions (slides 53-54)",
+"t": "So diabetes is bad for you. We'll spend the last 15 minutes or so on glucagon, which is easier because you've already heard the introduction. **Glucagon only works on the liver. It generally opposes the actions of insulin, and blood glucose is the main thing.** **When blood glucose is high, the beta cells are triggered and insulin is the major factor. When blood glucose is low, the alpha cells are activated** [Editor's note: he said \"beta cells\" here], with hypothalamic centers sensing it too, **and secrete glucagon to raise blood glucose. Blood glucose low, glucagon raises it: that's the important negative feedback loop.**"
+},
+{
+"h": "Glucagon actions (slides 53-54)",
+"t": "**The importance in the regulation of fuel metabolism is the insulin to glucagon ratio.** Insulin affects glucagon, and glucagon also affects insulin, and both come from the pancreas. **So at the level of the liver, it's the ratio that matters.**"
+},
+{
+"h": "Carbohydrate actions (slide 55)",
+"t": "**Glucagon increases hepatic glucose production. That's its role.** It does that by a number of mechanisms. **It decreases glucose utilization (glycolysis)** [Editor's note: he said \"decreases glycogen breakdown\" here and corrected himself in the next sentence; the slide says decreased glycolysis], **it makes new glucose (gluconeogenesis), and the biggie is that it increases glycogen breakdown, glycogenolysis.** **The bottom line is that it increases blood glucose, through its actions on the liver.**"
+},
+{
+"h": "Free fatty acids and glucose (slide 56)",
+"t": "**As far as I know, free fatty acids cannot be directly converted to glucose, but glucose can be turned into free fatty acids.** **Free fatty acid release also acts as a glucose-sparing effect.** It's probably not much of a direct effect, but **the increased free fatty acids provide an alternative fuel, so the glucose being provided can supply the essential tissues.**"
+},
+{
+"h": "Digestive and fasting phases in the liver (slide 57)",
+"t": "Again, I do not want you memorizing all of this; I'm sure you memorized it in biochemistry. I just wanted you to see the difference between the digestive phase and the fasting phase, like we saw with IGF-1. **In the fasting phase we produce glucose either by breaking down glycogen or by synthesizing new glucose. Both pathways act to raise plasma glucose.**"
+},
+{
+"h": "Lipid and protein actions (slide 58)",
+"t": "**In the liver, its major target, glucagon increases plasma ketone bodies, and this requires the presence of excess free fatty acids.** **With a fall in insulin you get a lot of free fatty acids, because you remove insulin's inhibition of hormone-sensitive lipase.** And normally, what does insulin do to glucagon? Inhibits it. **If you are diabetic, you lose the actions of insulin: we get runaway free fatty acid production, and we get increased glucagon because we're no longer inhibiting it. It's a double whammy: we provide the precursor, and the high glucagon makes ketone production even worse.** **This is why ketoacidosis is such a big problem in diabetics: lots of free fatty acids, the substrate for ketones, plus excess glucagon that's no longer controlled by insulin.**"
+},
+{
+"h": "Lipid and protein actions (slide 58)",
+"t": "**There are some minor actions of glucagon that may increase lipolysis, but it acts in the liver, and the liver doesn't store much fat, so it's not a big effect.** **Protein metabolism only becomes an issue in long-term fasting, when amino acids are redirected from protein synthesis to gluconeogenesis.** But the big effect is in the liver, promoting glucose release."
+},
+{
+"h": "Control of the alpha cell (slide 59)",
+"t": "This is similar to the picture you saw for the beta cells, here for the alpha cells. **The biggie is the fall in plasma glucose: a fall in plasma glucose triggers glucagon secretion.** **It's stimulated a little by amino acids. Amino acids are sort of the odd one out: they stimulate both glucagon and insulin.** **For glucagon, this is really excess amino acids that can be used for gluconeogenesis.** **Some incretins from the GI tract can promote glucagon as well.** **Sympathetic activity, remember, inhibited insulin, but it stimulates glucagon.** You need to run away from the tiger, so you want glucagon released. **Parasympathetics also stimulate the alpha cell**, reflecting GI activation. **So unlike insulin, both arms of the autonomic nervous system stimulate glucagon.** **Insulin itself, and maybe GLP-1, inhibit the alpha cells.** **If you're diabetic, you remove this inhibition by insulin and get increased glucagon secretion.**"
+},
+{
+"h": "Non-metabolic actions (slide 60)",
+"t": "**Glucagon stimulates the secretion of insulin. This is a paracrine action right within the islets.** **We use glucagon to make glucose, then we use insulin to get increased glucose uptake in the periphery. So there is synergism between these two hormones.** There may be some pharmacologic effects: **it increases cAMP and cardiac contraction, and if you have esophageal spasm, they often give glucagon because it relaxes that smooth muscle. These are really pharmacologic effects: it takes a lot of glucagon to see them, and we don't get those levels.** So **the effect of increasing insulin is probably the major non-metabolic one.**"
+},
+{
+"h": "Counter-regulatory roles (slide 61)",
+"t": "**The key is to maintain blood glucose.** We can use the sympathetics and epinephrine, we have the beta cells with insulin and the alpha cells with glucagon, and these work together. **So it's not fair to say insulin is the only thing that controls blood glucose. I would give it number one ranking, because it can respond to both an increase and a decrease in glucose**, but there's a lot of integration through the interaction of these hormones."
+},
+{
+"h": "Control of glucagon secretion (slides 62-63)",
+"t": "**The biggie: an increase in plasma glucose decreases glucagon.** This may interact with insulin, and insulin will also decrease it. When glucose goes up, insulin is stimulated and glucagon is decreased. **A high-protein meal will also stimulate glucagon; that's the amino acids.** **It seems to be inhibited a little by free fatty acids. That makes sense: with a lot of free fatty acids, you don't need to make so much glucose.** **And it's inhibited by insulin, which becomes important in diabetics: you remove the inhibition by insulin, and all of a sudden you get inappropriately high glucagon secretion.**"
+},
+{
+"h": "Control of glucagon secretion (slides 62-63)",
+"t": "I'm not going to say much about synthesis. **Glucagon is a typical peptide, and it's secreted in response to a fall in plasma glucose and decreased glucose entry into the alpha cell. That seems to be the primary factor.** [Editor's note: he did not go over the glucagon numbers on slide 63.]"
+},
+{
+"h": "Somatostatin (slide 64)",
+"t": "**Somatostatin is inhibitory, and it probably plays a paracrine role within the islets to balance things.** It's likely that insulin stimulates somatostatin, as the balancing act. **Somatostatin is much more important as a regulator of digestion**, and we're not going to talk about it much here."
+},
+{
+"h": "The sprint (slide 65)",
+"t": "I want to compare what happens with hormones in a sprint and in a marathon. **A sprint is 10 to 30 seconds of all-out effort**, say the 100 or 200 meter. Most of these athletes don't even breathe. What's the role of hormones in a sprint? You spent 30 seconds just thinking about it. Probably not much: it's over before they can act. **The demands of a sprint are met from intramuscular stores of glycogen and some free fatty acids. It's too short a time for hormone release into the circulation to reach the target tissues. So during the sprint, little role for the hormones.**"
+},
+{
+"h": "The sprint (slide 65)",
+"t": "**What's the problem after the sprint? We used the intracellular supply, so we need to replete those stores.** **We take glucose stored in the liver and move it into the skeletal muscle.** Where else would you get it? You could eat, but if you're running from the tiger you don't have time to cook pasta. **To do that we use glucagon: its major action on the liver is to produce glucose and release it into the plasma. Then how do we get it into the peripheral tissues? Now we need insulin: insulin causes entry into the resting skeletal muscle.** We're not running now, we're resting. **Remember, during exercise muscle activity stimulated glucose uptake, but at rest we need insulin.** What about the liver, which now sees both insulin and glucagon? **That's the glucagon to insulin ratio, and after the sprint it favors glucagon in the liver. We don't have to worry about skeletal muscle, because glucagon doesn't work there anyway.**"
+},
+{
+"h": "The marathon (slides 66-67)",
+"t": "**A marathon is two to many hours of sustained effort.** What's the role of hormones during a marathon? Everything, because we have hours. **We get a fall in insulin, probably number one. That stops storage and frees up the inhibition of glycogen breakdown.** **We get glucagon, and the glucagon to insulin ratio favors glucagon in the liver, so the liver puts out more glucose.** **We get growth hormone, which stimulates lipolysis.** **We get epinephrine, which stimulates lipolysis, increases glycogen breakdown and improves cardiac output.** **Cortisol and thyroid hormone just must not go down; we need them for the synergistic effects.** **During prolonged exercise cortisol will probably slowly increase.** For cortisol, the secretory rate parallels the synthesis rate, since it's a steroid, so to get more we have to turn on synthesis. Most cortisol is already bound in plasma anyway, so we don't need to make much more; we just don't want it to fall."
+},
+{
+"h": "The marathon (slides 66-67)",
+"t": "**What about afterward? The same problem as after the sprint: replenish the stores. The difference is where you get the glucose from. Not from the liver, because we already used it during four hours of running. The biggie is diet.** You can run a sprint in the morning and another heat in the afternoon, but you don't run a morning marathon and an afternoon marathon. That repletion axis was in hours, not minutes. **For repletion it's really insulin and glucagon. Glucagon during repletion helps convert excess dietary amino acids** [Editor's note: into glucose, by gluconeogenesis]."
+},
+{
+"h": "The marathon (slides 66-67)",
+"t": "**The key is that we need to keep glucose levels relatively constant, and there is a huge, complex arrangement of hormones to balance that out.** Take each hormone, ask what it does, and then put them together in a scenario like prolonged exercise to see how they interact. This is my last lecture to you. Thank you."
+}
+]
+}

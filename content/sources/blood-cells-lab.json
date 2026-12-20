@@ -1,0 +1,88 @@
+{
+"lecture": "Blood Cells (Lab)",
+"paras": [
+{
+"h": "Lab manual: objectives (p 84)",
+"t": "Summarize the preparatory method used for the microscopic study of blood cells from peripheral blood, buffy coats, and bone marrow.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 84)",
+"t": "Describe the morphology, features, functions, and lifespan of blood formed elements.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 84)",
+"t": "Estimate of percentages of each type of blood cell as determined by a differential cell count.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 84)",
+"t": "Compare the electron microscopic appearance of nongranular leukocytes to granular leukocytes; platelets to erythrocytes.",
+"li": true
+},
+{
+"h": "Lab manual: #28 Human blood smear, Wright's stain (p 84)",
+"t": "Examine the preparation at low magnification and select an area in the center of the smear for further study with higher magnification. Erythrocytes lack a nucleus, are eosinophilic and out-number leukocytes by 1000 to 1. Leukocytes are distinguished by the presence or absence of granules in their cytoplasm and by the shape of their nucleus."
+},
+{
+"h": "Lab manual: #28 Human blood smear, Wright's stain (p 84)",
+"t": "Neutrophils, distinguished by the highly lobulated nucleus, are the most common of leukocytes. Eosinophils have large specific granules that stain red. Basophils occur on an average of only 1 per 100 white cells and you may have difficulty finding one on your slide. Notify your instructor if you identify a basophil."
+},
+{
+"h": "Lab manual: #28 Human blood smear, Wright's stain (p 84)",
+"t": "Look for small lymphocytes. Monocytes and large lymphocytes are not easily distinguished from each other. However, monocytes generally display an oval-shaped nucleus with a slight indentation and several cytoplasmic granules. These features, when observed together, are diagnostic."
+},
+{
+"h": "Lab manual: #28 Human blood smear, Wright's stain (p 84)",
+"t": "Platelets are small cytoplasmic fragments characterized by the presence of granules. Attempt to perform a differential blood cell count. This requires that you examine a minimum of 100 leukocytes and note the percent of each cell type."
+},
+{
+"h": "Lab manual: #29 Bone marrow (p 85)",
+"t": "The marrow in this preparation was taken from the diaphysis of a long bone. In some areas, endosteum was separated from the bone and can be recognized as the outer lining of the marrow. Nutrient arteries enter long bones and immediately begin to bifurcate. Several small arteries are included in this slide. They give rise to numerous capillaries and venous sinuses en route to the epiphyses. The central vein travels with the branches of the nutrient artery in the central longitudinal axis. It is characteristically large and thin walled. Terminal sinuses connect with the central vein. Between the sinuses lies the marrow parenchyma; this may be hematopoietic or fatty. Do not attempt to study blood cell types in this preparation."
+},
+{
+"h": "Lab manual: #87 Bone marrow, rabbit femur (p 86)",
+"t": "This H&E section provides an opportunity to study the sinusoidal architecture of bone marrow. The vascular component of the marrow consists largely of venous sinuses or sinusoids. These channels display a thin wall and a lumen of irregular diameter. Endothelial cells and a partial basement membrane comprise the sinus wall. Identify endothelial cells by their flattened nuclei and attenuated cytoplasm."
+},
+{
+"h": "Lab manual: #87 Bone marrow, rabbit femur (p 86)",
+"t": "Reticular cells (adventitial) of marrow are continuous, by their processes, with other reticular cells. This network of reticular cells forms the stroma of the marrow; these cells will be difficult to identify. In this preparation, blood cells within the stroma cannot be classified according to maturation stages. However, you should note the presence of megakaryocytes within these extravascular spaces of bone marrow."
+},
+{
+"h": "Lab presentation: peripheral blood smear (images 1-2)",
+"t": "To view the morphology of blood cells, a peripheral blood smear is prepared. Explain the preparation (Image 1). Using the enhanced view in the plate section, point out the following blood-formed elements shown in image 2: erythrocytes, platelets, leukocyte. Explain why the term 'blood-formed elements' is used instead of blood cells. Explain why we say 'use the staining characteristics of erythrocytes as our ruler'.",
+"li": true
+},
+{
+"h": "Lab presentation: agranulocytes (images 3-5)",
+"t": "In each of these images are agranulocytes. Define the term 'agranulocyte'. Identify the agranulocyte in each image. Describe key morphological features that indicates which agranulocyte is being viewed: chromatin pattern, nuclear shape, cytoplasm : nucleus ratio. Give a major function of each cell.",
+"li": true
+},
+{
+"h": "Lab presentation: granulocytes (images 6-8)",
+"t": "In each of these images are granulocytes. Define the term 'granulocyte'. Identify the granulocyte in each image. Describe key morphological features that indicates which granulocyte is being viewed: chromatin pattern, nuclear shape, cytoplasm : nucleus ratio. Give a major function of each cell.",
+"li": true
+},
+{
+"h": "Lab presentation: platelets (images 9-11)",
+"t": "In each of these images are blood platelets. Explain the morphological features of the platelet shown in the peripheral blood smear (image 9) and in the transmission electron micrograph (image 10). Give a major function of the platelet.",
+"li": true
+},
+{
+"h": "Lab presentation: platelets (images 9-11)",
+"t": "Image 11, platelet reactions: Explain the individual steps involved in platelet responses. Link specific glycoproteins to responses. Explain what pathology is linked to defects in these glycoproteins. Explain why aspirin may need to be stopped 7-10 days prior to some surgical procedures.",
+"li": true
+},
+{
+"h": "Lab presentation: bone marrow (images 12-14)",
+"t": "Images 12 and 13: Discuss the architecture of the bone marrow cavity, focusing on the vasculature. In Image 13 (H&E-stained bone marrow section), identify regions of hematopoietic tissue, veins (central sinus) and arteries.",
+"li": true
+},
+{
+"h": "Lab presentation: bone marrow (images 12-14)",
+"t": "Image 14 (bone marrow, H&E): Discuss the overall architecture of the marrow, identifying a portion of the central sinus, an arteriole, regions of hematopoietic tissue, adipocytes, medullary sinuses (sinusoids) and megakaryocytes.",
+"li": true
+}
+]
+}

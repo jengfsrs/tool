@@ -1,0 +1,1355 @@
+{
+ "hist_cb_lab1_01": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   2,
+   10,
+   35
+  ],
+  "q": [
+   "Note the outermost flattened cell layer of the perichondrium. Trace the development of chondrocytes from the perichondrium inward."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     14,
+     3
+    ],
+    "p": [
+     33
+    ],
+    "q": [
+     "These are **isogenous groups of chondrocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_02": {
+  "s": [
+   1
+  ],
+  "p": [
+   3,
+   35
+  ],
+  "q": [
+   "Discuss the type of growth the perichondrium contributes."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     5,
+     7
+    ],
+    "p": [
+     15
+    ],
+    "q": [
+     "These cells are like **stem cells**: they can differentiate into new chondrocytes."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_03": {
+  "s": [
+   2
+  ],
+  "p": [
+   4,
+   10,
+   35
+  ],
+  "q": [
+   "Identify isogenous groups of chondrocytes, territorial matrix or capsules."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     14,
+     3,
+     5
+    ],
+    "p": [
+     33,
+     20
+    ],
+    "q": [
+     "These are **isogenous groups of chondrocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_04": {
+  "s": [
+   1
+  ],
+  "p": [
+   4,
+   35
+  ],
+  "q": [
+   "What type of growth do the isogenous groups represent?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     14,
+     3,
+     5
+    ],
+    "p": [
+     33,
+     15
+    ],
+    "q": [
+     "These are **isogenous groups of chondrocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_05": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   5,
+   35
+  ],
+  "q": [
+   "Frequently, cartilage cells appear shrunken. However, some clear spaces within lacunae are indicative of extracted lipid from the cytoplasm."
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     6,
+     16,
+     15
+    ],
+    "p": [
+     19,
+     35
+    ],
+    "q": [
+     "Normally, in an intact piece of cartilage, you don't see that space, because the cell fills it."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_06": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   1,
+   10,
+   35
+  ],
+  "q": [
+   "Hyaline cartilage (image 1, H&E) can take the form of plates or rings, as seen in the human trachea."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     14,
+     3,
+     12
+    ],
+    "p": [
+     33,
+     7
+    ],
+    "q": [
+     "**Whenever you see chondrocytes within a type I collagen matrix, you know you have fibrocartilage.**"
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_07": {
+  "s": [
+   2
+  ],
+  "p": [
+   6,
+   9,
+   10,
+   36
+  ],
+  "q": [
+   "Point to the elastic fibers. If elastin is present, what other protein is also present?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ]
+ },
+ "hist_cb_lab1_08": {
+  "s": [
+   2
+  ],
+  "p": [
+   8,
+   10,
+   36
+  ],
+  "q": [
+   "the tissue is enclosed by a perichondrium (as in hyaline cartilage)."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ]
+ },
+ "hist_cb_lab1_09": {
+  "s": [
+   4
+  ],
+  "p": [
+   11,
+   12,
+   15,
+   37
+  ],
+  "q": [
+   "The outer part (annulus fibrosus) contains fibrocartilage."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     13,
+     23,
+     1
+    ],
+    "p": [
+     31,
+     3
+    ],
+    "q": [
+     "The **intervertebral discs** and the **pubic symphysis** are made of fibrocartilage."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_10": {
+  "s": [
+   3
+  ],
+  "p": [
+   13,
+   37
+  ],
+  "q": [
+   "Unlike hyaline and elastic cartilage, there is no perichondrium associated with fibrocartilage."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     16,
+     15,
+     10
+    ],
+    "p": [
+     35,
+     6
+    ],
+    "q": [
+     "These are elastic fibers in the matrix."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_11": {
+  "s": [
+   4
+  ],
+  "p": [
+   14,
+   15,
+   37
+  ],
+  "q": [
+   "Note the tidemark where cartilage meets bone."
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     13,
+     23,
+     20
+    ],
+    "p": [
+     31,
+     40
+    ],
+    "q": [
+     "In this preparation the disc has mainly popped out, because **fibrocartilage is very pulpy** and doesn't withstand the handling of the section."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_12": {
+  "s": [
+   5
+  ],
+  "p": [
+   16,
+   17
+  ],
+  "q": [
+   "Images 5-7 are images of a ground section (all organic components removed) of compact bone."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab1_13": {
+  "s": [
+   6
+  ],
+  "p": [
+   18,
+   19,
+   22,
+   38
+  ],
+  "q": [
+   "identify the structural unit of bone, the Haversian system or osteon."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     54,
+     52
+    ],
+    "q": [
+     "A **lamella** is a layer, so you have **concentric lamellae**, **interstitial lamellae**, and **circumferential lamellae around the inner surface and around the outer surface**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_14": {
+  "s": [
+   6
+  ],
+  "p": [
+   20,
+   22,
+   38
+  ],
+  "q": [
+   "Also look for (and define) interstitial lamellae."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     54
+    ],
+    "q": [
+     "A **lamella** is a layer, so you have **concentric lamellae**, **interstitial lamellae**, and **circumferential lamellae around the inner surface and around the outer surface**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_15": {
+  "s": [
+   6
+  ],
+  "p": [
+   19,
+   22,
+   38
+  ],
+  "q": [
+   "Examine the lacunae, canaliculi and concentric lamellae."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     28,
+     30,
+     31
+    ],
+    "p": [
+     50,
+     52
+    ],
+    "q": [
+     "**The connecting channel is called a Volkmann's canal**, and **these are called haversian canals**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_16": {
+  "s": [
+   7
+  ],
+  "p": [
+   25,
+   28,
+   39
+  ],
+  "q": [
+   "The epiphyseal region (rounded end) consists of spongy bone."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     40,
+     41,
+     24
+    ],
+    "p": [
+     62,
+     47
+    ],
+    "q": [
+     "In osteoporosis **the trabeculae of spongy bone become more scarce**, and you get **more spaces**, filled with marrow or fat, but whatever it is, **the bone is weaker, and that leads to bone breaks**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_17": {
+  "s": [
+   7
+  ],
+  "p": [
+   25,
+   28,
+   39
+  ],
+  "q": [
+   "Locate compact bone in the shaft (diaphysis) of long bones."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     54,
+     52
+    ],
+    "q": [
+     "This is a piece taken out of a long bone, so the **marrow cavity** would be here."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_18": {
+  "s": [
+   7
+  ],
+  "p": [
+   25,
+   28,
+   39
+  ],
+  "q": [
+   "the outer surface is covered by the periosteum and the inner or marrow surface is lined by the endosteum"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     54
+    ],
+    "q": [
+     "A **lamella** is a layer, so you have **concentric lamellae**, **interstitial lamellae**, and **circumferential lamellae around the inner surface and around the outer surface**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_19": {
+  "s": [
+   7
+  ],
+  "p": [
+   23,
+   24,
+   38
+  ],
+  "q": [
+   "The Haversian canals are more obvious in ground sections than in the demineralized preparation."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab1_20": {
+  "s": [
+   8
+  ],
+  "p": [
+   31,
+   34
+  ],
+  "q": [
+   "point out (i) region of type II collagen, (ii) region of type 1 collagen"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     20,
+     11,
+     10
+    ],
+    "p": [
+     39,
+     38
+    ],
+    "q": [
+     "**From the synovial fluid and also from the bone.**"
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_21": {
+  "s": [
+   8
+  ],
+  "p": [
+   31,
+   34
+  ],
+  "q": [
+   "(iii) region occupied by synovial fluid"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     20,
+     11
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "This is a **slippery surface lubricated by the synovial fluid**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_22": {
+  "s": [
+   8
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "Is a perichondrium present?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     20,
+     11
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "This is a **slippery surface lubricated by the synovial fluid**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_23": {
+  "s": [
+   9
+  ],
+  "p": [
+   32,
+   34,
+   38
+  ],
+  "q": [
+   "Image 11 is a diagram of a section of the shaft of a long bone"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab1_24": {
+  "s": [
+   7
+  ],
+  "p": [
+   27,
+   39
+  ],
+  "q": [
+   "Define the difference between cartilage and bone."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)",
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     5,
+     3,
+     7
+    ],
+    "p": [
+     5,
+     15
+    ],
+    "q": [
+     "It occurs by **diffusion**, but diffusion that is very **facilitated by the molecular structure of the cartilage matrix**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab1_25": {
+  "s": [
+   7
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "Some trabeculae are cross-sectioned and thus appear as \"isolated\" pieces of bone within marrow spaces."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab2_01": {
+  "s": [
+   2
+  ],
+  "p": [
+   4,
+   10,
+   35
+  ],
+  "q": [
+   "Within the matrix of the cartilage, identify isogenous groups and territorial matrix/capsules."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     16,
+     15,
+     5
+    ],
+    "p": [
+     35,
+     18
+    ],
+    "q": [
+     "**The elastin is around each chondrocyte, and it extends into the interstitial matrix** as these fibers."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_02": {
+  "s": [
+   1
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "Explain the term lacunae and explain why white spaces are visualized with some lacunae."
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     6,
+     31,
+     30
+    ],
+    "p": [
+     19,
+     53
+    ],
+    "q": [
+     "The space is called a **lacuna**: just the **space the cell resides in**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_03": {
+  "s": [
+   1
+  ],
+  "p": [
+   35
+  ],
+  "q": [
+   "the perichondrium is more readily discerned on the surface of the plate away from the lumen of the trachea."
+  ]
+ },
+ "hist_cb_lab2_04": {
+  "s": [
+   2
+  ],
+  "p": [
+   7,
+   10,
+   36
+  ],
+  "q": [
+   "The matrix, however, contains large numbers of branching elastic fibers forming a dense network that partially obscures the cells."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ]
+ },
+ "hist_cb_lab2_05": {
+  "s": [
+   2
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "Image 2 marks elastic fibers in the matrix (with a 40x inset showing lacunae), connective tissue on both surfaces, and artifacts."
+  ]
+ },
+ "hist_cb_lab2_06": {
+  "s": [
+   1
+  ],
+  "p": [
+   6,
+   36
+  ],
+  "q": [
+   "Elastic cartilage (image 2, elastin stain) has the same features as hyaline cartilage plus the addition of elastin."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ]
+ },
+ "hist_cb_lab2_07": {
+  "s": [
+   4
+  ],
+  "p": [
+   11,
+   15,
+   37
+  ],
+  "q": [
+   "in many preparations the central part of the disc is damaged during fixation."
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     13,
+     23
+    ],
+    "p": [
+     31
+    ],
+    "q": [
+     "There are just remnants of it around the edges; the central region is lost."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_08": {
+  "s": [
+   3
+  ],
+  "p": [
+   13,
+   37
+  ],
+  "q": [
+   "Rather than appearing homogeneous, the matrix contains dense collagen fibers."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     14,
+     3,
+     16
+    ],
+    "p": [
+     33,
+     35
+    ],
+    "q": [
+     "**Whenever you see chondrocytes within a type I collagen matrix, you know you have fibrocartilage.**"
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_09": {
+  "s": [
+   4
+  ],
+  "p": [
+   15,
+   37
+  ],
+  "q": [
+   "Image 4 marks bone, fibrocartilage and the tidemark between them."
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     3,
+     12,
+     30
+    ],
+    "p": [
+     7,
+     52
+    ],
+    "q": [
+     "**Fibrocartilage** has the characteristics of hyaline cartilage plus **type I collagen**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_10": {
+  "s": [
+   5
+  ],
+  "p": [
+   16,
+   17,
+   38
+  ],
+  "q": [
+   "Explain the advantage for preparing a ground bone section."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab2_11": {
+  "s": [
+   6
+  ],
+  "p": [
+   21,
+   22
+  ],
+  "q": [
+   "Distinguish Volkmann's canals and Haversian canals. Define both."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     54,
+     52
+    ],
+    "q": [
+     "A **lamella** is a layer, so you have **concentric lamellae**, **interstitial lamellae**, and **circumferential lamellae around the inner surface and around the outer surface**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_12": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   18,
+   21,
+   22
+  ],
+  "q": [
+   "Distinguish Volkmann's canals and Haversian canals. Define both."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     28,
+     30,
+     31
+    ],
+    "p": [
+     50,
+     53
+    ],
+    "q": [
+     "**The connecting channel is called a Volkmann's canal**, and **these are called haversian canals**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_13": {
+  "s": [
+   5
+  ],
+  "p": [
+   18,
+   38
+  ],
+  "q": [
+   "Identify the structural unit of bone: the Haversian system or osteon."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     30,
+     31
+    ],
+    "p": [
+     52
+    ],
+    "q": [
+     "This is called a **haversian system**, and it's part of **compact bone**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_14": {
+  "s": [
+   7
+  ],
+  "p": [
+   25,
+   28,
+   39
+  ],
+  "q": [
+   "the inner or marrow surface is lined by the endosteum, a single layer of dark stained rectangular cells."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30,
+     29
+    ],
+    "p": [
+     54,
+     55
+    ],
+    "q": [
+     "A **lamella** is a layer, so you have **concentric lamellae**, **interstitial lamellae**, and **circumferential lamellae around the inner surface and around the outer surface**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   26,
+   28
+  ],
+  "q": [
+   "In this region, distinguish the limits of surface hyaline cartilage and the underlying bone."
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     29,
+     31,
+     30
+    ],
+    "p": [
+     55,
+     54
+    ],
+    "q": [
+     "In this other schematic, here's the endosteum, and the periosteum, not shown, would be here."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_16": {
+  "s": [
+   7
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "the region of the epiphysial plate"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     29
+    ],
+    "p": [
+     55
+    ],
+    "q": [
+     "In this other schematic, here's the endosteum, and the periosteum, not shown, would be here."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_17": {
+  "s": [
+   8
+  ],
+  "p": [
+   30,
+   34,
+   39
+  ],
+  "q": [
+   "point out (i) the articulate surface, (ii) region of spongy bone, (iii) region of compact bone"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     40,
+     41
+    ],
+    "p": [
+     62
+    ],
+    "q": [
+     "In osteoporosis **the trabeculae of spongy bone become more scarce**, and you get **more spaces**, filled with marrow or fat, but whatever it is, **the bone is weaker, and that leads to bone breaks**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_18": {
+  "s": [
+   8
+  ],
+  "p": [
+   30,
+   34
+  ],
+  "q": [
+   "(iii) region of compact bone"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     13,
+     23
+    ],
+    "p": [
+     31
+    ],
+    "q": [
+     "The **intervertebral discs** and the **pubic symphysis** are made of fibrocartilage."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_19": {
+  "s": [
+   8
+  ],
+  "p": [
+   31,
+   34
+  ],
+  "q": [
+   "(iv) region of vascularity"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cartilage chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     20,
+     11
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "When cartilage is attached to bone, it gets its nourishment **from the bone, because the bone is vascular**, so the cartilage doesn't need a perichondrium."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_20": {
+  "s": [
+   8
+  ],
+  "p": [
+   31,
+   34
+  ],
+  "q": [
+   "(ii) region of type 1 collagen"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     16,
+     15
+    ],
+    "p": [
+     35
+    ],
+    "q": [
+     "But in the matrix, in addition to the type II collagen and the aggrecan, there is **elastin**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_21": {
+  "s": [
+   9
+  ],
+  "p": [
+   32,
+   34,
+   38
+  ],
+  "q": [
+   "Also look for interstitial lamellae and circumferential lamellae."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     54
+    ],
+    "q": [
+     "A **lamella** is a layer, so you have **concentric lamellae**, **interstitial lamellae**, and **circumferential lamellae around the inner surface and around the outer surface**."
+    ]
+   }
+  ]
+ },
+ "hist_cb_lab2_22": {
+  "s": [
+   9
+  ],
+  "p": [
+   32,
+   34
+  ],
+  "q": [
+   "Image 11 is a diagram of a section of the shaft of a long bone"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab2_23": {
+  "s": [
+   9
+  ],
+  "p": [
+   32,
+   34
+  ],
+  "q": [
+   "periosteum, blood vessels, Sharpey's fibers"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab2_24": {
+  "s": [
+   9
+  ],
+  "p": [
+   33,
+   34
+  ],
+  "q": [
+   "Image 12: how has the bone been treated so that it can be turned into a knot?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ]
+ },
+ "hist_cb_lab2_25": {
+  "s": [
+   9
+  ],
+  "p": [
+   32,
+   34
+  ],
+  "q": [
+   "trabeculae of cancellous bone"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Bone chapter)"
+  ],
+  "x": [
+   {
+    "k": "cartilage-and-bone",
+    "n": "Cartilage and Bone",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     54
+    ],
+    "q": [
+     "A **lamella** is a layer, so you have **concentric lamellae**, **interstitial lamellae**, and **circumferential lamellae around the inner surface and around the outer surface**."
+    ]
+   }
+  ]
+ }
+}

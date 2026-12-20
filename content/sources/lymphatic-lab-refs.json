@@ -1,0 +1,1824 @@
+{
+ "hist_lylab_d1_01": {
+  "s": [
+   24,
+   1
+  ],
+  "p": [
+   5,
+   6
+  ],
+  "q": [
+   "connective tissue extensions, septa, separate each lobe into lobules",
+   "The medulla is light-staining because of lower density of lymphocytes"
+  ]
+ },
+ "hist_lylab_d1_02": {
+  "s": [
+   24,
+   7
+  ],
+  "p": [
+   6,
+   26
+  ],
+  "q": [
+   "Very euchromatic large nuclei of epithelial reticular cells can be demarcated in the medulla",
+   "Thymic corpuscles (Hassall's corpuscles) appear as concentrically arranged eosinophilic material"
+  ]
+ },
+ "hist_lylab_d1_03": {
+  "s": [
+   1,
+   6
+  ],
+  "p": [
+   6,
+   24
+  ],
+  "q": [
+   "Thymic corpuscles (Hassall's corpuscles) appear as concentrically arranged eosinophilic material and are distinctive features of the medulla"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     48,
+     17
+    ],
+    "p": [
+     56
+    ],
+    "q": [
+     "**Lymph node: subcapsular sinus**; it's the only one with that term, and **cortical sinus and medullary sinus** we use when we talk about the lymph node."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_04": {
+  "s": [
+   1
+  ],
+  "p": [
+   5,
+   6
+  ],
+  "q": [
+   "The cortical region is densely packed with lymphocytes (thymocytes) but is not segregated into nodules",
+   "The medulla is light-staining because of lower density of lymphocytes"
+  ]
+ },
+ "hist_lylab_d1_05": {
+  "s": [
+   24,
+   1
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "The cortical region is densely packed with lymphocytes (thymocytes) but is not segregated into nodules"
+  ]
+ },
+ "hist_lylab_d1_06": {
+  "s": [
+   1
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "The thymus regresses at the time of puberty. While the lymphatic tissue becomes reduced, adipose tissue accumulates within the organ."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     47,
+     9,
+     25
+    ],
+    "p": [
+     55,
+     9
+    ],
+    "q": [
+     "And over time, **from about puberty, you start seeing a shrinking of the thymus**, and it keeps getting less and less."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_07": {
+  "s": [
+   5
+  ],
+  "p": [
+   22
+  ],
+  "q": [
+   "Which thymic component (thymocytes, macrophages, epithelial reticular cells, Hassall's corpuscles)"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Lymphatic System chapter)"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     39,
+     40,
+     45
+    ],
+    "p": [
+     48,
+     45
+    ],
+    "q": [
+     "Remember the other primary lymphoid organ, the bone marrow."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_08": {
+  "s": [
+   22,
+   3
+  ],
+  "p": [
+   11,
+   14
+  ],
+  "q": [
+   "Lymph nodes are encapsulated with dense irregular connective tissue that extends as trabeculae throughout the lymphatic tissue",
+   "Locate and examine the subcapsular (cortical) sinus"
+  ]
+ },
+ "hist_lylab_d1_09": {
+  "s": [
+   22,
+   3
+  ],
+  "p": [
+   12,
+   34
+  ],
+  "q": [
+   "Postcapillary venules are present in the deep cortex. Can you find venules with high endothelium?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     42,
+     43
+    ],
+    "p": [
+     51
+    ],
+    "q": [
+     "In this cartoon you can now appreciate the capsule, trabeculae, afferent lymph vessel, subcapsular sinus, cortical sinus, medullary sinus and efferent vessel; your medulla and cortex; the outer cortex with the circular B-cell-rich profiles; and the deep cortex, T-cell-rich."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_10": {
+  "s": [
+   3,
+   22
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "Some will be primary follicles with no germinal centers. Can you find a secondary follicle?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     35,
+     42
+    ],
+    "p": [
+     53
+    ],
+    "q": [
+     "One terminology point I should have mentioned: this is a primary follicle, and this is a secondary follicle, and **the clearing zone in the center is known as the germinal center**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_11": {
+  "s": [
+   4,
+   17
+  ],
+  "p": [
+   15,
+   37
+  ],
+  "q": [
+   "What does the presence of germinal centers indicate?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     35,
+     42
+    ],
+    "p": [
+     53
+    ],
+    "q": [
+     "**If you hear germinal center, you have an activated follicle and an immune response.**"
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_12": {
+  "s": [
+   22,
+   3
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "Reticular cells are identifiable with large euchromatic nucleus and branched eosinophilic cytoplasm"
+  ]
+ },
+ "hist_lylab_d1_13": {
+  "s": [
+   3
+  ],
+  "p": [
+   14,
+   3
+  ],
+  "q": [
+   "At high magnification, identify plasma cells and reticular cells."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     38
+    ],
+    "p": [
+     48
+    ],
+    "q": [
+     "**The nucleus is displaced to one side**, and the cell is **chock-full of rough ER**, with a **Golgi apparatus** area."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_14": {
+  "s": [
+   19,
+   20,
+   4
+  ],
+  "p": [
+   18,
+   39
+  ],
+  "q": [
+   "This section was stained for reticular fibers. They are found in the capsule, trabeculae and throughout the red pulp."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     25,
+     20,
+     26
+    ],
+    "p": [
+     29,
+     30
+    ],
+    "q": [
+     "These are **reticular fibers, type III collagen**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_15": {
+  "s": [
+   23,
+   4
+  ],
+  "p": [
+   15,
+   16
+  ],
+  "q": [
+   "These splenic nodules are the white pulp",
+   "The red pulp occupies areas of the spleen between the splenic nodules"
+  ]
+ },
+ "hist_lylab_d1_16": {
+  "s": [
+   23,
+   4
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Within white pulp, locate the eccentrically located central artery."
+  ]
+ },
+ "hist_lylab_d1_17": {
+  "s": [
+   4,
+   17
+  ],
+  "p": [
+   16,
+   37
+  ],
+  "q": [
+   "Within red pulp, cell aggregations, in the form of splenic cords (of Billroth), occur between blood-filled venous sinusoids."
+  ]
+ },
+ "hist_lylab_d1_18": {
+  "s": [
+   4,
+   17
+  ],
+  "p": [
+   15,
+   36
+  ],
+  "q": [
+   "Lymphatic nodules (splenic nodules) are not restricted to certain areas and can be found throughout the organ."
+  ]
+ },
+ "hist_lylab_d1_19": {
+  "s": [
+   8,
+   2
+  ],
+  "p": [
+   28,
+   9
+  ],
+  "q": [
+   "The overlying epithelium invaginates into the lymphatic tissue and forms crypts"
+  ]
+ },
+ "hist_lylab_d1_20": {
+  "s": [
+   2
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "They are an ingredient of salivary corpuscles observed in smears of saliva."
+  ]
+ },
+ "hist_lylab_d1_21": {
+  "s": [
+   13,
+   14,
+   2
+  ],
+  "p": [
+   10,
+   32
+  ],
+  "q": [
+   "Goblet cells are usually absent in the dome epithelium. There are far more of intraepithelial lymphocytes in the dome epithelium compared to villus epithelium."
+  ]
+ },
+ "hist_lylab_d1_22": {
+  "s": [
+   13,
+   14,
+   2
+  ],
+  "p": [
+   10,
+   32
+  ],
+  "q": [
+   "Several lymphatic nodules (Peyer's patches) extend from a dome at the lumen to a base in the submucosa."
+  ]
+ },
+ "hist_lylab_d1_23": {
+  "s": [
+   5,
+   13
+  ],
+  "p": [
+   21,
+   33
+  ],
+  "q": [
+   "Name the cell type that samples antigens in a follicle-associated epithelium in mucosa associated lymphoid tissue."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     28,
+     29,
+     32
+    ],
+    "p": [
+     35,
+     39
+    ],
+    "q": [
+     "And it says that, **unlike systemic lymph nodes, Peyer's patches, a type of unencapsulated lymphoid tissue, lack afferent lymph vessels and therefore receive antigen directly from the epithelial surface**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_24": {
+  "s": [
+   6
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "Is the thymus considered a primary or secondary lymphoid tissue? Explain."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     6,
+     5,
+     1
+    ],
+    "p": [
+     9,
+     2
+    ],
+    "q": [
+     "A primary lymphoid organ has the right environment to let the stem cells propagate and produce the T and B cells."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_25": {
+  "s": [
+   5
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "Indicate whether the defensive functions of the following cell types against microbes or tumor cells are specific or non-specific"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Lymphatic System chapter)"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     30,
+     32
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "Here the antigen, in green, is taken up by the APC, and **a fragment of that foreign particle is displayed on the MHC II complex**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_26": {
+  "s": [
+   2
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "Non-encapsulated aggregations of lymphocytes are present as spherical nodules within the loose connective tissue of the respiratory and digestive tracts."
+  ]
+ },
+ "hist_lylab_d1_27": {
+  "s": [
+   5
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "Name the cell types that contribute components to secretory IgA (sIgA). What are their contributions?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Lymphatic System chapter)"
+  ]
+ },
+ "hist_lylab_d1_28": {
+  "s": [
+   1,
+   6
+  ],
+  "p": [
+   5,
+   6,
+   26
+  ],
+  "q": [
+   "Epithelial reticular cells are present in the cortex as a stromal component but are obscured by the densely packed lymphocytes",
+   "Very euchromatic large nuclei of epithelial reticular cells can be demarcated in the medulla"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     45,
+     41
+    ],
+    "p": [
+     52
+    ],
+    "q": [
+     "At higher magnification we went into the medulla, because **it's less packed with lymphocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d1_29": {
+  "s": [
+   4
+  ],
+  "p": [
+   17
+  ],
+  "q": [
+   "What types of cells line the sinusoids?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Lymphatic System chapter)"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     45,
+     39,
+     14
+    ],
+    "p": [
+     46,
+     16
+    ],
+    "q": [
+     "Terminology: we use the term **epithelial reticular cells**; in the immunology course you may hear thymic stromal cells or cortical epithelial cells of the thymus."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_01a": {
+  "s": [
+   1,
+   3
+  ],
+  "p": [
+   5,
+   11
+  ],
+  "q": [
+   "The cortical region is densely packed with lymphocytes (thymocytes) but is not segregated into nodules",
+   "Aggregations of lymphatic nodules are in the outer cortex"
+  ]
+ },
+ "hist_lylab_d2_01b": {
+  "s": [
+   1
+  ],
+  "p": [
+   5,
+   6
+  ],
+  "q": [
+   "is not segregated into nodules"
+  ]
+ },
+ "hist_lylab_d2_02": {
+  "s": [
+   24,
+   1
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "The medulla is light-staining because of lower density of lymphocytes and forms a continuous core throughout the lobules"
+  ]
+ },
+ "hist_lylab_d2_03a": {
+  "s": [
+   5
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "a cytoreticulum of epithelial origin; a component of the barrier to blood-borne foreign particles; a matrix that 'educates' naive lymphocytes to reject transplants"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     45,
+     39,
+     30
+    ],
+    "p": [
+     46,
+     37
+    ],
+    "q": [
+     "Terminology: we use the term **epithelial reticular cells**; in the immunology course you may hear thymic stromal cells or cortical epithelial cells of the thymus."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_03b": {
+  "s": [
+   5,
+   4
+  ],
+  "p": [
+   20,
+   18
+  ],
+  "q": [
+   "highly enriched in reticular fibers; function to expose foreign particles in body fluids to lymphocytes"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     17,
+     18,
+     25
+    ],
+    "p": [
+     5,
+     29
+    ],
+    "q": [
+     "So the first goal is **filtering tissue fluid before it reenters the blood**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_04a": {
+  "s": [
+   3,
+   22
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "The loose lymphatic tissue associated with the capsule and trabeculae forms the sinuses through which the lymph percolates as it passes through the organ."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     23,
+     16
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "It drains through sinus spaces in the cortex, sometimes called the **cortical sinuses**, then into the **medullary sinuses**, and then out through the **efferent lymph vessel**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_04b": {
+  "s": [
+   3,
+   22
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "Locate and examine the subcapsular (cortical) sinus."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     35,
+     42,
+     43
+    ],
+    "p": [
+     53,
+     51
+    ],
+    "q": [
+     "In the deep cortex, the artery comes in, there's a capillary plexus, and in the post-capillary venule you have the **high endothelial venules, letting naive lymphocytes leave the blood and populate the tissue**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_05": {
+  "s": [
+   22,
+   3
+  ],
+  "p": [
+   12,
+   34
+  ],
+  "q": [
+   "Postcapillary venules are present in the deep cortex (aka paracortex)."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     42,
+     43,
+     35
+    ],
+    "p": [
+     51,
+     53
+    ],
+    "q": [
+     "We call these **high endothelial venules (HEVs)**, the high endothelium of post-capillary venules."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_06a": {
+  "s": [
+   15,
+   16
+  ],
+  "p": [
+   35,
+   34
+  ],
+  "q": [
+   "B-cell rich region, region that is considered T-cell rich."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     23,
+     16,
+     37
+    ],
+    "p": [
+     27,
+     47
+    ],
+    "q": [
+     "It drains through sinus spaces in the cortex, sometimes called the **cortical sinuses**, then into the **medullary sinuses**, and then out through the **efferent lymph vessel**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_06b": {
+  "s": [
+   22,
+   15
+  ],
+  "p": [
+   35
+  ],
+  "q": [
+   "B-cell rich region"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     33,
+     37
+    ],
+    "p": [
+     40
+    ],
+    "q": [
+     "So **B-cell activation occurs in the deep cortex**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_07": {
+  "s": [
+   3,
+   22
+  ],
+  "p": [
+   13,
+   37
+  ],
+  "q": [
+   "Some will be primary follicles with no germinal centers. Can you find a secondary follicle?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     35,
+     42
+    ],
+    "p": [
+     53
+    ],
+    "q": [
+     "B-cell-rich regions with a germinal center mean an immune response is going on; if they don't have one, they're **primary, resting follicles**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_08a": {
+  "s": [
+   19,
+   20,
+   21
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "Image 15: CD3 and CD20 staining."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     17,
+     23
+    ],
+    "p": [
+     18
+    ],
+    "q": [
+     "It goes around the arteriole, so it's called the **periarterial lymphatic sheath, for T cells**; it's like a sleeve."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_08b": {
+  "s": [
+   19,
+   20,
+   21
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "Image 15: CD3 and CD20 staining."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     21,
+     17,
+     16
+    ],
+    "p": [
+     23,
+     17
+    ],
+    "q": [
+     "As far as the red pulp goes, here's how I describe it."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_09": {
+  "s": [
+   4
+  ],
+  "p": [
+   17
+  ],
+  "q": [
+   "This spleen was perfused with fixative and as a result many of the vessels are empty. Venous sinusoids may be more evident in this preparation than in slide #26."
+  ]
+ },
+ "hist_lylab_d2_10a": {
+  "s": [
+   8,
+   9,
+   11
+  ],
+  "p": [
+   28,
+   30
+  ],
+  "q": [
+   "Many lymphatic follicles are located beneath the surface epithelium with a T-cell rich region surrounding each follicle."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     35,
+     42,
+     34
+    ],
+    "p": [
+     53,
+     42
+    ],
+    "q": [
+     "B-cell-rich regions with a germinal center mean an immune response is going on; if they don't have one, they're **primary, resting follicles**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_10b": {
+  "s": [
+   8,
+   12
+  ],
+  "p": [
+   31,
+   29
+  ],
+  "q": [
+   "Are the intraepithelial lymphocytes mostly T-cells or B-cells?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     32,
+     31,
+     35
+    ],
+    "p": [
+     39,
+     41
+    ],
+    "q": [
+     "And then we have what are called **intraepithelial lymphocytes: lymphocytes sitting within the epithelium, acting as sentinels to prevent a pathogen from moving further**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_11": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   10,
+   33
+  ],
+  "q": [
+   "Goblet cells are usually absent in the dome epithelium."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     28,
+     29,
+     25
+    ],
+    "p": [
+     35,
+     32
+    ],
+    "q": [
+     "And it says that, **unlike systemic lymph nodes, Peyer's patches, a type of unencapsulated lymphoid tissue, lack afferent lymph vessels and therefore receive antigen directly from the epithelial surface**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_12a": {
+  "s": [
+   13
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "Are the Peyer's patches considered primary or secondary lymph tissue?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     7,
+     6,
+     5
+    ],
+    "p": [
+     10,
+     9
+    ],
+    "q": [
+     "So the **primary lymphoid tissues are the bone marrow and the thymus**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_12b": {
+  "s": [
+   6
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "Is the thymus considered a primary or secondary lymphoid tissue? Explain."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     6,
+     5,
+     7
+    ],
+    "p": [
+     9,
+     11
+    ],
+    "q": [
+     "A primary lymphoid organ has the right environment to let the stem cells propagate and produce the T and B cells."
+    ]
+   },
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     40,
+     45,
+     7
+    ],
+    "p": [
+     45,
+     7
+    ],
+    "q": [
+     "The point is that **progenitor cells leave the bone marrow and make their way to the thymus, where these thymocytes are educated to become mature CD3, CD4 double-positive T-helper cells or CD3, CD8 double-positive cytotoxic T cells**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_13": {
+  "s": [
+   1,
+   3
+  ],
+  "p": [
+   12,
+   26
+  ],
+  "q": [
+   "Are epithelioreticular cells found in other lymphoid tissue? Define functions."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     27,
+     20
+    ],
+    "p": [
+     31
+    ],
+    "q": [
+     "**Reticular cells are a type of fibroblast, and they secrete the type III collagen.**"
+    ]
+   },
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     45,
+     39
+    ],
+    "p": [
+     46
+    ],
+    "q": [
+     "Terminology: we use the term **epithelial reticular cells**; in the immunology course you may hear thymic stromal cells or cortical epithelial cells of the thymus."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_14": {
+  "s": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "p": [
+   0
+  ],
+  "q": [
+   "Be able to identify lymphoid tissue and organs."
+  ]
+ },
+ "hist_lylab_d2_15a": {
+  "s": [
+   4,
+   3
+  ],
+  "p": [
+   15,
+   11
+  ],
+  "q": [
+   "Within white pulp, locate the eccentrically located central artery."
+  ]
+ },
+ "hist_lylab_d2_15b": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   14,
+   15
+  ],
+  "q": [
+   "Locate and examine the subcapsular (cortical) sinus."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     14,
+     6,
+     23
+    ],
+    "p": [
+     16,
+     28
+    ],
+    "q": [
+     "They have a **capsule and trabeculae**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d2_16": {
+  "s": [
+   8,
+   12
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "Note how the epithelium becomes obscured by intraepithelial lymphocytes"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     32,
+     31
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "**Below this epithelial lining we have T-cell-rich regions and lymphoid follicles, the B-cell-rich regions**, with the mantle and germinal center, everything we just talked about; **the germinal center is the active response**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_01a": {
+  "s": [
+   24,
+   1,
+   6
+  ],
+  "p": [
+   6,
+   25
+  ],
+  "q": [
+   "discuss where positive and negative selections occur"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     46,
+     43,
+     42
+    ],
+    "p": [
+     53,
+     50
+    ],
+    "q": [
+     "Then **once these thymocytes get that positive education, they go into the medulla**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_01b": {
+  "s": [
+   24,
+   6,
+   7
+  ],
+  "p": [
+   25,
+   26
+  ],
+  "q": [
+   "discuss where positive and negative selections occur"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     46,
+     43
+    ],
+    "p": [
+     53
+    ],
+    "q": [
+     "Then **once these thymocytes get that positive education, they go into the medulla**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_02a": {
+  "s": [
+   22,
+   3
+  ],
+  "p": [
+   11,
+   14
+  ],
+  "q": [
+   "the sinuses through which the lymph percolates as it passes through the organ"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     42,
+     43,
+     35
+    ],
+    "p": [
+     51,
+     53
+    ],
+    "q": [
+     "In this cartoon you can now appreciate the capsule, trabeculae, afferent lymph vessel, subcapsular sinus, cortical sinus, medullary sinus and efferent vessel; your medulla and cortex; the outer cortex with the circular B-cell-rich profiles; and the deep cortex, T-cell-rich."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_02b": {
+  "s": [
+   15,
+   16,
+   3
+  ],
+  "p": [
+   11,
+   14
+  ],
+  "q": [
+   "At high magnification, identify plasma cells and reticular cells."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     35,
+     42,
+     43
+    ],
+    "p": [
+     53,
+     51
+    ],
+    "q": [
+     "In the deep cortex, the artery comes in, there's a capillary plexus, and in the post-capillary venule you have the **high endothelial venules, letting naive lymphocytes leave the blood and populate the tissue**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_03a": {
+  "s": [
+   23,
+   4,
+   21
+  ],
+  "p": [
+   15,
+   39
+  ],
+  "q": [
+   "Within white pulp, locate the eccentrically located central artery."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     17,
+     23
+    ],
+    "p": [
+     18
+    ],
+    "q": [
+     "It goes around the arteriole, so it's called the **periarterial lymphatic sheath, for T cells**; it's like a sleeve."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_03b": {
+  "s": [
+   23,
+   4
+  ],
+  "p": [
+   16
+  ],
+  "q": [
+   "splenic cords (of Billroth), occur between blood-filled venous sinusoids"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     28,
+     29,
+     21
+    ],
+    "p": [
+     35,
+     23
+    ],
+    "q": [
+     "And it says that, **unlike systemic lymph nodes, Peyer's patches, a type of unencapsulated lymphoid tissue, lack afferent lymph vessels and therefore receive antigen directly from the epithelial surface**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_04a": {
+  "s": [
+   8,
+   12
+  ],
+  "p": [
+   28,
+   31
+  ],
+  "q": [
+   "Are the intraepithelial lymphocytes mostly T-cells or B-cells?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     32,
+     31,
+     35
+    ],
+    "p": [
+     39,
+     41
+    ],
+    "q": [
+     "**The epithelial surface is basically a stratified squamous epithelium, but there are also breaks within that epithelium.**"
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_04b": {
+  "s": [
+   2
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "They are an ingredient of salivary corpuscles observed in smears of saliva."
+  ]
+ },
+ "hist_lylab_d3_05a": {
+  "s": [
+   13,
+   2
+  ],
+  "p": [
+   10,
+   33
+  ],
+  "q": [
+   "Define the cell in the dome epithelium that samples the luminal environment."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     28,
+     29
+    ],
+    "p": [
+     35
+    ],
+    "q": [
+     "And it says that, **unlike systemic lymph nodes, Peyer's patches, a type of unencapsulated lymphoid tissue, lack afferent lymph vessels and therefore receive antigen directly from the epithelial surface**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_05b": {
+  "s": [
+   2
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "Non-encapsulated aggregations of lymphocytes are present as spherical nodules"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     20,
+     18,
+     9
+    ],
+    "p": [
+     20,
+     9
+    ],
+    "q": [
+     "Here's a nice section of human spleen stained with H&E, hematoxylin and eosin."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_06a": {
+  "s": [
+   19,
+   20,
+   21
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "Based on image 15, are the B-cell rich regions correctly identified?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     20,
+     18,
+     17
+    ],
+    "p": [
+     20,
+     21
+    ],
+    "q": [
+     "Why is that labeled a T-cell-rich region?"
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_06b": {
+  "s": [
+   8,
+   9,
+   11
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "On Image 3, where would the T-cell rich regions be located? Which of the other panels support your identification?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     37,
+     33,
+     34
+    ],
+    "p": [
+     47,
+     46
+    ],
+    "q": [
+     "We call it T-cell-rich even though B cells get activated there."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_07a": {
+  "s": [
+   5,
+   1
+  ],
+  "p": [
+   20,
+   6
+  ],
+  "q": [
+   "a cytoreticulum of epithelial origin"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     17,
+     23,
+     45
+    ],
+    "p": [
+     18,
+     46
+    ],
+    "q": [
+     "Same nomenclature as before: a **primary follicle has no germinal center, no reaction; a germinal center means a reaction is occurring**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_07b": {
+  "s": [
+   4
+  ],
+  "p": [
+   18,
+   15
+  ],
+  "q": [
+   "They are found in the capsule, trabeculae and throughout the red pulp."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     14,
+     6,
+     23
+    ],
+    "p": [
+     16,
+     28
+    ],
+    "q": [
+     "**If you hear red pulp, white pulp, it has to be the spleen.**"
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_08a": {
+  "s": [
+   22,
+   3
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "Can you find a secondary follicle?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     35,
+     42
+    ],
+    "p": [
+     53
+    ],
+    "q": [
+     "**If you hear germinal center, you have an activated follicle and an immune response.**"
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_08b": {
+  "s": [
+   23,
+   4
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Are there any germinal centers? What does the presence of germinal centers indicate?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     32,
+     31,
+     17
+    ],
+    "p": [
+     39,
+     18
+    ],
+    "q": [
+     "**Below this epithelial lining we have T-cell-rich regions and lymphoid follicles, the B-cell-rich regions**, with the mantle and germinal center, everything we just talked about; **the germinal center is the active response**."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_09a": {
+  "s": [
+   1
+  ],
+  "p": [
+   7,
+   6
+  ],
+  "q": [
+   "While the lymphatic tissue becomes reduced, adipose tissue accumulates within the organ."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     48,
+     17,
+     1
+    ],
+    "p": [
+     56,
+     1
+    ],
+    "q": [
+     "**Lymph node: subcapsular sinus**; it's the only one with that term, and **cortical sinus and medullary sinus** we use when we talk about the lymph node."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_09b": {
+  "s": [
+   1
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "The thymus regresses at the time of puberty."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-ii",
+    "n": "Lymphatic System II",
+    "s": [
+     47
+    ],
+    "p": [
+     55
+    ],
+    "q": [
+     "**The T cells that are made are long-lived, but there's still a lifespan for those T cells.**"
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_10a": {
+  "s": [
+   22,
+   19,
+   20
+  ],
+  "p": [
+   12,
+   38
+  ],
+  "q": [
+   "If so, what stain is needed to visualize the reticular fibers?"
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     27,
+     20,
+     25
+    ],
+    "p": [
+     31,
+     30
+    ],
+    "q": [
+     "Newman also showed that the reticular cells send out processes, and the black lines of type III collagen are secreted into the tissue while still seeming to be embedded with the cells."
+    ]
+   }
+  ]
+ },
+ "hist_lylab_d3_10b": {
+  "s": [
+   3
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "At high magnification, identify plasma cells and reticular cells."
+  ],
+  "x": [
+   {
+    "k": "lymphatic-system-i",
+    "n": "Lymphatic System I",
+    "s": [
+     38,
+     35,
+     34
+    ],
+    "p": [
+     48,
+     43
+    ],
+    "q": [
+     "With H&E, will this cytoplasm stain eosinophilic or basophilic?"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,445 @@
+{
+"lecture": "Introduction to Endocrinology and the Hypothalamus-Pituitary Axis",
+"paras": [
+{
+"h": "Overview and how to approach endocrinology (slides 1-3)",
+"t": "Today we start another branch. I understand the focus is still on tomorrow's exam, so we'll go through this and try to get done. First we do the introduction and some basic things, to get the vocabulary set that we're going to use. In the second part today we look at the hypothalamus and pituitary. There are objectives you can look at; I would encourage you to look at the material and then go back and look at the objectives."
+},
+{
+"h": "Overview and how to approach endocrinology (slides 1-3)",
+"t": "First we'll talk about the general function of hormones, then the general nature and characteristics of hormones, and a little about how they are synthesized. The reason I'm putting these things up is that there are a couple of approaches to endocrinology. There are maybe 15 or so hormones. You could memorize 20 points about each of the 15 hormones, and if you're really good, get the 300 or 400 pieces of information. Or you can look for the commonalities. Once you know the type of hormone (and we'll see there are two, peptides and steroids), **if you can classify it as a peptide you already know 10 or 12 things about that hormone.** It's a more efficient way to do it, and it also allows you to compare them."
+},
+{
+"h": "Overview and how to approach endocrinology (slides 1-3)",
+"t": "We'll spend a little time on hormone receptors. **Hormone receptors are really important because they determine whether a particular tissue is a target for that hormone.** If a tissue has receptors, it becomes a potential target. If it doesn't have receptors, it doesn't respond. A hormone can have more than one type of receptor; you did this in cardiovascular with epinephrine, which has alpha receptors and beta receptors. We'll mention really briefly how one can measure hormone levels, and I'll talk a little about general concepts of endocrine pathology."
+},
+{
+"h": "Overview and how to approach endocrinology (slides 1-3)",
+"t": "The details for the individual hormones you're not going to see here. I'll introduce things and talk about, say, thyroid hormone, but there's an entire lecture on thyroid hormone coming up. So don't get hung up on the details of things I give today. I'll give some examples, and they'll become much clearer later on."
+},
+{
+"h": "The function of hormones: two control systems (slide 4)",
+"t": "In the body there are two main control systems, and they act in an integrated fashion. There is the nervous system (after GI physiology you'll have a whole section on it), and it acts through electrochemical signals: you release a chemical neurotransmitter and it delivers information. **The advantage of the nervous system is that it's very fast**: in fractions of a second you can communicate from one part of the body to another."
+},
+{
+"h": "The function of hormones: two control systems (slide 4)",
+"t": "The second major control system is the endocrine system. Here we release a chemical substance, and it is used to communicate throughout the body and provide information. [The lecturer said \"electrochemical signals\" here; the slide says the endocrine system uses chemical signals.]"
+},
+{
+"h": "The function of hormones: two control systems (slide 4)",
+"t": "That brings up the definition we'll use, the endocrine hormone, as opposed to, for example, an exocrine hormone. **An endocrine hormone is a chemical substance that's released into the bloodstream and delivered by bulk flow to its target tissues.** The classic case: it's produced by an endocrine cell and secreted in response to some stimulus. It diffuses through the interstitial space, enters the bloodstream through a capillary network, and is delivered throughout the body, including to the cells and tissues that are its targets. Once it gets to that organ, it diffuses out of the capillary, through the interstitial space, and interacts with receptors. **If a cell doesn't have a receptor, it's not a target for that hormone.** So we'll spend some time on the properties of receptors, because they determine how the hormone interacts with tissues."
+},
+{
+"h": "Endocrine, paracrine, autocrine, exocrine and neuroendocrine (slide 5)",
+"t": "Another term is paracrine. Endocrine is delivered via the bloodstream. Paracrine is a little different. It could be the same chemical, even the same hormone; it's really about how it acts. **A paracrine substance is secreted in response to a stimulus and released into the interstitial space, but it never leaves the interstitial space.** Some books call it a local hormone or a cytokine. Paracrine just means it acts locally."
+},
+{
+"h": "Endocrine, paracrine, autocrine, exocrine and neuroendocrine (slide 5)",
+"t": "A subset of paracrine is autocrine. It's also released into the interstitium, but **an autocrine substance acts on the same cell type that released it.** Any thoughts on what the role of autocrine might be? Why release a hormone that acts on the same cell type? In general, **it's a way for the cell to monitor the level of hormone in the interstitium surrounding it**, and the action can be to control the secretory rate. Monitoring the interstitial level lets it monitor the level of hormone being released into the bloodstream, or just act locally. All of the autocrine examples I'm aware of are involved in a regulatory response."
+},
+{
+"h": "Endocrine, paracrine, autocrine, exocrine and neuroendocrine (slide 5)",
+"t": "There are also exocrine functions. **An exocrine substance is released into a compartment that's contiguous with the external environment, mostly the GI tract.** There are hormones that control GI function, and they enter the GI tract to have their actions; you'll hear about that in the GI portion of the course."
+},
+{
+"h": "Endocrine, paracrine, autocrine, exocrine and neuroendocrine (slide 5)",
+"t": "So there are two major systems, the nervous system and the endocrine system, and of course we can have systems that share both. They may have a neural reflex on the sensory side. **Prolactin is a good example: stimulation of the breast is neural, sending a signal up to the central nervous system, which controls the release of prolactin as a typical hormone from cells in the pituitary.** Prolactin is then delivered via the bloodstream to have its action. So it combines both neural and endocrine actions. These are definitions you should be aware of."
+},
+{
+"h": "Hormone types and half-life (slide 6)",
+"t": "There are two basic types of hormones. We talk about steroid-derived hormones, and by that we really mean **hormones synthesized starting with cholesterol**; and we have the amines or peptides, the polypeptide hormones. There are very distinct characteristics between these two types: how they're synthesized, how they're stored, how they're released, their duration of action. These really explain a lot of how they work."
+},
+{
+"h": "Hormone types and half-life (slide 6)",
+"t": "One of those characteristics is the half-life of the hormone. **The half-life is the time required for the plasma level to fall by one half.** There are other measures; you can measure the clearance rate. Where else have you heard the term clearance? In renal physiology: a substance being cleared from the plasma. How fast that happens is associated with its half-life. Different measurement techniques, same idea: how long does the substance exist in the plasma? Most hormones circulate in the blood and act as messengers, delivering information from one site to a distant site."
+},
+{
+"h": "Hormone-target cell specificity (slide 7)",
+"t": "Hormones alter cellular reactions in very specific target cells. They do this by **modifying the rate of intracellular protein synthesis**, controlling DNA transcription and translation; we'll see in a minute this is mostly the way steroid hormones work. **They can change the rate of an enzyme's activity. They can alter plasma membrane transport via second messengers; this is really important for our peptide hormones.**"
+},
+{
+"h": "Hormone-target cell specificity (slide 7)",
+"t": "Everybody knows what a second messenger is; the classic is cyclic AMP, one of the first discovered. **The key thing about second messengers is that one interaction with the receptor can lead to multiple second messengers, and each of those can interact with multiple steps in the signaling pathway. At every step we get amplification.** So a few molecules of hormone interacting with the cell can produce a really big response. It's amplified right at the cell level."
+},
+{
+"h": "Hormone-target cell specificity (slide 7)",
+"t": "**Hormones can also induce secretory activity: one hormone acts on a tissue and alters its secretory activity.** We'll look at that later this afternoon: the pituitary releases the hormone that controls the thyroid gland, and that alters the secretory rate of the thyroid gland. There can be lots of these intermediate steps."
+},
+{
+"h": "Hormone-target cell specificity (slide 7)",
+"t": "So **a target cell's response to a hormone depends on the specific protein receptors that exist**, and we'll talk about the properties of receptors because they really determine how the hormone acts."
+},
+{
+"h": "Functional domains of hormone action (slide 8)",
+"t": "When you encounter a hormone, the first thing to ask is whether it acts like a steroid or a peptide; we'll talk about those characteristics, and you'll already know 10 things about that hormone. The next thing is: what does that hormone do? What's its role in the body? I broke it into four categories. There's nothing magic about these; we could have made five. It's just a way to organize how we think about it: reproductive functions, growth and development of tissues, maintaining the internal environment (the homeostatic variables), and regulating energy production and utilization."
+},
+{
+"h": "Reproduction (slide 9)",
+"t": "Reproduction includes regulation of gametogenesis: ovulation in females, spermatogenesis in males. That's the classic. In addition we include control of dimorphic anatomical development, the typical characteristics we associate with maleness or femaleness, and as part of that, gender identification. What's the difference between gender and sex? Gender is the set of characteristics we associate with a particular sex. Sex itself is a biological term: X and Y chromosomes, or two X chromosomes. But there are characteristics based on that which we associate with one gender or another, and that covers a wide variety of things."
+},
+{
+"h": "Reproduction (slide 9)",
+"t": "Reproduction also includes pregnancy and the functions associated with it: parturition (delivery of the baby), lactation, intercourse. All of these are reproductive actions controlled by hormones. **All of these sex hormones and their receptors are present in both males and females.** Often it's the same chemical structure. They were named because they were discovered in, say, female reproduction, but they exist in males and have very defined actions there too."
+},
+{
+"h": "Growth and development (slide 10)",
+"t": "The next big category is growth and development. **When we talk about growth, we're talking about an increase in mass.** It could be growth of the entire individual: you go from an infant to an adult, you get bigger, and that growth is directed by hormones. It could also be an increase in mass of a particular organ; we'll see that thyroid-stimulating hormone causes the thyroid gland to enlarge. **Growth is complex. It is most often a mixture of a number of different substances that act together to direct normal growth.**"
+},
+{
+"h": "Growth and development (slide 10)",
+"t": "We can have growth in stature, going from an adolescent to an adult. **We can have growth by hyperplasia, an increased number of cells, or growth by hypertrophy, where the cells that are there just get bigger.** In cardiovascular, when the heart hypertrophies, what's the general mechanism? Do you get more heart cells? Generally not; the cells that are there get bigger. Same thing in skeletal muscle: you don't make new cells, you take the cells that are there and they get bigger. Hyperplasia happens going from a neonate to an adult, but it's not the typical way of increasing growth."
+},
+{
+"h": "Growth and development (slide 10)",
+"t": "**Development, on the other hand, deals with the maturity of a tissue.** You could have a heart, but if it doesn't develop its valves appropriately, if it doesn't develop normally, it's a problem: the growth is there, but it's not acting in a mature way. It also shows up in the central nervous system: you can have a brain that isn't developing normally, leading to intellectual disability. So development is gaining the proper function. **Thyroid hormone is really important for normal development. In its absence you get heart defects, intellectual disability, and weakness in skeletal muscle. It's not that the tissues aren't there; they're not functioning normally.**"
+},
+{
+"h": "Maintenance of the internal environment (slide 11)",
+"t": "Next is maintenance of the internal environment. Here we're talking about **hormones that regulate and stabilize the body fluids and electrolytes.** You've already had this in renal. What's an example? It either starts with an A or a V, depending on who you're talking to: ADH, also called vasopressin, mostly regulating osmolality. There's also aldosterone, working to control sodium. These are very important. **They contribute to the maintenance of cardiovascular function: to have normal cardiovascular function you need normal body fluid volumes; it affects preload and all of those things.** So they're interrelated."
+},
+{
+"h": "Maintenance of the internal environment (slide 11)",
+"t": "They can also be involved in maintaining acid-base status. They maintain the appropriate mass of bone; we'll talk about maintaining calcium and laying down normal bone. And there's regulation of body temperature: there are factors that convey information for generating a fever, for example."
+},
+{
+"h": "Energy production, utilization and storage (slide 12)",
+"t": "The other big category, and one we'll spend a significant amount of time on, is energy production and storage. **It promotes efficient storage of calories.** Unlike some animals that eat all the time (cows have a four-chambered stomach and are taking in calories all the time), humans and many other mammals eat sporadically: breakfast, lunch, dinner. But you consume energy all the time. So how do you store excess calories when they come in, and mobilize them to meet demands when you're not taking calories in? That's complex, and we'll talk about it with insulin and glucagon, and even epinephrine and other hormones."
+},
+{
+"h": "Energy production, utilization and storage (slide 12)",
+"t": "**The anabolic action builds up: it puts excess calories into storage. The other side is providing energy when food isn't there, the catabolic processes that take things out of storage.** If you go into starvation, it becomes all catabolic. Then not only do you break down the storage depots, you start breaking down other tissues like skeletal muscle to provide precursors for more readily usable energy."
+},
+{
+"h": "The classical endocrine system (slides 13-16)",
+"t": "What we're going to cover in this course is really classical endocrinology. We start with the interaction between the hypothalamus and the pituitary, which is a major control. **The pituitary is often referred to as a master gland**, and I'll say more in the second hour. It's so important because **the target tissues for many of the hormones released from the pituitary are often endocrine tissues themselves.** The pituitary sits up in the central nervous system right below the hypothalamus. **Follicle-stimulating hormone, luteinizing hormone, thyroid-stimulating hormone and adrenocorticotropic hormone are all hormones whose major action is to work on other endocrine tissues.** Next week we'll talk about prolactin and growth hormone, which are also released from the pituitary, but **their target tissues are other active tissues in the body.**"
+},
+{
+"h": "The classical endocrine system (slides 13-16)",
+"t": "In addition to the anterior pituitary there is a posterior pituitary. You've already heard about ADH, so we won't cover it again: ADH regulates water reabsorption in the kidney, and that helps regulate the osmolality of plasma. You'll hear about oxytocin a little. Oxytocin is a hormone I'd put in the reproductive category. **In females, oxytocin is very important for milk letdown and for uterine contractions in parturition.** Its role in males is less well defined, but people talk about oxytocin promoting bonding between offspring and adults."
+},
+{
+"h": "The classical endocrine system (slides 13-16)",
+"t": "Also part of the endocrine system, but not the hypothalamus-pituitary axis, is the parathyroid gland, releasing the hormone cleverly known as parathyroid hormone. You'll have a lecture on the adrenal. **The adrenal gland is like you took two endocrine tissues and put them together. The adrenal cortex releases steroids, particularly cortisol and aldosterone. The adrenal medulla is almost a separate endocrine tissue, and it mainly releases the amines, the catecholamines norepinephrine and epinephrine.**"
+},
+{
+"h": "The classical endocrine system (slides 13-16)",
+"t": "You'll hear a lot about the pancreas. There are two parts. The exocrine pancreas is involved in digestion, and I'll defer that to the next part of the course. Here we talk about the endocrine pancreas, the islets of Langerhans, producing insulin, glucagon, somatostatin and maybe some other chemical transmitters. **These are major organizers and coordinators of energy utilization.**"
+},
+{
+"h": "The classical endocrine system (slides 13-16)",
+"t": "We can also view the ovary as a hormone tissue: it releases the steroid hormones estrogen and progesterone and is a major controller of the menstrual cycle in females. And in males, the testes produce steroid hormone; that's where most of the testosterone in males comes from, along with the regulation of spermatogenesis. You'll hear about those in the reproductive portions of the course."
+},
+{
+"h": "The classical endocrine system (slides 13-16)",
+"t": "Don't get hung up on this figure (slide 16). The point is just that hormones have lots of actions throughout the body, everywhere from the heart to the kidneys, as part of coordinating and communicating within the body to maintain the homeostatic pathways."
+},
+{
+"h": "One hormone, multiple effects (slide 17)",
+"t": "**When we talk about hormone actions, keep in mind that one hormone can have multiple effects.** Take insulin. Insulin clearly has a major effect controlling glucose; when you think about inappropriate levels of insulin you think about diabetes, which is inappropriate glucose regulation. But insulin does a bunch of other things. It seems to be important for the microvasculature, for the integrity of the basement membrane in capillaries. It's involved in growth: it promotes the uptake of amino acids. I point this out because when you look at pathologies you'll see that a disease state often has parts you wouldn't normally think about. **We think of insulin as controlling glucose, but diabetics also have very poor circulation, microcirculatory problems, and neurogenic problems, because insulin seems to be part of this growth promotion.**"
+},
+{
+"h": "One hormone, multiple effects (slide 17)",
+"t": "**Insulin also has a paracrine action. Right within the pancreas, insulin not only enters the bloodstream as a classic hormone, it also controls to some degree the secretion of glucagon.** So it has both a hormone action and a paracrine action, though most of what it does is the metabolic actions on glucose."
+},
+{
+"h": "One hormone, multiple effects (slide 17)",
+"t": "Then there's growth hormone. What do you think growth hormone regulates? Growth, very good; that's question number 12 on the exam. What are your growth hormone levels? Are you growing? She suggests they're probably low because her growth is largely complete. That's exactly the right thinking, but the point is it's not low: **your growth hormone levels now are not very different than they were right before your pubertal growth spurt, but you're not growing very much.** What's happening is that **growth hormone not only promotes growth and stature, it also has a major metabolic effect. In adults it's almost exclusively the metabolic effect: growth hormone stimulates the breakdown of lipids and the release of free fatty acids.** When you start to exercise or you're under a lot of stress, growth hormone gets released. We'll talk about that next week."
+},
+{
+"h": "One hormone, multiple effects (slide 17)",
+"t": "The key point: we tend to say insulin, glucose; growth hormone, growth. But keep in mind they may have other very important actions. **One hormone can have multiple effects, and it goes the other way too: a single effect like controlling glucose involves multiple hormones, so there can be some redundancy.**"
+},
+{
+"h": "The chemical nature of hormones: peptides and steroids (slide 18)",
+"t": "There are two general types of hormones. One classification is peptides and amino acids. This includes hormones like growth hormone, prolactin, insulin, parathyroid hormone and the catecholamines. Some books put the amines into a category of their own; they're made from amino acids, so I just put them in the peptide group."
+},
+{
+"h": "The chemical nature of hormones: peptides and steroids (slide 18)",
+"t": "The other big category is steroids, which includes the sex hormones, aldosterone and cortisol. **I would put thyroid hormone into this group. Even though thyroid hormone is technically made from amino acids, for all practical purposes it looks like a steroid: its actions look like a steroid, its solubility looks like a steroid.** So I put it in that category."
+},
+{
+"h": "The chemical nature of hormones: peptides and steroids (slide 18)",
+"t": "**Peptides are amino acid derived, and the first processing is from a prohormone.** With peptides you often have a prohormone that is then cleaved into the actual active species. So it's not surprising that **when you secrete the active hormone, you often secrete some of the fragments from the prohormone as well, and they can serve as a surrogate for measuring the secretory rate of the hormone itself.** Peptides include complex polypeptides, and they can also be very small: some hormones are only a few amino acids, as small as dipeptides, and there are even cases where single amino acids have receptors and cause actions."
+},
+{
+"h": "The chemical nature of hormones: peptides and steroids (slide 18)",
+"t": "**Steroids, on the other hand, are derived from cholesterol.** We seem to have made cholesterol the bad guy for all our woes, but you can't get along without it. You need cholesterol as a precursor for these hormones, as well as for building membranes. The body can synthesize cholesterol, but we also take a lot in our diet. For most steroids the key is the steroid nucleus: cholesterol is four rings attached together, and that forms the basis. Estrogen, testosterone, they're all derived from that basic precursor. **In some, the B ring is actually opened up** [the slide gives vitamin D as the example]; you probably missed that in the biochemistry part of the course."
+},
+{
+"h": "Peptide hormone synthesis (slide 19)",
+"t": "Peptides are formed as in any other protein synthesis. **Often a pre-prohormone is formed, a big molecule that is then cleaved into a bunch of fragments, and one of these fragments is the actual active hormone.** The final processing often occurs in a secretory granule. Where do we produce peptides? The endoplasmic reticulum; the product then enters the Golgi, and the Golgi buds off to form the secretory granules. The key thing is that once you get to the prohormone, it's packaged in the Golgi, and every fragment is packaged there too."
+},
+{
+"h": "Peptide hormone synthesis (slide 19)",
+"t": "We'll see an example later with insulin. Insulin has a connecting peptide, the C-peptide, that is clipped off. **Every time you secrete a molecule of insulin, you secrete a C-peptide, and because of its characteristics in plasma it's often easier to measure. So we can use C-peptide as a surrogate for insulin secretion.** It also becomes important when you're treating a diabetic with insulin: you might want to know how much they're making on their own versus what you're administering. **You can look at C-peptide to see whether they're making their own.**"
+},
+{
+"h": "Peptide hormone synthesis (slide 19)",
+"t": "The other big thing is that there are secretory granules, so **there is a storage form of peptides.** During the secretory phase we release not only the hormone but also the fragments and cleavage products, and **these fragments can serve as an important marker for the hormone.**"
+},
+{
+"h": "Steroid synthesis (slide 20)",
+"t": "Steroids are different. **The precursor is cholesterol, and synthesis occurs in the mitochondria. The synthesis rate is proportional to the secretory rate. There are no storage granules. If you need more sex steroid, you have to synthesize more sex steroid; there's no preformed store.**"
+},
+{
+"h": "Steroid synthesis (slide 20)",
+"t": "If you're taking an anabolic steroid and going to the Olympics and don't want to be accused of cheating, how long before the competition do you have to stop? Hours, days, weeks, months? Certainly weeks to months. There is no coordinated or organized storage, but the steroid is in the tissue. **It's lipid soluble, so it dissolves in your adipose tissue, and it takes a long time to be cleared from the body.** But it's not coordinated: you can't suddenly release estrogen from adipose tissue; there's no mechanism for that that I'm aware of. It also just dissolves in the membranes of cells, in their lipids. So while peptides have very organized secretory granules you can call on to release the hormone, steroids don't. But there is hormone there. **That also means the plasma levels of a steroid don't change very fast: it's dissolved in the tissue. Take it out of the bloodstream and more just leaves the adipose tissue and comes back into solution.**"
+},
+{
+"h": "Shared characteristics (slide 21)",
+"t": "There are a lot of characteristics shared between different hormones. **They are present in the circulation at very low concentrations.** Hormones act at concentrations around nanomolar, 10⁻⁹, and for some of the peptides maybe 10⁻¹². What's a typical concentration for glucose? Millimolar. So these hormones are a million to a billion times lower in concentration and still have their actions. It doesn't take a lot of hormone; it's a signaling molecule."
+},
+{
+"h": "Shared characteristics (slide 21)",
+"t": "**Hormones have to be directed somehow to their site of action, and one of the things that does that is very specific, high-affinity receptors.** We'll talk about the definition of affinity versus sensitivity: if a receptor has high affinity it is often very sensitive, but they reflect different things. **The big thing is that the target tissue has to have receptors. To talk about the action of a hormone, we have to know which tissues have receptors for it.** This often leads to second messenger molecules and their actions."
+},
+{
+"h": "Shared characteristics (slide 21)",
+"t": "There can be special cases. **We'll talk in the next hour about secretion into a very restricted circulation, so the hormone is delivered first to a specific tissue.** The pancreas releases its hormones, and they go right to the liver. Did you talk in cardiovascular about the portal circulation, where the liver is connected directly to the circulation from the GI tract? [He means the hepatic portal circulation.] Instead of releasing the hormone into the entire blood volume, it's released into a part of the circulation that goes directly to a target tissue. We'll see that this second half with the hypothalamic hormones."
+},
+{
+"h": "Shared characteristics (slide 21)",
+"t": "**We can also have local formation in the tissue.** Next week with growth hormone we'll see that growth hormone can act in bone and cause the release of a second hormone called IGF-1, or somatomedin C (insulin-like growth factor 1). It's released right where the growth is, in the bone. So it responds to growth hormone, and growth hormone seems to be the major overall controller, but **the hormonal action of growth hormone leads to the release of a secondary hormone that exerts a paracrine action.**"
+},
+{
+"h": "Shared characteristics (slide 21)",
+"t": "And **the release rate and plasma levels are controlled by peripheral feedback.** This is common."
+},
+{
+"h": "Feedback control (slides 22-23)",
+"t": "**Most hormones are controlled by negative feedback.** What's the key result of negative feedback as opposed to positive feedback? **Negative feedback leads to a state of constancy.** If the thing gets too big, the feedback makes it lower; if it gets too low, the feedback raises it. The idea is to maintain a relatively constant level, as with homeostasis."
+},
+{
+"h": "Feedback control (slides 22-23)",
+"t": "**Positive feedback, on the other hand, means the effect leads to even more of the substance. Positive feedback is pretty rare, and all of the examples of positive feedback I'm aware of involve reproductive actions.** You've probably already heard of the mid-cycle surge of luteinizing hormone: **that's a positive feedback action of estrogen. Estrogen causes release of LH, which causes more estrogen, which causes more LH, more estrogen.** In positive feedback we get episodic events that reach some peak. So positive feedback is a situation where the control is accelerated by its own output, leading to episodic events. The only examples I know are reproductive: **parturition (delivery of the baby) is positive feedback, milk letdown in lactation is positive feedback, and the mid-cycle surge controlling ovulation is positive feedback.**"
+},
+{
+"h": "Feedback control (slides 22-23)",
+"t": "By far the most prevalent form is negative feedback, leading to a state of constancy. The classic example: some stimulus, here circulating glucose, acts on an endocrine gland, largely the pancreas. That causes hormones like insulin or glucagon to be released, and they act on target tissues that have receptors for insulin or glucagon **to move the glucose in the opposite direction.** If a rise started the process, the effect is in the opposite direction: it lowers the stimulus. **There's nothing magic about the pluses and minuses in negative feedback: the stimulus is moved in the direction opposite to the one that initiated the process.**"
+},
+{
+"h": "Feedback control (slides 22-23)",
+"t": "**We can also have long-loop feedback.** We'll see it with the hypothalamus acting on the pituitary, which then acts on a peripheral gland, and the feedback can then occur at multiple levels. You'll hear the details with each hormone."
+},
+{
+"h": "Patterns of secretion (slide 24)",
+"t": "**Hormones are rarely secreted at a constant rate.** There are lots of patterns. Do not try to memorize these from this slide; you'll hear the details. Look at growth hormone down here: there are multiple patterns, very short ones, and an increase with sleep. **We talk about pulsatile release resulting in cycling of the hormone.** It can be ultradian, meaning multiple times during the day: every time you're under stress or you exercise, you get a little burst of growth hormone. It can be a circadian rhythm with a 24-hour period, which might be synchronized to light and dark or to sleep and wake. There are infradian patterns that occur monthly or even yearly; the monthly menstrual cycle is the typical example. Yearly changes related to the environment don't show up much in humans, more in species like bears that hibernate in the winter in response to a seasonal change. Why don't we see it in humans? We modify our environment: we live in houses and apartments with heat and air conditioning, so we're not fully exposed to environmental changes. Then there are developmental changes, things that happen once in a lifetime. You go through a pubertal growth spurt, which is hormonal, only once."
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "Looking at the general characteristics, be aware of solubility. **Peptides in general are water soluble.** You don't have to do anything: you release them, they enter the bloodstream and are delivered to their target tissues. **Steroids, on the other hand, are lipid soluble.** They don't like being in water, so they dissolve in adipose tissue and in membranes, and there's a source of them around."
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "**Peptides have a fairly organized storage, the secretory granules; not so for steroids.** Steroids are there for a long time, but it's not a controllable storage."
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "**For transport, peptides just dissolve in the water and go. Because steroids are not very soluble, they often have carrier proteins that carry them in the plasma.** There are always exceptions, and there are cases where peptides also have a binding protein that seems to help direct them to very specific sites."
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "The reason carrier proteins matter so much for steroids is that **you can have problems with the carrier proteins that show up looking like a problem with the hormone, when in fact the hormone is just fine.** It also affects measurements. Estrogens are known in many cases to stimulate the carrier proteins, so during pregnancy there are a lot of them. If I took a single blood sample, you might look hypercortisolemic, because the measurements typically measure everything, bound and free. **In fact, what determines the action of the hormone is its free concentration.** The hormone is bound to a carrier protein, reaches a target tissue, and dissociates from the carrier protein as a chemical equilibrium. So **the free concentration can be completely normal: during pregnancy you're euthyroid, normal functioning, while the total levels are off because the binding proteins are off.** Women who go on birth control pills often get a rise in some of these carrier proteins, and a blood sample a week or so later might look like an excess of hormone. **The body does its negative feedback on the free concentration. So if suddenly more of the hormone is bound, the gland synthesizes and releases more of the steroid to keep the free plasma level normal.**"
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "**The half-life of peptides tends to be very short. They're water soluble and small, they're taken up by the liver and excreted by the kidney.** Growth hormone, for example, has a half-life of about 8 to 10 minutes. **Steroids have very long half-lives. They're bound to carrier proteins, it takes a long time to clear them from the body, and they dissolve in other tissues like adipose tissue.**"
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "There's a big difference in the receptors, which we'll come back to after the break. **Peptides have receptors on the membrane of the target tissue, so the hormone doesn't have to get into the cell; it just binds very quickly. Steroids tend to have intracellular receptors, and their major mechanism of action is a change in gene product: they get into the nucleus and change transcription and translation.**"
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "**With peptides we often have more receptors than are needed for the maximum response. We call those spare receptors.** I'll talk about the physiological advantage, but I'll just tell you now: **by having spare receptors we can change the sensitivity to a hormone**, the amount of action we get for a given amount of hormone. **Steroids typically have no spare receptors.** They bind inside the nucleus, you have a fixed amount of DNA and a fixed number of response elements, and that's it."
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "As for mechanism of action, **membrane receptors produce second messengers and a very amplified response**: one receptor, multiple second messengers, multiple activated enzymes. **With steroids we get transcription and translation, so new proteins are formed in the cell.**"
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "Put it all together. The half-life of peptides tends to be short; the half-life of steroids is very long. **Peptides act quickly. Release epinephrine and within tens of seconds it can begin to act: it's delivered into plasma, it isn't bound to anything, and it has a membrane receptor, so it doesn't have to get into cells. Steroids are pretty slow. First, if you want more of the steroid you have to synthesize more, since there's no storage. Then once it's out, it has to get into the cell, bind the genome, initiate transcription, and make messenger RNA and new proteins.** That's a relatively slow process."
+},
+{
+"h": "Characteristics of peptide and steroid hormones (slide 25)",
+"t": "**The duration of action of a peptide tends to be very short. You release the peptide, it produces an action, then it's gone, and the duration pretty much mimics the half-life. It's really different for a steroid: the duration of a steroid's action correlates with the proteins synthesized in response to it.** As long as those proteins, the enzymes it stimulated, are present in the cell, you still have the action. **The hormone could be gone, but the proteins synthesized in response to it are still there, so it can have a relatively long duration of action.** For peptides, duration correlates very well with the plasma half-life; for steroids, it correlates with the proteins synthesized in response."
+},
+{
+"h": "Hormone-receptor binding (slides 26-27)",
+"t": "Hormone-receptor binding represents the first step, and we'll take a quick 6.2-minute break here and then come back to receptors. It's probably the most complicated part of this lecture to understand, but it's one of those things where once you see it, you've got it. It makes good sense."
+},
+{
+"h": "Hormone-receptor binding (slides 26-27)",
+"t": "When we paused, we were talking about receptors. The key thing is the hormone concentration in the blood: the hormone binds to the target tissues because those are the ones with receptors. **The key question is: to generate a response, how much hormone do we need? That's what we mean by sensitivity. If the tissue is very sensitive, we don't need very much hormone to generate a response.**"
+},
+{
+"h": "Hormone-receptor binding (slides 26-27)",
+"t": "That's illustrated here with a typical peptide (slide 27): the hormone binds a receptor, and that causes a lot of things downstream. **Anything that interferes, from binding to the receptor to the actual cellular response, can change the sensitivity, because sensitivity is about how much hormone concentration produces a response.** It could be a problem in the second messenger, for example. Today we'll talk as though everything happens at the receptor, because it's a good example of how we get changes. You hear about it all the time in diabetes: the body becomes desensitized to insulin."
+},
+{
+"h": "Affinity versus sensitivity (slides 28-29)",
+"t": "There are two basic receptor properties: affinity and sensitivity. **Affinity is how well the ligand, the hormone, binds with the receptor. It's just chemistry. It doesn't matter whether you have two receptors or 2,000 receptors; they bind with the same affinity.** For those of you who were really into it, think of Km and Vmax: the Km of an enzyme tells you the affinity of the substrate for the enzyme. [The slide gives Kd as the measure of hormone affinity for the receptor, a chemical property of the receptor.]"
+},
+{
+"h": "Affinity versus sensitivity (slides 28-29)",
+"t": "**Sensitivity, on the other hand, is a measure of the biological action.** At some point, who cares about binding to the receptor? I care about the response of the tissue. They sound similar, and if you plot them out they look similar. **For sensitivity we look at the effective concentration that gives 50% of the maximum response, the EC50. If it takes less hormone, the tissue is more sensitive, and the EC50 decreases.** I think this is one of those things that confuses students: **a decrease in EC50 is an increase in sensitivity.** Does that make sense? It takes a smaller concentration to get half of the maximum response, so it's more sensitive."
+},
+{
+"h": "Affinity versus sensitivity (slides 28-29)",
+"t": "**Receptors can be regulated. We can have up-regulation and get more receptors, or down-regulation and get fewer receptors on a target cell.**"
+},
+{
+"h": "Affinity versus sensitivity (slides 28-29)",
+"t": "To define the terms: **sensitivity is the fraction of the maximum response initiated by a certain concentration of hormone.** We typically look at 50% of the maximum, but there's nothing magic about that. We could look at a 10% response: if it took less hormone to get 10% of the maximum, we'd still say the tissue was more sensitive. We can also describe a threshold, the lowest concentration that produces a measurable response, or saturation. These are tough to use, because what you determine as the threshold depends on how good your assay is. If you have a better assay than I do, you could detect a smaller response, which would occur at a lower concentration. So we typically look at the half maximum, because that's where it's generally easier to measure."
+},
+{
+"h": "No spare receptors versus spare receptors (slides 30-31)",
+"t": "Here's an example (slide 30): changes in hormone concentration against the biological response. **This type of relationship is typical when we have no spare receptors, and that shows up with steroids.** You'll say, wait a minute, these curves are different. But at this concentration we get half of that maximum; at the same concentration we get half of this maximum; and at the same concentration again we get half of the third. **The ED50 (the effective dose for a 50% response; some call it EC50, same thing) is the same for all three curves. The maximum is changing, but not the concentration at which we get half the maximum.** The maximum here is not the theoretical maximum; it's the maximum under the conditions that exist."
+},
+{
+"h": "No spare receptors versus spare receptors (slides 30-31)",
+"t": "**This is down-regulation. As we down-regulate, we get a lower maximum.** Makes sense: you have fewer receptors, so you get a smaller response. **When you down-regulate with no spare receptors, the maximum response decreases, the affinity doesn't change and the sensitivity doesn't change. In fact the EC50 equals the measure of affinity: you get half the response when half the receptors are occupied.** Make sense to everybody?"
+},
+{
+"h": "No spare receptors versus spare receptors (slides 30-31)",
+"t": "However, that's not always the case; just when you thought you were figuring it out. **Here's a typical response with spare receptors (slide 31).** Again we can down-regulate and have fewer total receptors, **but now as we down-regulate it takes more and more hormone to get the same half of the maximum. The maximum hasn't changed; it's just how much hormone we need to achieve it.** In curve A we need less hormone to get half of the response than in curve C, **so curve A is more sensitive than curve C.** If going from A to C is down-regulation, going the other way is up-regulation: **when we increase the total number of receptors, we typically make the tissue more sensitive.**"
+},
+{
+"h": "No spare receptors versus spare receptors (slides 30-31)",
+"t": "We haven't changed the affinity, which is just the chemical property of the receptor, measured by the Kd. **What we change is the sensitivity. When we down-regulate and lose total receptors, the tissue is less sensitive.** [The lecturer said \"more sensitive\" here; the slide and his curve A versus C comparison show that down-regulation with spare receptors decreases sensitivity and increases EC50.] **And with spare receptors, the EC50 doesn't occur when half the receptors are bound; it occurs at some other value** [the slide gives EC50 ≤ Kd]."
+},
+{
+"h": "The biological response (slide 32)",
+"t": "**The biological response is the end result of the receptor-hormone interaction, and there can be lots of steps in between. The biological response is due to the receptor characteristics, the hormone concentration and the effector system.** If we make cyclic AMP, and it activates protein kinase A, and that activates some enzyme, all of those things contribute to the sensitivity. You can have changes anywhere along the way."
+},
+{
+"h": "Measuring hormone levels (slide 33)",
+"t": "How do we measure hormones? Traditionally with bioassays. **A bioassay is what it sounds like: we take the biological response and use that as the measure.** These tend to be fairly rapid. **They're pretty sensitive, because they're measuring the actual biological response, but they're often not very specific.**"
+},
+{
+"h": "Measuring hormone levels (slide 33)",
+"t": "Does anybody know how we dose insulin? Nobody says \"I'm going to give three millimoles of insulin.\" They give a unit of insulin. This is not something for you to remember; it's free fun information. A unit of insulin was the amount of insulin that, injected into a 2 kg rabbit, caused 50% of the rabbits to go into a coma within two hours. You begin to see the problem quantifying that: what kind of rabbit, how fast did you inject, a lot of variables. When a dose was developed with insulin from one company you stuck with that, because a unit from one manufacturer might not be quite the same as a unit from another. Nowadays these have all been converted to actual concentrations. But the bioassay was very useful. The coma came about because the insulin made glucose levels drop, and it was fairly reproducible, but not perfect. We had Goldblatt units for angiotensin causing vasoconstriction, and all kinds of others. **The advantage of the bioassay is that you don't have to know what the substance actually is.** The problem: say you're measuring angiotensin II in Goldblatt units, the amount needed to raise blood pressure by 10 mmHg or something like that. **Anything else in the injection that affected blood pressure would affect the number of Goldblatt units.** But it was the easiest thing to do. **It was difficult to compare between labs and to standardize.**"
+},
+{
+"h": "Measuring hormone levels (slide 33)",
+"t": "Then came chemical assays that could measure the substance directly. **Chemical assays are very specific and accurate. The problem is they're not very sensitive and they're slow.** You need really sophisticated equipment to measure such low concentrations, and with chemical assays they were rarely able to measure the concentration in plasma directly; they had to concentrate the sample somehow to get a measurement."
+},
+{
+"h": "Measuring hormone levels (slide 33)",
+"t": "**Then along came the radioimmunoassay**, and today we have other binding assays too. **It uses an antibody that binds the hormone so you can measure it, and it was a huge breakthrough. It's rapid and sensitive, and with good antibodies it's relatively specific.** It can be controlled. **For the first time they could measure the concentration in plasma without a special concentrating step.** That happened in the early 1960s, and the field of endocrinology just took off."
+},
+{
+"h": "Endocrine pathology (slide 34)",
+"t": "You'll hear about endocrine pathologies as you study. **It could be a problem with hormone production: with the biochemical pathways of synthesis, or with the feedback regulation that keeps levels constant. That could happen at the endocrine gland directly or at an intermediate step.** **Or there could be nothing wrong with the hormone, but resistance to the hormone, most often associated with a problem in the receptors. There could be a loss of receptor coupling to the effector system.** **And there could be abnormalities of hormone transport or half-life: if a hormone is primarily removed by the kidneys and you're in renal failure, that changes the hormone's half-life and causes problems.** So we get changes in half-life and duration of action."
+},
+{
+"h": "Endocrine pathology (slide 34)",
+"t": "**The key thing about pathology is that knowing the different stages between stimulation, secretion and action helps you work out where the problem is.**"
+},
+{
+"h": "Overview: anterior and posterior pituitary hormones (slides 35-36)",
+"t": "Now we're about 10 minutes behind, but don't be disappointed, we have plenty of time to make it up. If we don't finish the hypothalamus and pituitary this morning, we'll pick it up on Tuesday, when we talk about growth hormone and prolactin, which are from the pituitary."
+},
+{
+"h": "Overview: anterior and posterior pituitary hormones (slides 35-36)",
+"t": "So we switch gears a little, away from the really general things, to some specific factors. **There are two parts: the anterior pituitary and the posterior pituitary.** From the anterior pituitary we get the gonadotropins, FSH and LH, follicle-stimulating hormone and luteinizing hormone. These are very much involved in reproduction, and you'll hear the details in the reproduction lectures. We'll also talk about growth hormone along with prolactin; these hormones share a lot of characteristics, and that will be largely Tuesday's topic. You'll have ACTH, which affects the adrenal gland, and thyroid-stimulating hormone, TSH, which affects the thyroid gland [the lecturer said \"adrenal gland\" for TSH]. In addition there are the posterior pituitary hormones: antidiuretic hormone, which you've already heard about and which won't be covered again in this part of the course, and oxytocin, which has actions in the mammary gland and the uterus; you'll hear about those in the reproductive sections."
+},
+{
+"h": "The master gland (slide 37)",
+"t": "**The pituitary is often referred to as the master gland because many of its targets are themselves endocrine tissues.** A hormone is released, and it goes out and acts on another endocrine tissue. **The central nervous system is often involved, and this allows integration.** There are factors from the hypothalamus, part of the central nervous system, that are released and affect the anterior pituitary and the posterior pituitary. We'll talk about the difference in how these two parts of the pituitary are controlled."
+},
+{
+"h": "Morphology: neural connections and the portal system (slide 38)",
+"t": "**Neural connections primarily control the posterior pituitary, whereas there is a hypothalamic-hypophyseal portal circulation to the anterior pituitary.** Did you talk about portal circulations in cardiovascular? I'll remind you in a minute. There's an intermediate lobe, which I'm going to pretend is not important and not talk about much. It separates the anterior and posterior pituitaries; in humans it's pretty small and doesn't seem to be very active. But we do want to talk about the significance of the portal circulation."
+},
+{
+"h": "The posterior pituitary (slide 39)",
+"t": "First the posterior pituitary. In the previous slide the posterior was on the right side; don't get fooled here, just hold it up to a mirror if you're confused. **It's controlled primarily from the supraoptic nuclei, and from the paraventricular nucleus** [recording: \"super ventricular\"]. **The key thing is that these chemical factors, I'll call them hormones, are synthesized in cell bodies located in the hypothalamus and moved by axonal transport, the nerve cell itself moving them, to the posterior pituitary, where they are released.** The two examples are oxytocin and ADH. **Where is oxytocin made? In the hypothalamus. Where is oxytocin secreted? The posterior pituitary.** This is the famous physiology question."
+},
+{
+"h": "The posterior pituitary (slide 39)",
+"t": "So we have a direct neural connection. **It's the hypothalamus that monitors the osmolality of plasma and controls the secretion of ADH into the circulation for the periphery.** The hormones are synthesized in these nuclei, and **their transport along the axon to the terminals is facilitated by proteins called neurophysins.** I don't know a whole lot about them, but they are binding proteins within the nerve cell that facilitate this movement from the cell body in the hypothalamus to the axon terminals in the posterior pituitary."
+},
+{
+"h": "The anterior pituitary and the portal circulation (slide 40)",
+"t": "That's really different from what we see in the anterior pituitary. We still have communication between the hypothalamus and the pituitary, but it's very different. **Here neurosecretory cells in the hypothalamus** [the lecturer said \"mostly the ventricular medial nuclei\"; the slide lists the paraventricular nucleus] **produce chemical substances that are released within the hypothalamus, where they enter a capillary network. That capillary network then brings the blood directly into the anterior pituitary.** Just as before, the hypothalamus communicates with the pituitary, but the mechanism is very different. **Two capillary networks in series is called a portal circulation; in this case it's the hypothalamic-hypophyseal portal system.**"
+},
+{
+"h": "The anterior pituitary and the portal circulation (slide 40)",
+"t": "Why do you think you might have this arrangement? Why a portal circulation? It does a couple of things. One is that it allows for integration, just like the neural connection. **At the same time, this localized circulation maintains the pulsatile release.** Remember from the previous hour: these hormones are almost never secreted continuously, particularly the peptides. There's always some pattern. With growth hormone, the one we'll look at again on Tuesday, there are responses to stress and exercise and a diurnal pattern. **The pattern is made up of two things, a pulse frequency and a pulse amplitude, and it turns out that's important. A continuous release of the hormone often leads to down-regulation of the receptors in the target tissue.** And what does down-regulation result in? **Desensitization. So if you give a constant output of the hormone, you often desensitize the target tissue.** In fact, this is believed to be one of the mechanisms of action of birth control pills: you take a constant amount of estrogen, and that leads to down-regulation, desensitization, in the signaling pathway."
+},
+{
+"h": "The anterior pituitary and the portal circulation (slide 40)",
+"t": "**So for normal function it's important to maintain the pattern of hormone release. If I took the hormone and released it into the entire circulation, we would lose that rapid signaling pattern. By putting it into this very localized, very small circulation, the secretory pattern is delivered intact to the pituitary.** This has been worked out a lot in reproductive hormones: **the gonadotropins controlling normal ovarian function, LH and FSH, really require very precise timing and sequencing of these releases.**"
+},
+{
+"h": "Who covers which pituitary hormone, and the endorphins (slide 40)",
+"t": "These pituitary hormones will each be covered. Dr. Eisenberg will talk to you about thyroid-stimulating hormone when she covers the thyroid gland. You'll hear about ACTH, adrenocorticotropic hormone, which controls the adrenal gland; I think Dr. Ratliff is giving those. I'll talk about growth hormone and prolactin in detail next week."
+},
+{
+"h": "Who covers which pituitary hormone, and the endorphins (slide 40)",
+"t": "The one hanging out here that we don't say much about is the endorphins. **Endorphins were named as endogenous morphine-like substances.** Any of you run the marathon last weekend? You hear athletes talk about hitting the wall [he likely means the runner's high], and that should be a hint that there's a positive, rewarding aspect to exercise. I've never done it, but it's a really rewarding experience. **The endorphins are likely part of the reward pathway.** You hear about someone in a car accident who, with a broken leg and two broken arms, picks up a car and moves it. **Endorphins block that perception of pain.** If you've ever had morphine (I'm a big fan; after abdominal surgery you'll love it), it's really strange: if you ask me, does it hurt, I'd say yes, but it's not that bad. You're aware of the pain, but your perception of it is greatly distorted. This is probably part of the reward and addiction pathways."
+},
+{
+"h": "Who covers which pituitary hormone, and the endorphins (slide 40)",
+"t": "The problem is, where do we get most of our information about hormones? Would you volunteer to let me study your hypothalamus and pituitary, maybe take a biopsy? Not so much. Rats and mice are perfectly happy to volunteer, or at least they don't say no. So most of our information came from animal studies, and one thing we've learned is that humans are not rats: processes worked out in other species weren't exactly the same when applied to humans. It's much harder to work these things out in humans; you have to find a natural disease state where a hormone is altered and look at the consequences. So it's a slow process. They usually come up with hypotheses from work in other species and then look for a similar response in humans. With endorphins working on pain and pleasure, how do you know if a rat is happy? They'd put sugar in the water, and if the rat pushed the lever to get more, they'd say that's a pleasurable response. But maybe it just likes pushing the lever. So we know endorphins are there, we know they bind to receptors and have some action, but fully describing what they do remains a challenge."
+},
+{
+"h": "Who covers which pituitary hormone, and the endorphins (slide 40)",
+"t": "**We bring them up because the same prohormone that gives rise to ACTH also contains the sequence for the endorphins. So in a pathology with excess ACTH, you might also get excess of these other hormones.**"
+},
+{
+"h": "Secretion of the anterior pituitary hormones (slide 41)",
+"t": "**The secretion of these hormones is typical of peptide hormones. They're stored in secretory granules and released in response to a rise in intracellular calcium.** Where else did you see granules move to a membrane in response to calcium? Synapses: in the presynaptic terminal, a rise in calcium triggers the movement of secretory granules with the neurotransmitter. It's a very similar process. **These hormones are typically degraded by the liver or the kidney, so patients with renal failure or liver failure can have altered responses because the half-lives are changed.**"
+},
+{
+"h": "Hormone groups of the anterior pituitary (slide 42)",
+"t": "We can group the hormones by their characteristics. **The first group is the glycoproteins: FSH, LH and TSH.** What makes them interesting is that **they have two chains, an alpha chain and a beta chain.** I've also listed human chorionic gonadotropin, produced by the placenta, because it really looks like one of these pituitary hormones. **The specificity for the receptors appears to come from differences in the beta chain: there's a beta LH, a beta FSH, a beta TSH. The alpha chain is produced in excess, so the beta chain is rate limiting: when you need more TSH, you produce more of the TSH beta chain.**"
+},
+{
+"h": "Hormone groups of the anterior pituitary (slide 42)",
+"t": "**The next big group is the somatotropins** [the slide says somatomammotropins]. Somato means body and tropin means growth, so **these are hormones that affect growth**, an increase in mass. **Growth hormone's big effect is increased stature. Prolactin acts on the breast to increase breast development, particularly important during pregnancy.** These show real similarities to a placental hormone called hCS. Interestingly, more hCS is produced than all the other placental hormones, but it doesn't seem to be essential: with altered placental production, a pregnancy often carries to a normal term."
+},
+{
+"h": "Hormone groups of the anterior pituitary (slide 42)",
+"t": "**The third group is the adrenocorticotropins. The major one in this course is ACTH.** There are others: **melanocyte-stimulating hormones, which increase pigmentation**, particularly in highly pigmented tissues like the areola around the nipple; **lipotropins, which promote the breakdown of lipid in adipose tissue**; and the endorphins I talked about. **The key is that all of these arise from the same prohormone, pro-opiomelanocortin, forever after known as POMC.** We bring this up because **overproduction of ACTH is often associated with excess production of the prohormone, since you need more of it to synthesize ACTH. So not only do you get more ACTH, you can begin to get more of these other hormones, and the one that particularly shows up is melanocyte-stimulating hormone. With hyperproduction of ACTH and cortisol, you often get excessive pigmentation. It's not because of the cortisol or the ACTH so much as the production of melanocyte-stimulating hormone that is part of the same molecule.** You'll hear about that in the adrenal lecture."
+},
+{
+"h": "The glycoproteins (slide 43)",
+"t": "Here are the glycoproteins, to illustrate the different beta chains: **each combines with the common alpha chain to give the full biologically active hormone**, and they're very directed. You'll hear about these in detail in later lectures."
+},
+{
+"h": "Endocrine disorders of the pituitary axis: primary, secondary, tertiary (slide 44)",
+"t": "For endocrine disorders, we have the hypothalamus releasing factors that control the pituitary, which releases hormones that control a peripheral gland. **There are three major sites where there can be problems. If the problem is in the peripheral tissue, we call it a primary problem. If the problem lies in the pituitary that controls it, we call it secondary. In theory there could be tertiary problems, at the hypothalamus; they're pretty rare.** So we could have **primary hypothyroidism, a lack of thyroid hormone due to a problem with the thyroid gland**, or **secondary hypothyroidism, where the problem is with the pituitary, which isn't secreting the hormone that controls the thyroid gland.** You'll hear the specifics in the lectures on the peripheral glands, but recognize that for anything controlled this way there are multiple sites where problems can occur."
+},
+{
+"h": "Negative feedback from the periphery, and prolactin as the exception (slide 45)",
+"t": "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.** This is the long-loop feedback we mentioned earlier. **There could also be short-loop feedback, where, say, thyroid hormone affects the pituitary directly without going through the entire loop.**"
+},
+{
+"h": "Negative feedback from the periphery, and prolactin as the exception (slide 45)",
+"t": "**Prolactin is probably the exception. Prolactin has very little peripheral feedback regulation, so we call it open-loop control. Prolactin is released in response to stimulation of the breast, and as long as there's stimulation it keeps being released; there's no feedback that breaks that stimulation.** Normally the stimulation is nursing, and as long as nursing occurs you get prolactin release. Nothing about prolactin that I'm aware of stops nursing. I suppose you could argue that once the infant gets enough milk it becomes satiated and stops, but there's no direct connection."
+},
+{
+"h": "Anterior pituitary regulation by the CNS (slide 46)",
+"t": "**The primary regulation is from the central nervous system**, and I'll probably say more on Tuesday. **It sets a basal level: the basal control of these pituitary hormones is likely a tonic effect of the hypothalamus. This allows integration of both internal and external signals**: the central nervous system gets information from all over the body and from the environment."
+},
+{
+"h": "Anterior pituitary regulation by the CNS (slide 46)",
+"t": "**This could be the basis of feed-forward regulation.** How many of you put on a jacket or a sweater before you left home this morning? Pretty much all of us. You didn't get cold and then go back for the jacket; that's what 10-year-olds do. **You use feed-forward: it's the middle of November, it's going to be chilly, so you put on the jacket before you actually have the stimulus. In feed-forward regulation we are predicting**, and those signals are brought in through the central nervous system."
+},
+{
+"h": "Anterior pituitary regulation by the CNS (slide 46)",
+"t": "**The central nervous system often provides a set point, the level at which the body attempts to maintain the hormone concentration.** So the hypothalamic hormonal regulation of the anterior pituitary is the mechanism by which the central nervous system has real control over these hormones."
+},
+{
+"h": "Anterior pituitary regulation by the CNS (slide 46)",
+"t": "**The release of these hypothalamic factors occurs in bursts.** I would like to say always, but whenever you say always you're wrong. In every instance I know of this is the case, so I suspect it's fairly universal, though some exception may crop up. Almost always it's a burst pattern, and **the frequency and amplitude of those bursts are very important in carrying the information from the hypothalamus to the pituitary.** These factors can affect the synthesis or the secretion of the pituitary hormones, and those are different mechanisms leading to pathologies. **Like typical peptides, they work through second messengers: cyclic AMP is classic, and phosphatidylinositol (PI) turnover is another.**"
+},
+{
+"h": "Anterior pituitary regulation by the CNS (slide 46)",
+"t": "I'm going to stop here, because we're two minutes over and I don't want to take away from your study time. We'll pick up these details and then go into growth hormone and prolactin next week. Enjoy studying, and good luck."
+}
+]
+}

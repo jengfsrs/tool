@@ -1,0 +1,1450 @@
+{
+"hist_bc_d1_01": {
+"s": [
+1,
+2
+],
+"p": [
+1
+],
+"q": [
+"**platelets are a fragment of a larger cell, the megakaryocyte**",
+"**the platelet is a fragment of a cell, whereas the other components are actually cells**"
+]
+},
+"hist_bc_d1_02": {
+"s": [
+3
+],
+"p": [
+2,
+3,
+4
+],
+"q": [
+"so **thrombocytopenia** is a decrease in platelets",
+"**-cytosis** means increased values"
+]
+},
+"hist_bc_d1_03": {
+"s": [
+3
+],
+"p": [
+4,
+2
+],
+"q": [
+"**-asthenia means weakened**",
+"**normal numbers, but they're not as functional**"
+]
+},
+"hist_bc_d1_04": {
+"s": [
+5
+],
+"p": [
+6
+],
+"q": [
+"**buffy coat, which contains your leukocytes (white blood cells) as well as platelets**"
+]
+},
+"hist_bc_d1_05": {
+"s": [
+6,
+7
+],
+"p": [
+8,
+10
+],
+"q": [
+"**7 to 8 microns. That's our ruler.**"
+]
+},
+"hist_bc_d1_06": {
+"s": [
+10,
+11
+],
+"p": [
+19,
+9,
+20
+],
+"q": [
+"**biconcave disc, and in the center there's very little hemoglobin**",
+"**This is not poor staining; it's good staining of red blood cells.**"
+]
+},
+"hist_bc_d1_07": {
+"s": [
+9,
+10,
+15
+],
+"p": [
+15,
+16,
+18
+],
+"q": [
+"**lifespan is 120 days**",
+"**has no organelles**",
+"**spleen is a major site of removal**"
+]
+},
+"hist_bc_d1_08": {
+"s": [
+9,
+10
+],
+"p": [
+18
+],
+"q": [
+"**If you remove the spleen, the liver can take over, or even the marrow.**"
+]
+},
+"hist_bc_d1_09": {
+"s": [
+8
+],
+"p": [
+13
+],
+"q": [
+"**Delayed healing. Fatigue during lengthy procedures. Oral manifestations such as mucosal pallor**"
+]
+},
+"hist_bc_d1_10": {
+"s": [
+12
+],
+"p": [
+21
+],
+"q": [
+"**gives the red cell the ability to deform**"
+]
+},
+"hist_bc_d1_11": {
+"s": [
+12
+],
+"p": [
+22,
+23
+],
+"q": [
+"**If they can't squeeze in, that can lead to certain types of anemia, because they can't get in and deliver oxygen to tissue.**",
+"**If red cells have a defect and can't squeeze back in, you can get a drop in circulating erythrocytes, and that can lead to anemia.**"
+]
+},
+"hist_bc_d1_12": {
+"s": [
+13
+],
+"p": [
+25
+],
+"q": [
+"**If you have an enzyme that adds an N-acetylgalactosamine to the common core, you have the type A antigen. If your cells have the enzyme that links galactose to it, you have the type B antigen. If your cells express both enzymes, you're type AB. If they don't express either enzyme, you just have the core group, so you're type O.**"
+]
+},
+"hist_bc_d1_13": {
+"s": [
+13
+],
+"p": [
+25,
+26
+],
+"q": [
+"**If you have an enzyme that adds an N-acetylgalactosamine to the common core, you have the type A antigen. If your cells have the enzyme that links galactose to it, you have the type B antigen. If your cells express both enzymes, you're type AB. If they don't express either enzyme, you just have the core group, so you're type O.**",
+"**type O can be a universal donor**"
+]
+},
+"hist_bc_d1_14": {
+"s": [
+12,
+13,
+14
+],
+"p": [
+21,
+27,
+24
+],
+"q": [
+"**anchored to a specialized spectrin-based membrane skeleton**",
+"**subunit of a channel on the surface of red blood cells**",
+"**The majority of individuals have that D antigen, and so they're called positive.**"
+]
+},
+"hist_bc_d1_15": {
+"s": [
+16
+],
+"p": [
+31
+],
+"q": [
+"**below 50,000 per microliter the patient runs a risk of bleeding issues**"
+]
+},
+"hist_bc_d1_16": {
+"s": [
+16,
+19
+],
+"p": [
+32
+],
+"q": [
+"**Primary hemostasis is the platelet phase. It's like a band-aid: it stops the initial blood loss.**",
+"**unless secondary hemostasis kicks in, which is the formation of a fibrin mesh by coagulation**"
+]
+},
+"hist_bc_d1_17": {
+"s": [
+17,
+18
+],
+"p": [
+36,
+34,
+35
+],
+"q": [
+"**lacks the machinery for protein synthesis**",
+"**lifespan is 7 to 10 days**",
+"**dense granules, which have ADP, and alpha granules, which have growth factors for repair of the vessel wall**"
+]
+},
+"hist_bc_d1_18": {
+"s": [
+17,
+16
+],
+"p": [
+35,
+29
+],
+"q": [
+"**almost the size of the central pallor of a red blood cell**",
+"**main function is to maintain hemostasis, which means preventing blood loss**"
+]
+},
+"hist_bc_d1_19": {
+"s": [
+20,
+19
+],
+"p": [
+40,
+38
+],
+"q": [
+"**Platelet adhesion, the initial response, depends on glycoprotein Ib and von Willebrand factor.**"
+]
+},
+"hist_bc_d1_20": {
+"s": [
+21,
+19
+],
+"p": [
+39,
+41
+],
+"q": [
+"**GPIIb-IIIa is the aggregation receptor, also known as the fibrinogen receptor**"
+]
+},
+"hist_bc_d1_21": {
+"s": [
+20
+],
+"p": [
+40
+],
+"q": [
+"**these patients have a bleeding disorder because they can't adhere their platelets: a defect in glycoprotein Ib**"
+]
+},
+"hist_bc_d1_22": {
+"s": [
+18
+],
+"p": [
+37,
+36
+],
+"q": [
+"**dense granules that release ADP**",
+"**ADP is an agonist that activates incoming platelets, so there's a positive feed-forward mechanism**"
+]
+},
+"hist_bc_d1_23": {
+"s": [
+24
+],
+"p": [
+43
+],
+"q": [
+"**aspirin, which decreases thromboxane synthesis, and clopidogrel (Plavix), which decreases the effectiveness of ADP**"
+]
+},
+"hist_bc_d1_24": {
+"s": [
+22,
+23
+],
+"p": [
+42
+],
+"q": [
+"**ADP comes from the granules, and thromboxane is an arachidonic acid metabolite that is a very potent platelet activator.**"
+]
+},
+"hist_bc_d1_25": {
+"s": [
+28,
+27
+],
+"p": [
+47,
+46
+],
+"q": [
+"**segmented nucleus**",
+"**major function is the primary defense against bacterial infection in the oral cavity**"
+]
+},
+"hist_bc_d1_26": {
+"s": [
+28,
+29
+],
+"p": [
+49,
+50
+],
+"q": [
+"**two to five lobes**",
+"**primary azurophilic granules and secondary specific granules**",
+"**nucleus-to-cytoplasm ratio is about one to one**",
+"**function in the inflammatory response: the neutrophil is the first cell at the site of inflammation**"
+]
+},
+"hist_bc_d1_27": {
+"s": [
+29
+],
+"p": [
+50
+],
+"q": [
+"**coated with antibodies or another protein called complement; that coating is called opsonization, and it is important for effective phagocytosis**"
+]
+},
+"hist_bc_d1_28": {
+"s": [
+27,
+16
+],
+"p": [
+46,
+29
+],
+"q": [
+"**low neutrophil counts, neutropenia, markedly increase the risk of gingival and periodontal infections, oral ulcers and poor wound healing**"
+]
+},
+"hist_bc_d1_29": {
+"s": [
+31,
+32
+],
+"p": [
+52,
+54
+],
+"q": [
+"**red, uniform specific granules**",
+"**major basic protein**"
+]
+},
+"hist_bc_d1_30": {
+"s": [
+31,
+32,
+33
+],
+"p": [
+52,
+54,
+55
+],
+"q": [
+"**typically only two lobes**",
+"**specific crystalloid granules**",
+"**parasitic response**"
+]
+},
+"hist_bc_d1_31": {
+"s": [
+34,
+35
+],
+"p": [
+56,
+57
+],
+"q": [
+"**basophils have extremely bluish granules; sometimes you don't even see the nucleus because it gets obscured**",
+"**histamine for vascular permeability, and heparin, an anticoagulant**"
+]
+},
+"hist_bc_d1_32": {
+"s": [
+35
+],
+"p": [
+57
+],
+"q": [
+"**If you give someone an antihistamine, you're decreasing the effectiveness of histamine from mast cells and basophils.**"
+]
+},
+"hist_bc_d1_33": {
+"s": [
+35
+],
+"p": [
+57
+],
+"q": [
+"**histamine for vascular permeability, and heparin, an anticoagulant**"
+]
+},
+"hist_bc_d1_34": {
+"s": [
+40,
+39
+],
+"p": [
+62,
+64
+],
+"q": [
+"**central to adaptive immunity**",
+"**Notice the high nucleus-to-cytoplasm ratio. In a small lymphocyte you can hardly see the cytoplasmic rim.**"
+]
+},
+"hist_bc_d1_35": {
+"s": [
+38
+],
+"p": [
+60
+],
+"q": [
+"**important for tissue repair and wound healing**",
+"**nucleus is typically indented**"
+]
+},
+"hist_bc_d1_36": {
+"s": [
+37,
+7
+],
+"p": [
+59,
+11
+],
+"q": [
+"**They have azurophilic granules, but not the specific granules the other cells have.**",
+"**All of them, the agranulocytes and the granulocytes, contain a nonspecific granule called the azurophilic granule.**"
+]
+},
+"hist_bc_d1_37": {
+"s": [
+40
+],
+"p": [
+65
+],
+"q": [
+"**You can't tell just by the staining. You would need to do CD markers: if it's CD3 positive, it's a T cell; if it's CD20 positive, it's a B cell.**"
+]
+},
+"hist_bc_d1_38": {
+"s": [
+39
+],
+"p": [
+63
+],
+"q": [
+"**cytotoxic T cells, CD3 and CD8 double positive, and T helper cells, CD3 and CD4 double positive**"
+]
+},
+"hist_bc_d1_39": {
+"s": [
+7
+],
+"p": [
+12
+],
+"q": [
+"**neutrophils, because 40 to 75 percent of leukocytes are neutrophils**",
+"**may not see the eosinophils or basophils**"
+]
+},
+"hist_bc_d1_40": {
+"s": [
+29
+],
+"p": [
+50,
+33
+],
+"q": [
+"**The leukocytes use the vasculature to traffic from point A to point B, but they function within the tissues.**",
+"**Platelets and red cells only function in the vasculature. They don't function outside the vessels.**"
+]
+},
+"hist_bc_d1_41": {
+"s": [
+16,
+24
+],
+"p": [
+30,
+43
+],
+"q": [
+"**reagent that dampens platelet responses**"
+]
+},
+"hist_bc_d2_01a": {
+"s": [
+3,
+21
+],
+"p": [
+4,
+41
+],
+"q": [
+"**normal numbers, but they're not as functional**",
+"**platelets are probably okay in numbers, but they're weakened**"
+]
+},
+"hist_bc_d2_01b": {
+"s": [
+3
+],
+"p": [
+3
+],
+"q": [
+"**-cytosis** means increased values"
+]
+},
+"hist_bc_d2_02": {
+"s": [
+11,
+10
+],
+"p": [
+20,
+19
+],
+"q": [
+"**explains the central pallor**",
+"The hemoglobin is more in the wings, and that's what's picking up the dye."
+]
+},
+"hist_bc_d2_03a": {
+"s": [
+12
+],
+"p": [
+21,
+22,
+23
+],
+"q": [
+"**gives the red cell the ability to deform**",
+"**If red cells have a defect and can't squeeze back in, you can get a drop in circulating erythrocytes, and that can lead to anemia.**"
+]
+},
+"hist_bc_d2_03b": {
+"s": [
+12
+],
+"p": [
+23
+],
+"q": [
+"**squeeze through slits between the cells of the splenic sinusoids**"
+]
+},
+"hist_bc_d2_04a": {
+"s": [
+13
+],
+"p": [
+26
+],
+"q": [
+"**you'll generate an immune response, because they will look foreign**"
+]
+},
+"hist_bc_d2_04b": {
+"s": [
+13
+],
+"p": [
+26,
+25
+],
+"q": [
+"**type AB becomes the universal acceptor, and type O the universal donor**"
+]
+},
+"hist_bc_d2_05a": {
+"s": [
+14,
+13
+],
+"p": [
+27
+],
+"q": [
+"**O negative is the absolute universal donor**"
+]
+},
+"hist_bc_d2_05b": {
+"s": [
+14,
+13
+],
+"p": [
+27,
+26
+],
+"q": [
+"**AB positive, you're the universal acceptor**"
+]
+},
+"hist_bc_d2_06": {
+"s": [
+14
+],
+"p": [
+27
+],
+"q": [
+"**another subunit takes over its job for that channel**"
+]
+},
+"hist_bc_d2_07a": {
+"s": [
+16
+],
+"p": [
+31
+],
+"q": [
+"**below 50,000 per microliter the patient runs a risk of bleeding issues**",
+"**Below 20,000 per microliter you can get spontaneous bleeds**"
+]
+},
+"hist_bc_d2_07b": {
+"s": [
+16
+],
+"p": [
+31
+],
+"q": [
+"**Below 20,000 per microliter you can get spontaneous bleeds**"
+]
+},
+"hist_bc_d2_08": {
+"s": [
+16,
+19,
+22
+],
+"p": [
+32,
+33,
+38
+],
+"q": [
+"That platelet plug is **unstable**",
+"**solidifies and stabilizes the platelet plug**",
+"**collagen becomes exposed, and platelets adhere**",
+"**adhere, they activate and release factors that activate incoming platelets**"
+]
+},
+"hist_bc_d2_09a": {
+"s": [
+20
+],
+"p": [
+40,
+38
+],
+"q": [
+"**Platelet adhesion, the initial response, depends on glycoprotein Ib and von Willebrand factor.**"
+]
+},
+"hist_bc_d2_09b": {
+"s": [
+21
+],
+"p": [
+41
+],
+"q": [
+"**Platelet aggregation is the subsequent response. It depends on glycoprotein IIb-IIIa and fibrinogen**"
+]
+},
+"hist_bc_d2_10": {
+"s": [
+19,
+20
+],
+"p": [
+38
+],
+"q": [
+"**The circulating platelet does not interact with the circulating von Willebrand factor.**",
+"**von Willebrand factor binds to that collagen. When it binds the collagen, it exposes a platelet binding site**"
+]
+},
+"hist_bc_d2_11": {
+"s": [
+21
+],
+"p": [
+41
+],
+"q": [
+"**bind fibrinogen, which is bivalent, so it can bridge circulating platelets and adhered platelets**"
+]
+},
+"hist_bc_d2_12a": {
+"s": [
+17,
+18
+],
+"p": [
+34,
+36
+],
+"q": [
+"**aspirin is an irreversible inhibitor of platelet function**",
+"**it's weakened for the rest of its life, seven to ten days**"
+]
+},
+"hist_bc_d2_12b": {
+"s": [
+18
+],
+"p": [
+36
+],
+"q": [
+"**if an irreversible inhibitor like aspirin knocks out a feature, that feature is not going to come back in that platelet**"
+]
+},
+"hist_bc_d2_13": {
+"s": [
+24
+],
+"p": [
+43
+],
+"q": [
+"**aspirin, which decreases thromboxane synthesis, and clopidogrel (Plavix), which decreases the effectiveness of ADP**"
+]
+},
+"hist_bc_d2_14a": {
+"s": [
+22,
+23
+],
+"p": [
+42,
+43
+],
+"q": [
+"We call this a **positive feed-forward mechanism: the release of ADP and thromboxane**",
+"**if you dampen thromboxane release, or dampen ADP release or its effectiveness, you dampen the aggregation response**"
+]
+},
+"hist_bc_d2_14b": {
+"s": [
+22,
+24,
+21
+],
+"p": [
+43,
+41,
+57
+],
+"q": [
+"**if you dampen thromboxane release, or dampen ADP release or its effectiveness, you dampen the aggregation response**"
+]
+},
+"hist_bc_d2_15": {
+"s": [
+31,
+32
+],
+"p": [
+53
+],
+"q": [
+"**eosin is staining something basic**",
+"**the major protein in these granules is probably basic**"
+]
+},
+"hist_bc_d2_16a": {
+"s": [
+29
+],
+"p": [
+50
+],
+"q": [
+"That process is called **margination**",
+"**move through the endothelial lining: diapedesis**",
+"**senses that gradient and migrates toward the bacterium: chemotaxis**"
+]
+},
+"hist_bc_d2_16b": {
+"s": [
+29
+],
+"p": [
+50
+],
+"q": [
+"**senses that gradient and migrates toward the bacterium: chemotaxis**"
+]
+},
+"hist_bc_d2_17": {
+"s": [
+30
+],
+"p": [
+51
+],
+"q": [
+"The material in the granules is **fairly toxic to our own tissue**"
+]
+},
+"hist_bc_d2_18a": {
+"s": [
+33,
+30
+],
+"p": [
+55,
+51
+],
+"q": [
+"**instead of phagocytosing it, it forms little synapse-like contacts and degranulates right on the membrane of the parasite, poking holes in it and killing it**",
+"**eosinophils don't work in the blood: they marginate, undergo diapedesis and chemotax to the parasite**"
+]
+},
+"hist_bc_d2_18b": {
+"s": [
+33
+],
+"p": [
+55
+],
+"q": [
+"**if you see the crystalline core in the granules, you'd say that's an eosinophil; no one else has these crystalline cores**",
+"**instead of phagocytosing it, it forms little synapse-like contacts and degranulates right on the membrane of the parasite, poking holes in it and killing it**"
+]
+},
+"hist_bc_d2_19": {
+"s": [
+27
+],
+"p": [
+46
+],
+"q": [
+"**very short lifespan, so you're constantly replenishing them**"
+]
+},
+"hist_bc_d2_20": {
+"s": [
+34,
+35
+],
+"p": [
+56,
+57
+],
+"q": [
+"**basophils have extremely bluish granules; sometimes you don't even see the nucleus because it gets obscured**",
+"**histamine for vascular permeability, and heparin, an anticoagulant**",
+"**participates in allergic responses, and it's just like a mast cell**"
+]
+},
+"hist_bc_d2_21": {
+"s": [
+34,
+35
+],
+"p": [
+57,
+56
+],
+"q": [
+"**histamine for vascular permeability, and heparin, an anticoagulant**"
+]
+},
+"hist_bc_d2_22a": {
+"s": [
+38,
+41
+],
+"p": [
+60,
+66
+],
+"q": [
+"**nucleus-to-cytoplasm ratio is essentially one to one**",
+"**nucleus is typically indented**"
+]
+},
+"hist_bc_d2_22b": {
+"s": [
+39,
+40,
+41
+],
+"p": [
+62,
+64
+],
+"q": [
+"**high nucleus-to-cytoplasm ratio**",
+"**spherical nucleus with a lot of heterochromatin**"
+]
+},
+"hist_bc_d2_23": {
+"s": [
+40
+],
+"p": [
+64,
+59
+],
+"q": [
+"**large lymphocyte you can see little speckles in the cytoplasm: those are azurophilic granules, and it's still considered an agranulocyte.**"
+]
+},
+"hist_bc_d2_24": {
+"s": [
+36,
+28,
+31
+],
+"p": [
+45,
+47,
+58
+],
+"q": [
+"**Which one has granules that stain intensely red with eosin? Eosinophils. Which ones stain bluish with methylene blue, so they're called basophilic? Basophils. Which ones have specific granules that don't pick up the stain readily? Neutrophils.**",
+"all three granulocytes are **10 to 12 microns**"
+]
+},
+"hist_bc_d2_25": {
+"s": [
+29
+],
+"p": [
+33,
+50,
+55
+],
+"q": [
+"**Platelets and red cells only function in the vasculature. They don't function outside the vessels.**",
+"**The leukocytes use the vasculature to traffic from point A to point B, but they function within the tissues.**"
+]
+},
+"hist_bc_d2_26a": {
+"s": [
+16,
+8,
+27
+],
+"p": [
+31,
+13,
+46
+],
+"q": [
+"**oral finding may be gingival bleeding**"
+]
+},
+"hist_bc_d2_26b": {
+"s": [
+27,
+39
+],
+"p": [
+46,
+62
+],
+"q": [
+"**low neutrophil counts, neutropenia, markedly increase the risk of gingival and periodontal infections, oral ulcers and poor wound healing**"
+]
+},
+"hist_bc_d2_27": {
+"s": [
+40,
+39
+],
+"p": [
+65,
+63
+],
+"q": [
+"**cytotoxic T cells, CD3 and CD8 double positive, and T helper cells, CD3 and CD4 double positive**",
+"**You can't tell just by the staining. You would need to do CD markers: if it's CD3 positive, it's a T cell; if it's CD20 positive, it's a B cell.**"
+]
+},
+"hist_bc_d2_28": {
+"s": [
+28,
+30
+],
+"p": [
+49,
+51
+],
+"q": [
+"**bactericidal proteins**",
+"**neutrophils are phagocytic: they take up the pathogen, degranulate into the phagosome, and that leads to an oxidative burst, which kills the bacterium**"
+]
+},
+"hist_bc_d2_29": {
+"s": [
+19,
+20
+],
+"p": [
+38
+],
+"q": [
+"**von Willebrand factor binds to that collagen. When it binds the collagen, it exposes a platelet binding site**",
+"**von Willebrand factor binds to that collagen. When it binds the collagen, it exposes a platelet binding site**",
+"**The circulating platelet does not interact with the circulating von Willebrand factor.**",
+"**von Willebrand factor receptor**"
+]
+},
+"hist_bc_d2_30": {
+"s": [
+18,
+32,
+35,
+30
+],
+"p": [
+37,
+54,
+57,
+51
+],
+"q": [
+"**dense granules that release ADP**",
+"**major basic protein**",
+"**histamine for vascular permeability, and heparin, an anticoagulant**",
+"**once the bacterium is inside the neutrophil, the granules degranulate into that phagosome**"
+]
+},
+"hist_bc_d3_01a": {
+"s": [
+17,
+18
+],
+"p": [
+34,
+36
+],
+"q": [
+"**it's weakened for the rest of its life, seven to ten days**"
+]
+},
+"hist_bc_d3_01b": {
+"s": [
+17,
+18
+],
+"p": [
+34
+],
+"q": [
+"**a patient on aspirin may be asked to stop aspirin seven to ten days before the procedure**"
+]
+},
+"hist_bc_d3_02a": {
+"s": [
+21,
+20
+],
+"p": [
+41,
+40
+],
+"q": [
+"The disease associated with a defect in GPIIb-IIIa is **Glanzmann thrombasthenia**"
+]
+},
+"hist_bc_d3_02b": {
+"s": [
+20
+],
+"p": [
+40
+],
+"q": [
+"**these patients have a bleeding disorder because they can't adhere their platelets: a defect in glycoprotein Ib**"
+]
+},
+"hist_bc_d3_03a": {
+"s": [
+22,
+23,
+24
+],
+"p": [
+42,
+43
+],
+"q": [
+"**if you dampen thromboxane release, or dampen ADP release or its effectiveness, you dampen the aggregation response**"
+]
+},
+"hist_bc_d3_03b": {
+"s": [
+24,
+20
+],
+"p": [
+43,
+40
+],
+"q": [
+"**aspirin, which decreases thromboxane synthesis, and clopidogrel (Plavix), which decreases the effectiveness of ADP**"
+]
+},
+"hist_bc_d3_04a": {
+"s": [
+20,
+21
+],
+"p": [
+39,
+40
+],
+"q": [
+"**adhered platelet gets activated, secretes factors, and recruits other platelets that aggregate together via fibrinogen binding to the GPIIb-IIIa complex**"
+]
+},
+"hist_bc_d3_04b": {
+"s": [
+20,
+19,
+22
+],
+"p": [
+38,
+33,
+42
+],
+"q": [
+"**von Willebrand factor binds to that collagen. When it binds the collagen, it exposes a platelet binding site**",
+"**adhere, they activate and release factors that activate incoming platelets**"
+]
+},
+"hist_bc_d3_05a": {
+"s": [
+13,
+14
+],
+"p": [
+26,
+27
+],
+"q": [
+"**O negative is the absolute universal donor**"
+]
+},
+"hist_bc_d3_05b": {
+"s": [
+13,
+14
+],
+"p": [
+27,
+26
+],
+"q": [
+"**AB positive, you're the universal acceptor**"
+]
+},
+"hist_bc_d3_06a": {
+"s": [
+13
+],
+"p": [
+25,
+26
+],
+"q": [
+"**If you have an enzyme that adds an N-acetylgalactosamine to the common core, you have the type A antigen. If your cells have the enzyme that links galactose to it, you have the type B antigen. If your cells express both enzymes, you're type AB. If they don't express either enzyme, you just have the core group, so you're type O.**"
+]
+},
+"hist_bc_d3_06b": {
+"s": [
+13
+],
+"p": [
+25,
+26
+],
+"q": [
+"**If you have an enzyme that adds an N-acetylgalactosamine to the common core, you have the type A antigen. If your cells have the enzyme that links galactose to it, you have the type B antigen. If your cells express both enzymes, you're type AB. If they don't express either enzyme, you just have the core group, so you're type O.**"
+]
+},
+"hist_bc_d3_07a": {
+"s": [
+12
+],
+"p": [
+21,
+23
+],
+"q": [
+"**If red cells have a defect and can't squeeze back in, you can get a drop in circulating erythrocytes, and that can lead to anemia.**"
+]
+},
+"hist_bc_d3_07b": {
+"s": [
+8,
+12
+],
+"p": [
+13,
+23
+],
+"q": [
+"**Delayed healing. Fatigue during lengthy procedures. Oral manifestations such as mucosal pallor**"
+]
+},
+"hist_bc_d3_08a": {
+"s": [
+16,
+24,
+17
+],
+"p": [
+30,
+31,
+43
+],
+"q": [
+"**whether the patient is on aspirin**",
+"**hyperactive platelets, they may be put on an antithrombotic drug**"
+]
+},
+"hist_bc_d3_08b": {
+"s": [
+16
+],
+"p": [
+29,
+31
+],
+"q": [
+"**low platelet counts, thrombocytopenia, increase the risk of excessive bleeding during extractions, periodontal surgery and implant placement**"
+]
+},
+"hist_bc_d3_09a": {
+"s": [
+29
+],
+"p": [
+50
+],
+"q": [
+"**stop circulating, adhere and start rolling on the endothelial cells, because certain adhesion molecules are upregulated on the endothelium**"
+]
+},
+"hist_bc_d3_09b": {
+"s": [
+29,
+30
+],
+"p": [
+50
+],
+"q": [
+"**coated with antibodies or another protein called complement; that coating is called opsonization, and it is important for effective phagocytosis**"
+]
+},
+"hist_bc_d3_10a": {
+"s": [
+33,
+30
+],
+"p": [
+55,
+51
+],
+"q": [
+"**instead of phagocytosing it, it forms little synapse-like contacts and degranulates right on the membrane of the parasite, poking holes in it and killing it**"
+]
+},
+"hist_bc_d3_10b": {
+"s": [
+29,
+16
+],
+"p": [
+33,
+50,
+55
+],
+"q": [
+"**Platelets and red cells only function in the vasculature. They don't function outside the vessels.**",
+"**The leukocytes use the vasculature to traffic from point A to point B, but they function within the tissues.**"
+]
+},
+"hist_bc_d3_11a": {
+"s": [
+32,
+33
+],
+"p": [
+53,
+54
+],
+"q": [
+"**the major protein in these granules is probably basic**",
+"Eosinophils are known for the **parasitic response**"
+]
+},
+"hist_bc_d3_11b": {
+"s": [
+34,
+35
+],
+"p": [
+45,
+56,
+57
+],
+"q": [
+"**Which one has granules that stain intensely red with eosin? Eosinophils. Which ones stain bluish with methylene blue, so they're called basophilic? Basophils. Which ones have specific granules that don't pick up the stain readily? Neutrophils.**",
+"**participates in allergic responses, and it's just like a mast cell**"
+]
+},
+"hist_bc_d3_12a": {
+"s": [
+40,
+7
+],
+"p": [
+11,
+64
+],
+"q": [
+"**All of them, the agranulocytes and the granulocytes, contain a nonspecific granule called the azurophilic granule.**",
+"**large lymphocyte you can see little speckles in the cytoplasm: those are azurophilic granules, and it's still considered an agranulocyte.**"
+]
+},
+"hist_bc_d3_12b": {
+"s": [
+40
+],
+"p": [
+65
+],
+"q": [
+"**You can't tell just by the staining. You would need to do CD markers: if it's CD3 positive, it's a T cell; if it's CD20 positive, it's a B cell.**"
+]
+},
+"hist_bc_d3_13a": {
+"s": [
+27,
+16,
+8
+],
+"p": [
+46,
+31,
+13
+],
+"q": [
+"**low neutrophil counts, neutropenia, markedly increase the risk of gingival and periodontal infections, oral ulcers and poor wound healing**"
+]
+},
+"hist_bc_d3_13b": {
+"s": [
+8,
+16,
+27
+],
+"p": [
+13
+],
+"q": [
+"**Delayed healing. Fatigue during lengthy procedures. Oral manifestations such as mucosal pallor**"
+]
+},
+"hist_bc_d3_14a": {
+"s": [
+27
+],
+"p": [
+46
+],
+"q": [
+"**Dental procedures may need to be postponed when the absolute neutrophil count is very low, for example in someone on chemotherapy.**"
+]
+},
+"hist_bc_d3_14b": {
+"s": [
+28,
+27
+],
+"p": [
+49,
+46
+],
+"q": [
+"**function in the inflammatory response: the neutrophil is the first cell at the site of inflammation**"
+]
+}
+}

@@ -1,0 +1,1250 @@
+{
+"phys_cd_d1_01": {
+"s": [
+3
+],
+"p": [
+3
+],
+"q": [
+"**upper one third of the esophagus**",
+"**external anal sphincter**",
+"So striated muscle contributes only about **2%**"
+]
+},
+"phys_cd_d1_02": {
+"s": [
+3
+],
+"p": [
+4
+],
+"q": [
+"**Striated muscle is innervated by the somatic nervous system, and smooth muscle by the autonomic nervous system (ANS)**",
+"**synapse with another nervous system, the enteric nervous system (ENS), to be functional**"
+]
+},
+"phys_cd_d1_03": {
+"s": [
+3
+],
+"p": [
+5
+],
+"q": [
+"**parasympathetic nerves stimulate GI activity and sympathetic nerves inhibit it**",
+"In the GI tract it is the opposite"
+]
+},
+"phys_cd_d1_04": {
+"s": [
+3
+],
+"p": [
+5
+],
+"q": [
+"**except one: the salivary glands, which are stimulated by both parasympathetic and sympathetic nerves**"
+]
+},
+"phys_cd_d1_05": {
+"s": [
+3
+],
+"p": [
+6
+],
+"q": [
+"**control forward movement and restrict backward movement**",
+"**prevent gastric reflux**"
+]
+},
+"phys_cd_d1_06": {
+"s": [
+3
+],
+"p": [
+7
+],
+"q": [
+"**enter the portal vein into the liver first**",
+"**liver is the first stop**"
+]
+},
+"phys_cd_d1_07": {
+"s": [
+6,
+4
+],
+"p": [
+18
+],
+"q": [
+"**only in the small intestine and colon**"
+]
+},
+"phys_cd_d1_08": {
+"s": [
+6,
+4
+],
+"p": [
+18,
+19,
+11
+],
+"q": [
+"which is located in the **entire GI tract, from the esophagus to the rectum**",
+"**the myenteric plexus is synapsed with most extrinsic efferents**",
+"**ENS has nerve cell bodies, or ganglia, within the wall of the gut**",
+"Between them lies another important ENS plexus, the **myenteric plexus**"
+]
+},
+"phys_cd_d1_09": {
+"s": [
+4
+],
+"p": [
+9
+],
+"q": [
+"which contains **capillaries and lymphatics**",
+"they transport them into the lamina propria to be taken up by the capillaries and lymphatics"
+]
+},
+"phys_cd_d1_10": {
+"s": [
+8,
+5
+],
+"p": [
+14,
+23
+],
+"q": [
+"this is an **intact reflex circuit** of neurotransmission",
+"The interneuron passes the message to number five, the **motor neuron**"
+]
+},
+"phys_cd_d1_11": {
+"s": [
+8,
+11
+],
+"p": [
+23
+],
+"q": [
+"The sensory neurons then send the message **two ways**",
+"**locally, to the ENS itself**"
+]
+},
+"phys_cd_d1_12": {
+"s": [
+8,
+11,
+16
+],
+"p": [
+24
+],
+"q": [
+"**The ENS can direct most functions of the GI tract**",
+"**even without the extrinsic nervous system**",
+"**Even without the extrinsic nervous system, the intrinsic nervous system can still direct most of the functions.**"
+]
+},
+"phys_cd_d1_13": {
+"s": [
+7,
+10
+],
+"p": [
+20,
+21
+],
+"q": [
+"the parasympathetic input to the ENS is a **preganglionic efferent**",
+"the sympathetic input is a **postganglionic efferent**"
+]
+},
+"phys_cd_d1_14": {
+"s": [
+10,
+7
+],
+"p": [
+29,
+20
+],
+"q": [
+"The sympathetic preganglionic neurons, from **T5 to L2**",
+"one in the **dorsal vagal complex** and one in the **sacral spinal cord**"
+]
+},
+"phys_cd_d1_15": {
+"s": [
+9
+],
+"p": [
+26
+],
+"q": [
+"If ACh is released from a **secretomotor neuron**, it **stimulates gland secretion**",
+"if ACh is released from a **stimulatory motor neuron**, it causes **smooth muscle contraction**"
+]
+},
+"phys_cd_d1_16": {
+"s": [
+9
+],
+"p": [
+28
+],
+"q": [
+"**Substance P** is usually co-released with acetylcholine",
+"**substance P is a major neurotransmitter that stimulates salivary secretion**"
+]
+},
+"phys_cd_d1_17": {
+"s": [
+9
+],
+"p": [
+26,
+27
+],
+"q": [
+"if ACh is released from a **stimulatory motor neuron**, it causes **smooth muscle contraction**",
+"If they are released from an **inhibitory motor neuron**, they cause **relaxation**",
+"**VIP released from a secretomotor neuron also stimulates secretion, the same as acetylcholine**",
+"VIP can relax visceral smooth muscle"
+]
+},
+"phys_cd_d1_18": {
+"s": [
+5,
+14
+],
+"p": [
+16,
+15
+],
+"q": [
+"The only difference is the way they reach their target",
+"**even when the source cell and the target cell are in the same organ, the hormone does not diffuse locally; it still has to enter the blood circulation to reach the target cells**"
+]
+},
+"phys_cd_d1_19": {
+"s": [
+12
+],
+"p": [
+34
+],
+"q": [
+"**gastrin is released from the stomach and its target is also in the stomach, but it still has to travel this whole way**",
+"**The same as the venous return**"
+]
+},
+"phys_cd_d1_20": {
+"s": [
+13,
+12
+],
+"p": [
+37
+],
+"q": [
+"**five of them are released from the small intestine; only gastrin is released from the stomach**"
+]
+},
+"phys_cd_d1_21": {
+"s": [
+13
+],
+"p": [
+38
+],
+"q": [
+"**gastric distension**",
+"**promoting effect: it stimulates gastric secretion and promotes stomach motility**"
+]
+},
+"phys_cd_d1_22": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"**not stimulated by nutrients, only by acid**",
+"Secretin receives only one stimulus, the **acidic duodenum**"
+]
+},
+"phys_cd_d1_23": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"**stimulates bicarbonate secretion in order to neutralize the acid**",
+"That is a natural feedback"
+]
+},
+"phys_cd_d1_24": {
+"s": [
+13
+],
+"p": [
+39
+],
+"q": [
+"Another name for them is **incretins: both stimulate insulin secretion**"
+]
+},
+"phys_cd_d1_25": {
+"s": [
+13
+],
+"p": [
+39
+],
+"q": [
+"GLP-1 from the **ileum and colon** (L cells)",
+"GIP is released earlier than GLP-1"
+]
+},
+"phys_cd_d1_26": {
+"s": [
+13
+],
+"p": [
+40
+],
+"q": [
+"**fat and protein, which stimulate CCK release**",
+"CCK **stimulates the pancreatic acinar cells to release digestive enzymes**"
+]
+},
+"phys_cd_d1_27": {
+"s": [
+13
+],
+"p": [
+41
+],
+"q": [
+"**both are mediated by CCK**",
+"**CCK contracts the pyloric sphincter**"
+]
+},
+"phys_cd_d1_28": {
+"s": [
+13
+],
+"p": [
+43
+],
+"q": [
+"**released only in the fasted state**",
+"**initiates a specific motility pattern in the stomach and small intestine called the MMC**"
+]
+},
+"phys_cd_d1_29": {
+"s": [
+15
+],
+"p": [
+46
+],
+"q": [
+"**Histamine directly stimulates the parietal cell, but somatostatin does not directly inhibit acid secretion: it inhibits the G cell to reduce gastrin release.**"
+]
+},
+"phys_cd_d1_30": {
+"s": [
+15,
+14
+],
+"p": [
+46,
+44
+],
+"q": [
+"**Histamine directly stimulates the parietal cell, but somatostatin does not directly inhibit acid secretion: it inhibits the G cell to reduce gastrin release.**",
+"**Histamine stimulates acid secretion; somatostatin inhibits acid secretion.**"
+]
+},
+"phys_cd_d1_31": {
+"s": [
+18,
+23
+],
+"p": [
+49,
+65
+],
+"q": [
+"**regular, spontaneous, rhythmic cycle of depolarization and repolarization**",
+"which is different from an **action potential**",
+"**The major inward currents are carried by calcium**",
+"**relatively unchanging frequency**"
+]
+},
+"phys_cd_d1_32": {
+"s": [
+18
+],
+"p": [
+50
+],
+"q": [
+"**Not directly from the smooth muscle**",
+"**between the longitudinal and circular muscle**"
+]
+},
+"phys_cd_d1_33": {
+"s": [
+18,
+23
+],
+"p": [
+50
+],
+"q": [
+"**through gap junctions**: electrical signaling through gap junctions"
+]
+},
+"phys_cd_d1_34": {
+"s": [
+18,
+20
+],
+"p": [
+51,
+56
+],
+"q": [
+"**establish the basal tone of the smooth muscle**",
+"that is the **basal tone**, without stimulation"
+]
+},
+"phys_cd_d1_35": {
+"s": [
+18,
+19
+],
+"p": [
+51,
+52
+],
+"q": [
+"changes in the resting membrane potential cause the basal tone, and action potentials cause smooth muscle contraction",
+"**transduction between the generation of an action potential and the start of a muscle contraction**"
+]
+},
+"phys_cd_d1_36": {
+"s": [
+19
+],
+"p": [
+53
+],
+"q": [
+"**calcium with calmodulin**",
+"activates myosin; that activation we call **phosphorylation**"
+]
+},
+"phys_cd_d1_37": {
+"s": [
+19
+],
+"p": [
+54
+],
+"q": [
+"if the phosphatase is impaired, smooth muscle relaxation is impaired"
+]
+},
+"phys_cd_d1_38": {
+"s": [
+20,
+23
+],
+"p": [
+57
+],
+"q": [
+"**When the stimulation is strong enough that calcium rises to a threshold, it can initiate a true action potential.**",
+"**at the peak of the depolarization, superimposed on the slow wave**"
+]
+},
+"phys_cd_d1_39": {
+"s": [
+20
+],
+"p": [
+58
+],
+"q": [
+"**block the basal tone and block the active contraction**",
+"**both the slow waves and the action potentials are calcium-dependent responses**"
+]
+},
+"phys_cd_d1_40": {
+"s": [
+20
+],
+"p": [
+56
+],
+"q": [
+"**the duration and amplitude of the slow waves determine the muscular tone in a calcium-dependent manner.**"
+]
+},
+"phys_cd_d1_41": {
+"s": [
+21
+],
+"p": [
+61
+],
+"q": [
+"**Alternating smooth muscle contraction and relaxation.**"
+]
+},
+"phys_cd_d1_42": {
+"s": [
+22
+],
+"p": [
+63
+],
+"q": [
+"**peristalsis is present in all of these organs**"
+]
+},
+"phys_cd_d1_43": {
+"s": [
+21
+],
+"p": [
+60
+],
+"q": [
+"during spreading both the amplitude and the spreading speed increase",
+"the slow wave interval does not change"
+]
+},
+"phys_cd_d2_01a": {
+"s": [
+11,
+8
+],
+"p": [
+32,
+24
+],
+"q": [
+"we **cut the vagus, a vagotomy**",
+"**the local pathways are still present**",
+"the **intact reflex pathway inside the gut wall is still there**"
+]
+},
+"phys_cd_d2_01b": {
+"s": [
+11
+],
+"p": [
+32
+],
+"q": [
+"without the vagus nerves, the central nervous system cannot send its efferents to synapse with the ENS",
+"the sensory neurons can no longer send their message to the autonomic nervous system"
+]
+},
+"phys_cd_d2_02a": {
+"s": [
+3
+],
+"p": [
+5
+],
+"q": [
+"**parasympathetic nerves stimulate GI activity and sympathetic nerves inhibit it**",
+"**except one: the salivary glands, which are stimulated by both parasympathetic and sympathetic nerves**"
+]
+},
+"phys_cd_d2_02b": {
+"s": [
+3
+],
+"p": [
+5
+],
+"q": [
+"**parasympathetic nerves stimulate GI activity and sympathetic nerves inhibit it**",
+"the exocrine glands are all stimulated by parasympathetic nerves"
+]
+},
+"phys_cd_d2_03": {
+"s": [
+10,
+7
+],
+"p": [
+30
+],
+"q": [
+"The parasympathetic postganglionic neuron is within the wall of the gut; the sympathetic postganglionic neuron is outside it",
+"**the only difference is the position of the postganglionic neuron: within or outside the wall of the gut**"
+]
+},
+"phys_cd_d2_04": {
+"s": [
+7
+],
+"p": [
+21
+],
+"q": [
+"the **sympathetic preganglionic efferent is quite short**",
+"It cannot reach the ENS directly"
+]
+},
+"phys_cd_d2_05a": {
+"s": [
+9
+],
+"p": [
+27
+],
+"q": [
+"for motility, muscle contraction or relaxation, acetylcholine and VIP have opposite effects",
+"**VIP released from a secretomotor neuron also stimulates secretion, the same as acetylcholine**"
+]
+},
+"phys_cd_d2_05b": {
+"s": [
+9
+],
+"p": [
+27
+],
+"q": [
+"If they are released from an **inhibitory motor neuron**, they cause **relaxation**"
+]
+},
+"phys_cd_d2_06": {
+"s": [
+12,
+15,
+5
+],
+"p": [
+34,
+45
+],
+"q": [
+"**gastrin is released from the stomach and its target is also in the stomach, but it still has to travel this whole way**",
+"histamine released from **ECL cells** that reaches the parietal cells is a regular paracrine mediator"
+]
+},
+"phys_cd_d2_07": {
+"s": [
+12,
+3
+],
+"p": [
+34
+],
+"q": [
+"through the **mesenteric and portal veins into the liver**; the **liver is the first stop**",
+"**The same as the venous return**"
+]
+},
+"phys_cd_d2_08": {
+"s": [
+13
+],
+"p": [
+39
+],
+"q": [
+"**carbohydrate is the major stimulus**",
+"glucose has the strongest and fastest glycemic effect"
+]
+},
+"phys_cd_d2_09a": {
+"s": [
+13
+],
+"p": [
+41
+],
+"q": [
+"it has a **direct effect to stimulate gallbladder contraction**",
+"**CCK inhibits, slows down, gastric emptying, because CCK contracts the pyloric sphincter**"
+]
+},
+"phys_cd_d2_09b": {
+"s": [
+13
+],
+"p": [
+41
+],
+"q": [
+"that entry is controlled by the **sphincter of Oddi**",
+"Otherwise, if the gallbladder contracted but the sphincter of Oddi did not relax, that would be a problem"
+]
+},
+"phys_cd_d2_10": {
+"s": [
+13
+],
+"p": [
+41
+],
+"q": [
+"**CCK inhibits, slows down, gastric emptying, because CCK contracts the pyloric sphincter**"
+]
+},
+"phys_cd_d2_11a": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"too much acid stimulates the release of secretin",
+"That is a natural feedback"
+]
+},
+"phys_cd_d2_11b": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"**not stimulated by nutrients, only by acid**",
+"Secretin receives only one stimulus, the **acidic duodenum**"
+]
+},
+"phys_cd_d2_12a": {
+"s": [
+13
+],
+"p": [
+43
+],
+"q": [
+"Two or three hours after a meal",
+"when you start to eat, its release is immediately terminated"
+]
+},
+"phys_cd_d2_12b": {
+"s": [
+13
+],
+"p": [
+43
+],
+"q": [
+"when you start to eat, its release is immediately terminated",
+"is responsible for initiating the MMC"
+]
+},
+"phys_cd_d2_13": {
+"s": [
+13,
+12
+],
+"p": [
+34,
+42,
+39,
+41
+],
+"q": [
+"**gastrin is released from the stomach and its target is also in the stomach, but it still has to travel this whole way**",
+"That is a natural feedback",
+"Another name for them is **incretins: both stimulate insulin secretion**",
+"**CCK inhibits, slows down, gastric emptying, because CCK contracts the pyloric sphincter**"
+]
+},
+"phys_cd_d2_14a": {
+"s": [
+15
+],
+"p": [
+46
+],
+"q": [
+"**Histamine directly stimulates the parietal cell, but somatostatin does not directly inhibit acid secretion: it inhibits the G cell to reduce gastrin release.**"
+]
+},
+"phys_cd_d2_14b": {
+"s": [
+15
+],
+"p": [
+46
+],
+"q": [
+"**Histamine directly stimulates the parietal cell, but somatostatin does not directly inhibit acid secretion: it inhibits the G cell to reduce gastrin release.**"
+]
+},
+"phys_cd_d2_15": {
+"s": [
+18
+],
+"p": [
+49
+],
+"q": [
+"Because it happens spontaneously, without stimulation, we consider this membrane potential change a change in the **resting membrane potential**"
+]
+},
+"phys_cd_d2_16": {
+"s": [
+18
+],
+"p": [
+50
+],
+"q": [
+"**Not directly from the smooth muscle**",
+"**through gap junctions**: electrical signaling through gap junctions"
+]
+},
+"phys_cd_d2_17a": {
+"s": [
+20
+],
+"p": [
+57
+],
+"q": [
+"**When the stimulation is strong enough that calcium rises to a threshold, it can initiate a true action potential.**",
+"**at the peak of the depolarization, superimposed on the slow wave**"
+]
+},
+"phys_cd_d2_17b": {
+"s": [
+20
+],
+"p": [
+56
+],
+"q": [
+"**the duration and amplitude of the slow waves determine the muscular tone in a calcium-dependent manner.**",
+"the depolarization is reduced and the tone is reduced"
+]
+},
+"phys_cd_d2_18a": {
+"s": [
+19
+],
+"p": [
+54,
+53
+],
+"q": [
+"if myosin light chain kinase is impaired, smooth muscle contraction is impaired",
+"in the presence of **myosin light chain kinase (MLCK)**"
+]
+},
+"phys_cd_d2_18b": {
+"s": [
+19
+],
+"p": [
+54
+],
+"q": [
+"if the phosphatase is impaired, smooth muscle relaxation is impaired"
+]
+},
+"phys_cd_d2_19": {
+"s": [
+21
+],
+"p": [
+61,
+62
+],
+"q": [
+"**12 to 20 seconds, the same as the slow waves**",
+"**slow waves form the basis of the basic motility pattern of the GI tract, which is peristalsis**"
+]
+},
+"phys_cd_d2_20": {
+"s": [
+12,
+4
+],
+"p": [
+34
+],
+"q": [
+"it enters the lamina propria and the capillaries and returns in the venous blood",
+"goes through the **mesenteric and portal veins into the liver**"
+]
+},
+"phys_cd_d2_21": {
+"s": [
+3
+],
+"p": [
+6
+],
+"q": [
+"If for some reason the LES tone is reduced, gastric reflux into the esophagus is facilitated"
+]
+},
+"phys_cd_d2_22": {
+"s": [
+8,
+11
+],
+"p": [
+23,
+32
+],
+"q": [
+"The sensory neurons then send the message **two ways**",
+"**locally, to the ENS itself**",
+"**the local pathways are still present**"
+]
+},
+"phys_cd_d3_01a": {
+"s": [
+8,
+9,
+11
+],
+"p": [
+24,
+26
+],
+"q": [
+"the **intact reflex pathway inside the gut wall is still there**",
+"if ACh is released from a **stimulatory motor neuron**, it causes **smooth muscle contraction**"
+]
+},
+"phys_cd_d3_01b": {
+"s": [
+8,
+9,
+11
+],
+"p": [
+27,
+32
+],
+"q": [
+"If they are released from an **inhibitory motor neuron**, they cause **relaxation**",
+"**the local pathways are still present**"
+]
+},
+"phys_cd_d3_02a": {
+"s": [
+3,
+10
+],
+"p": [
+5,
+30
+],
+"q": [
+"**parasympathetic nerves stimulate GI activity and sympathetic nerves inhibit it**",
+"The parasympathetic postganglionic neuron is within the wall of the gut; the sympathetic postganglionic neuron is outside it"
+]
+},
+"phys_cd_d3_02b": {
+"s": [
+3,
+8,
+16
+],
+"p": [
+5,
+24
+],
+"q": [
+"**parasympathetic nerves stimulate GI activity and sympathetic nerves inhibit it**",
+"**Even without the extrinsic nervous system, the intrinsic nervous system can still direct most of the functions.**"
+]
+},
+"phys_cd_d3_03a": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"Secretin receives only one stimulus, the **acidic duodenum**",
+"it reaches the pancreatic duct system and stimulates bicarbonate secretion"
+]
+},
+"phys_cd_d3_03b": {
+"s": [
+13
+],
+"p": [
+42
+],
+"q": [
+"That is a natural feedback",
+"neutralizes the acid, keeping the small intestine at its optimal pH"
+]
+},
+"phys_cd_d3_04a": {
+"s": [
+13
+],
+"p": [
+40,
+41
+],
+"q": [
+"CCK **stimulates the pancreatic acinar cells to release digestive enzymes**",
+"**CCK inhibits, slows down, gastric emptying, because CCK contracts the pyloric sphincter**"
+]
+},
+"phys_cd_d3_04b": {
+"s": [
+13
+],
+"p": [
+41
+],
+"q": [
+"**CCK contracts the pyloric sphincter**",
+"**both are mediated by CCK**"
+]
+},
+"phys_cd_d3_05a": {
+"s": [
+13
+],
+"p": [
+39
+],
+"q": [
+"GIP from the **duodenum**",
+"GLP-1 from the **ileum and colon** (L cells)",
+"GIP is released earlier than GLP-1"
+]
+},
+"phys_cd_d3_05b": {
+"s": [
+13
+],
+"p": [
+39
+],
+"q": [
+"the incretins stimulate insulin secretion to keep the blood sugar level under control"
+]
+},
+"phys_cd_d3_06a": {
+"s": [
+15
+],
+"p": [
+46
+],
+"q": [
+"**Histamine directly stimulates the parietal cell, but somatostatin does not directly inhibit acid secretion: it inhibits the G cell to reduce gastrin release.**",
+"because the major function of gastrin is to stimulate acid secretion"
+]
+},
+"phys_cd_d3_06b": {
+"s": [
+15,
+13
+],
+"p": [
+46,
+38
+],
+"q": [
+"**Histamine directly stimulates the parietal cell, but somatostatin does not directly inhibit acid secretion: it inhibits the G cell to reduce gastrin release.**",
+"**gastric distension**"
+]
+},
+"phys_cd_d3_07a": {
+"s": [
+5,
+12
+],
+"p": [
+15,
+34
+],
+"q": [
+"**even when the source cell and the target cell are in the same organ, the hormone does not diffuse locally; it still has to enter the blood circulation to reach the target cells**",
+"**gastrin is released from the stomach and its target is also in the stomach, but it still has to travel this whole way**"
+]
+},
+"phys_cd_d3_07b": {
+"s": [
+12
+],
+"p": [
+34
+],
+"q": [
+"from the heart, the aorta and the arteries carry it to the target cells",
+"then come back through the gastric artery to its target cell, the parietal cell"
+]
+},
+"phys_cd_d3_08a": {
+"s": [
+20,
+19
+],
+"p": [
+57
+],
+"q": [
+"What does acetylcholine do? It **increases calcium within the cells**.",
+"**at the peak of the depolarization, superimposed on the slow wave**"
+]
+},
+"phys_cd_d3_08b": {
+"s": [
+20,
+23
+],
+"p": [
+58,
+65
+],
+"q": [
+"**block the basal tone and block the active contraction**",
+"**The major inward currents are carried by calcium**"
+]
+},
+"phys_cd_d3_09a": {
+"s": [
+20
+],
+"p": [
+56,
+57
+],
+"q": [
+"If more calcium enters, the slow wave amplitude becomes greater and the duration longer",
+"**When the stimulation is strong enough that calcium rises to a threshold, it can initiate a true action potential.**"
+]
+},
+"phys_cd_d3_09b": {
+"s": [
+19,
+20
+],
+"p": [
+54,
+57
+],
+"q": [
+"if myosin light chain kinase is impaired, smooth muscle contraction is impaired",
+"When the action potential happens, E-C coupling happens and smooth muscle contraction happens."
+]
+},
+"phys_cd_d3_10a": {
+"s": [
+21,
+23
+],
+"p": [
+65
+],
+"q": [
+"**relatively unchanging frequency**",
+"**factors that enhance the slow waves (larger amplitude or longer duration) allow more calcium to enter the smooth muscle cells, eliciting action potentials**"
+]
+},
+"phys_cd_d3_10b": {
+"s": [
+18,
+21
+],
+"p": [
+50,
+62
+],
+"q": [
+"**Not directly from the smooth muscle**",
+"**slow waves form the basis of the basic motility pattern of the GI tract, which is peristalsis**"
+]
+},
+"phys_cd_d3_11a": {
+"s": [
+6
+],
+"p": [
+18,
+19
+],
+"q": [
+"**only in the small intestine and colon**",
+"**the myenteric plexus is synapsed with most extrinsic efferents**"
+]
+},
+"phys_cd_d3_11b": {
+"s": [
+9,
+6
+],
+"p": [
+25
+],
+"q": [
+"The motor neurons are basically located in the myenteric plexus",
+"the secretomotor neurons are in the submucosal plexus"
+]
+},
+"phys_cd_d2_23": {
+"s": [
+13
+],
+"p": [
+38,
+40,
+42,
+43
+],
+"q": [
+"**gastric distension**",
+"**fat and protein, which stimulate CCK release**",
+"**not stimulated by nutrients, only by acid**",
+"**released only in the fasted state**"
+]
+},
+"phys_cd_d2_24": {
+"s": [
+20,
+18
+],
+"p": [
+58,
+57
+],
+"q": [
+"**both the slow waves and the action potentials are calcium-dependent responses**",
+"**at the peak of the depolarization, superimposed on the slow wave**"
+]
+}
+}

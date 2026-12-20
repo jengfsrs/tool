@@ -1,0 +1,1881 @@
+{
+ "phys_ig_d1_01": {
+  "s": [
+   5
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "**resting is basically the minimum caloric requirement while being alert and active.**",
+   "**Basal metabolic rate really is the bare minimum**"
+  ]
+ },
+ "phys_ig_d1_02": {
+  "s": [
+   5
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "**They first have to be converted essentially to carbohydrate, to glucose, and then they can be burned.**"
+  ]
+ },
+ "phys_ig_d1_03": {
+  "s": [
+   7,
+   19
+  ],
+  "p": [
+   12,
+   11,
+   13
+  ],
+  "q": [
+   "**by far it is the largest reservoir.**",
+   "**the glycogen that's in muscle is only a source of energy for that muscle.**",
+   "**protein. It is a very large reservoir, but very costly.**"
+  ]
+ },
+ "phys_ig_d1_04": {
+  "s": [
+   9
+  ],
+  "p": [
+   18,
+   17
+  ],
+  "q": [
+   "**There is no phosphatase in skeletal muscle that can convert glucose 6-phosphate to glucose**",
+   "**We convert mostly glycogen into glucose 6-phosphate, and a phosphatase takes the phosphate off and releases glucose back into the circulation.**"
+  ]
+ },
+ "phys_ig_d1_05": {
+  "s": [
+   9,
+   56
+  ],
+  "p": [
+   19,
+   15
+  ],
+  "q": [
+   "**glucose sparing: the more free fatty acid you can use, the less glucose you need**",
+   "**We can turn glucose into fat. We can't turn fat into glucose.**"
+  ]
+ },
+ "phys_ig_d1_06": {
+  "s": [
+   8,
+   47
+  ],
+  "p": [
+   16
+  ],
+  "q": [
+   "**that three-carbon glycerol comes from glucose.**",
+   "**the adipose tissue can't take up free glycerol; it has to start with glucose.**"
+  ]
+ },
+ "phys_ig_d1_07": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   17,
+   14
+  ],
+  "q": [
+   "**Red blood cells don't have mitochondria, so they only use glycolysis.**",
+   "**Some tissues, like the central nervous system and red blood cells, have an obligatory requirement for glucose. They can't consume fat, so they always need a source.**"
+  ]
+ },
+ "phys_ig_d1_08": {
+  "s": [
+   9
+  ],
+  "p": [
+   17
+  ],
+  "q": [
+   "**most of it is supplied from glycogen stores in the liver.**"
+  ]
+ },
+ "phys_ig_d1_09": {
+  "s": [
+   6
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "**About 60% or more of the energy you take in actually goes off as heat.**"
+  ]
+ },
+ "phys_ig_d1_10": {
+  "s": [
+   5
+  ],
+  "p": [
+   6,
+   5
+  ],
+  "q": [
+   "**about the best you can do with fat is 70% of your energy demands.**",
+   "**The major dietary source for all of this is carbohydrate.**"
+  ]
+ },
+ "phys_ig_d1_11": {
+  "s": [
+   13,
+   14,
+   15,
+   16
+  ],
+  "p": [
+   26,
+   27,
+   30,
+   28
+  ],
+  "q": [
+   "**Glucagon acts almost exclusively on the liver.**",
+   "**Epinephrine is important in exercise and stress. It acts on muscle and adipose tissue, and it stimulates glycogen breakdown.**",
+   "**it promotes gluconeogenesis in the liver**",
+   "**The other part is that it decreases insulin sensitivity.**"
+  ]
+ },
+ "phys_ig_d1_12": {
+  "s": [
+   11
+  ],
+  "p": [
+   22
+  ],
+  "q": [
+   "**we have a lot of redundancy on the catabolic side. Insulin is all by itself on the anabolic side.**",
+   "**disorders of insulin are severe. We call those disorders diabetes, and diabetes is so serious because there's no redundancy.**"
+  ]
+ },
+ "phys_ig_d1_13": {
+  "s": [
+   12
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "**Insulin responds to increases in glucose, when it's released and puts things into storage, but it also responds to a decrease in glucose, when its levels go down.**"
+  ]
+ },
+ "phys_ig_d1_14": {
+  "s": [
+   13,
+   54
+  ],
+  "p": [
+   26
+  ],
+  "q": [
+   "**Glucagon acts almost exclusively on the liver.**",
+   "glucagon is restricted to the liver."
+  ]
+ },
+ "phys_ig_d1_15": {
+  "s": [
+   14
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "**The beauty of epinephrine is that it not only promotes the metabolic release of glucose, it speeds up the delivery system.**",
+   "**It stimulates fat breakdown as well, which is glucose sparing, and it stimulates delivery, mostly by increasing cardiac output.**"
+  ]
+ },
+ "phys_ig_d1_16": {
+  "s": [
+   15
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "**So growth hormone doesn't affect the active muscle, but it prevents the sedentary muscles in the body from taking up excess glucose.**"
+  ]
+ },
+ "phys_ig_d1_17": {
+  "s": [
+   16
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "**It is permissive: it allows other factors, including hormones, to have their normal action.**",
+   "**Cortisol from the adrenal gland is absolutely essential for life: 24 hours without cortisol and you are dead.**"
+  ]
+ },
+ "phys_ig_d1_18": {
+  "s": [
+   17
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "**it is the major determinant of your basal metabolic rate.**",
+   "**Thyroid hormone is a lot like cortisol: it is also permissive.**"
+  ]
+ },
+ "phys_ig_d1_19": {
+  "s": [
+   15
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**the byproduct of breaking down the amino acid is alpha-ketoglutarate, essentially a glucose precursor. So in the process of combating acidosis, glucose is a byproduct.**"
+  ]
+ },
+ "phys_ig_d1_20": {
+  "s": [
+   28
+  ],
+  "p": [
+   44,
+   45
+  ],
+  "q": [
+   "**The alpha cells produce glucagon, the beta cells produce insulin, the delta cells produce somatostatin, and the F cells produce pancreatic polypeptide.**",
+   "**In humans, the alpha cells are intermixed with the beta cells**",
+   "**Somatostatin is inhibitory**"
+  ]
+ },
+ "phys_ig_d1_21": {
+  "s": [
+   29
+  ],
+  "p": [
+   46
+  ],
+  "q": [
+   "**Most insulin circulates as a monomer, the active form.**",
+   "**these different forms have different half-lives in the body.**"
+  ]
+ },
+ "phys_ig_d1_22": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**Often you want to know how much insulin the body itself is producing. If someone is taking insulin injections, monitoring C-peptide separates their own production and release from the injected insulin.**",
+   "**the secretory granule holds free insulin and C-peptide, released together. So we can use C-peptide as a surrogate for measuring insulin secretion.**"
+  ]
+ },
+ "phys_ig_d1_23": {
+  "s": [
+   31
+  ],
+  "p": [
+   48
+  ],
+  "q": [
+   "**The venous outflow from the pancreas is directed right to the liver, so the liver is exposed to much higher insulin levels than the general circulation.**"
+  ]
+ },
+ "phys_ig_d1_24": {
+  "s": [
+   32,
+   33
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**the ATP produced binds the potassium channel and inhibits it.**",
+   "**At rest, potassium is leaving the cell. That potassium conductance keeps it polarized. If I shut off that channel, the cell can no longer stay polarized and begins to depolarize, and the depolarization opens voltage-dependent calcium channels. As calcium comes in, that triggers exocytosis.**"
+  ]
+ },
+ "phys_ig_d1_25": {
+  "s": [
+   33
+  ],
+  "p": [
+   51
+  ],
+  "q": [
+   "**One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.**"
+  ]
+ },
+ "phys_ig_d1_26": {
+  "s": [
+   32,
+   33
+  ],
+  "p": [
+   49
+  ],
+  "q": [
+   "**The glucose transporter here is a very high Km transporter, which for our purposes means the beta cell is ideally set up to monitor plasma glucose: if plasma glucose goes up, entry into the cell goes up**"
+  ]
+ },
+ "phys_ig_d1_27": {
+  "s": [
+   33
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**The GLP-1 effect on insulin really only occurs in the presence of glucose. It potentiates the glucose effect.**"
+  ]
+ },
+ "phys_ig_d1_28": {
+  "s": [
+   33
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "**That's because GLP-1 has other actions: it suppresses appetite and promotes satiety, and that's its weight effect.**"
+  ]
+ },
+ "phys_ig_d1_29": {
+  "s": [
+   33
+  ],
+  "p": [
+   54
+  ],
+  "q": [
+   "**DPP-4, the enzyme that breaks it down**",
+   "**GLP-1 has about a two-minute half-life in blood.**"
+  ]
+ },
+ "phys_ig_d1_30": {
+  "s": [
+   38
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "**The initial burst is preformed insulin already present in secretory granules. The slower-developing phase comes from increased synthesis of insulin and its secretion.**"
+  ]
+ },
+ "phys_ig_d1_31": {
+  "s": [
+   34,
+   35,
+   41
+  ],
+  "p": [
+   55,
+   62,
+   56
+  ],
+  "q": [
+   "**Parasympathetics stimulate insulin release, and sympathetics inhibit it.**",
+   "**Somatostatin acts as a paracrine within the pancreas, but the major inhibitor is the alpha-adrenergic response. Sympathetic adrenergic activity inhibits insulin.**",
+   "**Amino acids also stimulate insulin**",
+   "**Glucagon itself stimulates the beta cell.**"
+  ]
+ },
+ "phys_ig_d1_32": {
+  "s": [
+   39,
+   35
+  ],
+  "p": [
+   56,
+   61
+  ],
+  "q": [
+   "**The number one stimulus is glucose. In the absence of glucose, these other factors don't do as much. Insulin is the hormone of plenty.**",
+   "**At the same level of plasma glucose, in the presence of incretins or another potentiator, we get a much greater insulin release.**"
+  ]
+ },
+ "phys_ig_d1_33": {
+  "s": [
+   36,
+   37
+  ],
+  "p": [
+   58
+  ],
+  "q": [
+   "**With IV glucose we get a fairly wimpy insulin release; with oral glucose, a greatly potentiated response. That is the role of the incretins.**"
+  ]
+ },
+ "phys_ig_d1_34": {
+  "s": [
+   23,
+   35
+  ],
+  "p": [
+   56,
+   38
+  ],
+  "q": [
+   "**The sympathetics inhibit it, so the fall in insulin during exercise is probably sympathetic.**",
+   "**sympathetics inhibit insulin, through alpha-adrenergic receptors.**"
+  ]
+ },
+ "phys_ig_d1_35": {
+  "s": [
+   43,
+   44,
+   42
+  ],
+  "p": [
+   66,
+   64,
+   63
+  ],
+  "q": [
+   "**Insulin inhibits ketone body formation.**",
+   "**insulin promotes the uptake of potassium.**",
+   "**glycogen synthesis, protein synthesis.**",
+   "**At the end of the day, insulin lowers blood glucose and free fatty acids**"
+  ]
+ },
+ "phys_ig_d1_36": {
+  "s": [
+   44
+  ],
+  "p": [
+   65
+  ],
+  "q": [
+   "**there is insulin-independent glucose transport with increased muscle activity.**",
+   "**So in exercise, insulin levels are inhibited by the sympathetics, but the exercising muscle still takes up glucose just fine, because it's an insulin-independent mechanism.**"
+  ]
+ },
+ "phys_ig_d1_37": {
+  "s": [
+   45
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**the more glucose there is in blood, the more the liver takes up, without requiring insulin.**"
+  ]
+ },
+ "phys_ig_d1_38": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   69,
+   70
+  ],
+  "q": [
+   "**As far as I know there's no direct insulin effect on the transporter, but there is some stimulation of lipoprotein lipase activity. Glucose uptake through GLUT-4, on the other hand, is directly stimulated by insulin.**",
+   "**When you need free fatty acids, there is a separate lipase called hormone-sensitive lipase, and this enzyme is normally inhibited by insulin.**"
+  ]
+ },
+ "phys_ig_d1_39": {
+  "s": [
+   44,
+   46
+  ],
+  "p": [
+   65,
+   68
+  ],
+  "q": [
+   "**It does that through the insulin-sensitive glucose transporter, GLUT-4**",
+   "**In adipose tissue, insulin stimulates glucose uptake through GLUT-4.**"
+  ]
+ },
+ "phys_ig_d1_40": {
+  "s": [
+   46
+  ],
+  "p": [
+   70
+  ],
+  "q": [
+   "**In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.**",
+   "**There are always basal levels of insulin, and we can go down or up from those basal levels.**"
+  ]
+ },
+ "phys_ig_d1_41": {
+  "s": [
+   48,
+   49
+  ],
+  "p": [
+   71,
+   74
+  ],
+  "q": [
+   "**In type 1 you're not producing insulin; it's probably an autoimmune disease.**",
+   "**That decreased sensitivity to insulin is what we mean by relative resistance: we produce and secrete insulin but don't get the normal actions. By far, that is what most type 2 diabetics have.**",
+   "**You also get glucose in the urine. There is a transport maximum for glucose in the proximal tubule, and these high plasma glucose levels exceed it, so glucose spills into the urine. That generates a diuresis. What kind? Osmotic: the excess glucose in the urine obligates the loss of water.**"
+  ]
+ },
+ "phys_ig_d1_42": {
+  "s": [
+   49
+  ],
+  "p": [
+   74
+  ],
+  "q": [
+   "**You also get glucose in the urine. There is a transport maximum for glucose in the proximal tubule, and these high plasma glucose levels exceed it, so glucose spills into the urine. That generates a diuresis. What kind? Osmotic: the excess glucose in the urine obligates the loss of water.**"
+  ]
+ },
+ "phys_ig_d1_43": {
+  "s": [
+   48
+  ],
+  "p": [
+   72
+  ],
+  "q": [
+   "**If you have desensitization, just release more insulin. Insulin has about 90% spare receptors: you can get a maximum response with only 10% of the receptors.**"
+  ]
+ },
+ "phys_ig_d1_44": {
+  "s": [
+   50
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**With sustained hyperglycemia you get glycosylation. You've all heard of hemoglobin A1C: glycosylated hemoglobin. As far as I know it carries oxygen okay, but it's a marker that glucose has been high for a long period.**"
+  ]
+ },
+ "phys_ig_d1_45": {
+  "s": [
+   51
+  ],
+  "p": [
+   76
+  ],
+  "q": [
+   "**macrovascular cardiovascular disease, and microvascular disease. The microvascular lesions are probably really key: they affect the basement membrane in the microcirculation.**"
+  ]
+ },
+ "phys_ig_d1_46": {
+  "s": [
+   51
+  ],
+  "p": [
+   76
+  ],
+  "q": [
+   "**In the chronic effects, we get weight loss: we can't store fat as well and we don't store glycogen. It's one of the first symptoms.**"
+  ]
+ },
+ "phys_ig_d1_47": {
+  "s": [
+   55,
+   58
+  ],
+  "p": [
+   79,
+   82
+  ],
+  "q": [
+   "**it makes new glucose (gluconeogenesis), and the biggie is that it increases glycogen breakdown, glycogenolysis.**",
+   "**it makes new glucose (gluconeogenesis), and the biggie is that it increases glycogen breakdown, glycogenolysis.**",
+   "**It decreases glucose utilization (glycolysis)**",
+   "**In the liver, its major target, glucagon increases plasma ketone bodies, and this requires the presence of excess free fatty acids.**"
+  ]
+ },
+ "phys_ig_d1_48": {
+  "s": [
+   56,
+   8
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**As far as I know, free fatty acids cannot be directly converted to glucose, but glucose can be turned into free fatty acids.**"
+  ]
+ },
+ "phys_ig_d1_49": {
+  "s": [
+   54
+  ],
+  "p": [
+   78
+  ],
+  "q": [
+   "**The importance in the regulation of fuel metabolism is the insulin to glucagon ratio.**",
+   "**So at the level of the liver, it's the ratio that matters.**"
+  ]
+ },
+ "phys_ig_d1_50": {
+  "s": [
+   60
+  ],
+  "p": [
+   85
+  ],
+  "q": [
+   "**Glucagon stimulates the secretion of insulin. This is a paracrine action right within the islets.**",
+   "**it increases cAMP and cardiac contraction, and if you have esophageal spasm, they often give glucagon because it relaxes that smooth muscle. These are really pharmacologic effects: it takes a lot of glucagon to see them, and we don't get those levels.**"
+  ]
+ },
+ "phys_ig_d1_51": {
+  "s": [
+   58
+  ],
+  "p": [
+   83
+  ],
+  "q": [
+   "**There are some minor actions of glucagon that may increase lipolysis, but it acts in the liver, and the liver doesn't store much fat, so it's not a big effect.**"
+  ]
+ },
+ "phys_ig_d1_52": {
+  "s": [
+   58
+  ],
+  "p": [
+   83
+  ],
+  "q": [
+   "**Protein metabolism only becomes an issue in long-term fasting, when amino acids are redirected from protein synthesis to gluconeogenesis.**"
+  ]
+ },
+ "phys_ig_d1_53": {
+  "s": [
+   59,
+   62
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**The biggie is the fall in plasma glucose: a fall in plasma glucose triggers glucagon secretion.**",
+   "**Sympathetic activity, remember, inhibited insulin, but it stimulates glucagon.**",
+   "**Parasympathetics also stimulate the alpha cell**",
+   "**Insulin itself, and maybe GLP-1, inhibit the alpha cells.**"
+  ]
+ },
+ "phys_ig_d1_54": {
+  "s": [
+   59,
+   62
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**It's stimulated a little by amino acids. Amino acids are sort of the odd one out: they stimulate both glucagon and insulin.**"
+  ]
+ },
+ "phys_ig_d1_55": {
+  "s": [
+   62
+  ],
+  "p": [
+   87
+  ],
+  "q": [
+   "**It seems to be inhibited a little by free fatty acids. That makes sense: with a lot of free fatty acids, you don't need to make so much glucose.**"
+  ]
+ },
+ "phys_ig_d1_56": {
+  "s": [
+   64,
+   41
+  ],
+  "p": [
+   89
+  ],
+  "q": [
+   "**Somatostatin is inhibitory, and it probably plays a paracrine role within the islets to balance things.**"
+  ]
+ },
+ "phys_ig_d1_57": {
+  "s": [
+   65
+  ],
+  "p": [
+   90
+  ],
+  "q": [
+   "**The demands of a sprint are met from intramuscular stores of glycogen and some free fatty acids. It's too short a time for hormone release into the circulation to reach the target tissues. So during the sprint, little role for the hormones.**"
+  ]
+ },
+ "phys_ig_d1_58": {
+  "s": [
+   23,
+   12
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "We are stopping the anabolic process, the storage, and that allows the glucose that's released to meet energy demands.",
+   "**A fall in insulin can be just as important as a rise in glucagon or epinephrine.**"
+  ]
+ },
+ "phys_ig_d1_59": {
+  "s": [
+   25,
+   37
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "**You have to be careful about taking in glucose while running, because that increase in glucose can stimulate insulin release. If you stimulate insulin release, you stop releasing the energy stores and start being anabolic.**"
+  ]
+ },
+ "phys_ig_d1_60": {
+  "s": [
+   25
+  ],
+  "p": [
+   41
+  ],
+  "q": [
+   "**But the onset of fatigue correlates with the fall in muscle glycogen.**",
+   "**Muscle fatigue is the inability to produce a voluntary contraction.**"
+  ]
+ },
+ "phys_ig_d1_61": {
+  "s": [
+   24
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "**If you do only fat metabolism, at best you can get about 50% of maximal intensity.**"
+  ]
+ },
+ "phys_ig_d1_62": {
+  "s": [
+   25
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "**But fructose leaves the gut, goes right into the liver, and comes out the other side as glucose**"
+  ]
+ },
+ "phys_ig_d1_63": {
+  "s": [
+   67,
+   26
+  ],
+  "p": [
+   93
+  ],
+  "q": [
+   "**What about afterward? The same problem as after the sprint: replenish the stores. The difference is where you get the glucose from. Not from the liver, because we already used it during four hours of running. The biggie is diet.**"
+  ]
+ },
+ "phys_ig_d1_64": {
+  "s": [
+   18
+  ],
+  "p": [
+   32
+  ],
+  "q": [
+   "**Glucagon gives an immediate rise that fades a little over time, because it takes glucose almost completely from glycogen stores.**"
+  ]
+ },
+ "phys_ig_d2_01": {
+  "s": [
+   9
+  ],
+  "p": [
+   18,
+   11
+  ],
+  "q": [
+   "**Those amino acids can then be delivered to the liver and turned into glucose.**",
+   "**But what is stored in the muscle stays in the muscle.**"
+  ]
+ },
+ "phys_ig_d2_02": {
+  "s": [
+   7,
+   10
+  ],
+  "p": [
+   12,
+   14
+  ],
+  "q": [
+   "Because they can't burn only fat, they'll begin to break down protein and turn some of that into glucose, and that's how they make up the deficit.",
+   "**Some tissues, like the central nervous system and red blood cells, have an obligatory requirement for glucose. They can't consume fat, so they always need a source.**"
+  ]
+ },
+ "phys_ig_d2_03": {
+  "s": [
+   19,
+   24,
+   25
+  ],
+  "p": [
+   34,
+   39
+  ],
+  "q": [
+   "**So you don't normally run out of fuel. You run out of the right fuel, because the liver only has enough stores to meet the demands for about 20 minutes**",
+   "Apparently running fat through oxidative phosphorylation at maximum demand requires the presence of glucose."
+  ]
+ },
+ "phys_ig_d2_04a": {
+  "s": [
+   18
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**If you add glucagon and epinephrine together, that curve is really just the sum of the two:**",
+   "**This is way more than the sum of the three. That's the potentiated response, a synergistic one.**"
+  ]
+ },
+ "phys_ig_d2_04b": {
+  "s": [
+   18,
+   16
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "People say that cortisol puts the enzymes in place, and then the other hormones activate them."
+  ]
+ },
+ "phys_ig_d2_05": {
+  "s": [
+   11
+  ],
+  "p": [
+   22
+  ],
+  "q": [
+   "On the other side, if you lack growth hormone, you put greater dependence on epinephrine and the others."
+  ]
+ },
+ "phys_ig_d2_06a": {
+  "s": [
+   15,
+   44
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "**exercise stimulates glucose uptake independent of insulin**",
+   "**So growth hormone doesn't affect the active muscle, but it prevents the sedentary muscles in the body from taking up excess glucose.**"
+  ]
+ },
+ "phys_ig_d2_06b": {
+  "s": [
+   15,
+   10
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "**It doesn't affect the brain, because the brain is not sensitive to insulin to begin with.**"
+  ]
+ },
+ "phys_ig_d2_07a": {
+  "s": [
+   31
+  ],
+  "p": [
+   48
+  ],
+  "q": [
+   "**In the liver, something like 50% of the insulin is extracted on a single pass, but almost none of the C-peptide is removed.**",
+   "**So measuring C-peptide in plasma gives a better idea of how much insulin was actually secreted.**"
+  ]
+ },
+ "phys_ig_d2_07b": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**Often you want to know how much insulin the body itself is producing. If someone is taking insulin injections, monitoring C-peptide separates their own production and release from the injected insulin.**"
+  ]
+ },
+ "phys_ig_d2_08a": {
+  "s": [
+   33
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**At rest, potassium is leaving the cell. That potassium conductance keeps it polarized. If I shut off that channel, the cell can no longer stay polarized and begins to depolarize, and the depolarization opens voltage-dependent calcium channels. As calcium comes in, that triggers exocytosis.**"
+  ]
+ },
+ "phys_ig_d2_08b": {
+  "s": [
+   33
+  ],
+  "p": [
+   50,
+   51
+  ],
+  "q": [
+   "**At rest, potassium is leaving the cell. That potassium conductance keeps it polarized. If I shut off that channel, the cell can no longer stay polarized and begins to depolarize, and the depolarization opens voltage-dependent calcium channels. As calcium comes in, that triggers exocytosis.**",
+   "**One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.**"
+  ]
+ },
+ "phys_ig_d2_09": {
+  "s": [
+   33
+  ],
+  "p": [
+   53,
+   51
+  ],
+  "q": [
+   "**The GLP-1 effect on insulin really only occurs in the presence of glucose. It potentiates the glucose effect.**",
+   "**One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.**"
+  ]
+ },
+ "phys_ig_d2_10a": {
+  "s": [
+   36,
+   37
+  ],
+  "p": [
+   58
+  ],
+  "q": [
+   "**We need the glucose, but the same glucose gives a much greater response taken orally.**"
+  ]
+ },
+ "phys_ig_d2_10b": {
+  "s": [
+   39,
+   37
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The incretins are secreted from the GI tract, so oral ingestion of glucose potentiates insulin.**"
+  ]
+ },
+ "phys_ig_d2_11a": {
+  "s": [
+   38
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "**The initial burst is preformed insulin already present in secretory granules. The slower-developing phase comes from increased synthesis of insulin and its secretion.**"
+  ]
+ },
+ "phys_ig_d2_11b": {
+  "s": [
+   38,
+   35
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "**if you give the same glucose as part of a meal, you get a very nice sustained increase in insulin**"
+  ]
+ },
+ "phys_ig_d2_12a": {
+  "s": [
+   41,
+   59
+  ],
+  "p": [
+   62,
+   84
+  ],
+  "q": [
+   "You want to run away from the tiger; the last thing you want is insulin putting things into storage.",
+   "**Sympathetic activity, remember, inhibited insulin, but it stimulates glucagon.**"
+  ]
+ },
+ "phys_ig_d2_12b": {
+  "s": [
+   59,
+   35
+  ],
+  "p": [
+   84,
+   55
+  ],
+  "q": [
+   "**So unlike insulin, both arms of the autonomic nervous system stimulate glucagon.**",
+   "**Parasympathetics stimulate insulin release, and sympathetics inhibit it.**"
+  ]
+ },
+ "phys_ig_d2_13": {
+  "s": [
+   43
+  ],
+  "p": [
+   64
+  ],
+  "q": [
+   "**You show up in the emergency room hyperkalemic. What do they give you? Glucose. The glucose stimulates insulin.**",
+   "**If you just gave insulin by itself, it would lower plasma glucose: you'd fix the hyperkalemia but put the patient into a coma.**"
+  ]
+ },
+ "phys_ig_d2_14": {
+  "s": [
+   46,
+   44
+  ],
+  "p": [
+   68
+  ],
+  "q": [
+   "**while exercising muscle doesn't need insulin, at rest insulin is a major effector on skeletal muscle glucose uptake. That's part of the repletion of glycogen stores.**"
+  ]
+ },
+ "phys_ig_d2_15a": {
+  "s": [
+   46,
+   23
+  ],
+  "p": [
+   70
+  ],
+  "q": [
+   "**In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.**"
+  ]
+ },
+ "phys_ig_d2_15b": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   69,
+   70
+  ],
+  "q": [
+   "**Glucose in the cell forms the glycerol that's required, and glycerol combines with free fatty acids to make triglyceride.**",
+   "**In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.**"
+  ]
+ },
+ "phys_ig_d2_16": {
+  "s": [
+   49
+  ],
+  "p": [
+   74
+  ],
+  "q": [
+   "**You also get glucose in the urine. There is a transport maximum for glucose in the proximal tubule, and these high plasma glucose levels exceed it, so glucose spills into the urine. That generates a diuresis. What kind? Osmotic: the excess glucose in the urine obligates the loss of water.**",
+   "**You also get glucose in the urine. There is a transport maximum for glucose in the proximal tubule, and these high plasma glucose levels exceed it, so glucose spills into the urine. That generates a diuresis. What kind? Osmotic: the excess glucose in the urine obligates the loss of water.**"
+  ]
+ },
+ "phys_ig_d2_17": {
+  "s": [
+   48,
+   33
+  ],
+  "p": [
+   51
+  ],
+  "q": [
+   "**One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.**"
+  ]
+ },
+ "phys_ig_d2_18": {
+  "s": [
+   55,
+   57
+  ],
+  "p": [
+   81
+  ],
+  "q": [
+   "**In the fasting phase we produce glucose either by breaking down glycogen or by synthesizing new glucose. Both pathways act to raise plasma glucose.**"
+  ]
+ },
+ "phys_ig_d2_19": {
+  "s": [
+   59,
+   62
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**For glucagon, this is really excess amino acids that can be used for gluconeogenesis.**"
+  ]
+ },
+ "phys_ig_d2_20": {
+  "s": [
+   60,
+   28
+  ],
+  "p": [
+   45,
+   85
+  ],
+  "q": [
+   "**glucagon acts only on the liver, so in the liver, with both glucagon and insulin, you get the glucagon effects, and in the periphery you get the insulin effects.**",
+   "**We use glucagon to make glucose, then we use insulin to get increased glucose uptake in the periphery. So there is synergism between these two hormones.**"
+  ]
+ },
+ "phys_ig_d2_21": {
+  "s": [
+   59,
+   62
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**If you're diabetic, you remove this inhibition by insulin and get increased glucagon secretion.**"
+  ]
+ },
+ "phys_ig_d2_22": {
+  "s": [
+   65
+  ],
+  "p": [
+   91
+  ],
+  "q": [
+   "**To do that we use glucagon: its major action on the liver is to produce glucose and release it into the plasma. Then how do we get it into the peripheral tissues? Now we need insulin: insulin causes entry into the resting skeletal muscle.**",
+   "**To do that we use glucagon: its major action on the liver is to produce glucose and release it into the plasma. Then how do we get it into the peripheral tissues? Now we need insulin: insulin causes entry into the resting skeletal muscle.**"
+  ]
+ },
+ "phys_ig_d2_23a": {
+  "s": [
+   65
+  ],
+  "p": [
+   90
+  ],
+  "q": [
+   "**The demands of a sprint are met from intramuscular stores of glycogen and some free fatty acids. It's too short a time for hormone release into the circulation to reach the target tissues. So during the sprint, little role for the hormones.**"
+  ]
+ },
+ "phys_ig_d2_23b": {
+  "s": [
+   66
+  ],
+  "p": [
+   92
+  ],
+  "q": [
+   "What's the role of hormones during a marathon? Everything, because we have hours."
+  ]
+ },
+ "phys_ig_d2_24a": {
+  "s": [
+   21,
+   23
+  ],
+  "p": [
+   36
+  ],
+  "q": [
+   "**What this tells us is that when we remove glucose, we have to put it back. Glucose is the homeostatic variable here: we maintain it within very narrow limits**"
+  ]
+ },
+ "phys_ig_d2_24b": {
+  "s": [
+   23,
+   46
+  ],
+  "p": [
+   37,
+   70
+  ],
+  "q": [
+   "**A fall in insulin can be just as important as a rise in glucagon or epinephrine.**",
+   "**In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.**"
+  ]
+ },
+ "phys_ig_d2_25": {
+  "s": [
+   25,
+   46
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**glucose taken orally can trigger insulin and shut off release from the stores.**"
+  ]
+ },
+ "phys_ig_d2_26": {
+  "s": [
+   46,
+   8,
+   9
+  ],
+  "p": [
+   70
+  ],
+  "q": [
+   "**In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.**"
+  ]
+ },
+ "phys_ig_d2_27": {
+  "s": [
+   28
+  ],
+  "p": [
+   45
+  ],
+  "q": [
+   "**the alpha cells with glucagon and the beta cells with insulin interact with one another.**"
+  ]
+ },
+ "phys_ig_d2_28": {
+  "s": [
+   51
+  ],
+  "p": [
+   76
+  ],
+  "q": [
+   "**Diabetics often don't respond to sensory input from the periphery, so they get burns and small injuries because they don't notice them.**"
+  ]
+ },
+ "phys_ig_d2_29": {
+  "s": [
+   66,
+   18
+  ],
+  "p": [
+   92
+  ],
+  "q": [
+   "**Cortisol and thyroid hormone just must not go down; we need them for the synergistic effects.**"
+  ]
+ },
+ "phys_ig_d2_30": {
+  "s": [
+   44,
+   45,
+   46
+  ],
+  "p": [
+   67,
+   68,
+   65
+  ],
+  "q": [
+   "**the more glucose there is in blood, the more the liver takes up, without requiring insulin.**",
+   "**while exercising muscle doesn't need insulin, at rest insulin is a major effector on skeletal muscle glucose uptake. That's part of the repletion of glycogen stores.**",
+   "**In adipose tissue, insulin stimulates glucose uptake through GLUT-4.**",
+   "**there is insulin-independent glucose transport with increased muscle activity.**"
+  ]
+ },
+ "phys_ig_d2_31": {
+  "s": [
+   58,
+   60
+  ],
+  "p": [
+   82,
+   83,
+   85
+  ],
+  "q": [
+   "**In the liver, its major target, glucagon increases plasma ketone bodies, and this requires the presence of excess free fatty acids.**",
+   "**There are some minor actions of glucagon that may increase lipolysis, but it acts in the liver, and the liver doesn't store much fat, so it's not a big effect.**",
+   "**it increases cAMP and cardiac contraction, and if you have esophageal spasm, they often give glucagon because it relaxes that smooth muscle. These are really pharmacologic effects: it takes a lot of glucagon to see them, and we don't get those levels.**"
+  ]
+ },
+ "phys_ig_d2_32": {
+  "s": [
+   33,
+   35,
+   41
+  ],
+  "p": [
+   49,
+   55,
+   51,
+   62
+  ],
+  "q": [
+   "**Glucose is the primary stimulator of insulin secretion.**",
+   "**Parasympathetics stimulate insulin release, and sympathetics inhibit it.**",
+   "**One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.**",
+   "**Somatostatin acts as a paracrine within the pancreas, but the major inhibitor is the alpha-adrenergic response. Sympathetic adrenergic activity inhibits insulin.**"
+  ]
+ },
+ "phys_ig_d2_33": {
+  "s": [
+   49,
+   58
+  ],
+  "p": [
+   74,
+   84
+  ],
+  "q": [
+   "**You also get ketone bodies. Remember, insulin inhibits ketone production in the liver, so we free that up, plasma ketones rise, and this can lead to diabetic ketoacidosis.**",
+   "**If you're diabetic, you remove this inhibition by insulin and get increased glucagon secretion.**",
+   "**You can also get hyperlipidemia.**"
+  ]
+ },
+ "phys_ig_d2_34": {
+  "s": [
+   66
+  ],
+  "p": [
+   92
+  ],
+  "q": [
+   "**We get growth hormone, which stimulates lipolysis.**",
+   "**We get epinephrine, which stimulates lipolysis, increases glycogen breakdown and improves cardiac output.**",
+   "**We get glucagon, and the glucagon to insulin ratio favors glucagon in the liver, so the liver puts out more glucose.**",
+   "**During prolonged exercise cortisol will probably slowly increase.**"
+  ]
+ },
+ "phys_ig_d3_01a": {
+  "s": [
+   58,
+   49
+  ],
+  "p": [
+   82
+  ],
+  "q": [
+   "**If you are diabetic, you lose the actions of insulin: we get runaway free fatty acid production, and we get increased glucagon because we're no longer inhibiting it. It's a double whammy: we provide the precursor, and the high glucagon makes ketone production even worse.**",
+   "**With a fall in insulin you get a lot of free fatty acids, because you remove insulin's inhibition of hormone-sensitive lipase.**"
+  ]
+ },
+ "phys_ig_d3_01b": {
+  "s": [
+   58,
+   59
+  ],
+  "p": [
+   82
+  ],
+  "q": [
+   "**If you are diabetic, you lose the actions of insulin: we get runaway free fatty acid production, and we get increased glucagon because we're no longer inhibiting it. It's a double whammy: we provide the precursor, and the high glucagon makes ketone production even worse.**"
+  ]
+ },
+ "phys_ig_d3_02a": {
+  "s": [
+   49
+  ],
+  "p": [
+   73,
+   74
+  ],
+  "q": [
+   "**At the end of the day you become hyperglycemic. If you had to pick one thing insulin really does, it promotes the storage of glucose. If insulin is deficient, you're not storing glucose and plasma glucose is high.**",
+   "**You also get glucose in the urine. There is a transport maximum for glucose in the proximal tubule, and these high plasma glucose levels exceed it, so glucose spills into the urine. That generates a diuresis. What kind? Osmotic: the excess glucose in the urine obligates the loss of water.**"
+  ]
+ },
+ "phys_ig_d3_02b": {
+  "s": [
+   51,
+   46
+  ],
+  "p": [
+   76,
+   70
+  ],
+  "q": [
+   "**In the chronic effects, we get weight loss: we can't store fat as well and we don't store glycogen. It's one of the first symptoms.**",
+   "**In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.**"
+  ],
+  "x": [
+   {
+    "k": "gh-prl",
+    "n": "Growth Hormone and Prolactin",
+    "s": [
+     9,
+     10
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "**Growth hormone inhibits the uptake, but even more important, it stimulates hormone-sensitive lipase, causing breakdown of stored lipid.**"
+    ]
+   }
+  ]
+ },
+ "phys_ig_d3_03a": {
+  "s": [
+   33,
+   48
+  ],
+  "p": [
+   71,
+   51
+  ],
+  "q": [
+   "**In type 1 you're not producing insulin; it's probably an autoimmune disease.**",
+   "**One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.**"
+  ]
+ },
+ "phys_ig_d3_03b": {
+  "s": [
+   33
+  ],
+  "p": [
+   51
+  ],
+  "q": [
+   "**One of the first drugs developed to combat hyperglycemia were the sulfonylureas. There is a binding site on this channel for sulfonylureas: they block the channel just like ATP does. So they stimulate insulin secretion without needing glucose uptake.**"
+  ]
+ },
+ "phys_ig_d3_04a": {
+  "s": [
+   33,
+   39
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**The GLP-1 effect on insulin really only occurs in the presence of glucose. It potentiates the glucose effect.**"
+  ]
+ },
+ "phys_ig_d3_04b": {
+  "s": [
+   36,
+   37,
+   33
+  ],
+  "p": [
+   54,
+   59
+  ],
+  "q": [
+   "**DPP-4, the enzyme that breaks it down**",
+   "**little release when glucose is given IV, but a greatly increased release when it's taken orally.**"
+  ]
+ },
+ "phys_ig_d3_05a": {
+  "s": [
+   38
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "From a pathological standpoint, you could have problems with the second phase but not the first, or vice versa"
+  ],
+  "x": [
+   {
+    "k": "intro-endocrine-hpa",
+    "n": "Intro to Endocrine and Hypothalamus-Pituitary Axis",
+    "s": [
+     41,
+     34
+    ],
+    "p": [
+     97
+    ],
+    "q": [
+     "**These hormones are typically degraded by the liver or the kidney, so patients with renal failure or liver failure can have altered responses because the half-lives are changed.**"
+    ]
+   }
+  ]
+ },
+ "phys_ig_d3_05b": {
+  "s": [
+   38
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "**Glucose stimulates release, and it also tells the cell to start making more insulin.**"
+  ]
+ },
+ "phys_ig_d3_06a": {
+  "s": [
+   43
+  ],
+  "p": [
+   64
+  ],
+  "q": [
+   "**You show up in the emergency room hyperkalemic. What do they give you? Glucose. The glucose stimulates insulin.**",
+   "**insulin promotes the uptake of potassium.**"
+  ]
+ },
+ "phys_ig_d3_06b": {
+  "s": [
+   43,
+   48
+  ],
+  "p": [
+   64
+  ],
+  "q": [
+   "Actually, first they check your wrist to see if you're a diabetic before giving any of this."
+  ]
+ },
+ "phys_ig_d3_07a": {
+  "s": [
+   15,
+   44
+  ],
+  "p": [
+   28,
+   65
+  ],
+  "q": [
+   "**So growth hormone doesn't affect the active muscle, but it prevents the sedentary muscles in the body from taking up excess glucose.**",
+   "**So in exercise, insulin levels are inhibited by the sympathetics, but the exercising muscle still takes up glucose just fine, because it's an insulin-independent mechanism.**"
+  ],
+  "x": [
+   {
+    "k": "gh-prl",
+    "n": "Growth Hormone and Prolactin",
+    "s": [
+     9,
+     5
+    ],
+    "p": [
+     28
+    ],
+    "q": [
+     "Tissues like the brain don't need insulin to take up glucose."
+    ]
+   }
+  ]
+ },
+ "phys_ig_d3_07b": {
+  "s": [
+   44
+  ],
+  "p": [
+   65
+  ],
+  "q": [
+   "**there is insulin-independent glucose transport with increased muscle activity.**"
+  ]
+ },
+ "phys_ig_d3_08a": {
+  "s": [
+   46,
+   9
+  ],
+  "p": [
+   70,
+   19
+  ],
+  "q": [
+   "**So insulin prevents the breakdown, the lipolysis, the freeing of the free fatty acids.**",
+   "When you're running a marathon, one strategy is to use as much fat as possible to conserve glycogen as long as possible."
+  ]
+ },
+ "phys_ig_d3_08b": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   69
+  ],
+  "q": [
+   "**Lipoprotein lipase degrades the triglyceride into free fatty acids, which are transported into the cell by the fatty acid transporter, FAT.**"
+  ],
+  "x": [
+   {
+    "k": "gh-prl",
+    "n": "Growth Hormone and Prolactin",
+    "s": [
+     9,
+     10
+    ],
+    "p": [
+     27
+    ],
+    "q": [
+     "There are two lipases involved in adipose tissue: lipoprotein lipase breaks down plasma triglycerides to get fat into adipose tissue, and the other breaks down the stored triglycerides to release them."
+    ]
+   }
+  ]
+ },
+ "phys_ig_d3_09a": {
+  "s": [
+   9,
+   7
+  ],
+  "p": [
+   17,
+   18
+  ],
+  "q": [
+   "**most of it is supplied from glycogen stores in the liver.**",
+   "**Those amino acids can then be delivered to the liver and turned into glucose.**"
+  ]
+ },
+ "phys_ig_d3_09b": {
+  "s": [
+   7
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "If you start breaking down the proteins in your diaphragm and chest muscles, you can't breathe."
+  ]
+ },
+ "phys_ig_d3_10a": {
+  "s": [
+   18,
+   16
+  ],
+  "p": [
+   33,
+   30
+  ],
+  "q": [
+   "**If you add glucagon and epinephrine together, that curve is really just the sum of the two:**",
+   "**By itself cortisol doesn't do much, but if cortisol is present, epinephrine and glucagon have something like 10 times their effect alone.**"
+  ]
+ },
+ "phys_ig_d3_10b": {
+  "s": [
+   18,
+   55
+  ],
+  "p": [
+   32
+  ],
+  "q": [
+   "**Glucagon gives an immediate rise that fades a little over time, because it takes glucose almost completely from glycogen stores.**"
+  ]
+ },
+ "phys_ig_d3_11a": {
+  "s": [
+   65,
+   60
+  ],
+  "p": [
+   91
+  ],
+  "q": [
+   "**That's the glucagon to insulin ratio, and after the sprint it favors glucagon in the liver. We don't have to worry about skeletal muscle, because glucagon doesn't work there anyway.**"
+  ]
+ },
+ "phys_ig_d3_11b": {
+  "s": [
+   60,
+   65
+  ],
+  "p": [
+   85
+  ],
+  "q": [
+   "**We use glucagon to make glucose, then we use insulin to get increased glucose uptake in the periphery. So there is synergism between these two hormones.**"
+  ]
+ },
+ "phys_ig_d3_12a": {
+  "s": [
+   59,
+   62
+  ],
+  "p": [
+   87,
+   84
+  ],
+  "q": [
+   "**And it's inhibited by insulin, which becomes important in diabetics: you remove the inhibition by insulin, and all of a sudden you get inappropriately high glucagon secretion.**",
+   "**Sympathetic activity, remember, inhibited insulin, but it stimulates glucagon.**"
+  ]
+ },
+ "phys_ig_d3_12b": {
+  "s": [
+   62
+  ],
+  "p": [
+   87
+  ],
+  "q": [
+   "**The biggie: an increase in plasma glucose decreases glucagon.**",
+   "**It seems to be inhibited a little by free fatty acids. That makes sense: with a lot of free fatty acids, you don't need to make so much glucose.**"
+  ]
+ },
+ "phys_ig_d3_13a": {
+  "s": [
+   66
+  ],
+  "p": [
+   92
+  ],
+  "q": [
+   "**We get a fall in insulin, probably number one. That stops storage and frees up the inhibition of glycogen breakdown.**",
+   "**We get glucagon, and the glucagon to insulin ratio favors glucagon in the liver, so the liver puts out more glucose.**",
+   "**We get growth hormone, which stimulates lipolysis.**"
+  ]
+ },
+ "phys_ig_d3_13b": {
+  "s": [
+   67,
+   65
+  ],
+  "p": [
+   93
+  ],
+  "q": [
+   "**What about afterward? The same problem as after the sprint: replenish the stores. The difference is where you get the glucose from. Not from the liver, because we already used it during four hours of running. The biggie is diet.**"
+  ]
+ },
+ "phys_ig_d3_14a": {
+  "s": [
+   25,
+   37
+  ],
+  "p": [
+   40,
+   59
+  ],
+  "q": [
+   "**You have to be careful about taking in glucose while running, because that increase in glucose can stimulate insulin release. If you stimulate insulin release, you stop releasing the energy stores and start being anabolic.**",
+   "**glucose taken orally can trigger insulin and shut off release from the stores.**"
+  ]
+ },
+ "phys_ig_d3_14b": {
+  "s": [
+   65,
+   26
+  ],
+  "p": [
+   91,
+   93
+  ],
+  "q": [
+   "**What's the problem after the sprint? We used the intracellular supply, so we need to replete those stores.**",
+   "You can run a sprint in the morning and another heat in the afternoon"
+  ]
+ },
+ "phys_ig_d3_15a": {
+  "s": [
+   23,
+   41,
+   46
+  ],
+  "p": [
+   62,
+   70
+  ],
+  "q": [
+   "**Somatostatin acts as a paracrine within the pancreas, but the major inhibitor is the alpha-adrenergic response. Sympathetic adrenergic activity inhibits insulin.**",
+   "**In the presence of insulin we get more storage and decreased release. When insulin falls, we stop storing and increase release, very effective during exercise.**"
+  ]
+ },
+ "phys_ig_d3_15b": {
+  "s": [
+   23,
+   11,
+   66
+  ],
+  "p": [
+   22,
+   37
+  ],
+  "q": [
+   "**we have a lot of redundancy on the catabolic side. Insulin is all by itself on the anabolic side.**",
+   "**A fall in insulin can be just as important as a rise in glucagon or epinephrine.**"
+  ]
+ },
+ "phys_ig_d3_16a": {
+  "s": [
+   48,
+   31
+  ],
+  "p": [
+   71
+  ],
+  "q": [
+   "**That decreased sensitivity to insulin is what we mean by relative resistance: we produce and secrete insulin but don't get the normal actions. By far, that is what most type 2 diabetics have.**"
+  ]
+ },
+ "phys_ig_d3_16b": {
+  "s": [
+   48,
+   31
+  ],
+  "p": [
+   71,
+   48
+  ],
+  "q": [
+   "**In type 1 you're not producing insulin; it's probably an autoimmune disease.**",
+   "**So measuring C-peptide in plasma gives a better idea of how much insulin was actually secreted.**"
+  ]
+ },
+ "phys_ig_d3_17a": {
+  "s": [
+   56,
+   9
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**the increased free fatty acids provide an alternative fuel, so the glucose being provided can supply the essential tissues.**"
+  ],
+  "x": [
+   {
+    "k": "gh-prl",
+    "n": "Growth Hormone and Prolactin",
+    "s": [
+     9,
+     5
+    ],
+    "p": [
+     28
+    ],
+    "q": [
+     "This is called a **glucose-sparing action**: provide an alternative fuel (lipid) and decrease unnecessary glucose uptake."
+    ]
+   }
+  ]
+ },
+ "phys_ig_d3_17b": {
+  "s": [
+   58,
+   56
+  ],
+  "p": [
+   82,
+   80
+  ],
+  "q": [
+   "**In the liver, its major target, glucagon increases plasma ketone bodies, and this requires the presence of excess free fatty acids.**",
+   "**Free fatty acid release also acts as a glucose-sparing effect.**"
+  ]
+ }
+}

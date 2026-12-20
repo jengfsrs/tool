@@ -1,0 +1,1435 @@
+{
+ "phys_gp_d1_01": {
+  "s": [
+   4
+  ],
+  "p": [
+   6,
+   7
+  ],
+  "q": [
+   "**Growth hormone is sort of an exception: there are binding proteins for growth hormone.**",
+   "**Growth hormone is synthesized pretty much like any peptide.**"
+  ]
+ },
+ "phys_gp_d1_02": {
+  "s": [
+   4
+  ],
+  "p": [
+   8,
+   9
+  ],
+  "q": [
+   "**Synthesis is stimulated by growth hormone-releasing hormone (GHRH) secreted from the hypothalamus, and it requires the presence of thyroid hormone.**",
+   "**It is metabolized mostly by the liver.**"
+  ]
+ },
+ "phys_gp_d1_03": {
+  "s": [
+   4,
+   16
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "**it releases IGF-1, which has a relatively long half-life, so some actions of growth hormone persist well after the growth hormone itself is gone**"
+  ]
+ },
+ "phys_gp_d1_04": {
+  "s": [
+   4
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "**If they're also low, it may not be a growth hormone problem so much as a thyroid problem.**"
+  ]
+ },
+ "phys_gp_d1_05": {
+  "s": [
+   5,
+   16
+  ],
+  "p": [
+   12,
+   42
+  ],
+  "q": [
+   "**but the major effect seems to be IGF-1 feeding back at both the hypothalamus and the pituitary.**",
+   "**IGF-1 also serves as the major feedback regulator. IGF-1 has about a 20-hour half-life**"
+  ]
+ },
+ "phys_gp_d1_06": {
+  "s": [
+   5
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "**if you sever the connection between the hypothalamus and the pituitary, growth hormone levels go down, which suggests tonic stimulation under normal conditions.**"
+  ]
+ },
+ "phys_gp_d1_07": {
+  "s": [
+   5
+  ],
+  "p": [
+   14,
+   11,
+   13
+  ],
+  "q": [
+   "**Stress and hypoglycemia**",
+   "**Amino acids also stimulate growth hormone secretion**",
+   "**somatostatin (SST), which is inhibitory.**"
+  ]
+ },
+ "phys_gp_d1_08": {
+  "s": [
+   5
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "**Ghrelin is made in the stomach, feeds back on the hypothalamus, and also acts on the pituitary to stimulate growth hormone.**"
+  ]
+ },
+ "phys_gp_d1_09": {
+  "s": [
+   5
+  ],
+  "p": [
+   16
+  ],
+  "q": [
+   "**growth hormone release is very pulsatile and has a short half-life, so a single blood sample doesn't tell you where you are**"
+  ]
+ },
+ "phys_gp_d1_10": {
+  "s": [
+   5
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "**if you sever the connection between the hypothalamus and the pituitary, growth hormone levels go down, which suggests tonic stimulation under normal conditions.** In addition there is **somatostatin (SST), which is inhibitory.** One proposal is that IGF-1 stimulates somatostatin; there's also evidence that it inhibits GHRH."
+  ]
+ },
+ "phys_gp_d1_11": {
+  "s": [
+   7
+  ],
+  "p": [
+   17
+  ],
+  "q": [
+   "**growth of the fetus during gestation is not really affected by growth hormone the fetus produces**"
+  ]
+ },
+ "phys_gp_d1_12": {
+  "s": [
+   7
+  ],
+  "p": [
+   18,
+   19
+  ],
+  "q": [
+   "**all the growth in early childhood is just about growth hormone independent.**",
+   "At six or seven the child looks normal, but by 10 they've dropped well below the curve, and then they'd start testing."
+  ]
+ },
+ "phys_gp_d1_13": {
+  "s": [
+   7
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "**the sex steroids cause a burst of growth hormone**"
+  ]
+ },
+ "phys_gp_d1_14": {
+  "s": [
+   7
+  ],
+  "p": [
+   22,
+   23
+  ],
+  "q": [
+   "**At the end of the pubertal growth spurt, growth hormone levels come back down, but not to zero. They stay quite elevated even though growth has stopped.**",
+   "**Growth hormone in the adult is really involved in its metabolic roles.**",
+   "**After about age 40 there is a gradual decline in growth hormone.**"
+  ]
+ },
+ "phys_gp_d1_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "**You can give growth hormone back up until puberty and get what's called catch-up growth**"
+  ]
+ },
+ "phys_gp_d1_16": {
+  "s": [
+   11
+  ],
+  "p": [
+   32,
+   5
+  ],
+  "q": [
+   "**The growth hormone effects seem to be largely mediated by the somatomedins; somatomedin C is exactly the same thing as IGF-1.**"
+  ]
+ },
+ "phys_gp_d1_17": {
+  "s": [
+   11
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**if you're growth hormone deficient and I give you back IGF-1, you still don't grow normally. If you're IGF-1 deficient and have growth hormone, you don't grow normally. You need both normal growth hormone and normal IGF-1 to get normal growth.**"
+  ]
+ },
+ "phys_gp_d1_18": {
+  "s": [
+   9,
+   11
+  ],
+  "p": [
+   26
+  ],
+  "q": [
+   "**In bone, it increases osteoclast differentiation and activity and increases osteoblast activity, and it affects chondroblasts.**",
+   "**the big thing is that it increases bone mass.**",
+   "**For linear growth, up until closure of the epiphyseal plates, it causes extension of the long bones.**"
+  ]
+ },
+ "phys_gp_d1_19": {
+  "s": [
+   10,
+   13
+  ],
+  "p": [
+   30,
+   38
+  ],
+  "q": [
+   "**it's responsible for about 30% of your growth potential.**",
+   "**I know of no other single factor that has as much as a 30% effect on growth. But that also means other things control 70% of your growth potential**",
+   "**You do have a genetic potential, and growth hormone really is a facilitator.**"
+  ]
+ },
+ "phys_gp_d1_20": {
+  "s": [
+   11
+  ],
+  "p": [
+   32
+  ],
+  "q": [
+   "**But even more important is the release of IGF-1 directly within the bone.**"
+  ]
+ },
+ "phys_gp_d1_21": {
+  "s": [
+   10
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "**In the liver it causes secretion of IGF-1, and those are the indirect effects.**"
+  ]
+ },
+ "phys_gp_d1_22": {
+  "s": [
+   10
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "**IGF-1 has a huge effect in muscle cells**",
+   "**On the other hand there are direct effects of growth hormone on adipose tissue**"
+  ]
+ },
+ "phys_gp_d1_23": {
+  "s": [
+   9
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "**It also has real effects on glucose: it interferes with insulin.** So it's been called a **diabetogenic hormone**: it decreases insulin sensitivity."
+  ]
+ },
+ "phys_gp_d1_24": {
+  "s": [
+   9
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "**Growth hormone inhibits the uptake, but even more important, it stimulates hormone-sensitive lipase, causing breakdown of stored lipid.**"
+  ]
+ },
+ "phys_gp_d1_25": {
+  "s": [
+   5,
+   9
+  ],
+  "p": [
+   11,
+   28
+  ],
+  "q": [
+   "**Growth hormone stimulates lipolysis, the breakdown of stored triglycerides, providing free fatty acids to meet energy demands.**",
+   "**glucose-sparing action**"
+  ]
+ },
+ "phys_gp_d1_26": {
+  "s": [
+   9
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**In muscle, it increases amino acid uptake, which causes nitrogen retention. That's an anabolic effect; it stimulates muscle formation.**"
+  ]
+ },
+ "phys_gp_d1_27": {
+  "s": [
+   8,
+   15
+  ],
+  "p": [
+   24,
+   41
+  ],
+  "q": [
+   "**At the end of the day, growth hormone increases lean body mass.**",
+   "**The bottom line: in adipose tissue it decreases adiposity, and in muscle it increases anabolic actions. Put those together and you get an increase in lean body mass**"
+  ]
+ },
+ "phys_gp_d1_28": {
+  "s": [
+   14,
+   17
+  ],
+  "p": [
+   40,
+   43
+  ],
+  "q": [
+   "**Now high growth hormone actually leads to decreased IGF-1.**",
+   "**The fasting state is in general a catabolic state**",
+   "**When you're fasting there's a fall in IGF-1, and you get increased calorie mobilization to meet the demands of fasting. With excess calories, IGF-1 goes up and leads to retention, the anabolic state.**"
+  ]
+ },
+ "phys_gp_d1_29": {
+  "s": [
+   14
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "**So growth hormone and IGF-1 don't simply move together. Raising growth hormone doesn't always increase IGF-1; it depends on whether you're fed or fasting.**"
+  ]
+ },
+ "phys_gp_d1_30": {
+  "s": [
+   14
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "**In the fed state, growth hormone acting through the liver and IGF-1 is largely anabolic.**"
+  ]
+ },
+ "phys_gp_d1_31": {
+  "s": [
+   12
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**Acromegaly is excess growth hormone after the epiphyseal plates have closed.**"
+  ]
+ },
+ "phys_gp_d1_32": {
+  "s": [
+   12
+  ],
+  "p": [
+   35
+  ],
+  "q": [
+   "**Laron dwarfism is not a problem with growth hormone but with responding to it: a growth hormone receptor issue.**"
+  ]
+ },
+ "phys_gp_d1_33": {
+  "s": [
+   12
+  ],
+  "p": [
+   34
+  ],
+  "q": [
+   "**pituitary dwarfism, a childhood lack of growth hormone.**",
+   "**Pure growth hormone loss does not prevent normal reproduction.**"
+  ]
+ },
+ "phys_gp_d1_34": {
+  "s": [
+   4
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "**So cretinism and the dwarfism you see with growth hormone are not the same thing.**"
+  ]
+ },
+ "phys_gp_d1_35": {
+  "s": [
+   20
+  ],
+  "p": [
+   49
+  ],
+  "q": [
+   "**Normally it's under inhibitory influence from the hypothalamus. It's the only pituitary hormone dominated by tonic inhibition**",
+   "**Except prolactin: if you sever that connection, prolactin levels actually increase.**"
+  ]
+ },
+ "phys_gp_d1_36": {
+  "s": [
+   20,
+   27
+  ],
+  "p": [
+   48
+  ],
+  "q": [
+   "**Lactotropes are the cells in the anterior pituitary that secrete prolactin. Prolactin is not part of any endocrine axis. It's an open-loop system: prolactin is released but has no effect to change the stimulus, so there's no direct negative feedback.**"
+  ]
+ },
+ "phys_gp_d1_37": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   58,
+   60
+  ],
+  "q": [
+   "**Mechanical stimulation of the breast activates mechanoreceptors, which signal through the spinal cord up to the hypothalamus, and in the hypothalamus prolactin-inhibiting hormone is decreased.**",
+   "**you do not see a rise in TRH with nursing.**"
+  ]
+ },
+ "phys_gp_d1_38": {
+  "s": [
+   26,
+   27,
+   29
+  ],
+  "p": [
+   58,
+   60,
+   65
+  ],
+  "q": [
+   "**Estrogen stimulates and increases these effects; the high estrogen of pregnancy greatly stimulates prolactin release.**",
+   "**TRH also increases prolactin.**",
+   "**Dopamine antagonists block dopamine's action and can stimulate prolactin release. Dopamine agonists, like bromocriptine, inhibit the pituitary's prolactin release.**"
+  ]
+ },
+ "phys_gp_d1_39": {
+  "s": [
+   22
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**There are two cell types. The inner epithelial cells are secretory cells: this is where prolactin acts. They synthesize milk and secrete it into the lumen. Surrounding the outside are the myoepithelial cells**",
+   "**the targets for oxytocin.**"
+  ]
+ },
+ "phys_gp_d1_40": {
+  "s": [
+   21,
+   27
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "**Prolactin released during nursing is really preparing for the next bout of nursing**"
+  ]
+ },
+ "phys_gp_d1_41": {
+  "s": [
+   23,
+   19
+  ],
+  "p": [
+   54,
+   46
+  ],
+  "q": [
+   "**Estrogen seems to have a primary effect to develop the ducts**",
+   "**Progesterone seems to be more involved with the alveolus itself.**",
+   "**the mammary gland is not fully developed; it is not capable of producing complete milk.**"
+  ]
+ },
+ "phys_gp_d1_42": {
+  "s": [
+   21,
+   28
+  ],
+  "p": [
+   51,
+   62
+  ],
+  "q": [
+   "**Immediately after pregnancy, the initiation of lactation requires rapid removal of the sex steroids.**",
+   "**the sex steroids (progesterone and estrogen) have other effects on the mammary gland: they prevent the metabolic action of prolactin. So during pregnancy, when estrogen and progesterone are very high, we do not get milk synthesis, but we do get the trophic actions.**"
+  ]
+ },
+ "phys_gp_d1_43": {
+  "s": [
+   23
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**During that early phase the tight junctions in the breast have not yet formed, and that's positive for the neonate: the mother can transfer immunoglobulins into the milk during those first couple of weeks**"
+  ]
+ },
+ "phys_gp_d1_44": {
+  "s": [
+   24,
+   25
+  ],
+  "p": [
+   51,
+   57
+  ],
+  "q": [
+   "**In the maintenance phase, milk production in the mature gland depends on continued stimulation by prolactin. You still need prolactin, but not as much released, and you don't need the elevated basal level.**"
+  ]
+ },
+ "phys_gp_d1_45": {
+  "s": [
+   29,
+   30
+  ],
+  "p": [
+   68,
+   69
+  ],
+  "q": [
+   "**prolactin inhibits gonadotropin-releasing hormone (GnRH).**",
+   "**Prolactin may act at the level of the hypothalamus, giving decreased LH, and it's the LH surge that is lost.**"
+  ]
+ },
+ "phys_gp_d1_46": {
+  "s": [
+   30
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**Prolactinomas are the most prevalent adenoma in the pituitary: there are more tumors of prolactin-secreting cells than of all the other cell types added together.**"
+  ]
+ },
+ "phys_gp_d1_47": {
+  "s": [
+   30
+  ],
+  "p": [
+   68
+  ],
+  "q": [
+   "**This inhibition of GnRH leads to anovulatory infertility in females, so in infertile females one of the first things they check for is high prolactin.**"
+  ]
+ },
+ "phys_gp_d1_48": {
+  "s": [
+   20,
+   27
+  ],
+  "p": [
+   49,
+   47,
+   58,
+   48
+  ],
+  "q": [
+   "**Normally it's under inhibitory influence from the hypothalamus. It's the only pituitary hormone dominated by tonic inhibition**",
+   "**Prolactin is found in both males and females.**",
+   "**Estrogen stimulates and increases these effects; the high estrogen of pregnancy greatly stimulates prolactin release.**",
+   "**Lactotropes are the cells in the anterior pituitary that secrete prolactin. Prolactin is not part of any endocrine axis. It's an open-loop system: prolactin is released but has no effect to change the stimulus, so there's no direct negative feedback.**"
+  ]
+ },
+ "phys_gp_d2_01a": {
+  "s": [
+   5
+  ],
+  "p": [
+   12,
+   13
+  ],
+  "q": [
+   "**but the major effect seems to be IGF-1 feeding back at both the hypothalamus and the pituitary.**",
+   "**IGF-1 feeding back on the hypothalamus and pituitary decreases growth hormone release**"
+  ]
+ },
+ "phys_gp_d2_01b": {
+  "s": [
+   5
+  ],
+  "p": [
+   12,
+   42
+  ],
+  "q": [
+   "**but the major effect seems to be IGF-1 feeding back at both the hypothalamus and the pituitary.**",
+   "**IGF-1 also serves as the major feedback regulator. IGF-1 has about a 20-hour half-life**"
+  ]
+ },
+ "phys_gp_d2_02a": {
+  "s": [
+   5,
+   12
+  ],
+  "p": [
+   16,
+   34,
+   8
+  ],
+  "q": [
+   "**Now they are more likely to do a stimulation test, giving an amino acid (I think usually arginine).**",
+   "**pituitary dwarfism, a childhood lack of growth hormone.**"
+  ]
+ },
+ "phys_gp_d2_02b": {
+  "s": [
+   12
+  ],
+  "p": [
+   35,
+   16
+  ],
+  "q": [
+   "**Laron dwarfism is not a problem with growth hormone but with responding to it: a growth hormone receptor issue.**"
+  ]
+ },
+ "phys_gp_d2_03": {
+  "s": [
+   4
+  ],
+  "p": [
+   7,
+   9
+  ],
+  "q": [
+   "**Growth hormone is sort of an exception: there are binding proteins for growth hormone.**",
+   "**Growth hormone has a really short half-life, typically less than 10 minutes; 6 to 20 minutes is the range you see.**",
+   "**it releases IGF-1, which has a relatively long half-life, so some actions of growth hormone persist well after the growth hormone itself is gone**"
+  ]
+ },
+ "phys_gp_d2_04a": {
+  "s": [
+   20,
+   5
+  ],
+  "p": [
+   49,
+   13
+  ],
+  "q": [
+   "**Except prolactin: if you sever that connection, prolactin levels actually increase.**",
+   "**if you sever the connection between the hypothalamus and the pituitary, growth hormone levels go down, which suggests tonic stimulation under normal conditions.**"
+  ]
+ },
+ "phys_gp_d2_04b": {
+  "s": [
+   20
+  ],
+  "p": [
+   49
+  ],
+  "q": [
+   "That's called **panhypopituitarism** (pan meaning all).",
+   "**Except prolactin: if you sever that connection, prolactin levels actually increase.**"
+  ]
+ },
+ "phys_gp_d2_05a": {
+  "s": [
+   12
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**Acromegaly is excess growth hormone after the epiphyseal plates have closed.**",
+   "**the bones become very thick, particularly in the face, and the skin changes**"
+  ]
+ },
+ "phys_gp_d2_05b": {
+  "s": [
+   12
+  ],
+  "p": [
+   36,
+   37
+  ],
+  "q": [
+   "**Gigantism is overproduction in childhood**",
+   "**So gigantism occurs during or before the pubertal growth spurt, and acromegaly when growth hormone is elevated after the growth spurt and puberty have ended.**"
+  ]
+ },
+ "phys_gp_d2_06a": {
+  "s": [
+   14,
+   17
+  ],
+  "p": [
+   40,
+   43,
+   28
+  ],
+  "q": [
+   "**Now high growth hormone actually leads to decreased IGF-1.**",
+   "**When you're fasting there's a fall in IGF-1, and you get increased calorie mobilization to meet the demands of fasting. With excess calories, IGF-1 goes up and leads to retention, the anabolic state.**"
+  ]
+ },
+ "phys_gp_d2_06b": {
+  "s": [
+   14,
+   17
+  ],
+  "p": [
+   39,
+   43
+  ],
+  "q": [
+   "**In the fed state, growth hormone acting through the liver and IGF-1 is largely anabolic.**",
+   "**When you're fasting there's a fall in IGF-1, and you get increased calorie mobilization to meet the demands of fasting. With excess calories, IGF-1 goes up and leads to retention, the anabolic state.**"
+  ]
+ },
+ "phys_gp_d2_07": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   28,
+   27,
+   31
+  ],
+  "q": [
+   "**glucose-sparing action**",
+   "**Growth hormone inhibits the uptake, but even more important, it stimulates hormone-sensitive lipase, causing breakdown of stored lipid.**",
+   "**it decreases glucose uptake, mostly by interacting with insulin. These are direct: there are growth hormone receptors on these tissues.**"
+  ]
+ },
+ "phys_gp_d2_08": {
+  "s": [
+   9
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "**It also has real effects on glucose: it interferes with insulin.**"
+  ]
+ },
+ "phys_gp_d2_09": {
+  "s": [
+   10
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "**In the liver it causes secretion of IGF-1, and those are the indirect effects.**",
+   "**On the other hand there are direct effects of growth hormone on adipose tissue**",
+   "**it decreases glucose uptake, mostly by interacting with insulin. These are direct: there are growth hormone receptors on these tissues.**"
+  ]
+ },
+ "phys_gp_d2_10": {
+  "s": [
+   4,
+   11
+  ],
+  "p": [
+   8,
+   32
+  ],
+  "q": [
+   "**Synthesis is stimulated by growth hormone-releasing hormone (GHRH) secreted from the hypothalamus, and it requires the presence of thyroid hormone.** Thyroid hormone kind of primes the genome to allow growth hormone synthesis.",
+   "**We need thyroid hormone to sustain growth.**"
+  ]
+ },
+ "phys_gp_d2_11": {
+  "s": [
+   7
+  ],
+  "p": [
+   17,
+   18,
+   19
+  ],
+  "q": [
+   "**all the growth in early childhood is just about growth hormone independent.**",
+   "At six or seven the child looks normal, but by 10 they've dropped well below the curve, and then they'd start testing."
+  ]
+ },
+ "phys_gp_d2_12": {
+  "s": [
+   7
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "Puberty tends to occur earlier in females than males."
+  ]
+ },
+ "phys_gp_d2_13a": {
+  "s": [
+   24
+  ],
+  "p": [
+   56
+  ],
+  "q": [
+   "**a bout of nursing gives a big release of prolactin. After a couple of months, the same bout of nursing gives a much smaller release.**"
+  ]
+ },
+ "phys_gp_d2_13b": {
+  "s": [
+   24
+  ],
+  "p": [
+   56
+  ],
+  "q": [
+   "**but you need the high release early on to initiate lactation.**"
+  ]
+ },
+ "phys_gp_d2_14a": {
+  "s": [
+   29,
+   30
+  ],
+  "p": [
+   65,
+   68
+  ],
+  "q": [
+   "**Dopamine antagonists block dopamine's action and can stimulate prolactin release. Dopamine agonists, like bromocriptine, inhibit the pituitary's prolactin release.**",
+   "**prolactin inhibits gonadotropin-releasing hormone (GnRH).**"
+  ]
+ },
+ "phys_gp_d2_14b": {
+  "s": [
+   29,
+   30
+  ],
+  "p": [
+   65,
+   68
+  ],
+  "q": [
+   "**Dopamine antagonists block dopamine's action and can stimulate prolactin release. Dopamine agonists, like bromocriptine, inhibit the pituitary's prolactin release.**",
+   "**So prolactin inhibits the normal reproductive cycle and can cause amenorrhea. With a prolactin-secreting tumor, one of the first symptoms often reported in females is loss of the normal menstrual cycle. Males tend to notice the breast development**"
+  ]
+ },
+ "phys_gp_d2_15a": {
+  "s": [
+   28,
+   21
+  ],
+  "p": [
+   62,
+   51
+  ],
+  "q": [
+   "**the sex steroids (progesterone and estrogen) have other effects on the mammary gland: they prevent the metabolic action of prolactin. So during pregnancy, when estrogen and progesterone are very high, we do not get milk synthesis, but we do get the trophic actions.**"
+  ]
+ },
+ "phys_gp_d2_15b": {
+  "s": [
+   28
+  ],
+  "p": [
+   61,
+   62
+  ],
+  "q": [
+   "**Estradiol increases prolactin, particularly in pregnancy.**",
+   "**the sex steroids (progesterone and estrogen) have other effects on the mammary gland: they prevent the metabolic action of prolactin. So during pregnancy, when estrogen and progesterone are very high, we do not get milk synthesis, but we do get the trophic actions.**"
+  ]
+ },
+ "phys_gp_d2_16": {
+  "s": [
+   21,
+   24
+  ],
+  "p": [
+   51,
+   62
+  ],
+  "q": [
+   "**Immediately after pregnancy, the initiation of lactation requires rapid removal of the sex steroids.**",
+   "**delivery of the placenta takes away the main site of sex steroid production during pregnancy.**"
+  ]
+ },
+ "phys_gp_d2_17": {
+  "s": [
+   24,
+   25,
+   28
+  ],
+  "p": [
+   56,
+   57,
+   63
+  ],
+  "q": [
+   "**Notice that the basal levels are elevated along with the pulsatile release, and that seems required for normal initiation.**",
+   "**In the maintenance phase, milk production in the mature gland depends on continued stimulation by prolactin. You still need prolactin, but not as much released, and you don't need the elevated basal level.**",
+   "**but normal development of the breast also requires insulin, cortisol and thyroid hormone.**"
+  ]
+ },
+ "phys_gp_d2_18": {
+  "s": [
+   23
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**During that early phase the tight junctions in the breast have not yet formed, and that's positive for the neonate: the mother can transfer immunoglobulins into the milk during those first couple of weeks**",
+   "**In the newborn the stomach is also not fully mature, so it isn't producing acid at the same level.**"
+  ]
+ },
+ "phys_gp_d2_19": {
+  "s": [
+   29,
+   30
+  ],
+  "p": [
+   68,
+   67
+  ],
+  "q": [
+   "**So prolactin inhibits the normal reproductive cycle and can cause amenorrhea. With a prolactin-secreting tumor, one of the first symptoms often reported in females is loss of the normal menstrual cycle. Males tend to notice the breast development**",
+   "**This inhibition of GnRH leads to anovulatory infertility in females, so in infertile females one of the first things they check for is high prolactin.**",
+   "**With excess prolactin in males, you get the stimulatory effect on breast growth but not real milk production**"
+  ]
+ },
+ "phys_gp_d2_20a": {
+  "s": [
+   30
+  ],
+  "p": [
+   67,
+   68
+  ],
+  "q": [
+   "**With excess prolactin in males, you get the stimulatory effect on breast growth but not real milk production**",
+   "**So prolactin inhibits the normal reproductive cycle and can cause amenorrhea. With a prolactin-secreting tumor, one of the first symptoms often reported in females is loss of the normal menstrual cycle. Males tend to notice the breast development**"
+  ]
+ },
+ "phys_gp_d2_20b": {
+  "s": [
+   30
+  ],
+  "p": [
+   68
+  ],
+  "q": [
+   "**So prolactin inhibits the normal reproductive cycle and can cause amenorrhea. With a prolactin-secreting tumor, one of the first symptoms often reported in females is loss of the normal menstrual cycle. Males tend to notice the breast development**"
+  ]
+ },
+ "phys_gp_d2_21": {
+  "s": [
+   27,
+   29
+  ],
+  "p": [
+   60,
+   64
+  ],
+  "q": [
+   "**you do not see a rise in TRH with nursing.**",
+   "**Physiologically, it's inhibition of dopamine secretion that results in prolactin release.**"
+  ]
+ },
+ "phys_gp_d2_22": {
+  "s": [
+   12
+  ],
+  "p": [
+   34,
+   4
+  ],
+  "q": [
+   "**Pure growth hormone loss does not prevent normal reproduction.**",
+   "They do have a slight exercise intolerance, but it's not a huge effect."
+  ]
+ },
+ "phys_gp_d2_23": {
+  "s": [
+   5
+  ],
+  "p": [
+   14,
+   15,
+   12,
+   13
+  ],
+  "q": [
+   "**Stress and hypoglycemia**",
+   "**Ghrelin is made in the stomach, feeds back on the hypothalamus, and also acts on the pituitary to stimulate growth hormone.**",
+   "**Amino acids also stimulate growth hormone secretion**"
+  ]
+ },
+ "phys_gp_d2_24": {
+  "s": [
+   29
+  ],
+  "p": [
+   69,
+   68
+  ],
+  "q": [
+   "**Prolactin may act at the level of the hypothalamus, giving decreased LH, and it's the LH surge that is lost.**",
+   "**The delay in menstrual cycling during breastfeeding makes sense physiologically: you don't want a second pregnancy until you begin to wean from the first.**"
+  ]
+ },
+ "phys_gp_d2_25": {
+  "s": [
+   13,
+   12
+  ],
+  "p": [
+   30,
+   38,
+   36
+  ],
+  "q": [
+   "**it's responsible for about 30% of your growth potential.**",
+   "**Growth hormone itself controls that plus or minus 30%.**"
+  ]
+ },
+ "phys_gp_d2_26": {
+  "s": [
+   22
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**There are two cell types. The inner epithelial cells are secretory cells: this is where prolactin acts. They synthesize milk and secrete it into the lumen. Surrounding the outside are the myoepithelial cells**",
+   "**oxytocin makes the myoepithelial cells contract, raising pressure in the lumen, and that pressure gradient causes milk letdown**"
+  ]
+ },
+ "phys_gp_d3_01a": {
+  "s": [
+   12,
+   14
+  ],
+  "p": [
+   35,
+   39,
+   12
+  ],
+  "q": [
+   "**Laron dwarfism is not a problem with growth hormone but with responding to it: a growth hormone receptor issue.**",
+   "**In the fed state, growth hormone acting through the liver and IGF-1 is largely anabolic.**"
+  ]
+ },
+ "phys_gp_d3_01b": {
+  "s": [
+   14,
+   17
+  ],
+  "p": [
+   40,
+   43
+  ],
+  "q": [
+   "**Now high growth hormone actually leads to decreased IGF-1.**",
+   "**in fasting, survival overrides growth.**"
+  ]
+ },
+ "phys_gp_d3_02a": {
+  "s": [
+   11
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**if you're growth hormone deficient and I give you back IGF-1, you still don't grow normally. If you're IGF-1 deficient and have growth hormone, you don't grow normally. You need both normal growth hormone and normal IGF-1 to get normal growth.**"
+  ]
+ },
+ "phys_gp_d3_02b": {
+  "s": [
+   11
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**growth hormone itself may act on the bone progenitor cells**",
+   "**if you're growth hormone deficient and I give you back IGF-1, you still don't grow normally. If you're IGF-1 deficient and have growth hormone, you don't grow normally. You need both normal growth hormone and normal IGF-1 to get normal growth.**"
+  ]
+ },
+ "phys_gp_d3_03a": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   25,
+   28,
+   29,
+   41
+  ],
+  "q": [
+   "**The bottom line: in adipose tissue it decreases adiposity, and in muscle it increases anabolic actions. Put those together and you get an increase in lean body mass**",
+   "**It also has real effects on glucose: it interferes with insulin.**"
+  ]
+ },
+ "phys_gp_d3_03b": {
+  "s": [
+   12
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**the bones become very thick, particularly in the face, and the skin changes**"
+  ]
+ },
+ "phys_gp_d3_04a": {
+  "s": [
+   5,
+   16
+  ],
+  "p": [
+   16,
+   42
+  ],
+  "q": [
+   "**growth hormone release is very pulsatile and has a short half-life, so a single blood sample doesn't tell you where you are**",
+   "**IGF-1 also serves as the major feedback regulator. IGF-1 has about a 20-hour half-life**, so it reflects the releases of growth hormone over time."
+  ],
+  "x": [
+   {
+    "k": "intro-endocrine-hpa",
+    "n": "Intro to Endocrine and Hypothalamus-Pituitary Axis",
+    "s": [
+     25,
+     20
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "Growth hormone, for example, has a half-life of about 8 to 10 minutes."
+    ]
+   }
+  ]
+ },
+ "phys_gp_d3_04b": {
+  "s": [
+   5,
+   16
+  ],
+  "p": [
+   42,
+   9,
+   12
+  ],
+  "q": [
+   "**IGF-1 also serves as the major feedback regulator. IGF-1 has about a 20-hour half-life**",
+   "**it releases IGF-1, which has a relatively long half-life, so some actions of growth hormone persist well after the growth hormone itself is gone**"
+  ]
+ },
+ "phys_gp_d3_05a": {
+  "s": [
+   25,
+   29
+  ],
+  "p": [
+   57,
+   69,
+   68
+  ],
+  "q": [
+   "**In the maintenance phase, milk production in the mature gland depends on continued stimulation by prolactin. You still need prolactin, but not as much released, and you don't need the elevated basal level.**",
+   "**Prolactin may act at the level of the hypothalamus, giving decreased LH, and it's the LH surge that is lost.**"
+  ]
+ },
+ "phys_gp_d3_05b": {
+  "s": [
+   29
+  ],
+  "p": [
+   69
+  ],
+  "q": [
+   "In Western society, exclusive breastfeeding is fairly rare (babies often get bottles with juice and so on), so this isn't complete, and it isn't surprising to have a second pregnancy before weaning."
+  ]
+ },
+ "phys_gp_d3_06a": {
+  "s": [
+   28,
+   21
+  ],
+  "p": [
+   61,
+   62,
+   51
+  ],
+  "q": [
+   "**the sex steroids (progesterone and estrogen) have other effects on the mammary gland: they prevent the metabolic action of prolactin. So during pregnancy, when estrogen and progesterone are very high, we do not get milk synthesis, but we do get the trophic actions.**",
+   "**Immediately after pregnancy, the initiation of lactation requires rapid removal of the sex steroids.**"
+  ]
+ },
+ "phys_gp_d3_06b": {
+  "s": [
+   29,
+   25
+  ],
+  "p": [
+   65,
+   64
+  ],
+  "q": [
+   "**Dopamine antagonists block dopamine's action and can stimulate prolactin release. Dopamine agonists, like bromocriptine, inhibit the pituitary's prolactin release.**",
+   "**Physiologically, it's inhibition of dopamine secretion that results in prolactin release.**"
+  ]
+ },
+ "phys_gp_d3_07a": {
+  "s": [
+   22,
+   21
+  ],
+  "p": [
+   53,
+   52
+  ],
+  "q": [
+   "**oxytocin makes the myoepithelial cells contract, raising pressure in the lumen, and that pressure gradient causes milk letdown**",
+   "**The major hormones in lactation are oxytocin and prolactin. Oxytocin causes milk already produced and stored in the breast to be ejected to the nipple; prolactin stimulates the synthesis and secretion of milk into the storage sites.**"
+  ]
+ },
+ "phys_gp_d3_07b": {
+  "s": [
+   21,
+   25
+  ],
+  "p": [
+   52,
+   57
+  ],
+  "q": [
+   "**Prolactin released during nursing is really preparing for the next bout of nursing**",
+   "**In the maintenance phase, milk production in the mature gland depends on continued stimulation by prolactin. You still need prolactin, but not as much released, and you don't need the elevated basal level.**"
+  ]
+ },
+ "phys_gp_d3_08a": {
+  "s": [
+   20,
+   30
+  ],
+  "p": [
+   49,
+   68,
+   13
+  ],
+  "q": [
+   "**Except prolactin: if you sever that connection, prolactin levels actually increase.**",
+   "**So prolactin inhibits the normal reproductive cycle and can cause amenorrhea. With a prolactin-secreting tumor, one of the first symptoms often reported in females is loss of the normal menstrual cycle. Males tend to notice the breast development**"
+  ]
+ },
+ "phys_gp_d3_08b": {
+  "s": [
+   20,
+   30
+  ],
+  "p": [
+   49,
+   67,
+   68
+  ],
+  "q": [
+   "**Except prolactin: if you sever that connection, prolactin levels actually increase.**",
+   "**With excess prolactin in males, you get the stimulatory effect on breast growth but not real milk production**"
+  ]
+ },
+ "phys_gp_d3_09a": {
+  "s": [
+   5,
+   20,
+   27
+  ],
+  "p": [
+   13,
+   48,
+   49,
+   58
+  ],
+  "q": [
+   "**somatostatin (SST), which is inhibitory.**",
+   "**Lactotropes are the cells in the anterior pituitary that secrete prolactin. Prolactin is not part of any endocrine axis. It's an open-loop system: prolactin is released but has no effect to change the stimulus, so there's no direct negative feedback.**",
+   "**We now know that at least one of these is dopamine. So by reducing the inhibitor we get stimulation: withdrawing the inhibitory factor allows the pituitary to increase prolactin secretion**"
+  ],
+  "x": [
+   {
+    "k": "intro-endocrine-hpa",
+    "n": "Intro to Endocrine and Hypothalamus-Pituitary Axis",
+    "s": [
+     45,
+     22
+    ],
+    "p": [
+     104
+    ],
+    "q": [
+     "Normally the stimulation is nursing, and as long as nursing occurs you get prolactin release."
+    ]
+   }
+  ]
+ },
+ "phys_gp_d3_09b": {
+  "s": [
+   5,
+   20
+  ],
+  "p": [
+   13,
+   12,
+   48,
+   49
+  ],
+  "q": [
+   "**Lactotropes are the cells in the anterior pituitary that secrete prolactin. Prolactin is not part of any endocrine axis. It's an open-loop system: prolactin is released but has no effect to change the stimulus, so there's no direct negative feedback.**",
+   "**Except prolactin: if you sever that connection, prolactin levels actually increase.**",
+   "**but the major effect seems to be IGF-1 feeding back at both the hypothalamus and the pituitary.**"
+  ]
+ },
+ "phys_gp_d3_10a": {
+  "s": [
+   7
+  ],
+  "p": [
+   21,
+   22
+  ],
+  "q": [
+   "Puberty tends to occur earlier in females than males.",
+   "once they close, you stop growing in stature."
+  ]
+ },
+ "phys_gp_d3_10b": {
+  "s": [
+   7
+  ],
+  "p": [
+   21,
+   22
+  ],
+  "q": [
+   "Puberty tends to occur earlier in females than males.",
+   "once they close, you stop growing in stature."
+  ]
+ },
+ "phys_gp_d3_11a": {
+  "s": [
+   5
+  ],
+  "p": [
+   14,
+   16
+  ],
+  "q": [
+   "Is stress really different from exercise? Probably not.",
+   "Clinically, to check whether children were producing the right amount of growth hormone, they used to have them exercise, running up and down the stairs."
+  ]
+ },
+ "phys_gp_d3_11b": {
+  "s": [
+   5
+  ],
+  "p": [
+   14,
+   16
+  ],
+  "q": [
+   "**Amino acids also stimulate growth hormone secretion**",
+   "**Now they are more likely to do a stimulation test, giving an amino acid (I think usually arginine).**"
+  ]
+ },
+ "phys_gp_d3_12a": {
+  "s": [
+   28,
+   21
+  ],
+  "p": [
+   61,
+   62,
+   51
+  ],
+  "q": [
+   "**Estradiol increases prolactin, particularly in pregnancy.**",
+   "**the sex steroids (progesterone and estrogen) have other effects on the mammary gland: they prevent the metabolic action of prolactin. So during pregnancy, when estrogen and progesterone are very high, we do not get milk synthesis, but we do get the trophic actions.**"
+  ]
+ },
+ "phys_gp_d3_12b": {
+  "s": [
+   24,
+   21
+  ],
+  "p": [
+   51,
+   56
+  ],
+  "q": [
+   "**Immediately after pregnancy, the initiation of lactation requires rapid removal of the sex steroids.**",
+   "**but you need the high release early on to initiate lactation.**"
+  ]
+ }
+}

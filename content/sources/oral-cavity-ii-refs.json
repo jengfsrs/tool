@@ -1,0 +1,1311 @@
+{
+"hist_oc2_d1_01": {
+"s": [
+5,
+6
+],
+"p": [
+4,
+5
+],
+"q": [
+"**the boundary between the oral cavity, which is anterior, and the oropharynx, which is posterior**"
+]
+},
+"hist_oc2_d1_02": {
+"s": [
+6,
+3,
+5
+],
+"p": [
+5,
+6,
+3
+],
+"q": [
+"The oral vestibule is the **space between the lips, cheeks and teeth**",
+"The oral cavity proper is **within the teeth and up to the tonsillar pillars**.",
+"The **floor of the mouth** is the area inferior to the ventral surface of your tongue",
+"we **don't have tonsillar tissue in the oral cavity proper**"
+]
+},
+"hist_oc2_d1_03": {
+"s": [
+15,
+6
+],
+"p": [
+22,
+23
+],
+"q": [
+"The **posterior one-third, the root of the tongue, is actually in the oropharynx**."
+]
+},
+"hist_oc2_d1_04": {
+"s": [
+8,
+7
+],
+"p": [
+7
+],
+"q": [
+"the **attached gingiva is firmly attached to the alveolar bone**",
+"**loosely attached to the alveolar bone**"
+]
+},
+"hist_oc2_d1_05": {
+"s": [
+9,
+11,
+12
+],
+"p": [
+10,
+15,
+18
+],
+"q": [
+"**Lining mucosa** is what **most oral surfaces** are.",
+"the **floor of the mouth**",
+"**hard palate and the attached gingiva**",
+"**specialized mucosa** is on the **dorsum of the tongue**"
+]
+},
+"hist_oc2_d1_06": {
+"s": [
+10,
+12
+],
+"p": [
+12
+],
+"q": [
+"**The deeper these extensions are, the more they decrease the mobility**"
+]
+},
+"hist_oc2_d1_07": {
+"s": [
+10
+],
+"p": [
+13
+],
+"q": [
+"**papillary layer of loose connective tissue**",
+"**blood vessels and nerves**",
+"**reticular layer of dense connective tissue**",
+"**collagen** primarily"
+]
+},
+"hist_oc2_d1_08": {
+"s": [
+10
+],
+"p": [
+14
+],
+"q": [
+"**If it's present, this is typically where the minor salivary glands are housed.**"
+]
+},
+"hist_oc2_d1_09": {
+"s": [
+23,
+10
+],
+"p": [
+14,
+41
+],
+"q": [
+"they would most likely be in the **reticular layer**",
+"**just in the next layer up**"
+]
+},
+"hist_oc2_d1_10": {
+"s": [
+11
+],
+"p": [
+16,
+17,
+15
+],
+"q": [
+"**shallow papillae, which allows for increased mobility**",
+"**nonkeratinized stratified squamous**",
+"**binds to underlying skeletal muscle**",
+"**ventral surface**"
+]
+},
+"hist_oc2_d1_11": {
+"s": [
+11
+],
+"p": [
+17
+],
+"q": [
+"**binds to underlying skeletal muscle**",
+"**allows for all of that movement**"
+]
+},
+"hist_oc2_d1_12": {
+"s": [
+12,
+14
+],
+"p": [
+19
+],
+"q": [
+"**granular cells with keratohyalin granules**",
+"**where the keratin is cross-linked**"
+]
+},
+"hist_oc2_d1_13": {
+"s": [
+12,
+14
+],
+"p": [
+19,
+18
+],
+"q": [
+"**There's no distinct submucosa, so the reticular layer blends with the periosteum of the bone**",
+"**numerous, rather deep papillae**",
+"**orthokeratinized or parakeratinized**"
+]
+},
+"hist_oc2_d1_14": {
+"s": [
+14,
+13
+],
+"p": [
+21,
+20
+],
+"q": [
+"**parakeratinized epithelium with retained nuclei**",
+"**orthokeratinized epithelium with no nuclei**"
+]
+},
+"hist_oc2_d1_15": {
+"s": [
+13,
+12
+],
+"p": [
+20,
+19
+],
+"q": [
+"**squamous cells with excessive keratin, but they retain their nuclei**",
+"**no nuclei**"
+]
+},
+"hist_oc2_d1_16": {
+"s": [
+11,
+43
+],
+"p": [
+16,
+64
+],
+"q": [
+"**It does have the capability of making keratin, and overproducing keratin, upon stress**"
+]
+},
+"hist_oc2_d1_17": {
+"s": [
+15
+],
+"p": [
+24,
+25
+],
+"q": [
+"**Just anterior to it are the circumvallate papillae.**"
+]
+},
+"hist_oc2_d1_18": {
+"s": [
+17
+],
+"p": [
+27
+],
+"q": [
+"they are **aimed posteriorly**",
+"we can tell which way is **posterior**"
+]
+},
+"hist_oc2_d1_19": {
+"s": [
+17,
+15
+],
+"p": [
+27,
+25
+],
+"q": [
+"**most numerous**",
+"**keratinized stratified squamous epithelium**",
+"**furry appearance**",
+"they are **aimed posteriorly**"
+]
+},
+"hist_oc2_d1_20": {
+"s": [
+18
+],
+"p": [
+30,
+29
+],
+"q": [
+"**taste buds on the dorsal surface**",
+"**fungiform papillae do house taste buds**"
+]
+},
+"hist_oc2_d1_21": {
+"s": [
+19
+],
+"p": [
+32
+],
+"q": [
+"**flush saliva into the clefts**",
+"**push tastants along the taste buds**"
+]
+},
+"hist_oc2_d1_22": {
+"s": [
+19,
+15
+],
+"p": [
+31,
+32,
+25
+],
+"q": [
+"**arranged in rows**",
+"**nonkeratinized stratified squamous**",
+"**The taste buds here are found on the lateral walls.**",
+"**lymphatic tissue at the base of the clefts**"
+]
+},
+"hist_oc2_d1_23": {
+"s": [
+20
+],
+"p": [
+33,
+34
+],
+"q": [
+"**von Ebner's glands, serous minor salivary glands**",
+"These are **serous** in appearance"
+]
+},
+"hist_oc2_d1_24": {
+"s": [
+18,
+19,
+20
+],
+"p": [
+30,
+31,
+33
+],
+"q": [
+"**taste buds on the dorsal surface**",
+"**The taste buds here are found on the lateral walls.**",
+"**also have taste buds, also on the lateral walls**"
+]
+},
+"hist_oc2_d1_25": {
+"s": [
+21
+],
+"p": [
+36
+],
+"q": [
+"**these sensory cells synapse with afferent neurons of cranial nerves**"
+]
+},
+"hist_oc2_d1_26": {
+"s": [
+21
+],
+"p": [
+36,
+37
+],
+"q": [
+"**taste pore, the opening on the epithelial surface**",
+"**microvilli that extend through the taste pore**",
+"**Supporting cells have a similar profile, but they don't synapse.**",
+"**progenitor cells of the other two types**"
+]
+},
+"hist_oc2_d1_27": {
+"s": [
+22
+],
+"p": [
+38
+],
+"q": [
+"**antibacterial agents lysozyme and lactoferrin**"
+]
+},
+"hist_oc2_d1_28": {
+"s": [
+22
+],
+"p": [
+39,
+38
+],
+"q": [
+"**buffers the oral cavity by maintaining pH**",
+"**prevents demineralization and assists in remineralization of the teeth**",
+"**secretory immunoglobulin A**",
+"**assists deglutition (swallowing) by forming a bolus with mucus**"
+]
+},
+"hist_oc2_d1_29": {
+"s": [
+22
+],
+"p": [
+40
+],
+"q": [
+"we want to make sure they're not at **aspiration risk**"
+]
+},
+"hist_oc2_d1_30": {
+"s": [
+23,
+24
+],
+"p": [
+41,
+42
+],
+"q": [
+"**throughout the oral submucosa**",
+"**short ducts**",
+"**major salivary glands are the major producers of saliva**"
+]
+},
+"hist_oc2_d1_31": {
+"s": [
+24
+],
+"p": [
+44
+],
+"q": [
+"**sublingual gland sits in the floor of the mouth; it's the only one truly fully inside the oral cavity**"
+]
+},
+"hist_oc2_d1_32": {
+"s": [
+26
+],
+"p": [
+47
+],
+"q": [
+"**The acinus is where an isotonic solution is formed.**"
+]
+},
+"hist_oc2_d1_33": {
+"s": [
+35,
+26,
+33
+],
+"p": [
+57,
+47,
+56
+],
+"q": [
+"**striated duct, where more things happen: this is where the saliva is modified to a hypotonic solution**",
+"**sodium is absorbed, and potassium and bicarbonate are secreted, resulting in a hypotonic solution**",
+"**infoldings of the basal plasma membrane**"
+]
+},
+"hist_oc2_d1_34": {
+"s": [
+26,
+34
+],
+"p": [
+47,
+56
+],
+"q": [
+"**really just a conduit**",
+"**low cuboidal epithelial cells**"
+]
+},
+"hist_oc2_d1_35": {
+"s": [
+35,
+33
+],
+"p": [
+57,
+56
+],
+"q": [
+"**elongated mitochondria lined along those basal infoldings**"
+]
+},
+"hist_oc2_d1_36": {
+"s": [
+34,
+38
+],
+"p": [
+56,
+59
+],
+"q": [
+"**it's stratified**",
+"**a decent amount of connective tissue around them**"
+]
+},
+"hist_oc2_d1_37": {
+"s": [
+28
+],
+"p": [
+49
+],
+"q": [
+"**pyramidal cells with a wide base at the basal lamina, and their apex is toward the lumen**",
+"**spherical secretory granules closer to the lumen, in the apical cytoplasm**",
+"**The other organelles are toward the base**",
+"**joined by junctional complexes**"
+]
+},
+"hist_oc2_d1_38": {
+"s": [
+28
+],
+"p": [
+50
+],
+"q": [
+"**Serous cells secrete zymogen granules, a proteinaceous inactive enzyme at this point.**",
+"**Mucous cells secrete mucinogen granules, which are heavily glycosylated.**"
+]
+},
+"hist_oc2_d1_39": {
+"s": [
+28
+],
+"p": [
+49,
+50
+],
+"q": [
+"With the mucous cells here they're projected a bit more clearly",
+"**Mucous cells secrete mucinogen granules, which are heavily glycosylated.**"
+]
+},
+"hist_oc2_d1_40": {
+"s": [
+30,
+29
+],
+"p": [
+51
+],
+"q": [
+"**this is an artifact of conventional fixation**",
+"with **rapid freezing**, the serous and mucous cells keep their **side-by-side** presentation"
+]
+},
+"hist_oc2_d1_41": {
+"s": [
+31,
+32
+],
+"p": [
+52,
+53
+],
+"q": [
+"**along the outside of the acinus**",
+"**not in any organized arrangement**",
+"**To withstand stresses, they're connected by desmosomal connections.**",
+"**sweat glands in the skin, as well as mammary glands**"
+]
+},
+"hist_oc2_d1_42": {
+"s": [
+33,
+37,
+39,
+41
+],
+"p": [
+54
+],
+"q": [
+"**The parotid gland is fully serous. The submandibular gland is mixed, but primarily serous. The sublingual gland is mixed, but primarily mucous.**"
+]
+},
+"hist_oc2_d1_43": {
+"s": [
+37,
+36
+],
+"p": [
+58
+],
+"q": [
+"The **parotid gland is serous-secreting**.",
+"**see the circular nuclei**"
+]
+},
+"hist_oc2_d1_44": {
+"s": [
+33,
+34
+],
+"p": [
+55
+],
+"q": [
+"I'd probably look at the **submandibular or parotid gland**"
+]
+},
+"hist_oc2_d1_45": {
+"s": [
+12,
+11
+],
+"p": [
+19,
+15,
+17
+],
+"q": [
+"**There's no distinct submucosa, so the reticular layer blends with the periosteum of the bone**",
+"we have a **distinct submucosa**"
+]
+},
+"hist_oc2_d1_46": {
+"s": [
+35,
+33,
+34
+],
+"p": [
+57,
+56
+],
+"q": [
+"Striated ducts are **intralobular**.",
+"just **low cuboidal epithelial cells**"
+]
+},
+"hist_oc2_d2_01a": {
+"s": [
+11,
+12,
+8
+],
+"p": [
+16,
+17,
+19
+],
+"q": [
+"**shallow papillae, which allows for increased mobility**",
+"**binds to underlying skeletal muscle**"
+]
+},
+"hist_oc2_d2_01b": {
+"s": [
+12,
+11
+],
+"p": [
+19,
+12
+],
+"q": [
+"**numerous, rather deep papillae**",
+"**There's no distinct submucosa, so the reticular layer blends with the periosteum of the bone**"
+]
+},
+"hist_oc2_d2_02": {
+"s": [
+12,
+8
+],
+"p": [
+19,
+7
+],
+"q": [
+"**There's no distinct submucosa, so the reticular layer blends with the periosteum of the bone**",
+"the **attached gingiva is firmly attached to the alveolar bone**"
+]
+},
+"hist_oc2_d2_03": {
+"s": [
+23,
+10
+],
+"p": [
+42,
+41,
+14
+],
+"q": [
+"**complete denture that covers the palate**",
+"**just in the next layer up**"
+]
+},
+"hist_oc2_d2_04": {
+"s": [
+19,
+20,
+18
+],
+"p": [
+32,
+33,
+30
+],
+"q": [
+"**push tastants along the taste buds**",
+"**greater movement of tastants across the taste buds**",
+"**taste buds on the dorsal surface**"
+]
+},
+"hist_oc2_d2_05": {
+"s": [
+21
+],
+"p": [
+36
+],
+"q": [
+"That is **the important piece that separates the sensory (neuroepithelial) cells from the supporting cells**"
+]
+},
+"hist_oc2_d2_06a": {
+"s": [
+21
+],
+"p": [
+37
+],
+"q": [
+"**progenitor cells of the other two types**",
+"**differentiate into either the supporting or the sensory cells**"
+]
+},
+"hist_oc2_d2_06b": {
+"s": [
+21
+],
+"p": [
+36
+],
+"q": [
+"**these sensory cells synapse with afferent neurons of cranial nerves**",
+"**Supporting cells have a similar profile, but they don't synapse.**"
+]
+},
+"hist_oc2_d2_07a": {
+"s": [
+35,
+26
+],
+"p": [
+57,
+47
+],
+"q": [
+"**sodium is absorbed, and potassium and bicarbonate are secreted, resulting in a hypotonic solution**"
+]
+},
+"hist_oc2_d2_07b": {
+"s": [
+35,
+26
+],
+"p": [
+47,
+57
+],
+"q": [
+"**The acinus is where an isotonic solution is formed.**",
+"**sodium is absorbed, and potassium and bicarbonate are secreted, resulting in a hypotonic solution**"
+]
+},
+"hist_oc2_d2_08": {
+"s": [
+33,
+34,
+26
+],
+"p": [
+56,
+46
+],
+"q": [
+"just **low cuboidal epithelial cells**",
+"**columnar cells with striations**",
+"**it's stratified**"
+]
+},
+"hist_oc2_d2_09": {
+"s": [
+24
+],
+"p": [
+44,
+43
+],
+"q": [
+"That means the **parotid and submandibular glands need longer excretory ducts**"
+]
+},
+"hist_oc2_d2_10a": {
+"s": [
+30
+],
+"p": [
+51
+],
+"q": [
+"with **rapid freezing**, the serous and mucous cells keep their **side-by-side** presentation"
+]
+},
+"hist_oc2_d2_10b": {
+"s": [
+29,
+30,
+39
+],
+"p": [
+51,
+60
+],
+"q": [
+"it looks like the serous cells get squished out to the periphery",
+"**serous cells look squished out to the periphery, whereas our mucous cells remain intact in their original position**"
+]
+},
+"hist_oc2_d2_11": {
+"s": [
+40,
+37
+],
+"p": [
+60,
+58
+],
+"q": [
+"**lighter staining because of the mucus content**",
+"**nuclei are flattened**"
+]
+},
+"hist_oc2_d2_12a": {
+"s": [
+41
+],
+"p": [
+62
+],
+"q": [
+"the **sublingual gland is mucoserous, mostly mucous, but mixed**",
+"**flattened nuclei**"
+]
+},
+"hist_oc2_d2_12b": {
+"s": [
+40,
+39
+],
+"p": [
+60,
+61
+],
+"q": [
+"The **submandibular gland is seromucous, so mostly serous**",
+"higher magnification of a serous demilune"
+]
+},
+"hist_oc2_d2_13": {
+"s": [
+31
+],
+"p": [
+52
+],
+"q": [
+"**To withstand stresses, they're connected by desmosomal connections.**"
+]
+},
+"hist_oc2_d2_14": {
+"s": [
+37,
+24,
+38
+],
+"p": [
+58,
+43,
+55,
+44
+],
+"q": [
+"**see the circular nuclei**",
+"**just anterior to the ear**",
+"I'd probably look at the **submandibular or parotid gland**",
+"**parotid and submandibular glands need longer excretory ducts**"
+]
+},
+"hist_oc2_d2_15": {
+"s": [
+38,
+26
+],
+"p": [
+59,
+47
+],
+"q": [
+"a good giveaway that you're looking at an excretory duct",
+"Eventually we go through the **excretory ducts**"
+]
+},
+"hist_oc2_d2_16": {
+"s": [
+11,
+12
+],
+"p": [
+16,
+17,
+19
+],
+"q": [
+"**shallow papillae, which allows for increased mobility**",
+"**where the keratin is cross-linked**",
+"**binds to underlying skeletal muscle**",
+"**There's no distinct submucosa, so the reticular layer blends with the periosteum of the bone**"
+]
+},
+"hist_oc2_d2_17": {
+"s": [
+19,
+20
+],
+"p": [
+31,
+32,
+33
+],
+"q": [
+"**also have taste buds, also on the lateral walls**",
+"**von Ebner's glands, serous minor salivary glands**",
+"**flush saliva into the clefts**",
+"**slightly keratinized**"
+]
+},
+"hist_oc2_d3_01a": {
+"s": [
+12,
+23
+],
+"p": [
+19,
+14,
+41
+],
+"q": [
+"they would most likely be in the **reticular layer**",
+"**There's no distinct submucosa, so the reticular layer blends with the periosteum of the bone**"
+]
+},
+"hist_oc2_d3_01b": {
+"s": [
+11,
+10
+],
+"p": [
+16,
+17,
+14
+],
+"q": [
+"the muscles of facial expression for example, is also what **allows for all of that movement**"
+]
+},
+"hist_oc2_d3_02a": {
+"s": [
+11,
+13,
+43
+],
+"p": [
+16,
+20
+],
+"q": [
+"**It does have the capability of making keratin, and overproducing keratin, upon stress**",
+"**squamous cells with excessive keratin, but they retain their nuclei**"
+]
+},
+"hist_oc2_d3_02b": {
+"s": [
+12,
+14
+],
+"p": [
+19,
+18,
+21
+],
+"q": [
+"**dead epithelial cell layer with an overabundance of cross-linked keratin**",
+"**orthokeratinized or parakeratinized**"
+]
+},
+"hist_oc2_d3_03a": {
+"s": [
+19,
+15
+],
+"p": [
+31,
+25,
+32
+],
+"q": [
+"**linear pattern on the posterior lateral surface**",
+"**The taste buds here are found on the lateral walls.**"
+]
+},
+"hist_oc2_d3_03b": {
+"s": [
+20,
+15
+],
+"p": [
+33,
+24,
+22
+],
+"q": [
+"**Just anterior to it are the circumvallate papillae.**",
+"The **posterior one-third, the root of the tongue, is actually in the oropharynx**."
+]
+},
+"hist_oc2_d3_04a": {
+"s": [
+20,
+21
+],
+"p": [
+33,
+37
+],
+"q": [
+"**greater movement of tastants across the taste buds**"
+]
+},
+"hist_oc2_d3_04b": {
+"s": [
+20
+],
+"p": [
+33,
+32
+],
+"q": [
+"**also have taste buds, also on the lateral walls**",
+"**push tastants along the taste buds**"
+],
+"x": [
+{
+"k": "oral-cavity-i",
+"n": "Oral Cavity I",
+"s": [
+31,
+35
+],
+"p": [
+31
+],
+"q": [
+"**some keratin on the top surface, but the walls are nonkeratinized, and that's where the taste buds are**",
+"**You don't want keratin where you have taste buds, because liquids can't diffuse through keratin very rapidly**"
+]
+}
+]
+},
+"hist_oc2_d3_05a": {
+"s": [
+21
+],
+"p": [
+37,
+36
+],
+"q": [
+"As cells turn over, the basal cells **differentiate into either the supporting or the sensory cells**."
+]
+},
+"hist_oc2_d3_05b": {
+"s": [
+21
+],
+"p": [
+37,
+36
+],
+"q": [
+"**progenitor cells of the other two types**",
+"**Supporting cells have a similar profile, but they don't synapse.**"
+]
+},
+"hist_oc2_d3_06a": {
+"s": [
+35,
+26
+],
+"p": [
+57,
+47
+],
+"q": [
+"this is where **sodium is absorbed, and potassium and bicarbonate are secreted, resulting in a hypotonic solution**"
+]
+},
+"hist_oc2_d3_06b": {
+"s": [
+26,
+35
+],
+"p": [
+47,
+57
+],
+"q": [
+"**really just a conduit**",
+"**sodium is absorbed, and potassium and bicarbonate are secreted, resulting in a hypotonic solution**"
+]
+},
+"hist_oc2_d3_07a": {
+"s": [
+30,
+39
+],
+"p": [
+51,
+60
+],
+"q": [
+"**this is an artifact of conventional fixation**",
+"with **rapid freezing**, the serous and mucous cells keep their **side-by-side** presentation"
+]
+},
+"hist_oc2_d3_07b": {
+"s": [
+37,
+30
+],
+"p": [
+54,
+51
+],
+"q": [
+"**The parotid gland is fully serous. The submandibular gland is mixed, but primarily serous. The sublingual gland is mixed, but primarily mucous.**",
+"**this is an artifact of conventional fixation**"
+]
+},
+"hist_oc2_d3_08a": {
+"s": [
+40,
+39,
+33
+],
+"p": [
+60,
+55
+],
+"q": [
+"Here we get to see the **serous demilunes**",
+"I'd probably look at the **submandibular or parotid gland**"
+]
+},
+"hist_oc2_d3_08b": {
+"s": [
+41,
+24
+],
+"p": [
+62,
+44
+],
+"q": [
+"the **sublingual gland is mucoserous, mostly mucous, but mixed**",
+"**sublingual gland sits in the floor of the mouth; it's the only one truly fully inside the oral cavity**"
+]
+},
+"hist_oc2_d3_09a": {
+"s": [
+31
+],
+"p": [
+52
+],
+"q": [
+"where we need **support for secretion**"
+],
+"x": [
+{
+"k": "skin",
+"n": "Skin",
+"s": [],
+"p": [
+73,
+74
+],
+"q": [
+"**Myoepithelial cells are important for contractile activity, to expel the product into the ductal system.**",
+"**both have myoepithelial cells, and both have a reabsorption property**"
+]
+}
+]
+},
+"hist_oc2_d3_09b": {
+"s": [
+32,
+31
+],
+"p": [
+53,
+52
+],
+"q": [
+"The darker areas at the red arrows are the **contractile densities**.",
+"**not organized**"
+]
+},
+"hist_oc2_d3_10a": {
+"s": [
+28,
+22
+],
+"p": [
+49,
+50,
+38
+],
+"q": [
+"**Mucous cells secrete mucinogen granules, which are heavily glycosylated.**",
+"**assists deglutition (swallowing) by forming a bolus with mucus**"
+]
+},
+"hist_oc2_d3_10b": {
+"s": [
+28,
+22,
+37
+],
+"p": [
+50,
+38,
+54
+],
+"q": [
+"**Serous cells secrete zymogen granules, a proteinaceous inactive enzyme at this point.**",
+"**initiates food digestion with enzymes**"
+]
+},
+"hist_oc2_d3_11a": {
+"s": [
+35,
+22
+],
+"p": [
+57,
+39
+],
+"q": [
+"**sodium is absorbed, and potassium and bicarbonate are secreted, resulting in a hypotonic solution**",
+"**buffers the oral cavity by maintaining pH**"
+]
+},
+"hist_oc2_d3_11b": {
+"s": [
+22
+],
+"p": [
+40,
+39,
+38
+],
+"q": [
+"you might hear changes in their speech",
+"**prevents demineralization and assists in remineralization of the teeth**"
+]
+},
+"hist_oc2_d3_12a": {
+"s": [
+23,
+12
+],
+"p": [
+41,
+14,
+19
+],
+"q": [
+"**just in the next layer up**",
+"**There's no distinct submucosa, so the reticular layer blends with the periosteum of the bone**"
+]
+},
+"hist_oc2_d3_12b": {
+"s": [
+23,
+24
+],
+"p": [
+42,
+41
+],
+"q": [
+"the denture covers those minor salivary glands",
+"**major salivary glands are the major producers of saliva**"
+]
+}
+}

@@ -1,0 +1,2157 @@
+{
+ "phys_ar_d1_01": {
+  "s": [
+   5
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "**Renal plasma flow is the rate of plasma volume flow into the kidneys. Since it's a volume over time, the units are volume per time.**"
+  ]
+ },
+ "phys_ar_d1_02": {
+  "s": [
+   5
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "**As you sit here you're producing about 1 to 2 mL of urine per minute.**",
+   "**Since RVF is so close to RPF, we can assume RVF equals RPF**"
+  ]
+ },
+ "phys_ar_d1_03": {
+  "s": [
+   5
+  ],
+  "p": [
+   10,
+   11
+  ],
+  "q": [
+   "**The venous concentration is very challenging: you'd have to cannulate the renal vein, and we don't want to do that.**",
+   "**One does: para-aminohippuric acid, PAH. It's not normally in the blood, so you have to give it. As long as you don't saturate the system, as long as you don't give too much, all the PAH gets removed in one pass through the kidney.**"
+  ]
+ },
+ "phys_ar_d1_04": {
+  "s": [
+   6,
+   7
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "**It's not complete filtration, because only 20% gets filtered. The 80% that stays in the circulation exits the glomerulus through the efferent arteriole into the capillaries that surround the rest of the nephron, and that PAH is secreted along the nephron**"
+  ]
+ },
+ "phys_ar_d1_05": {
+  "s": [
+   5
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "**This is the clearance equation. There's no new equation here: the clearance of PAH tells us renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d1_06": {
+  "s": [
+   5,
+   7
+  ],
+  "p": [
+   11,
+   14
+  ],
+  "q": [
+   "**One does: para-aminohippuric acid, PAH. It's not normally in the blood, so you have to give it. As long as you don't saturate the system, as long as you don't give too much, all the PAH gets removed in one pass through the kidney.**",
+   "as long as you don't oversaturate those transporters"
+  ]
+ },
+ "phys_ar_d1_07": {
+  "s": [
+   8
+  ],
+  "p": [
+   15,
+   17
+  ],
+  "q": [
+   "**Use the same thing to convert renal plasma flow to renal blood flow: renal plasma flow divided by one minus hematocrit.**",
+   "**Don't confuse the two. Renal blood flow and renal plasma flow are conceptually the same thing, but they have very different values: blood has a higher volume than plasma.**"
+  ]
+ },
+ "phys_ar_d1_08": {
+  "s": [
+   9
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d1_09": {
+  "s": [
+   9
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "**only the clearances of inulin and creatinine represent GFR, because those two molecules pretty much don't undergo secretion or reabsorption in the tubules.**"
+  ]
+ },
+ "phys_ar_d1_10": {
+  "s": [
+   9
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "**This can never be over one. You can't have 1.2 or 1.3, because you can't filter more plasma than actually comes into the glomerulus.**"
+  ]
+ },
+ "phys_ar_d1_11": {
+  "s": [
+   9
+  ],
+  "p": [
+   18,
+   20
+  ],
+  "q": [
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**",
+   "**only the clearances of inulin and creatinine represent GFR, because those two molecules pretty much don't undergo secretion or reabsorption in the tubules.**"
+  ]
+ },
+ "phys_ar_d1_12": {
+  "s": [
+   12
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "**The greatest change in pressure, the greatest resistance, occurs in the afferent and efferent arterioles.**"
+  ]
+ },
+ "phys_ar_d1_13": {
+  "s": [
+   13
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "**What happens to renal plasma flow if we shut the front-end valve? It goes down.**",
+   "**If renal plasma flow and GFR went down proportionately, there's no change, and this is what you should remember.**"
+  ]
+ },
+ "phys_ar_d1_14": {
+  "s": [
+   13
+  ],
+  "p": [
+   32
+  ],
+  "q": [
+   "**That reduces renal plasma flow. But hydrostatic pressure is where it differs from the afferent: blood pools in the glomerular capillaries and exerts a greater pressure against the filtration barrier, so hydrostatic pressure goes up. The driving force for filtration went up, so GFR goes up.**"
+  ]
+ },
+ "phys_ar_d1_15": {
+  "s": [
+   13
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**Renal plasma flow goes up because you're not impeding the exit of plasma. There's no pooling in the glomerulus, so hydrostatic pressure goes down, and GFR goes down. GFR down and RPF up, so filtration fraction goes down.**"
+  ]
+ },
+ "phys_ar_d1_16": {
+  "s": [
+   13
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "**Open the front-end valve and renal plasma flow into the glomerulus goes up. More volume in the glomerular capillaries pushes harder against the capillary walls, so hydrostatic pressure goes up, and GFR goes up.**"
+  ]
+ },
+ "phys_ar_d1_17": {
+  "s": [
+   14,
+   15
+  ],
+  "p": [
+   38
+  ],
+  "q": [
+   "**Proteins don't get filtered, so they stay behind and get concentrated.**"
+  ]
+ },
+ "phys_ar_d1_18": {
+  "s": [
+   14
+  ],
+  "p": [
+   38
+  ],
+  "q": [
+   "**That's a 20% increase, which makes sense because we lost 20% of the plasma: the proteins got concentrated by 20%, so oncotic pressure rose by 20%.**"
+  ]
+ },
+ "phys_ar_d1_19": {
+  "s": [
+   14
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**We put a cap on the graph at 42 mmHg. Normal glomerular hydrostatic pressure is 60 and normal tubular pressure is 18, which opposes filtration. As long as oncotic pressure stays below 42 mmHg, we still have filtration. If it reaches 42, the forces that oppose filtration equal the forces that favor it, and filtration stops.**"
+  ]
+ },
+ "phys_ar_d1_20": {
+  "s": [
+   14
+  ],
+  "p": [
+   40,
+   39
+  ],
+  "q": [
+   "**oncotic pressure shoots all the way up to 42 mmHg and then plateaus, because filtration has stopped: the force that opposes filtration has equilibrated with the forces that favor it.**",
+   "**it rises only about 10%, because we lost only 10% of the plasma to filtration and the proteins got concentrated by only 10%.**"
+  ]
+ },
+ "phys_ar_d1_21": {
+  "s": [
+   16
+  ],
+  "p": [
+   44,
+   46
+  ],
+  "q": [
+   "**So RPF affects GFR by influencing hydrostatic pressure and also oncotic pressure, and GFR is typically regulated by changes in RPF, not by changes in the glomerular filtration coefficient.**",
+   "**Kf affects GFR as well, but on a day-to-day basis this is not how our kidneys regulate filtration; that's through manipulation of RPF. Kf can change if some disease is messing with the glomerular filtration barrier, making it more or less permeable, and then it can affect filtration.**"
+  ]
+ },
+ "phys_ar_d1_22": {
+  "s": [
+   15
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "**Oncotic pressure in the glomerular capillaries rises slower than normal when RPF is high, and faster when RPF is low. That's the take-home message.**"
+  ]
+ },
+ "phys_ar_d1_23": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   54
+  ],
+  "q": [
+   "**Remember these pressures: between 80 and 180 mmHg, RPF and GFR stay pretty even.**"
+  ]
+ },
+ "phys_ar_d1_24": {
+  "s": [
+   28
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**There are two components to autoregulation.**"
+  ]
+ },
+ "phys_ar_d1_25": {
+  "s": [
+   28
+  ],
+  "p": [
+   55,
+   69
+  ],
+  "q": [
+   "**It's an intrinsic property of smooth muscle cells: as pressure goes up they contract, with increased stretch, increased permeability of the cells and increased intracellular calcium.**",
+   "**The efferent arteriole, for some reason we're still trying to figure out, does not have a myogenic response**"
+  ]
+ },
+ "phys_ar_d1_26": {
+  "s": [
+   28
+  ],
+  "p": [
+   56
+  ],
+  "q": [
+   "**Laplace's law says wall tension equals the lumen radius of the vessel times the pressure. My spin is to assume the wall tension stays the same. In reality wall tension does change, but if we hold it constant, an increase in pressure means the radius must fall, so the vessel constricts. That's the myogenic response. Conversely, a drop in blood pressure means the vessel dilates, to help maintain flow.**"
+  ]
+ },
+ "phys_ar_d1_27": {
+  "s": [
+   28
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The problem with the myogenic response in terms of autoregulation is that it just occurs in these smooth muscle cells, in the afferent arteriole and upstream vessels. There's no coordinated cross-talk between the vasculature and the nephron and glomerulus to accurately and precisely alter blood flow and bring GFR back to where it should be. It's just a phenomenon that happens.**"
+  ]
+ },
+ "phys_ar_d1_28": {
+  "s": [
+   25
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**If we filtered 225 but still reabsorbed only 178.5, we'd produce over 46 liters of urine per day. This cannot happen, and thank goodness it doesn't, because we'd lose all our volume.**"
+  ]
+ },
+ "phys_ar_d1_29": {
+  "s": [
+   28
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "**That spot where it kisses is the macula densa, and it detects what got filtered, specifically sodium chloride, through the Na⁺/2Cl⁻/K⁺ channel**"
+  ]
+ },
+ "phys_ar_d1_30": {
+  "s": [
+   28
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "**In response to the sodium chloride it detects, the macula densa, the command center, adjusts afferent and efferent dilation and constriction, manipulating renal plasma flow to alter GFR. The goal of TGF is to maintain delivery of a constant and consistent amount of sodium chloride to the distal tubule**"
+  ]
+ },
+ "phys_ar_d1_31": {
+  "s": [
+   30
+  ],
+  "p": [
+   62
+  ],
+  "q": [
+   "**The first cell type is the macula densa cells, on the tubule wall sitting next to the afferent and efferent arterioles. These are modified epithelial cells. The juxtaglomerular cells are in the wall of the afferent, and some in the efferent. These are modified smooth muscle cells. And then there are the extraglomerular mesangial cells, which play a role in this, not a huge one, but a role.**"
+  ]
+ },
+ "phys_ar_d1_32": {
+  "s": [
+   31
+  ],
+  "p": [
+   63
+  ],
+  "q": [
+   "**Renin is released by the juxtaglomerular cells I showed you. It's a proteolytic enzyme that cleaves angiotensinogen into angiotensin I, 10 amino acids. Angiotensin converting enzyme, ACE, in the lungs and all over the endothelium, including the kidneys, converts it to angiotensin II, a very strong constrictor**",
+   "**Since angiotensinogen is always in the plasma, what limits the process is whether renin is present. Renin is what allows the reaction to go forward**"
+  ]
+ },
+ "phys_ar_d1_33": {
+  "s": [
+   32
+  ],
+  "p": [
+   66
+  ],
+  "q": [
+   "**First the command center turns its attention to the front-end control valve and dilates it, to get more blood flow into the glomerulus and raise hydrostatic pressure. It releases nitric oxide, a gas that's a potent dilator, and the prostaglandins PGE₂ and PGI₂, which target the afferent arteriole. You get dilation, you increase renal plasma flow into the glomerulus, you increase the volume and the hydrostatic pressure in the glomerulus, and GFR goes up.**"
+  ]
+ },
+ "phys_ar_d1_34": {
+  "s": [
+   33
+  ],
+  "p": [
+   73
+  ],
+  "q": [
+   "**First the afferent arteriole: it wants to constrict it. The macula densa releases ATP, and ectonucleotidases sitting on the walls of the juxtaglomerular cells quickly convert the ATP to adenosine. Adenosine constricts the afferent arteriole: you've closed off the front-end valve, reduced blood flow into the glomerulus, reduced hydrostatic pressure, and reduced filtration.**"
+  ]
+ },
+ "phys_ar_d1_35": {
+  "s": [
+   33
+  ],
+  "p": [
+   74
+  ],
+  "q": [
+   "**It depends on the type of receptor it activates. In the kidneys there are A1 receptors, and when adenosine activates A1 receptors in the afferent arteriole, it constricts. In the coronary circulation there are A2 receptors, and when those are activated, it dilates.**"
+  ]
+ },
+ "phys_ar_d1_36": {
+  "s": [
+   33
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**Now the efferent: the macula densa puts the brakes on renin release by the juxtaglomerular cells. There's always some basal level of renin release, and you play around it: increase it and you get more constriction, reduce it and you get dilation. Less renin release, less angiotensin II formation, and the efferent dilates.**"
+  ]
+ },
+ "phys_ar_d1_37": {
+  "s": [
+   34
+  ],
+  "p": [
+   79
+  ],
+  "q": [
+   "**The major one is the second: regulatory mechanisms after the macula densa signal to decrease sodium reabsorption.**"
+  ]
+ },
+ "phys_ar_d1_38": {
+  "s": [
+   37
+  ],
+  "p": [
+   82
+  ],
+  "q": [
+   "**But we absolutely know there's input from the sympathetic nervous system. The kidneys are highly innervated, and there's some basal tone, but its minute-to-minute input on RPF and GFR is not drastic. It's just maintaining basal tone; it's not a player in the autoregulatory response.**"
+  ]
+ },
+ "phys_ar_d1_39": {
+  "s": [
+   37
+  ],
+  "p": [
+   83,
+   84
+  ],
+  "q": [
+   "**The sympathetic nervous system gets engaged in major events: severe injury such as hemorrhage, significant volume contraction, and exercise, for different reasons.**",
+   "**And the sympathetic nervous system stimulates renin release in the kidneys via β-adrenergic receptors, probably β1.**"
+  ]
+ },
+ "phys_ar_d1_40": {
+  "s": [
+   37
+  ],
+  "p": [
+   85
+  ],
+  "q": [
+   "**Norepinephrine and epinephrine are part of the sympathetic nervous system, so they mirror it: not much effect on RPF and GFR except during severe injury, hemorrhage, volume contraction and exercise. They constrict via α1-adrenergic receptors**"
+  ]
+ },
+ "phys_ar_d1_41": {
+  "s": [
+   37
+  ],
+  "p": [
+   86
+  ],
+  "q": [
+   "**Endothelin is a very potent constrictor. It's constitutively expressed by the endothelium, always, but at very, very low levels, which is what you want for a super potent constrictor. With injury to the endothelium, vascular injury, acute kidney injury, acidosis, toxemia, even pregnancy, endothelin release is triggered, and it constricts all those renal vessels, reducing renal plasma flow and GFR.**"
+  ]
+ },
+ "phys_ar_d1_42": {
+  "s": [
+   38,
+   39
+  ],
+  "p": [
+   88,
+   90
+  ],
+  "q": [
+   "**At the afferent arteriole there's not much response: the juxtaglomerular cells release renin there and angiotensin II forms, but it won't constrict the afferent unless some pathological condition makes it too much, because of the counteracting dilators nitric oxide and the prostaglandins. The efferent arteriole is very sensitive to angiotensin II.**",
+   "**Its effects: it constricts the efferent but not the afferent, the back-end control valve, which raises hydrostatic pressure and increases GFR. And as it escapes into the systemic circulation it constricts systemic vessels and maintains blood pressure, which fixes the underlying problem, the drop in blood pressure, and maintains hydrostatic pressure in the kidneys so glomerular filtration continues.**"
+  ]
+ },
+ "phys_ar_d1_43": {
+  "s": [
+   39
+  ],
+  "p": [
+   89
+  ],
+  "q": [
+   "**During volume contraction or a drop in blood pressure, what triggers angiotensin II release? First TGF: lower blood pressure, lower GFR, and the macula densa triggers more renin release from the juxtaglomerular cells. Second, the sympathetic nervous system: with a significant enough volume contraction and drop in blood pressure, it detects the drop through the baroreceptors and stimulates β1-adrenergic receptors on the juxtaglomerular cells to release renin.**"
+  ]
+ },
+ "phys_ar_d1_44": {
+  "s": [
+   42
+  ],
+  "p": [
+   94
+  ],
+  "q": [
+   "**It's not counterproductive, because angiotensin II also increases sodium reabsorption, which increases plasma volume.**"
+  ]
+ },
+ "phys_ar_d1_45": {
+  "s": [
+   44
+  ],
+  "p": [
+   96
+  ],
+  "q": [
+   "**Nitric oxide is made by a couple of different enzymes. Neuronal nitric oxide synthase, nNOS, is in the macula densa, in the kidneys: it makes the nitric oxide that targets the afferent arteriole and dilates it, the one that plays a role in TGF. Endothelial nitric oxide synthase, eNOS, is expressed in the endothelium throughout the rest of the body and produces nitric oxide as well.**"
+  ]
+ },
+ "phys_ar_d1_46": {
+  "s": [
+   44
+  ],
+  "p": [
+   97,
+   98
+  ],
+  "q": [
+   "**The prostaglandins do the same thing. The main ones are PGE₂ and PGI₂, also called prostacyclin. They target the afferent arteriole during TGF, and they also counterbalance the constrictors, angiotensin II and the basal sympathetic nervous system, in the renal vasculature, so they help maintain RPF and GFR.**",
+   "**A catch, and as future dentists keep this in mind: NSAIDs block prostaglandins. They block COX-1 and COX-2; COX-2 is what's in the kidneys, and it cleaves arachidonic acid to make prostaglandins.**"
+  ]
+ },
+ "phys_ar_d1_47": {
+  "s": [
+   44
+  ],
+  "p": [
+   98
+  ],
+  "q": [
+   "**A catch, and as future dentists keep this in mind: NSAIDs block prostaglandins. They block COX-1 and COX-2; COX-2 is what's in the kidneys, and it cleaves arachidonic acid to make prostaglandins.**",
+   "**It can lead to analgesic nephropathy, destruction of the nephrons.**"
+  ]
+ },
+ "phys_ar_d1_48": {
+  "s": [
+   45
+  ],
+  "p": [
+   99
+  ],
+  "q": [
+   "**The last dilator is atrial natriuretic peptide, ANP, released from the atrial myocytes of the heart. It dilates systemic vessels during an increase in blood pressure and volume expansion**"
+  ]
+ },
+ "phys_ar_d1_49": {
+  "s": [
+   45
+  ],
+  "p": [
+   99
+  ],
+  "q": [
+   "**First, it helps maintain a higher GFR in the face of autoregulation: it dilates the afferent arteriole, increasing flow in, and constricts the efferent, the back-end control valve, to maintain hydrostatic pressure and GFR and get rid of the extra volume.**",
+   "**and it reduces aldosterone release and renin release.**"
+  ]
+ },
+ "phys_ar_d1_50": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   100
+  ],
+  "q": [
+   "**TGF is absolutely still going on; ANP opposes it, it tempers it, it doesn't override it.**",
+   "**The degree of the increase in blood pressure dictates how much ANP is released, and the amount of ANP released dictates how much buffering occurs: less ANP, less buffering; more ANP, more buffering.**"
+  ]
+ },
+ "phys_ar_d1_51": {
+  "s": [
+   51,
+   53
+  ],
+  "p": [
+   103,
+   104
+  ],
+  "q": [
+   "**As his condition worsened, how was his renal plasma flow affected, before any autoregulatory responses? It decreased: volume contraction reduced systemic blood pressure, which reduced perfusion of the kidneys, so RPF decreased.**",
+   "**How did the change in RPF affect glomerular filtration, again before any autoregulatory responses? It went down. Decreased perfusion pressure, decreased hydrostatic pressure, decreased filtration. The reduced RPF reduced glomerular capillary plasma volume and increased filtration fraction, and an increased filtration fraction increases oncotic pressure, because you've filtered out more plasma, and oncotic pressure opposes filtration. Both of those decrease filtration.**"
+  ]
+ },
+ "phys_ar_d1_52": {
+  "s": [
+   56,
+   57
+  ],
+  "p": [
+   106
+  ],
+  "q": [
+   "**How would his autoregulatory response be working to maintain filtration? This is something I've asked on the exam. Would the afferent and efferent both constrict, both dilate, the afferent constrict and the efferent dilate, or the afferent dilate and the efferent constrict? The afferent dilates and the efferent constricts**"
+  ]
+ },
+ "phys_ar_d1_53": {
+  "s": [
+   24,
+   55
+  ],
+  "p": [
+   105
+  ],
+  "q": [
+   "**Remember that autoregulation is at its best, maintaining RPF and GFR, between 80 and 180 mmHg. At a mean arterial pressure of 70 he's below that range. Autoregulation is still working, but it can't have as good an effect, because he's lost so much volume and his blood pressure is so far down. That's why he's producing such a low amount of urine: when blood pressure drops that much, autoregulation can only do so much.**"
+  ]
+ },
+ "phys_ar_d1_54": {
+  "s": [
+   59
+  ],
+  "p": [
+   108
+  ],
+  "q": [
+   "**Do you think he had kidney failure? The criteria for acute renal failure: GFR decreases, serum creatinine increases, and urinary output is very low.**",
+   "**A quick rise in serum creatinine and a low urinary output, because filtration is reduced, occurring very quickly, within hours to a day or two, is acute kidney injury.**"
+  ]
+ },
+ "phys_ar_d1_55": {
+  "s": [
+   59
+  ],
+  "p": [
+   107
+  ],
+  "q": [
+   "**Losing 50% of his volume definitely reduced perfusion of his kidneys, the hydrostatic pressure in his glomerular capillaries, and his GFR. And his sympathetic nervous system would be activated, with a significant increase in norepinephrine and epinephrine release into the circulation, and endothelin release from the vascular injury.**"
+  ]
+ },
+ "phys_ar_d1_56": {
+  "s": [
+   61
+  ],
+  "p": [
+   111
+  ],
+  "q": [
+   "**The diuretic's sudden inability to remove Clyde's fluid is due to interruption of prostaglandins, endothelin, ANP or epinephrine? Prostaglandins. Ibuprofen blocks COX-1 and COX-2, so prostaglandins fall, we've removed the critical dilators that balance constriction, and now there's too much constriction in the kidneys. That reduces RPF and GFR, which reduces filtration and the removal of fluids, so his edema comes back. NSAIDs don't affect endothelin, ANP or epinephrine.**"
+  ]
+ },
+ "phys_ar_d1_57": {
+  "s": [
+   60
+  ],
+  "p": [
+   110
+  ],
+  "q": [
+   "**The liver makes albumin, by far the most abundant protein in our circulation, and proteins provide oncotic pressure; they want to hang on to water. If the liver isn't functioning, albumin and plasma proteins fall a lot, there's less oncotic pressure to hold water in the vascular space, and by the Starling forces you get leakage out of the capillaries: edema and ascites.**"
+  ]
+ },
+ "phys_ar_d2_01a": {
+  "s": [
+   5,
+   7
+  ],
+  "p": [
+   11,
+   14
+  ],
+  "q": [
+   "**One does: para-aminohippuric acid, PAH. It's not normally in the blood, so you have to give it. As long as you don't saturate the system, as long as you don't give too much, all the PAH gets removed in one pass through the kidney.**",
+   "as long as you don't oversaturate those transporters"
+  ]
+ },
+ "phys_ar_d2_01b": {
+  "s": [
+   5
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "So RPF is the urine concentration of solute X times the urine flow rate",
+   "**The venous concentration is very challenging: you'd have to cannulate the renal vein, and we don't want to do that.**"
+  ]
+ },
+ "phys_ar_d2_02a": {
+  "s": [
+   5,
+   7
+  ],
+  "p": [
+   11,
+   13,
+   14
+  ],
+  "q": [
+   "**One does: para-aminohippuric acid, PAH. It's not normally in the blood, so you have to give it. As long as you don't saturate the system, as long as you don't give too much, all the PAH gets removed in one pass through the kidney.**",
+   "**This is the clearance equation. There's no new equation here: the clearance of PAH tells us renal plasma flow.**",
+   "**It's not complete filtration, because only 20% gets filtered. The 80% that stays in the circulation exits the glomerulus through the efferent arteriole into the capillaries that surround the rest of the nephron, and that PAH is secreted along the nephron**"
+  ]
+ },
+ "phys_ar_d2_02b": {
+  "s": [
+   7,
+   9
+  ],
+  "p": [
+   14,
+   20
+  ],
+  "q": [
+   "**It's not complete filtration, because only 20% gets filtered. The 80% that stays in the circulation exits the glomerulus through the efferent arteriole into the capillaries that surround the rest of the nephron, and that PAH is secreted along the nephron**",
+   "**only the clearances of inulin and creatinine represent GFR, because those two molecules pretty much don't undergo secretion or reabsorption in the tubules.**"
+  ]
+ },
+ "phys_ar_d2_03a": {
+  "s": [
+   5,
+   8
+  ],
+  "p": [
+   13,
+   15
+  ],
+  "q": [
+   "**This is the clearance equation. There's no new equation here: the clearance of PAH tells us renal plasma flow.**",
+   "**Use the same thing to convert renal plasma flow to renal blood flow: renal plasma flow divided by one minus hematocrit.**"
+  ]
+ },
+ "phys_ar_d2_03b": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   15,
+   18
+  ],
+  "q": [
+   "**Use the same thing to convert renal plasma flow to renal blood flow: renal plasma flow divided by one minus hematocrit.**",
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d2_04a": {
+  "s": [
+   9
+  ],
+  "p": [
+   18,
+   20
+  ],
+  "q": [
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**",
+   "**only the clearances of inulin and creatinine represent GFR, because those two molecules pretty much don't undergo secretion or reabsorption in the tubules.**"
+  ]
+ },
+ "phys_ar_d2_04b": {
+  "s": [
+   9
+  ],
+  "p": [
+   18,
+   13
+  ],
+  "q": [
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**",
+   "**This is the clearance equation. There's no new equation here: the clearance of PAH tells us renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d2_05a": {
+  "s": [
+   9,
+   14
+  ],
+  "p": [
+   18,
+   41
+  ],
+  "q": [
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**",
+   "**So if you increase filtration fraction, oncotic pressure goes up a lot; if you decrease filtration fraction, oncotic pressure still goes up, but not as much. Those changes are modulated by a change in renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d2_05b": {
+  "s": [
+   9,
+   13
+  ],
+  "p": [
+   21,
+   32,
+   33
+  ],
+  "q": [
+   "**This can never be over one. You can't have 1.2 or 1.3, because you can't filter more plasma than actually comes into the glomerulus.**",
+   "**RPF went down and GFR went up, so filtration fraction goes up.**",
+   "**Renal plasma flow goes up because you're not impeding the exit of plasma. There's no pooling in the glomerulus, so hydrostatic pressure goes down, and GFR goes down. GFR down and RPF up, so filtration fraction goes down.**"
+  ]
+ },
+ "phys_ar_d2_06a": {
+  "s": [
+   12
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "**The greatest change in pressure, the greatest resistance, occurs in the afferent and efferent arterioles.**",
+   "**The afferent and efferent arterioles work as control valves. By playing with their resistance you play with how much plasma can go into and exit the glomerulus, so you manipulate the hydrostatic pressure in the glomerulus. By controlling renal plasma flow in and out of the glomerulus, you affect hydrostatic pressure and filtration.**"
+  ]
+ },
+ "phys_ar_d2_06b": {
+  "s": [
+   12,
+   13
+  ],
+  "p": [
+   31,
+   32
+  ],
+  "q": [
+   "**Open the front-end valve and renal plasma flow into the glomerulus goes up. More volume in the glomerular capillaries pushes harder against the capillary walls, so hydrostatic pressure goes up, and GFR goes up.**",
+   "**That reduces renal plasma flow. But hydrostatic pressure is where it differs from the afferent: blood pools in the glomerular capillaries and exerts a greater pressure against the filtration barrier, so hydrostatic pressure goes up. The driving force for filtration went up, so GFR goes up.**"
+  ]
+ },
+ "phys_ar_d2_07a": {
+  "s": [
+   13
+  ],
+  "p": [
+   32
+  ],
+  "q": [
+   "**That reduces renal plasma flow. But hydrostatic pressure is where it differs from the afferent: blood pools in the glomerular capillaries and exerts a greater pressure against the filtration barrier, so hydrostatic pressure goes up. The driving force for filtration went up, so GFR goes up.**"
+  ]
+ },
+ "phys_ar_d2_07b": {
+  "s": [
+   13
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**Renal plasma flow goes up because you're not impeding the exit of plasma. There's no pooling in the glomerulus, so hydrostatic pressure goes down, and GFR goes down. GFR down and RPF up, so filtration fraction goes down.**"
+  ]
+ },
+ "phys_ar_d2_08a": {
+  "s": [
+   13
+  ],
+  "p": [
+   30,
+   32
+  ],
+  "q": [
+   "**What happens to renal plasma flow if we shut the front-end valve? It goes down.**",
+   "**That reduces renal plasma flow. But hydrostatic pressure is where it differs from the afferent: blood pools in the glomerular capillaries and exerts a greater pressure against the filtration barrier, so hydrostatic pressure goes up. The driving force for filtration went up, so GFR goes up.**"
+  ]
+ },
+ "phys_ar_d2_08b": {
+  "s": [
+   13
+  ],
+  "p": [
+   31,
+   33
+  ],
+  "q": [
+   "**Open the front-end valve and renal plasma flow into the glomerulus goes up. More volume in the glomerular capillaries pushes harder against the capillary walls, so hydrostatic pressure goes up, and GFR goes up.**",
+   "**Renal plasma flow goes up because you're not impeding the exit of plasma. There's no pooling in the glomerulus, so hydrostatic pressure goes down, and GFR goes down. GFR down and RPF up, so filtration fraction goes down.**"
+  ]
+ },
+ "phys_ar_d2_09a": {
+  "s": [
+   14
+  ],
+  "p": [
+   37,
+   40
+  ],
+  "q": [
+   "**We put a cap on the graph at 42 mmHg. Normal glomerular hydrostatic pressure is 60 and normal tubular pressure is 18, which opposes filtration. As long as oncotic pressure stays below 42 mmHg, we still have filtration. If it reaches 42, the forces that oppose filtration equal the forces that favor it, and filtration stops.**",
+   "**oncotic pressure shoots all the way up to 42 mmHg and then plateaus, because filtration has stopped: the force that opposes filtration has equilibrated with the forces that favor it.**"
+  ]
+ },
+ "phys_ar_d2_09b": {
+  "s": [
+   14,
+   15
+  ],
+  "p": [
+   39,
+   42
+  ],
+  "q": [
+   "**filtration slowed across the glomerulus but still occurred, because oncotic pressure stayed well below the 42 mmHg cap.**",
+   "**Oncotic pressure in the glomerular capillaries rises slower than normal when RPF is high, and faster when RPF is low. That's the take-home message.**"
+  ]
+ },
+ "phys_ar_d2_10a": {
+  "s": [
+   16
+  ],
+  "p": [
+   46
+  ],
+  "q": [
+   "**Kf affects GFR as well, but on a day-to-day basis this is not how our kidneys regulate filtration; that's through manipulation of RPF. Kf can change if some disease is messing with the glomerular filtration barrier, making it more or less permeable, and then it can affect filtration.**"
+  ]
+ },
+ "phys_ar_d2_10b": {
+  "s": [
+   16
+  ],
+  "p": [
+   44,
+   46
+  ],
+  "q": [
+   "**So RPF affects GFR by influencing hydrostatic pressure and also oncotic pressure, and GFR is typically regulated by changes in RPF, not by changes in the glomerular filtration coefficient.**",
+   "**Kf affects GFR as well, but on a day-to-day basis this is not how our kidneys regulate filtration; that's through manipulation of RPF. Kf can change if some disease is messing with the glomerular filtration barrier, making it more or less permeable, and then it can affect filtration.**"
+  ]
+ },
+ "phys_ar_d2_11": {
+  "s": [
+   25
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**Then GFR would theoretically also go up by 25%, because hydrostatic pressure is the driving force for filtration and the pressure would be transmitted all the way into the kidneys. Filtration would go from 180 up to 225 liters per day.**",
+   "**If we filtered 225 but still reabsorbed only 178.5, we'd produce over 46 liters of urine per day. This cannot happen, and thank goodness it doesn't, because we'd lose all our volume.**"
+  ]
+ },
+ "phys_ar_d2_12a": {
+  "s": [
+   26,
+   27,
+   55
+  ],
+  "p": [
+   54,
+   105
+  ],
+  "q": [
+   "**Remember these pressures: between 80 and 180 mmHg, RPF and GFR stay pretty even.**",
+   "**Remember that autoregulation is at its best, maintaining RPF and GFR, between 80 and 180 mmHg. At a mean arterial pressure of 70 he's below that range. Autoregulation is still working, but it can't have as good an effect, because he's lost so much volume and his blood pressure is so far down. That's why he's producing such a low amount of urine: when blood pressure drops that much, autoregulation can only do so much.**"
+  ]
+ },
+ "phys_ar_d2_12b": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   54
+  ],
+  "q": [
+   "**That's not what occurs. Instead renal plasma flow and GFR plateau. They still go up a little, but the curve is fairly flat, and this plateau occurs between pressures of 80 mmHg and 180 mmHg.**",
+   "**the kidneys, through autoregulation, maintain a pretty consistent renal plasma flow and a pretty consistent GFR, and they do it by manipulating those control valves.**"
+  ]
+ },
+ "phys_ar_d2_13a": {
+  "s": [
+   28,
+   33
+  ],
+  "p": [
+   75,
+   73
+  ],
+  "q": [
+   "**And the myogenic response? The efferent doesn't have one; it's just the afferent. With an increase in pressure, Laplace's law says the radius must shrink, so the afferent constricts, which complements TGF.**",
+   "**First the afferent arteriole: it wants to constrict it. The macula densa releases ATP, and ectonucleotidases sitting on the walls of the juxtaglomerular cells quickly convert the ATP to adenosine. Adenosine constricts the afferent arteriole: you've closed off the front-end valve, reduced blood flow into the glomerulus, reduced hydrostatic pressure, and reduced filtration.**"
+  ]
+ },
+ "phys_ar_d2_13b": {
+  "s": [
+   28,
+   32
+  ],
+  "p": [
+   69,
+   66
+  ],
+  "q": [
+   "**a decrease in pressure means the afferent's radius increases, so it dilates, which supports what nitric oxide and the prostaglandins are already doing.**",
+   "**First the command center turns its attention to the front-end control valve and dilates it, to get more blood flow into the glomerulus and raise hydrostatic pressure. It releases nitric oxide, a gas that's a potent dilator, and the prostaglandins PGE₂ and PGI₂, which target the afferent arteriole. You get dilation, you increase renal plasma flow into the glomerulus, you increase the volume and the hydrostatic pressure in the glomerulus, and GFR goes up.**"
+  ]
+ },
+ "phys_ar_d2_14a": {
+  "s": [
+   28
+  ],
+  "p": [
+   59,
+   60
+  ],
+  "q": [
+   "**The problem with the myogenic response in terms of autoregulation is that it just occurs in these smooth muscle cells, in the afferent arteriole and upstream vessels. There's no coordinated cross-talk between the vasculature and the nephron and glomerulus to accurately and precisely alter blood flow and bring GFR back to where it should be. It's just a phenomenon that happens.**",
+   "**You do have that coordinated cross-talk in the second part: tubuloglomerular feedback, TGF.**"
+  ]
+ },
+ "phys_ar_d2_14b": {
+  "s": [
+   28
+  ],
+  "p": [
+   59,
+   69
+  ],
+  "q": [
+   "**The problem with the myogenic response in terms of autoregulation is that it just occurs in these smooth muscle cells, in the afferent arteriole and upstream vessels. There's no coordinated cross-talk between the vasculature and the nephron and glomerulus to accurately and precisely alter blood flow and bring GFR back to where it should be. It's just a phenomenon that happens.**",
+   "**The efferent arteriole, for some reason we're still trying to figure out, does not have a myogenic response**"
+  ]
+ },
+ "phys_ar_d2_15a": {
+  "s": [
+   32
+  ],
+  "p": [
+   66,
+   67
+  ],
+  "q": [
+   "**First the command center turns its attention to the front-end control valve and dilates it, to get more blood flow into the glomerulus and raise hydrostatic pressure. It releases nitric oxide, a gas that's a potent dilator, and the prostaglandins PGE₂ and PGI₂, which target the afferent arteriole. You get dilation, you increase renal plasma flow into the glomerulus, you increase the volume and the hydrostatic pressure in the glomerulus, and GFR goes up.**",
+   "**Now it turns to the efferent arteriole and constricts it, but it doesn't want to over-constrict; it wants to complement what's going on in the afferent. The macula densa signals the juxtaglomerular cells to release renin; angiotensinogen is cleaved to angiotensin I, which is quickly cleaved to angiotensin II, our constrictor.**"
+  ]
+ },
+ "phys_ar_d2_15b": {
+  "s": [
+   33
+  ],
+  "p": [
+   73,
+   75
+  ],
+  "q": [
+   "**First the afferent arteriole: it wants to constrict it. The macula densa releases ATP, and ectonucleotidases sitting on the walls of the juxtaglomerular cells quickly convert the ATP to adenosine. Adenosine constricts the afferent arteriole: you've closed off the front-end valve, reduced blood flow into the glomerulus, reduced hydrostatic pressure, and reduced filtration.**",
+   "**Now the efferent: the macula densa puts the brakes on renin release by the juxtaglomerular cells. There's always some basal level of renin release, and you play around it: increase it and you get more constriction, reduce it and you get dilation. Less renin release, less angiotensin II formation, and the efferent dilates.**"
+  ]
+ },
+ "phys_ar_d2_15c": {
+  "s": [
+   28,
+   32
+  ],
+  "p": [
+   60,
+   65
+  ],
+  "q": [
+   "**That spot where it kisses is the macula densa, and it detects what got filtered, specifically sodium chloride, through the Na⁺/2Cl⁻/K⁺ channel**",
+   "**Filtration goes down, because you dropped systemic blood pressure and with it the driving force for filtration: you drop perfusion into the kidneys and drop hydrostatic pressure in the glomerulus. Downstream, the macula densa detects less filtrate, specifically less sodium chloride. Sodium chloride levels are synonymous with filtrate: less sodium chloride at the macula densa means less filtrate, and more means the opposite.**"
+  ]
+ },
+ "phys_ar_d2_16a": {
+  "s": [
+   32
+  ],
+  "p": [
+   68
+  ],
+  "q": [
+   "**if angiotensin II is formed at the afferent, wouldn't it constrict the afferent? It doesn't. The system is smart about how much is released: just a little, not enough to flood it. Angiotensin II has a longer half-life, about 45 seconds, so it has time to travel over to the efferent. It doesn't constrict the afferent because all those potent dilators there counterbalance it.**",
+   "**At the efferent there are no dilators, or only limited amounts. The dilators have a really short half-life, a few seconds, so they don't make it over there. That's why angiotensin II preferentially constricts the efferent.**"
+  ]
+ },
+ "phys_ar_d2_16b": {
+  "s": [
+   32,
+   38
+  ],
+  "p": [
+   68,
+   88
+  ],
+  "q": [
+   "If some pathological condition flooded the system",
+   "**At the afferent arteriole there's not much response: the juxtaglomerular cells release renin there and angiotensin II forms, but it won't constrict the afferent unless some pathological condition makes it too much, because of the counteracting dilators nitric oxide and the prostaglandins. The efferent arteriole is very sensitive to angiotensin II.**"
+  ]
+ },
+ "phys_ar_d2_17a": {
+  "s": [
+   34
+  ],
+  "p": [
+   78,
+   79,
+   80
+  ],
+  "q": [
+   "**The first way: the TGF mechanism is less sensitive to an increase in sodium chloride than to a decrease. If GFR goes up, you get the TGF response, but it's not as robust as if GFR had gone down, and that lets a little sodium spill off. This is one of the mechanisms, not the major one.**",
+   "**The major one is the second: regulatory mechanisms after the macula densa signal to decrease sodium reabsorption.**",
+   "**The third: if you stay on a high sodium diet for a while, TGF resets so that it doesn't respond to decrease GFR until it detects a higher concentration of sodium chloride.**"
+  ]
+ },
+ "phys_ar_d2_17b": {
+  "s": [
+   34
+  ],
+  "p": [
+   79
+  ],
+  "q": [
+   "**The rest of the nephron is where the fine tuning occurs.**"
+  ]
+ },
+ "phys_ar_d2_18a": {
+  "s": [
+   30,
+   32
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**Now it turns to the efferent arteriole and constricts it, but it doesn't want to over-constrict; it wants to complement what's going on in the afferent. The macula densa signals the juxtaglomerular cells to release renin; angiotensinogen is cleaved to angiotensin I, which is quickly cleaved to angiotensin II, our constrictor.**"
+  ]
+ },
+ "phys_ar_d2_18b": {
+  "s": [
+   30,
+   33
+  ],
+  "p": [
+   73
+  ],
+  "q": [
+   "**First the afferent arteriole: it wants to constrict it. The macula densa releases ATP, and ectonucleotidases sitting on the walls of the juxtaglomerular cells quickly convert the ATP to adenosine. Adenosine constricts the afferent arteriole: you've closed off the front-end valve, reduced blood flow into the glomerulus, reduced hydrostatic pressure, and reduced filtration.**"
+  ]
+ },
+ "phys_ar_d2_19a": {
+  "s": [
+   40
+  ],
+  "p": [
+   92,
+   93
+  ],
+  "q": [
+   "So how can a reduction in RPF both increase and decrease GFR?",
+   "**The same dilators also blunt the sympathetic nervous system, norepinephrine, epinephrine and endothelin at low basal levels, so those constrictors don't elicit too great a response. But at high concentrations the constriction is too strong. With severe injury, significant volume contraction, even exercise, they constrict all the vessels, the afferent and the other preglomerular vessels too, and that massive constriction decreases plasma flow and filtration: a global reduction in plasma flow and in hydrostatic pressure throughout all the glomeruli, and reduced filtration.**"
+  ]
+ },
+ "phys_ar_d2_19b": {
+  "s": [
+   37,
+   40
+  ],
+  "p": [
+   86,
+   93
+  ],
+  "q": [
+   "**Endothelin is a very potent constrictor. It's constitutively expressed by the endothelium, always, but at very, very low levels, which is what you want for a super potent constrictor. With injury to the endothelium, vascular injury, acute kidney injury, acidosis, toxemia, even pregnancy, endothelin release is triggered, and it constricts all those renal vessels, reducing renal plasma flow and GFR.**",
+   "**The same dilators also blunt the sympathetic nervous system, norepinephrine, epinephrine and endothelin at low basal levels, so those constrictors don't elicit too great a response. But at high concentrations the constriction is too strong. With severe injury, significant volume contraction, even exercise, they constrict all the vessels, the afferent and the other preglomerular vessels too, and that massive constriction decreases plasma flow and filtration: a global reduction in plasma flow and in hydrostatic pressure throughout all the glomeruli, and reduced filtration.**"
+  ]
+ },
+ "phys_ar_d2_20a": {
+  "s": [
+   37
+  ],
+  "p": [
+   83
+  ],
+  "q": [
+   "**Exercise isn't a pathological event, but you want to shunt blood to your skeletal muscles, to deliver nutrients and RBCs, the major carrier of oxygen to the tissues, so the sympathetic nervous system constricts all the renal vessels, not just the control valves.**"
+  ]
+ },
+ "phys_ar_d2_20b": {
+  "s": [
+   37
+  ],
+  "p": [
+   84,
+   85,
+   82
+  ],
+  "q": [
+   "**The sympathetic nervous system detects changes in blood pressure through the baroreceptors, the pressure sensors in the carotid sinus, the aortic arch and the heart, and some throughout the kidneys too. There are also blood volume stretch receptors in the atria of the heart.**",
+   "**Norepinephrine and epinephrine are part of the sympathetic nervous system, so they mirror it: not much effect on RPF and GFR except during severe injury, hemorrhage, volume contraction and exercise. They constrict via α1-adrenergic receptors**",
+   "**But we absolutely know there's input from the sympathetic nervous system. The kidneys are highly innervated, and there's some basal tone, but its minute-to-minute input on RPF and GFR is not drastic. It's just maintaining basal tone; it's not a player in the autoregulatory response.**"
+  ]
+ },
+ "phys_ar_d2_21a": {
+  "s": [
+   39,
+   42
+  ],
+  "p": [
+   90,
+   94
+  ],
+  "q": [
+   "**Its effects: it constricts the efferent but not the afferent, the back-end control valve, which raises hydrostatic pressure and increases GFR. And as it escapes into the systemic circulation it constricts systemic vessels and maintains blood pressure, which fixes the underlying problem, the drop in blood pressure, and maintains hydrostatic pressure in the kidneys so glomerular filtration continues.**",
+   "**It turns on transporters directly**"
+  ]
+ },
+ "phys_ar_d2_21b": {
+  "s": [
+   42
+  ],
+  "p": [
+   94
+  ],
+  "q": [
+   "**It's not counterproductive, because angiotensin II also increases sodium reabsorption, which increases plasma volume.**"
+  ]
+ },
+ "phys_ar_d2_22a": {
+  "s": [
+   48
+  ],
+  "p": [
+   101
+  ],
+  "q": [
+   "**Angiotensin II and ANP oppose each other in some ways, but they both increase GFR. Angiotensin II is released when blood pressure and volume decrease, while ANP is released when blood pressure and volume increase: totally different stimuli. Both increase GFR, through different mechanisms. And angiotensin II increases sodium reabsorption by the nephron, which increases blood pressure, while ANP decreases sodium reabsorption, which decreases blood pressure.**"
+  ]
+ },
+ "phys_ar_d2_22b": {
+  "s": [
+   48
+  ],
+  "p": [
+   101
+  ],
+  "q": [
+   "**Angiotensin II and ANP oppose each other in some ways, but they both increase GFR. Angiotensin II is released when blood pressure and volume decrease, while ANP is released when blood pressure and volume increase: totally different stimuli. Both increase GFR, through different mechanisms. And angiotensin II increases sodium reabsorption by the nephron, which increases blood pressure, while ANP decreases sodium reabsorption, which decreases blood pressure.**"
+  ]
+ },
+ "phys_ar_d2_22c": {
+  "s": [
+   48
+  ],
+  "p": [
+   101
+  ],
+  "q": [
+   "**Angiotensin II and ANP oppose each other in some ways, but they both increase GFR. Angiotensin II is released when blood pressure and volume decrease, while ANP is released when blood pressure and volume increase: totally different stimuli. Both increase GFR, through different mechanisms. And angiotensin II increases sodium reabsorption by the nephron, which increases blood pressure, while ANP decreases sodium reabsorption, which decreases blood pressure.**"
+  ]
+ },
+ "phys_ar_d2_23a": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   100
+  ],
+  "q": [
+   "**ANP helps with that. It blunts the TGF response: instead of constricting the afferent as much, let it stay a little dilated, and instead of dilating the efferent, let it constrict a little.**",
+   "**TGF is absolutely still going on; ANP opposes it, it tempers it, it doesn't override it.**"
+  ]
+ },
+ "phys_ar_d2_23b": {
+  "s": [
+   47
+  ],
+  "p": [
+   100
+  ],
+  "q": [
+   "**The degree of the increase in blood pressure dictates how much ANP is released, and the amount of ANP released dictates how much buffering occurs: less ANP, less buffering; more ANP, more buffering.**"
+  ]
+ },
+ "phys_ar_d2_24a": {
+  "s": [
+   44
+  ],
+  "p": [
+   98
+  ],
+  "q": [
+   "**Any time you take an NSAID it's blocking the critical dilators that counterbalance constrictors, so you get unopposed constriction by angiotensin II and the other constrictors, and that reduces renal plasma flow and GFR.**"
+  ]
+ },
+ "phys_ar_d2_24b": {
+  "s": [
+   44
+  ],
+  "p": [
+   98
+  ],
+  "q": [
+   "**Any time you take an NSAID it's blocking the critical dilators that counterbalance constrictors, so you get unopposed constriction by angiotensin II and the other constrictors, and that reduces renal plasma flow and GFR.**",
+   "**If someone is on NSAIDs for a while, a few weeks, especially at high dose, there's constant constriction of the renal vasculature, and over time that can cause ischemic injury within the kidney, especially to the tubules. If it's significant enough it can start destroying the kidneys: acute kidney injury becomes chronic kidney injury.**"
+  ]
+ },
+ "phys_ar_d2_25": {
+  "s": [
+   44
+  ],
+  "p": [
+   96
+  ],
+  "q": [
+   "**Nitric oxide is made by a couple of different enzymes. Neuronal nitric oxide synthase, nNOS, is in the macula densa, in the kidneys: it makes the nitric oxide that targets the afferent arteriole and dilates it, the one that plays a role in TGF. Endothelial nitric oxide synthase, eNOS, is expressed in the endothelium throughout the rest of the body and produces nitric oxide as well.**",
+   "**Nitric oxide maintains renal plasma flow and GFR by counteracting constrictors: angiotensin II and the basal activity of the sympathetic nervous system.**"
+  ]
+ },
+ "phys_ar_d2_26a": {
+  "s": [
+   53
+  ],
+  "p": [
+   104
+  ],
+  "q": [
+   "**How did the change in RPF affect glomerular filtration, again before any autoregulatory responses? It went down. Decreased perfusion pressure, decreased hydrostatic pressure, decreased filtration. The reduced RPF reduced glomerular capillary plasma volume and increased filtration fraction, and an increased filtration fraction increases oncotic pressure, because you've filtered out more plasma, and oncotic pressure opposes filtration. Both of those decrease filtration.**"
+  ]
+ },
+ "phys_ar_d2_26b": {
+  "s": [
+   51,
+   53
+  ],
+  "p": [
+   103,
+   104
+  ],
+  "q": [
+   "**As his condition worsened, how was his renal plasma flow affected, before any autoregulatory responses? It decreased: volume contraction reduced systemic blood pressure, which reduced perfusion of the kidneys, so RPF decreased.**",
+   "**How did the change in RPF affect glomerular filtration, again before any autoregulatory responses? It went down. Decreased perfusion pressure, decreased hydrostatic pressure, decreased filtration. The reduced RPF reduced glomerular capillary plasma volume and increased filtration fraction, and an increased filtration fraction increases oncotic pressure, because you've filtered out more plasma, and oncotic pressure opposes filtration. Both of those decrease filtration.**"
+  ]
+ },
+ "phys_ar_d2_27a": {
+  "s": [
+   57
+  ],
+  "p": [
+   106
+  ],
+  "q": [
+   "**At the afferent, increased nitric oxide and prostaglandins raise plasma flow and hydrostatic pressure, along with the myogenic response. Angiotensin II release preferentially constricts the efferent, and angiotensin II also escapes into the systemic circulation, causing systemic vasoconstriction to maintain a reasonable systemic blood pressure and perfusion of the kidneys and the peripheral tissues.**"
+  ]
+ },
+ "phys_ar_d2_27b": {
+  "s": [
+   57
+  ],
+  "p": [
+   106
+  ],
+  "q": [
+   "**At the afferent, increased nitric oxide and prostaglandins raise plasma flow and hydrostatic pressure, along with the myogenic response. Angiotensin II release preferentially constricts the efferent, and angiotensin II also escapes into the systemic circulation, causing systemic vasoconstriction to maintain a reasonable systemic blood pressure and perfusion of the kidneys and the peripheral tissues.**"
+  ]
+ },
+ "phys_ar_d2_28a": {
+  "s": [
+   59
+  ],
+  "p": [
+   109
+  ],
+  "q": [
+   "**And Mr. Krank? His volume contraction became more and more severe, reducing his mean arterial pressure, and that, in conjunction with enhanced sympathetic nervous system constriction, will eventually overcome any autoregulatory effects, so he experiences reduced RPF and GFR.**"
+  ]
+ },
+ "phys_ar_d2_28b": {
+  "s": [
+   59
+  ],
+  "p": [
+   108
+  ],
+  "q": [
+   "**If you correct it quickly, get him volume, he can get back to pretty much normal kidney function. But some hypoxic injury has probably already occurred, especially to the tubules, which are really sensitive to hypoxic injury, so he's more predisposed to chronic kidney injury over the next 10 or 20 years.**"
+  ]
+ },
+ "phys_ar_d3_01a": {
+  "s": [
+   5
+  ],
+  "p": [
+   10,
+   11
+  ],
+  "q": [
+   "So RPF is the urine concentration of solute X times the urine flow rate",
+   "**One does: para-aminohippuric acid, PAH. It's not normally in the blood, so you have to give it. As long as you don't saturate the system, as long as you don't give too much, all the PAH gets removed in one pass through the kidney.**"
+  ]
+ },
+ "phys_ar_d3_01b": {
+  "s": [
+   5,
+   8
+  ],
+  "p": [
+   13,
+   15
+  ],
+  "q": [
+   "**This is the clearance equation. There's no new equation here: the clearance of PAH tells us renal plasma flow.**",
+   "**Use the same thing to convert renal plasma flow to renal blood flow: renal plasma flow divided by one minus hematocrit.**"
+  ]
+ },
+ "phys_ar_d3_01c": {
+  "s": [
+   5,
+   7
+  ],
+  "p": [
+   10,
+   14
+  ],
+  "q": [
+   "So RPF is the urine concentration of solute X times the urine flow rate",
+   "as long as you don't oversaturate those transporters"
+  ]
+ },
+ "phys_ar_d3_02a": {
+  "s": [
+   7,
+   9
+  ],
+  "p": [
+   14,
+   18
+  ],
+  "q": [
+   "as long as you don't oversaturate those transporters",
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d3_02b": {
+  "s": [
+   7,
+   9
+  ],
+  "p": [
+   14,
+   20
+  ],
+  "q": [
+   "**It's not complete filtration, because only 20% gets filtered. The 80% that stays in the circulation exits the glomerulus through the efferent arteriole into the capillaries that surround the rest of the nephron, and that PAH is secreted along the nephron**",
+   "**only the clearances of inulin and creatinine represent GFR, because those two molecules pretty much don't undergo secretion or reabsorption in the tubules.**"
+  ],
+  "x": [
+   {
+    "k": "body-fluids-kidney-gfr",
+    "n": "Body Fluids, Kidney Structure, Filtration, Clearance and GFR",
+    "s": [
+     66,
+     65
+    ],
+    "p": [
+     110
+    ],
+    "q": [
+     "**For freely filtered substances that are neither reabsorbed nor secreted, inulin and creatinine, the excretion rate is equal to the filtered load: the same amount that was filtered ends up in the urine.**"
+    ]
+   }
+  ]
+ },
+ "phys_ar_d3_02c": {
+  "s": [
+   7
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "**It's not complete filtration, because only 20% gets filtered. The 80% that stays in the circulation exits the glomerulus through the efferent arteriole into the capillaries that surround the rest of the nephron, and that PAH is secreted along the nephron**"
+  ]
+ },
+ "phys_ar_d3_03a": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   15,
+   18
+  ],
+  "q": [
+   "**Use the same thing to convert renal plasma flow to renal blood flow: renal plasma flow divided by one minus hematocrit.**",
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d3_03b": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   15,
+   18
+  ],
+  "q": [
+   "**Use the same thing to convert renal plasma flow to renal blood flow: renal plasma flow divided by one minus hematocrit.**",
+   "**Filtration fraction is the ratio, the proportion or percentage, of the plasma that enters the kidney that is filtered into the tubules: GFR over renal plasma flow.**"
+  ]
+ },
+ "phys_ar_d3_03c": {
+  "s": [
+   14
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "**240 mL of plasma came in and we lost 120: filtration fraction goes up to 50%.**"
+  ]
+ },
+ "phys_ar_d3_04a": {
+  "s": [
+   14
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "**Filtration fraction goes down: 120 divided by 600 was 20%, but 120 divided by 1,200 is 10%, so it falls by half.**",
+   "**it rises only about 10%, because we lost only 10% of the plasma to filtration and the proteins got concentrated by only 10%.**"
+  ]
+ },
+ "phys_ar_d3_04b": {
+  "s": [
+   13
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "**If renal plasma flow and GFR went down proportionately, there's no change, and this is what you should remember.**"
+  ]
+ },
+ "phys_ar_d3_04c": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   32,
+   38
+  ],
+  "q": [
+   "**RPF went down and GFR went up, so filtration fraction goes up.**",
+   "**Proteins don't get filtered, so they stay behind and get concentrated.**"
+  ]
+ },
+ "phys_ar_d3_05a": {
+  "s": [
+   13,
+   32
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**Now it turns to the efferent arteriole and constricts it, but it doesn't want to over-constrict; it wants to complement what's going on in the afferent. The macula densa signals the juxtaglomerular cells to release renin; angiotensinogen is cleaved to angiotensin I, which is quickly cleaved to angiotensin II, our constrictor.**"
+  ]
+ },
+ "phys_ar_d3_05b": {
+  "s": [
+   13,
+   33
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "Again it complements the afferent"
+  ]
+ },
+ "phys_ar_d3_05c": {
+  "s": [
+   13,
+   15
+  ],
+  "p": [
+   43
+  ],
+  "q": [
+   "And that asterisk on the control-valve table"
+  ]
+ },
+ "phys_ar_d3_06a": {
+  "s": [
+   13,
+   38
+  ],
+  "p": [
+   33,
+   88
+  ],
+  "q": [
+   "**Renal plasma flow goes up because you're not impeding the exit of plasma. There's no pooling in the glomerulus, so hydrostatic pressure goes down, and GFR goes down. GFR down and RPF up, so filtration fraction goes down.**",
+   "**At the afferent arteriole there's not much response: the juxtaglomerular cells release renin there and angiotensin II forms, but it won't constrict the afferent unless some pathological condition makes it too much, because of the counteracting dilators nitric oxide and the prostaglandins. The efferent arteriole is very sensitive to angiotensin II.**"
+  ]
+ },
+ "phys_ar_d3_06b": {
+  "s": [
+   13
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "**Open the front-end valve and renal plasma flow into the glomerulus goes up. More volume in the glomerular capillaries pushes harder against the capillary walls, so hydrostatic pressure goes up, and GFR goes up.**"
+  ]
+ },
+ "phys_ar_d3_06c": {
+  "s": [
+   39
+  ],
+  "p": [
+   90
+  ],
+  "q": [
+   "**Its effects: it constricts the efferent but not the afferent, the back-end control valve, which raises hydrostatic pressure and increases GFR. And as it escapes into the systemic circulation it constricts systemic vessels and maintains blood pressure, which fixes the underlying problem, the drop in blood pressure, and maintains hydrostatic pressure in the kidneys so glomerular filtration continues.**"
+  ]
+ },
+ "phys_ar_d3_07a": {
+  "s": [
+   14,
+   15
+  ],
+  "p": [
+   40,
+   42
+  ],
+  "q": [
+   "**oncotic pressure shoots all the way up to 42 mmHg and then plateaus, because filtration has stopped: the force that opposes filtration has equilibrated with the forces that favor it.**",
+   "**Oncotic pressure in the glomerular capillaries rises slower than normal when RPF is high, and faster when RPF is low. That's the take-home message.**"
+  ]
+ },
+ "phys_ar_d3_07b": {
+  "s": [
+   14
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**We put a cap on the graph at 42 mmHg. Normal glomerular hydrostatic pressure is 60 and normal tubular pressure is 18, which opposes filtration. As long as oncotic pressure stays below 42 mmHg, we still have filtration. If it reaches 42, the forces that oppose filtration equal the forces that favor it, and filtration stops.**"
+  ]
+ },
+ "phys_ar_d3_07c": {
+  "s": [
+   14,
+   53
+  ],
+  "p": [
+   104
+  ],
+  "q": [
+   "**How did the change in RPF affect glomerular filtration, again before any autoregulatory responses? It went down. Decreased perfusion pressure, decreased hydrostatic pressure, decreased filtration. The reduced RPF reduced glomerular capillary plasma volume and increased filtration fraction, and an increased filtration fraction increases oncotic pressure, because you've filtered out more plasma, and oncotic pressure opposes filtration. Both of those decrease filtration.**"
+  ]
+ },
+ "phys_ar_d3_08a": {
+  "s": [
+   16
+  ],
+  "p": [
+   44,
+   46
+  ],
+  "q": [
+   "**So RPF affects GFR by influencing hydrostatic pressure and also oncotic pressure, and GFR is typically regulated by changes in RPF, not by changes in the glomerular filtration coefficient.**",
+   "**Kf affects GFR as well, but on a day-to-day basis this is not how our kidneys regulate filtration; that's through manipulation of RPF. Kf can change if some disease is messing with the glomerular filtration barrier, making it more or less permeable, and then it can affect filtration.**"
+  ]
+ },
+ "phys_ar_d3_08b": {
+  "s": [
+   32,
+   16
+  ],
+  "p": [
+   65,
+   66
+  ],
+  "q": [
+   "**Filtration goes down, because you dropped systemic blood pressure and with it the driving force for filtration: you drop perfusion into the kidneys and drop hydrostatic pressure in the glomerulus. Downstream, the macula densa detects less filtrate, specifically less sodium chloride. Sodium chloride levels are synonymous with filtrate: less sodium chloride at the macula densa means less filtrate, and more means the opposite.**",
+   "**First the command center turns its attention to the front-end control valve and dilates it, to get more blood flow into the glomerulus and raise hydrostatic pressure. It releases nitric oxide, a gas that's a potent dilator, and the prostaglandins PGE₂ and PGI₂, which target the afferent arteriole. You get dilation, you increase renal plasma flow into the glomerulus, you increase the volume and the hydrostatic pressure in the glomerulus, and GFR goes up.**"
+  ]
+ },
+ "phys_ar_d3_08c": {
+  "s": [
+   16
+  ],
+  "p": [
+   44,
+   46
+  ],
+  "q": [
+   "**So RPF affects GFR by influencing hydrostatic pressure and also oncotic pressure, and GFR is typically regulated by changes in RPF, not by changes in the glomerular filtration coefficient.**",
+   "**Kf affects GFR as well, but on a day-to-day basis this is not how our kidneys regulate filtration; that's through manipulation of RPF. Kf can change if some disease is messing with the glomerular filtration barrier, making it more or less permeable, and then it can affect filtration.**"
+  ]
+ },
+ "phys_ar_d3_09a": {
+  "s": [
+   25,
+   27
+  ],
+  "p": [
+   53,
+   54
+  ],
+  "q": [
+   "**If we filtered 225 but still reabsorbed only 178.5, we'd produce over 46 liters of urine per day. This cannot happen, and thank goodness it doesn't, because we'd lose all our volume.**",
+   "**That's not what occurs. Instead renal plasma flow and GFR plateau. They still go up a little, but the curve is fairly flat, and this plateau occurs between pressures of 80 mmHg and 180 mmHg.**"
+  ]
+ },
+ "phys_ar_d3_09b": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   54
+  ],
+  "q": [
+   "**That's not what occurs. Instead renal plasma flow and GFR plateau. They still go up a little, but the curve is fairly flat, and this plateau occurs between pressures of 80 mmHg and 180 mmHg.**"
+  ]
+ },
+ "phys_ar_d3_09c": {
+  "s": [
+   27,
+   32
+  ],
+  "p": [
+   66,
+   69
+  ],
+  "q": [
+   "**First the command center turns its attention to the front-end control valve and dilates it, to get more blood flow into the glomerulus and raise hydrostatic pressure. It releases nitric oxide, a gas that's a potent dilator, and the prostaglandins PGE₂ and PGI₂, which target the afferent arteriole. You get dilation, you increase renal plasma flow into the glomerulus, you increase the volume and the hydrostatic pressure in the glomerulus, and GFR goes up.**",
+   "**a decrease in pressure means the afferent's radius increases, so it dilates, which supports what nitric oxide and the prostaglandins are already doing.**"
+  ]
+ },
+ "phys_ar_d3_10a": {
+  "s": [
+   28
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The problem with the myogenic response in terms of autoregulation is that it just occurs in these smooth muscle cells, in the afferent arteriole and upstream vessels. There's no coordinated cross-talk between the vasculature and the nephron and glomerulus to accurately and precisely alter blood flow and bring GFR back to where it should be. It's just a phenomenon that happens.**"
+  ]
+ },
+ "phys_ar_d3_10b": {
+  "s": [
+   32
+  ],
+  "p": [
+   66,
+   67
+  ],
+  "q": [
+   "**First the command center turns its attention to the front-end control valve and dilates it, to get more blood flow into the glomerulus and raise hydrostatic pressure. It releases nitric oxide, a gas that's a potent dilator, and the prostaglandins PGE₂ and PGI₂, which target the afferent arteriole. You get dilation, you increase renal plasma flow into the glomerulus, you increase the volume and the hydrostatic pressure in the glomerulus, and GFR goes up.**",
+   "**Now it turns to the efferent arteriole and constricts it, but it doesn't want to over-constrict; it wants to complement what's going on in the afferent. The macula densa signals the juxtaglomerular cells to release renin; angiotensinogen is cleaved to angiotensin I, which is quickly cleaved to angiotensin II, our constrictor.**"
+  ]
+ },
+ "phys_ar_d3_10c": {
+  "s": [
+   28,
+   33
+  ],
+  "p": [
+   55,
+   75
+  ],
+  "q": [
+   "**It's an intrinsic property of smooth muscle cells: as pressure goes up they contract, with increased stretch, increased permeability of the cells and increased intracellular calcium.**",
+   "**And the myogenic response? The efferent doesn't have one; it's just the afferent. With an increase in pressure, Laplace's law says the radius must shrink, so the afferent constricts, which complements TGF.**"
+  ]
+ },
+ "phys_ar_d3_11a": {
+  "s": [
+   33
+  ],
+  "p": [
+   72,
+   73
+  ],
+  "q": [
+   "**Filtration goes up before any autoregulatory responses, because hydrostatic pressure in the glomerulus has gone up. More filtrate means more sodium chloride detected at the macula densa, and the command center reads it as GFR being too high.**",
+   "**First the afferent arteriole: it wants to constrict it. The macula densa releases ATP, and ectonucleotidases sitting on the walls of the juxtaglomerular cells quickly convert the ATP to adenosine. Adenosine constricts the afferent arteriole: you've closed off the front-end valve, reduced blood flow into the glomerulus, reduced hydrostatic pressure, and reduced filtration.**"
+  ]
+ },
+ "phys_ar_d3_11b": {
+  "s": [
+   33
+  ],
+  "p": [
+   74,
+   75
+  ],
+  "q": [
+   "**It depends on the type of receptor it activates. In the kidneys there are A1 receptors, and when adenosine activates A1 receptors in the afferent arteriole, it constricts. In the coronary circulation there are A2 receptors, and when those are activated, it dilates.**",
+   "**Now the efferent: the macula densa puts the brakes on renin release by the juxtaglomerular cells. There's always some basal level of renin release, and you play around it: increase it and you get more constriction, reduce it and you get dilation. Less renin release, less angiotensin II formation, and the efferent dilates.**"
+  ]
+ },
+ "phys_ar_d3_11c": {
+  "s": [
+   32,
+   44
+  ],
+  "p": [
+   66,
+   98
+  ],
+  "q": [
+   "**First the command center turns its attention to the front-end control valve and dilates it, to get more blood flow into the glomerulus and raise hydrostatic pressure. It releases nitric oxide, a gas that's a potent dilator, and the prostaglandins PGE₂ and PGI₂, which target the afferent arteriole. You get dilation, you increase renal plasma flow into the glomerulus, you increase the volume and the hydrostatic pressure in the glomerulus, and GFR goes up.**",
+   "**A catch, and as future dentists keep this in mind: NSAIDs block prostaglandins. They block COX-1 and COX-2; COX-2 is what's in the kidneys, and it cleaves arachidonic acid to make prostaglandins.**"
+  ]
+ },
+ "phys_ar_d3_12a": {
+  "s": [
+   31
+  ],
+  "p": [
+   63
+  ],
+  "q": [
+   "**Since angiotensinogen is always in the plasma, what limits the process is whether renin is present. Renin is what allows the reaction to go forward**",
+   "Angiotensinogen is made in the liver."
+  ]
+ },
+ "phys_ar_d3_12b": {
+  "s": [
+   39
+  ],
+  "p": [
+   89
+  ],
+  "q": [
+   "**During volume contraction or a drop in blood pressure, what triggers angiotensin II release? First TGF: lower blood pressure, lower GFR, and the macula densa triggers more renin release from the juxtaglomerular cells. Second, the sympathetic nervous system: with a significant enough volume contraction and drop in blood pressure, it detects the drop through the baroreceptors and stimulates β1-adrenergic receptors on the juxtaglomerular cells to release renin.**"
+  ]
+ },
+ "phys_ar_d3_12c": {
+  "s": [
+   32,
+   38
+  ],
+  "p": [
+   68,
+   88
+  ],
+  "q": [
+   "**And with its longer half-life, angiotensin II also escapes into the systemic circulation, where it constricts systemic vessels and raises resistance to help raise blood pressure, because the reduced systemic blood pressure is the real culprit.**",
+   "**Angiotensin II receptors are everywhere, so when it's released by the kidneys its constrictive response is felt throughout the body.**"
+  ]
+ },
+ "phys_ar_d3_13a": {
+  "s": [
+   34
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**It resets its set point, and when you come off the high sodium diet it resets again and pushes GFR back down. This is a longer-term mechanism; the main one to know is number two, aldosterone.**"
+  ]
+ },
+ "phys_ar_d3_13b": {
+  "s": [
+   34
+  ],
+  "p": [
+   79
+  ],
+  "q": [
+   "**The major one is the second: regulatory mechanisms after the macula densa signal to decrease sodium reabsorption.**"
+  ]
+ },
+ "phys_ar_d3_13c": {
+  "s": [
+   34
+  ],
+  "p": [
+   78
+  ],
+  "q": [
+   "**The first way: the TGF mechanism is less sensitive to an increase in sodium chloride than to a decrease. If GFR goes up, you get the TGF response, but it's not as robust as if GFR had gone down, and that lets a little sodium spill off. This is one of the mechanisms, not the major one.**"
+  ]
+ },
+ "phys_ar_d3_14a": {
+  "s": [
+   40,
+   59
+  ],
+  "p": [
+   93,
+   107
+  ],
+  "q": [
+   "**The same dilators also blunt the sympathetic nervous system, norepinephrine, epinephrine and endothelin at low basal levels, so those constrictors don't elicit too great a response. But at high concentrations the constriction is too strong. With severe injury, significant volume contraction, even exercise, they constrict all the vessels, the afferent and the other preglomerular vessels too, and that massive constriction decreases plasma flow and filtration: a global reduction in plasma flow and in hydrostatic pressure throughout all the glomeruli, and reduced filtration.**",
+   "**Losing 50% of his volume definitely reduced perfusion of his kidneys, the hydrostatic pressure in his glomerular capillaries, and his GFR. And his sympathetic nervous system would be activated, with a significant increase in norepinephrine and epinephrine release into the circulation, and endothelin release from the vascular injury.**"
+  ]
+ },
+ "phys_ar_d3_14b": {
+  "s": [
+   40
+  ],
+  "p": [
+   92
+  ],
+  "q": [
+   "**Angiotensin II constricts the efferent arteriole, not so much the afferent. Going back to the control valves, constricting the efferent reduces renal plasma flow, but the blood pools in the glomerulus, so hydrostatic pressure and GFR increase, and RPF is only mildly reduced.**"
+  ]
+ },
+ "phys_ar_d3_14c": {
+  "s": [
+   37,
+   40
+  ],
+  "p": [
+   86,
+   93
+  ],
+  "q": [
+   "**Endothelin is a very potent constrictor. It's constitutively expressed by the endothelium, always, but at very, very low levels, which is what you want for a super potent constrictor. With injury to the endothelium, vascular injury, acute kidney injury, acidosis, toxemia, even pregnancy, endothelin release is triggered, and it constricts all those renal vessels, reducing renal plasma flow and GFR.**",
+   "**The same dilators also blunt the sympathetic nervous system, norepinephrine, epinephrine and endothelin at low basal levels, so those constrictors don't elicit too great a response. But at high concentrations the constriction is too strong. With severe injury, significant volume contraction, even exercise, they constrict all the vessels, the afferent and the other preglomerular vessels too, and that massive constriction decreases plasma flow and filtration: a global reduction in plasma flow and in hydrostatic pressure throughout all the glomeruli, and reduced filtration.**"
+  ]
+ },
+ "phys_ar_d3_15a": {
+  "s": [
+   42,
+   32
+  ],
+  "p": [
+   95,
+   68
+  ],
+  "q": [
+   "**The problem is that certain pathologies increase angiotensin II too much, and then you get too much global constriction.**",
+   "If some pathological condition flooded the system"
+  ]
+ },
+ "phys_ar_d3_15b": {
+  "s": [
+   40
+  ],
+  "p": [
+   92
+  ],
+  "q": [
+   "One thing as we grow older, or with some pathological conditions"
+  ]
+ },
+ "phys_ar_d3_15c": {
+  "s": [
+   40
+  ],
+  "p": [
+   92
+  ],
+  "q": [
+   "**Angiotensin II constricts the efferent arteriole, not so much the afferent. Going back to the control valves, constricting the efferent reduces renal plasma flow, but the blood pools in the glomerulus, so hydrostatic pressure and GFR increase, and RPF is only mildly reduced.**"
+  ]
+ },
+ "phys_ar_d3_16a": {
+  "s": [
+   44,
+   38
+  ],
+  "p": [
+   98,
+   88
+  ],
+  "q": [
+   "**Any time you take an NSAID it's blocking the critical dilators that counterbalance constrictors, so you get unopposed constriction by angiotensin II and the other constrictors, and that reduces renal plasma flow and GFR.**",
+   "**At the afferent arteriole there's not much response: the juxtaglomerular cells release renin there and angiotensin II forms, but it won't constrict the afferent unless some pathological condition makes it too much, because of the counteracting dilators nitric oxide and the prostaglandins. The efferent arteriole is very sensitive to angiotensin II.**"
+  ]
+ },
+ "phys_ar_d3_16b": {
+  "s": [
+   44
+  ],
+  "p": [
+   98
+  ],
+  "q": [
+   "That also reduces the clearance of any drugs you give."
+  ]
+ },
+ "phys_ar_d3_16c": {
+  "s": [
+   44
+  ],
+  "p": [
+   98
+  ],
+  "q": [
+   "**If someone is on NSAIDs for a while, a few weeks, especially at high dose, there's constant constriction of the renal vasculature, and over time that can cause ischemic injury within the kidney, especially to the tubules. If it's significant enough it can start destroying the kidneys: acute kidney injury becomes chronic kidney injury.**"
+  ]
+ },
+ "phys_ar_d3_17a": {
+  "s": [
+   45,
+   47
+  ],
+  "p": [
+   99,
+   100
+  ],
+  "q": [
+   "**It attempts to decrease blood pressure by increasing sodium and water excretion, by doing two things.**",
+   "**ANP helps with that. It blunts the TGF response: instead of constricting the afferent as much, let it stay a little dilated, and instead of dilating the efferent, let it constrict a little.**"
+  ]
+ },
+ "phys_ar_d3_17b": {
+  "s": [
+   47
+  ],
+  "p": [
+   100
+  ],
+  "q": [
+   "**the TGF response is blunted a little to help maintain GFR, and ANP plays a role in that.**"
+  ]
+ },
+ "phys_ar_d3_17c": {
+  "s": [
+   45,
+   33
+  ],
+  "p": [
+   99,
+   75
+  ],
+  "q": [
+   "**and it reduces aldosterone release and renin release.**",
+   "**Now the efferent: the macula densa puts the brakes on renin release by the juxtaglomerular cells. There's always some basal level of renin release, and you play around it: increase it and you get more constriction, reduce it and you get dilation. Less renin release, less angiotensin II formation, and the efferent dilates.**"
+  ]
+ },
+ "phys_ar_d3_18a": {
+  "s": [
+   55,
+   59
+  ],
+  "p": [
+   105,
+   109
+  ],
+  "q": [
+   "**Remember that autoregulation is at its best, maintaining RPF and GFR, between 80 and 180 mmHg. At a mean arterial pressure of 70 he's below that range. Autoregulation is still working, but it can't have as good an effect, because he's lost so much volume and his blood pressure is so far down. That's why he's producing such a low amount of urine: when blood pressure drops that much, autoregulation can only do so much.**",
+   "**Mr. Krank is experiencing acute kidney failure as well, and if you fix the underlying condition, that can be repaired too.**"
+  ]
+ },
+ "phys_ar_d3_18b": {
+  "s": [
+   53,
+   59
+  ],
+  "p": [
+   102,
+   108
+  ],
+  "q": [
+   "**What's the obligatory urine volume? 500: you need to produce at least 500 mL of urine a day to adequately cleanse the blood.**",
+   "**If the kidneys aren't filtering like they should because of reduced plasma flow and reduced GFR, the serum creatinine goes up.**"
+  ]
+ },
+ "phys_ar_d3_18c": {
+  "s": [
+   57,
+   44
+  ],
+  "p": [
+   106,
+   98
+  ],
+  "q": [
+   "**At the afferent, increased nitric oxide and prostaglandins raise plasma flow and hydrostatic pressure, along with the myogenic response. Angiotensin II release preferentially constricts the efferent, and angiotensin II also escapes into the systemic circulation, causing systemic vasoconstriction to maintain a reasonable systemic blood pressure and perfusion of the kidneys and the peripheral tissues.**",
+   "**Any time you take an NSAID it's blocking the critical dilators that counterbalance constrictors, so you get unopposed constriction by angiotensin II and the other constrictors, and that reduces renal plasma flow and GFR.**"
+  ]
+ },
+ "phys_ar_d3_19a": {
+  "s": [
+   59
+  ],
+  "p": [
+   108
+  ],
+  "q": [
+   "**Do you think he had kidney failure? The criteria for acute renal failure: GFR decreases, serum creatinine increases, and urinary output is very low.**",
+   "**Creatinine is a byproduct of muscle metabolism, constantly made and constantly removed by the kidneys. A normal serum creatinine is 0.6 to 1.2 mg/dL**"
+  ]
+ },
+ "phys_ar_d3_19b": {
+  "s": [
+   59
+  ],
+  "p": [
+   107,
+   109
+  ],
+  "q": [
+   "**Losing 50% of his volume definitely reduced perfusion of his kidneys, the hydrostatic pressure in his glomerular capillaries, and his GFR. And his sympathetic nervous system would be activated, with a significant increase in norepinephrine and epinephrine release into the circulation, and endothelin release from the vascular injury.**",
+   "**And Mr. Krank? His volume contraction became more and more severe, reducing his mean arterial pressure, and that, in conjunction with enhanced sympathetic nervous system constriction, will eventually overcome any autoregulatory effects, so he experiences reduced RPF and GFR.**"
+  ]
+ },
+ "phys_ar_d3_19c": {
+  "s": [
+   37,
+   59
+  ],
+  "p": [
+   83,
+   107
+  ],
+  "q": [
+   "**So it constricts all those renal vessels, everything, and shunts blood away from the kidneys.**",
+   "**but they also constrict all the vessels in the kidney to shunt blood away to the organs that keep him alive, his lungs and brain, at the sacrifice of the kidneys, and that leads to hypoxic injury of the kidneys.**"
+  ]
+ },
+ "phys_ar_d3_20a": {
+  "s": [
+   61
+  ],
+  "p": [
+   111
+  ],
+  "q": [
+   "**The diuretic's sudden inability to remove Clyde's fluid is due to interruption of prostaglandins, endothelin, ANP or epinephrine? Prostaglandins. Ibuprofen blocks COX-1 and COX-2, so prostaglandins fall, we've removed the critical dilators that balance constriction, and now there's too much constriction in the kidneys. That reduces RPF and GFR, which reduces filtration and the removal of fluids, so his edema comes back. NSAIDs don't affect endothelin, ANP or epinephrine.**"
+  ]
+ },
+ "phys_ar_d3_20b": {
+  "s": [
+   60,
+   61
+  ],
+  "p": [
+   110,
+   111
+  ],
+  "q": [
+   "**The liver makes albumin, by far the most abundant protein in our circulation, and proteins provide oncotic pressure; they want to hang on to water. If the liver isn't functioning, albumin and plasma proteins fall a lot, there's less oncotic pressure to hold water in the vascular space, and by the Starling forces you get leakage out of the capillaries: edema and ascites.**",
+   "**The diuretic's sudden inability to remove Clyde's fluid is due to interruption of prostaglandins, endothelin, ANP or epinephrine? Prostaglandins. Ibuprofen blocks COX-1 and COX-2, so prostaglandins fall, we've removed the critical dilators that balance constriction, and now there's too much constriction in the kidneys. That reduces RPF and GFR, which reduces filtration and the removal of fluids, so his edema comes back. NSAIDs don't affect endothelin, ANP or epinephrine.**"
+  ]
+ },
+ "phys_ar_d3_20c": {
+  "s": [
+   61
+  ],
+  "p": [
+   111
+  ],
+  "q": [
+   "**The diuretic's sudden inability to remove Clyde's fluid is due to interruption of prostaglandins, endothelin, ANP or epinephrine? Prostaglandins. Ibuprofen blocks COX-1 and COX-2, so prostaglandins fall, we've removed the critical dilators that balance constriction, and now there's too much constriction in the kidneys. That reduces RPF and GFR, which reduces filtration and the removal of fluids, so his edema comes back. NSAIDs don't affect endothelin, ANP or epinephrine.**"
+  ]
+ }
+}

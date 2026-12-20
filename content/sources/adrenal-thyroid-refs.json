@@ -1,0 +1,2377 @@
+{
+ "phys_at_d1_01": {
+  "s": [
+   25,
+   30,
+   37
+  ],
+  "p": [
+   37,
+   44,
+   62
+  ],
+  "q": [
+   "**Why is only aldosterone made in the zona glomerulosa? Because only the enzymes needed for aldosterone production are present there.**",
+   "**Why are only androgens generated in the zona reticularis? Because only these enzymes, 17,20-lyase, are found in the reticularis**"
+  ]
+ },
+ "phys_at_d1_02": {
+  "s": [
+   10,
+   12
+  ],
+  "p": [
+   5,
+   6,
+   12,
+   13
+  ],
+  "q": [
+   "**By far the cortex makes up the greatest percentage of the adrenal gland, 80 to 90%**",
+   "**They're not epithelial cells: they form from specialized sympathetic neurons**",
+   "**These sinusoidal capillaries have a fenestrated endothelium, so they allow pickup of the cortical hormones.**",
+   "and then the blood exits through the medullary vein"
+  ]
+ },
+ "phys_at_d1_03": {
+  "s": [
+   11
+  ],
+  "p": [
+   9,
+   8,
+   10
+  ],
+  "q": [
+   "**In the zona fasciculata, think about sugar handling: glucocorticoids, the primary one being cortisol.**"
+  ]
+ },
+ "phys_at_d1_04": {
+  "s": [
+   13,
+   44
+  ],
+  "p": [
+   16,
+   25,
+   72
+  ],
+  "q": [
+   "**instead of cholesterol, as the cortex uses, the medulla uses the amino acid tyrosine to generate the catecholamines.**",
+   "**All the hormones made in the cortex come from the cholesterol backbone.**"
+  ]
+ },
+ "phys_at_d1_05": {
+  "s": [
+   15
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "**The cortical cells have a receptor, the melanocortin 2 receptor, MC2R. ACTH activates MC2R, which activates adenylyl cyclase, which converts ATP to cyclic AMP, and that activates protein kinase A, PKA.**"
+  ]
+ },
+ "phys_at_d1_06": {
+  "s": [
+   15
+  ],
+  "p": [
+   23,
+   22
+  ],
+  "q": [
+   "**It increases uptake of LDL through the LDL receptors. It increases cholesterol esterase, to break cholesterol esters down into cholesterol. It increases StAR, steroidogenic acute regulatory protein, which shuttles cholesterol into the mitochondria. And PKA directly increases all the steroidogenesis enzymes needed to produce the hormone end products from cholesterol.**",
+   "**The hormones are made in the mitochondria and the smooth endoplasmic reticulum**"
+  ]
+ },
+ "phys_at_d1_07": {
+  "s": [
+   17
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "**So the backbone structures are very similar, all from cholesterol, but they have really different biological functions**"
+  ]
+ },
+ "phys_at_d1_08": {
+  "s": [
+   13
+  ],
+  "p": [
+   17,
+   14
+  ],
+  "q": [
+   "Notice the commonality: ACTH and the availability of cholesterol regulate the production of mineralocorticoids, glucocorticoids and androgens."
+  ]
+ },
+ "phys_at_d1_09": {
+  "s": [
+   14
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "**From the hypothalamus, CRH, corticotropin-releasing hormone, is released. It travels down to the anterior pituitary, where it triggers the release of adrenocorticotropic hormone.**"
+  ]
+ },
+ "phys_at_d1_10": {
+  "s": [
+   14
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "**Cortisol is a regulator: high levels inhibit ACTH release.**",
+   "**CRH and ACTH are also released in a circadian rhythm: much greater in the morning around waking, when they peak, coming down in the afternoon and dipping to their lowest levels at night.**"
+  ]
+ },
+ "phys_at_d1_11": {
+  "s": [
+   22,
+   13
+  ],
+  "p": [
+   31,
+   32
+  ],
+  "q": [
+   "**Angiotensin II is the major regulator of aldosterone. It increases the steroidogenesis enzymes and StAR, so it helps transform cholesterol into aldosterone and provides the cholesterol substrate.**"
+  ]
+ },
+ "phys_at_d1_12": {
+  "s": [
+   23
+  ],
+  "p": [
+   34,
+   35
+  ],
+  "q": [
+   "**It doesn't need ACTH to upregulate aldosterone.**",
+   "**And the effect of hyperkalemia is limited to the zona glomerulosa; it doesn't affect the rest of the adrenal gland.**",
+   "**It depolarizes the cells.**",
+   "**That opens calcium channels in the membrane; calcium comes in and activates kinases, and the kinases stimulate the steroidogenic enzymes and StAR**"
+  ]
+ },
+ "phys_at_d1_13": {
+  "s": [
+   22
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**The kidney plays a huge role. Angiotensin II is formed when there's volume contraction, reduced kidney perfusion, or sympathetic nervous system stimulation**"
+  ]
+ },
+ "phys_at_d1_14": {
+  "s": [
+   27,
+   26
+  ],
+  "p": [
+   40,
+   38
+  ],
+  "q": [
+   "**Aldosterone works in the distal tubule and the collecting duct; that's where it increases sodium reabsorption and potassium excretion. By increasing sodium reabsorption, and water follows, it affects blood volume and blood pressure.**"
+  ]
+ },
+ "phys_at_d1_15": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   38,
+   39,
+   40
+  ],
+  "q": [
+   "**It has epithelial targets, and the kidneys are the main one**",
+   "**It also affects acid-base transporters, the sodium-hydrogen exchanger and the H⁺-ATPase.**",
+   "**That doesn't happen under normal conditions; there has to be continued pathological upregulation of aldosterone.**",
+   "**Aldosterone works in the distal tubule and the collecting duct; that's where it increases sodium reabsorption and potassium excretion. By increasing sodium reabsorption, and water follows, it affects blood volume and blood pressure.**"
+  ]
+ },
+ "phys_at_d1_16": {
+  "s": [
+   29
+  ],
+  "p": [
+   42,
+   19
+  ],
+  "q": [
+   "**Cortisol is produced in a 24-hour circadian rhythm.**"
+  ]
+ },
+ "phys_at_d1_17": {
+  "s": [
+   29
+  ],
+  "p": [
+   43
+  ],
+  "q": [
+   "**Cortisol parallels ACTH, but not exactly, because ACTH has a pulsatile behavior. Why? Because of the feedback of cortisol. As cortisol goes up, its negative feedback on the pituitary lowers ACTH release, so ACTH dips, then rises again**"
+  ]
+ },
+ "phys_at_d1_18": {
+  "s": [
+   30,
+   34
+  ],
+  "p": [
+   45,
+   57
+  ],
+  "q": [
+   "**Cortisol is released into the blood, but most of it is bound by proteins. About 90% is bound to corticosteroid-binding globulin, CBG, and serves as reserve cortisol. Some is bound to albumin. Only about 3 to 4% is free, and that is the active cortisol.**",
+   "**Cortisol's plasma half-life is about an hour to an hour and a half, but its effects last up to about 12 hours.**"
+  ]
+ },
+ "phys_at_d1_19": {
+  "s": [
+   31,
+   33
+  ],
+  "p": [
+   46
+  ],
+  "q": [
+   "**it stimulates hepatic gluconeogenesis, which increases glucose, and inhibits peripheral glucose uptake, which keeps glucose in the circulation; it stimulates adipose tissue lipolysis, which raises fatty acids; and it stimulates muscle proteolysis, which raises amino acids. The amino acids help with repair.**"
+  ]
+ },
+ "phys_at_d1_20": {
+  "s": [
+   33
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "**Its anti-inflammatory effect works by inhibiting NF-κB, a transcription factor that turns on pro-inflammatory cytokines; suppressing it suppresses inflammation. It provides immunosuppression by lowering lymphocytes and eosinophils.**"
+  ]
+ },
+ "phys_at_d1_21": {
+  "s": [
+   33
+  ],
+  "p": [
+   52,
+   53,
+   54
+  ],
+  "q": [
+   "**Its anti-inflammatory effect works by inhibiting NF-κB, a transcription factor that turns on pro-inflammatory cytokines; suppressing it suppresses inflammation. It provides immunosuppression by lowering lymphocytes and eosinophils.**",
+   "**In the cardiovascular system, it upregulates α₁-adrenergic receptors. α₁ receptors are related to vasoconstriction.**",
+   "**It inhibits osteoblast function, reducing bone formation, and increases bone resorption by indirectly stimulating osteoclast activity.**",
+   "**It can also indirectly activate the renin-angiotensin system, increasing angiotensin II.**"
+  ]
+ },
+ "phys_at_d1_22": {
+  "s": [
+   34
+  ],
+  "p": [
+   58
+  ],
+  "q": [
+   "**What is the mechanism of glucocorticoids, including the synthetics? They have the cholesterol backbone, so they're lipids and can pass through the lipid bilayer. They bind intracellular glucocorticoid receptors, which then translocate into the nucleus, where they upregulate anti-inflammatory genes and downregulate pro-inflammatory genes.**"
+  ]
+ },
+ "phys_at_d1_23": {
+  "s": [
+   32
+  ],
+  "p": [
+   49,
+   48
+  ],
+  "q": [
+   "The bad: **weight gain; health risks such as hypertension and heart disease; insulin resistance and type 2 diabetes; physical change; muscle breakdown; weakened immunity; and mental health effects.**"
+  ]
+ },
+ "phys_at_d1_24": {
+  "s": [
+   36
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The release trigger is the same as for cortisol: ACTH. The same triggers that upregulate cortisol also upregulate these sex hormones.**"
+  ]
+ },
+ "phys_at_d1_25": {
+  "s": [
+   37
+  ],
+  "p": [
+   61
+  ],
+  "q": [
+   "**When DHEA is made, it is often sulfated: a sulfate group is added. Why? DHEA-S, with the sulfate, has a much longer half-life. Plain DHEA doesn't stick around long, about 15 to 30 minutes, but DHEA-S sticks around for 10 to 20 hours, and it binds to albumin. So DHEA-S serves as a long-lasting, much more stable reservoir**"
+  ]
+ },
+ "phys_at_d1_26": {
+  "s": [
+   40
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**A developmental milestone: adrenarche is the structural maturation of the zona reticularis. The zona reticularis doesn't really produce adrenal androgens until around age 6 to 8. Before then it's not doing much, and around 6 to 8 it starts producing these sex hormones. That's called adrenarche. Be familiar with that.**"
+  ]
+ },
+ "phys_at_d1_27": {
+  "s": [
+   38,
+   39
+  ],
+  "p": [
+   64,
+   63,
+   65
+  ],
+  "q": [
+   "**In males, 95% of testosterone comes from the testes and 5% from peripheral tissues after conversion of the adrenal androgen precursors.**",
+   "**These precursors go to peripheral tissues, which have the enzymes to convert them into testosterone and a little estrogen.**",
+   "**Before menopause, circulating estrogen comes mainly from the ovaries; after menopause it comes mainly from peripheral tissues, specifically adipose tissue.**",
+   "**Estrogen is the dominant sex steroid during the reproductive years, but testosterone is an important physiologic regulator throughout female life**"
+  ]
+ },
+ "phys_at_d1_28": {
+  "s": [
+   40
+  ],
+  "p": [
+   66
+  ],
+  "q": [
+   "**bone health (bone formation); anabolism (increased protein synthesis and lean muscle mass); metabolism (insulin sensitivity); erythropoiesis**"
+  ]
+ },
+ "phys_at_d1_29": {
+  "s": [
+   43,
+   44
+  ],
+  "p": [
+   71
+  ],
+  "q": [
+   "**The sympathetic division can directly innervate target tissues, but its preganglionic neurons also synapse directly on the adrenal medulla, where they activate nicotinic receptors, and that activates the medulla to release norepinephrine and epinephrine, mostly epinephrine, into the bloodstream.**"
+  ]
+ },
+ "phys_at_d1_30": {
+  "s": [
+   44
+  ],
+  "p": [
+   72,
+   73
+  ],
+  "q": [
+   "**A totally different pathway: no steroidogenesis. We start with tyrosine, the amino acid.**",
+   "**It's a non-essential amino acid: we get it from our diet and our body also makes it.**",
+   "**The first enzymes are stimulated by the sympathetic nervous system, and norepinephrine is formed. The conversion of norepinephrine to epinephrine is stimulated by cortisol: cortisol made in the cortex comes through the circulation to the medulla and stimulates epinephrine formation by stimulating the activity of the enzyme PNMT.**",
+   "Once epinephrine is made, it's taken up into granules and exocytosed"
+  ]
+ },
+ "phys_at_d1_31": {
+  "s": [
+   44
+  ],
+  "p": [
+   74
+  ],
+  "q": [
+   "**How does the adrenal gland decide to release norepinephrine or epinephrine? Two ways. First, there are different types of chromaffin cells: 80% of chromaffin cells in the medulla have PNMT and 20% do not. That's why 80% of what the adrenal medulla releases is epinephrine and 20% is norepinephrine. Second, there are different neural signaling pathways to the different chromaffin cell subtypes**"
+  ]
+ },
+ "phys_at_d1_32": {
+  "s": [
+   12
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "**Some of the cortical hormones, particularly cortisol from the zona fasciculata, are carried down to the medulla, where they affect the production of catecholamines**"
+  ]
+ },
+ "phys_at_d1_33": {
+  "s": [
+   45,
+   46
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**α₁ is related to constriction of blood vessels. β₁ increases heart rate and stroke volume, increases renin release from the kidneys, and raises blood pressure. β₂ is a dilator: it relaxes smooth muscle, whether in the cardiovascular system, which affects blood pressure, or in the respiratory tree, which helps respiration.**"
+  ]
+ },
+ "phys_at_d1_34": {
+  "s": [
+   46
+  ],
+  "p": [
+   76
+  ],
+  "q": [
+   "**the lungs: bronchiole dilation improves respiration; the heart: increased heart rate and contractility; vascular smooth muscle constricts or dilates; the GI tract: digestion is inhibited; the liver: increased gluconeogenesis**",
+   "**adipose tissue: lipolysis, raising fatty acids.**"
+  ]
+ },
+ "phys_at_d1_35": {
+  "s": [
+   43
+  ],
+  "p": [
+   71
+  ],
+  "q": [
+   "**So you get a double whammy: target tissues are directly innervated by the sympathetic nervous system and also reached through the circulation.**"
+  ]
+ },
+ "phys_at_d1_36": {
+  "s": [
+   48
+  ],
+  "p": [
+   78,
+   79,
+   80,
+   81
+  ],
+  "q": [
+   "**Cushing syndrome: way too much cortisol, usually caused by a pituitary or adrenal tumor.**",
+   "**Addison's disease: Cushing's is too much cortisol; with Addison's you've got to add more, because there's not enough. Not enough cortisol, aldosterone and androgens. It's usually caused by autoimmune destruction of the adrenal glands.**",
+   "**Targeting the medulla is pheochromocytoma: too much norepinephrine and epinephrine, caused by an adrenal medulla tumor.**",
+   "**Primary hyperaldosteronism, Conn syndrome, usually an adenoma: increased aldosterone caused by a problem in the adrenal gland itself.**"
+  ]
+ },
+ "phys_at_d1_37": {
+  "s": [
+   48
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**Secondary hyperaldosteronism is not really a problem with the adrenal gland: something outside it causes the gland to produce too much aldosterone. An example is renal artery stenosis: the vessels into the kidney are narrowed, the kidney senses reduced perfusion, angiotensin II gets turned on too much, and you get too much aldosterone.**"
+  ]
+ },
+ "phys_at_d1_38": {
+  "s": [
+   49
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**So be familiar with 21-hydroxylase deficiency: low aldosterone, low cortisol, high androgens, which leads to abnormal, very early puberty and ambiguous genitalia in females.**"
+  ]
+ },
+ "phys_at_d1_39": {
+  "s": [
+   50
+  ],
+  "p": [
+   85
+  ],
+  "q": [
+   "**What to know: low aldosterone, low cortisol, high androgens and high 11-deoxycorticosterone. Know that.**"
+  ]
+ },
+ "phys_at_d1_40": {
+  "s": [
+   61
+  ],
+  "p": [
+   88
+  ],
+  "q": [
+   "**It's composed of a left and a right lobe and a center branch, the isthmus. It's the only endocrine gland that can be seen and palpated during a routine examination.**"
+  ]
+ },
+ "phys_at_d1_41": {
+  "s": [
+   62,
+   68
+  ],
+  "p": [
+   90,
+   100
+  ],
+  "q": [
+   "**Magnify one follicle and you'll see a center area called the colloid, where the thyroid hormones are made and stored, surrounded by the follicular cells.**"
+  ]
+ },
+ "phys_at_d1_42": {
+  "s": [
+   65,
+   66,
+   67
+  ],
+  "p": [
+   94,
+   96
+  ],
+  "q": [
+   "**Thyroxine, or T4, is called T4 because it has four iodine groups attached.**",
+   "**Another deiodinase, type 3, makes reverse T3. Reverse T3 is an inactive form, a byproduct of making thyroid hormones**",
+   "**T3 is the one most responsible for the biological activity in your body.**",
+   "**The thyroid gland makes and stores more T4 than T3, usually in a ratio of about 10 to 1 in healthy individuals**"
+  ]
+ },
+ "phys_at_d1_43": {
+  "s": [
+   67
+  ],
+  "p": [
+   96
+  ],
+  "q": [
+   "**Why does T3 have more biological activity? Because it is the one that binds the thyroid hormone receptor in cells: it has a higher affinity for the receptor than T4.**"
+  ]
+ },
+ "phys_at_d1_44": {
+  "s": [
+   66
+  ],
+  "p": [
+   95
+  ],
+  "q": [
+   "**People who have had their thyroid gland removed, for cancer or something else, still have normal levels of thyroid hormone if they take oral T4, because the T4 is converted to T3 in the peripheral tissues**"
+  ]
+ },
+ "phys_at_d1_45": {
+  "s": [
+   68,
+   69
+  ],
+  "p": [
+   98,
+   99
+  ],
+  "q": [
+   "**A specialized cotransporter on the basolateral membrane of the follicular cells moves the iodide ion into the cell**",
+   "**In the colloid, the follicular cells also secrete thyroglobulin, which acts as the backbone structure for building the thyroid hormones.**",
+   "**When the hormones are built, iodide is oxidized to iodine and attached to the thyroglobulin.**"
+  ]
+ },
+ "phys_at_d1_46": {
+  "s": [
+   68
+  ],
+  "p": [
+   97
+  ],
+  "q": [
+   "**the excess is rapidly excreted by the kidneys.**"
+  ]
+ },
+ "phys_at_d1_47": {
+  "s": [
+   68,
+   69
+  ],
+  "p": [
+   100
+  ],
+  "q": [
+   "**They're not stored as free hormones; they're stored on the thyroglobulin molecule. That's why thyroglobulin is so important.**"
+  ]
+ },
+ "phys_at_d1_48": {
+  "s": [
+   70
+  ],
+  "p": [
+   101,
+   102
+  ],
+  "q": [
+   "**Over 99% of T4 and T3 is bound to plasma proteins, which is why it's very difficult to measure free hormone**",
+   "**Binding prolongs their half-life. T4 has a half-life of about 8 days, and T3 about 1 day.**",
+   "**These binding proteins are made by the liver. Binding stabilizes the hormones, increases their half-life, and creates a large buffering pool.**",
+   "**Once released into the circulation, they're immediately bound to plasma proteins: thyroxine-binding globulin (TBG), albumin and transthyretin.**"
+  ]
+ },
+ "phys_at_d1_49": {
+  "s": [
+   70
+  ],
+  "p": [
+   102
+  ],
+  "q": [
+   "**For example, TBG can be elevated in pregnancy or with oral estrogen therapy, drug use or hepatitis, and decreased in nephrotic syndrome. Yet the levels of free T4 and free T3 remain the same**"
+  ]
+ },
+ "phys_at_d1_50": {
+  "s": [
+   71
+  ],
+  "p": [
+   103
+  ],
+  "q": [
+   "**T4 and T3 enter the cell through transporters. T3 has the high affinity for the receptor; it binds the receptor on DNA, usually as a heterodimer with the retinoid X receptor (RXR), and once bound it activates transcription of genes.**"
+  ]
+ },
+ "phys_at_d1_51": {
+  "s": [
+   73
+  ],
+  "p": [
+   105,
+   107
+  ],
+  "q": [
+   "**Thyroid hormones increase the number and activity of mitochondria in cells, and they increase active ion transport through membranes.**",
+   "**One of their main functions is to set the basal metabolic rate, which we see through heat production and oxygen consumption.**",
+   "**With increased thyroid hormone, cholesterol and triglyceride levels fall, because lipolysis outpaces lipogenesis. The opposite occurs in hypothyroidism: more lipogenesis than lipolysis.**"
+  ]
+ },
+ "phys_at_d1_52": {
+  "s": [
+   73
+  ],
+  "p": [
+   106
+  ],
+  "q": [
+   "**With too much thyroid hormone, the balance tips toward proteolysis, so over time you see a net loss of muscle.**"
+  ]
+ },
+ "phys_at_d1_53": {
+  "s": [
+   74,
+   75
+  ],
+  "p": [
+   109
+  ],
+  "q": [
+   "**With increased T3 and T4, the heart beats harder and stronger, and over time the patient develops cardiomyopathy.**"
+  ]
+ },
+ "phys_at_d1_54": {
+  "s": [
+   75,
+   76,
+   73
+  ],
+  "p": [
+   111,
+   113,
+   107
+  ],
+  "q": [
+   "**The opposite occurs in the hypothyroid patient. Instead of heat, they say they're freezing**",
+   "**Another sign is weight gain right away; that's one of the first symptoms.**",
+   "**Thyroid hormones also affect the nervous system. Hyperthyroidism can cause extreme nervousness, worry and even paranoia. With increased thyroid hormone, a patient can feel constantly tired, because they have difficulty sleeping. The opposite occurs in hypothyroidism: the patient is usually very lethargic, sleeping up to 12 to 14 hours a day, groggy, sometimes with poor memory.**",
+   "**With increased thyroid hormone, cholesterol and triglyceride levels fall, because lipolysis outpaces lipogenesis. The opposite occurs in hypothyroidism: more lipogenesis than lipolysis.**"
+  ]
+ },
+ "phys_at_d1_55": {
+  "s": [
+   77,
+   78
+  ],
+  "p": [
+   114
+  ],
+  "q": [
+   "**If you don't get that mineral, you develop a deficiency, and that deficiency is called cretinism. Cretinism is mental deficiency, short stature, delayed motor development, coarse hair, and excessive subcutaneous fat in the abdominal area.**"
+  ]
+ },
+ "phys_at_d1_56": {
+  "s": [
+   79,
+   80
+  ],
+  "p": [
+   116
+  ],
+  "q": [
+   "**Say a hypothyroid child isn't diagnosed until four and a half years of age, and only then starts receiving T4. Their bones start to grow again, so they gain height again, because the long bones haven't fused (that doesn't happen until the teenage years and beyond). What doesn't get back to normal is the development of the brain, the neural tissue.**"
+  ]
+ },
+ "phys_at_d1_57": {
+  "s": [
+   81
+  ],
+  "p": [
+   120
+  ],
+  "q": [
+   "**TRH is a tripeptide, released by the hypothalamus, and it travels to the pituitary. You'll never find it in the circulation, because it's only in the brain.**",
+   "**The TSH receptor is on the thyroid follicular cells. TSH from the pituitary is in the bloodstream, because it has to travel to the thyroid gland, so we use it to measure thyroid activity.**"
+  ]
+ },
+ "phys_at_d1_58": {
+  "s": [
+   81,
+   82
+  ],
+  "p": [
+   119,
+   120
+  ],
+  "q": [
+   "**The pituitary regulates thyroid hormones through TSH, thyroid-stimulating hormone. The hypothalamus stimulates the release of TSH with thyrotropin-releasing hormone, TRH. And T3 and T4 levels provide feedback to both the hypothalamus and the pituitary.**",
+   "**The TSH receptor is on the thyroid follicular cells. TSH from the pituitary is in the bloodstream, because it has to travel to the thyroid gland, so we use it to measure thyroid activity.**",
+   "**TSH increases iodine trapping.**"
+  ]
+ },
+ "phys_at_d1_59": {
+  "s": [
+   83,
+   63
+  ],
+  "p": [
+   123,
+   91
+  ],
+  "q": [
+   "**With iodine deficiency you get goiter formation. You're not making enough thyroid hormone, so the pituitary makes more TSH, and that causes growth of the thyroid gland**"
+  ]
+ },
+ "phys_at_d1_60": {
+  "s": [
+   84
+  ],
+  "p": [
+   127
+  ],
+  "q": [
+   "**These individuals show signs of hypothyroidism. They'll have high TSH, because the pituitary is trying to respond, saying \"make more thyroid hormone, please,\" but lower levels of T4 and T3. And you'll see TPO and/or thyroglobulin antibodies in the blood**"
+  ]
+ },
+ "phys_at_d1_61": {
+  "s": [
+   85
+  ],
+  "p": [
+   128
+  ],
+  "q": [
+   "**The other disease we see often is Graves disease, which is hyperthyroidism. It's due to B lymphocytes making antibodies that bind the TSH receptor.**"
+  ]
+ },
+ "phys_at_d1_62": {
+  "s": [
+   84
+  ],
+  "p": [
+   126
+  ],
+  "q": [
+   "**The most common hypothyroidism in the United States today is Hashimoto thyroiditis. It's an abnormal autoimmune response in which the body makes antibodies to TPO and/or thyroglobulin, and over time the antibodies slowly destroy thyroid function.**"
+  ]
+ },
+ "phys_at_d1_63": {
+  "s": [
+   83
+  ],
+  "p": [
+   124,
+   125
+  ],
+  "q": [
+   "**because many of them are on lithium.**",
+   "**There are several causes: radiation therapy for a cancer in the neck, thyroid surgery, viral infections, and medicines such as lithium and interferon**"
+  ]
+ },
+ "phys_at_d1_64": {
+  "s": [
+   88,
+   89
+  ],
+  "p": [
+   131,
+   132
+  ],
+  "q": [
+   "**The patient may have an anterior open bite, thick lips and mouth breathing; a large tongue (macroglossia), inflammation of the tongue (glossitis), and a salty or metal taste. The enamel shows hypoplasia, because the enamel didn't develop properly**",
+   "**You'll see salivary gland enlargement; very poor periodontal health, with delayed bone resorption, altered tooth morphology and delayed wound healing**",
+   "**And you might see an undersized or small jaw (micrognathia), because hypothyroidism affects bone development**"
+  ]
+ },
+ "phys_at_d1_65": {
+  "s": [
+   89
+  ],
+  "p": [
+   132
+  ],
+  "q": [
+   "**They're more susceptible to caries and periodontal disease. They may show burning mouth syndrome. They'll have accelerated dental eruption**"
+  ]
+ },
+ "phys_at_d2_01": {
+  "s": [
+   12,
+   44
+  ],
+  "p": [
+   13,
+   73
+  ],
+  "q": [
+   "**Some of the cortical hormones, particularly cortisol from the zona fasciculata, are carried down to the medulla, where they affect the production of catecholamines**",
+   "**The first enzymes are stimulated by the sympathetic nervous system, and norepinephrine is formed. The conversion of norepinephrine to epinephrine is stimulated by cortisol: cortisol made in the cortex comes through the circulation to the medulla and stimulates epinephrine formation by stimulating the activity of the enzyme PNMT.**"
+  ]
+ },
+ "phys_at_d2_02a": {
+  "s": [
+   15,
+   23
+  ],
+  "p": [
+   23,
+   22,
+   34
+  ],
+  "q": [
+   "**It increases uptake of LDL through the LDL receptors. It increases cholesterol esterase, to break cholesterol esters down into cholesterol. It increases StAR, steroidogenic acute regulatory protein, which shuttles cholesterol into the mitochondria. And PKA directly increases all the steroidogenesis enzymes needed to produce the hormone end products from cholesterol.**",
+   "**The cholesterol goes into the mitochondria, where steroidogenesis starts.**"
+  ]
+ },
+ "phys_at_d2_02b": {
+  "s": [
+   15,
+   23
+  ],
+  "p": [
+   21,
+   34,
+   35
+  ],
+  "q": [
+   "**The cortical cells have a receptor, the melanocortin 2 receptor, MC2R. ACTH activates MC2R, which activates adenylyl cyclase, which converts ATP to cyclic AMP, and that activates protein kinase A, PKA.**",
+   "**It doesn't need ACTH to upregulate aldosterone.**",
+   "**That opens calcium channels in the membrane; calcium comes in and activates kinases, and the kinases stimulate the steroidogenic enzymes and StAR**"
+  ]
+ },
+ "phys_at_d2_03a": {
+  "s": [
+   23,
+   22
+  ],
+  "p": [
+   34,
+   33
+  ],
+  "q": [
+   "**Potassium is a primary, independent regulator of aldosterone.**",
+   "**the liver makes angiotensinogen, which is always circulating. When the kidneys are signaled, they increase the proteolytic enzyme renin, which cleaves angiotensinogen to angiotensin I, and ACE in the endothelium forms angiotensin II.**"
+  ]
+ },
+ "phys_at_d2_03b": {
+  "s": [
+   22,
+   24
+  ],
+  "p": [
+   32,
+   33,
+   36
+  ],
+  "q": [
+   "**Angiotensin II is the major regulator of aldosterone. It increases the steroidogenesis enzymes and StAR, so it helps transform cholesterol into aldosterone and provides the cholesterol substrate.**",
+   "**ACTH is only a minor, acute, transient upregulator of the aldosterone steroidogenesis enzymes and StAR.**"
+  ]
+ },
+ "phys_at_d2_04": {
+  "s": [
+   23
+  ],
+  "p": [
+   35,
+   34
+  ],
+  "q": [
+   "**It depolarizes the cells.**",
+   "**That opens calcium channels in the membrane; calcium comes in and activates kinases, and the kinases stimulate the steroidogenic enzymes and StAR**"
+  ]
+ },
+ "phys_at_d2_05a": {
+  "s": [
+   22
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**the liver makes angiotensinogen, which is always circulating. When the kidneys are signaled, they increase the proteolytic enzyme renin, which cleaves angiotensinogen to angiotensin I, and ACE in the endothelium forms angiotensin II.**"
+  ]
+ },
+ "phys_at_d2_05b": {
+  "s": [
+   48,
+   22
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**Secondary hyperaldosteronism is not really a problem with the adrenal gland: something outside it causes the gland to produce too much aldosterone. An example is renal artery stenosis: the vessels into the kidney are narrowed, the kidney senses reduced perfusion, angiotensin II gets turned on too much, and you get too much aldosterone.**"
+  ]
+ },
+ "phys_at_d2_06": {
+  "s": [
+   27,
+   11
+  ],
+  "p": [
+   40,
+   8
+  ],
+  "q": [
+   "**Aldosterone works in the distal tubule and the collecting duct; that's where it increases sodium reabsorption and potassium excretion. By increasing sodium reabsorption, and water follows, it affects blood volume and blood pressure.**"
+  ]
+ },
+ "phys_at_d2_07a": {
+  "s": [
+   29,
+   14
+  ],
+  "p": [
+   43,
+   19
+  ],
+  "q": [
+   "**Cortisol parallels ACTH, but not exactly, because ACTH has a pulsatile behavior. Why? Because of the feedback of cortisol. As cortisol goes up, its negative feedback on the pituitary lowers ACTH release, so ACTH dips, then rises again**"
+  ]
+ },
+ "phys_at_d2_07b": {
+  "s": [
+   29,
+   48
+  ],
+  "p": [
+   43,
+   79,
+   19
+  ],
+  "q": [
+   "**Cortisol is a regulator: high levels inhibit ACTH release.**",
+   "**Addison's disease: Cushing's is too much cortisol; with Addison's you've got to add more, because there's not enough. Not enough cortisol, aldosterone and androgens. It's usually caused by autoimmune destruction of the adrenal glands.**"
+  ]
+ },
+ "phys_at_d2_08": {
+  "s": [
+   31
+  ],
+  "p": [
+   47,
+   46
+  ],
+  "q": [
+   "**by increasing glucose, fatty acids and amino acids, it starts mobilizing what the body needs for repair.**"
+  ]
+ },
+ "phys_at_d2_09a": {
+  "s": [
+   33,
+   34
+  ],
+  "p": [
+   51,
+   57
+  ],
+  "q": [
+   "**It stimulates hepatic gluconeogenesis, so it increases glucose generation, and it inhibits glucose from being taken up, so glucose stays in the circulation**",
+   "Prednisone is given a lot to cut down inflammation. It's a steroid, it's really powerful, and it does the same thing as cortisol."
+  ]
+ },
+ "phys_at_d2_09b": {
+  "s": [
+   33
+  ],
+  "p": [
+   55,
+   51
+  ],
+  "q": [
+   "**It stimulates proteolysis and protein catabolism to liberate amino acids, and in the central nervous system it plays a role in circadian rhythm.**"
+  ]
+ },
+ "phys_at_d2_10": {
+  "s": [
+   33
+  ],
+  "p": [
+   54
+  ],
+  "q": [
+   "**It inhibits osteoblast function, reducing bone formation, and increases bone resorption by indirectly stimulating osteoclast activity.**"
+  ]
+ },
+ "phys_at_d2_11": {
+  "s": [
+   34,
+   15
+  ],
+  "p": [
+   58,
+   21
+  ],
+  "q": [
+   "**What is the mechanism of glucocorticoids, including the synthetics? They have the cholesterol backbone, so they're lipids and can pass through the lipid bilayer. They bind intracellular glucocorticoid receptors, which then translocate into the nucleus, where they upregulate anti-inflammatory genes and downregulate pro-inflammatory genes.**",
+   "**The cortical cells have a receptor, the melanocortin 2 receptor, MC2R. ACTH activates MC2R, which activates adenylyl cyclase, which converts ATP to cyclic AMP, and that activates protein kinase A, PKA.**"
+  ]
+ },
+ "phys_at_d2_12": {
+  "s": [
+   33,
+   34,
+   48
+  ],
+  "p": [
+   53,
+   58,
+   78
+  ],
+  "q": [
+   "**In the cardiovascular system, it upregulates α₁-adrenergic receptors. α₁ receptors are related to vasoconstriction.**",
+   "**It can also indirectly activate the renin-angiotensin system, increasing angiotensin II.**",
+   "**some of these have a little mineralocorticoid activity, particularly cortisol. That's not its main function, but it does have some.**"
+  ]
+ },
+ "phys_at_d2_13": {
+  "s": [
+   40,
+   49
+  ],
+  "p": [
+   67,
+   84
+  ],
+  "q": [
+   "**A developmental milestone: adrenarche is the structural maturation of the zona reticularis. The zona reticularis doesn't really produce adrenal androgens until around age 6 to 8. Before then it's not doing much, and around 6 to 8 it starts producing these sex hormones. That's called adrenarche. Be familiar with that.**",
+   "**So be familiar with 21-hydroxylase deficiency: low aldosterone, low cortisol, high androgens, which leads to abnormal, very early puberty and ambiguous genitalia in females.**"
+  ]
+ },
+ "phys_at_d2_14": {
+  "s": [
+   39
+  ],
+  "p": [
+   65
+  ],
+  "q": [
+   "**Before menopause, circulating estrogen comes mainly from the ovaries; after menopause it comes mainly from peripheral tissues, specifically adipose tissue.**",
+   "**The adrenal gland releases the same precursors (DHEA, DHEA-S as the reservoir, androstenedione, very little testosterone), and they go to the same peripheral tissues, which make estrogen and testosterone.**"
+  ]
+ },
+ "phys_at_d2_15a": {
+  "s": [
+   36
+  ],
+  "p": [
+   59,
+   17
+  ],
+  "q": [
+   "**The release trigger is the same as for cortisol: ACTH. The same triggers that upregulate cortisol also upregulate these sex hormones.**"
+  ]
+ },
+ "phys_at_d2_15b": {
+  "s": [
+   36,
+   13
+  ],
+  "p": [
+   59,
+   17
+  ],
+  "q": [
+   "**cortisol loops back around with an inhibitory effect.**",
+   "**For aldosterone, ACTH is just a minor, transient, acute regulator, but it is the main regulator of cortisol and the sex androgens.**"
+  ]
+ },
+ "phys_at_d2_16": {
+  "s": [
+   44,
+   13
+  ],
+  "p": [
+   73,
+   79
+  ],
+  "q": [
+   "**So the sympathetic nervous system drives most of the pathway, except epinephrine generation, which cortisol stimulates by upregulating PNMT.**"
+  ]
+ },
+ "phys_at_d2_17": {
+  "s": [
+   43,
+   44
+  ],
+  "p": [
+   71
+  ],
+  "q": [
+   "**The sympathetic division can directly innervate target tissues, but its preganglionic neurons also synapse directly on the adrenal medulla, where they activate nicotinic receptors, and that activates the medulla to release norepinephrine and epinephrine, mostly epinephrine, into the bloodstream.**",
+   "**So you get a double whammy: target tissues are directly innervated by the sympathetic nervous system and also reached through the circulation.**"
+  ]
+ },
+ "phys_at_d2_18": {
+  "s": [
+   45,
+   46
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**So the effect of norepinephrine or epinephrine depends on which adrenergic receptor is activated, and different regions of the body have different adrenergic receptors.**"
+  ]
+ },
+ "phys_at_d2_19": {
+  "s": [
+   46
+  ],
+  "p": [
+   76,
+   75
+  ],
+  "q": [
+   "**the lungs: bronchiole dilation improves respiration; the heart: increased heart rate and contractility; vascular smooth muscle constricts or dilates; the GI tract: digestion is inhibited; the liver: increased gluconeogenesis**"
+  ]
+ },
+ "phys_at_d2_20a": {
+  "s": [
+   49,
+   18
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**If 21-hydroxylase is knocked out, we don't produce aldosterone: low aldosterone. It's also in this part of the pathway in the fasciculata, so we also don't produce cortisol. All those precursors get shunted over: they enter the circulation, go on to the zona reticularis, and we get overproduction of the sex hormones.**"
+  ]
+ },
+ "phys_at_d2_20b": {
+  "s": [
+   50,
+   18
+  ],
+  "p": [
+   85
+  ],
+  "q": [
+   "**But here's the catch: the block backs up the pathway, intermediates such as pregnenolone and progesterone increase, and 11-deoxycorticosterone increases. That molecule has some mineralocorticoid activity.**"
+  ]
+ },
+ "phys_at_d2_21": {
+  "s": [
+   48
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**Secondary hyperaldosteronism is not really a problem with the adrenal gland: something outside it causes the gland to produce too much aldosterone. An example is renal artery stenosis: the vessels into the kidney are narrowed, the kidney senses reduced perfusion, angiotensin II gets turned on too much, and you get too much aldosterone.**"
+  ]
+ },
+ "phys_at_d2_22a": {
+  "s": [
+   48
+  ],
+  "p": [
+   79
+  ],
+  "q": [
+   "**Addison's disease: Cushing's is too much cortisol; with Addison's you've got to add more, because there's not enough. Not enough cortisol, aldosterone and androgens. It's usually caused by autoimmune destruction of the adrenal glands.**"
+  ]
+ },
+ "phys_at_d2_22b": {
+  "s": [
+   48
+  ],
+  "p": [
+   78
+  ],
+  "q": [
+   "**Cushing syndrome: way too much cortisol, usually caused by a pituitary or adrenal tumor.**"
+  ]
+ },
+ "phys_at_d2_23": {
+  "s": [
+   72,
+   71
+  ],
+  "p": [
+   104
+  ],
+  "q": [
+   "**In a cell with very low deiodinase, T4 isn't converted to T3, so there's no binding or activity of the heterodimer on the gene and no transcription. In a cell with high deiodinase activity, T4 is converted to T3, and it is T3 that binds the receptor-RXR heterodimer complex and turns on gene transcription.**"
+  ]
+ },
+ "phys_at_d2_24a": {
+  "s": [
+   69,
+   84
+  ],
+  "p": [
+   99,
+   126
+  ],
+  "q": [
+   "**You need thyroglobulin as the backbone: the hormones are actually constructed on it. On thyroglobulin, iodination occurs with thyroid peroxidase (TPO) helping, then coupling**",
+   "**The most common hypothyroidism in the United States today is Hashimoto thyroiditis. It's an abnormal autoimmune response in which the body makes antibodies to TPO and/or thyroglobulin, and over time the antibodies slowly destroy thyroid function.**"
+  ]
+ },
+ "phys_at_d2_24b": {
+  "s": [
+   68,
+   69,
+   83
+  ],
+  "p": [
+   98,
+   125
+  ],
+  "q": [
+   "**It leaves on the other side through an anion exchanger [slide: pendrin] into the colloid.**",
+   "**Congenital defects also occur, in the transporter, the TPO enzyme, thyroglobulin, or the pendrin gene**"
+  ]
+ },
+ "phys_at_d2_25": {
+  "s": [
+   68,
+   69
+  ],
+  "p": [
+   100
+  ],
+  "q": [
+   "**Your thyroid gland stores a lot of these hormones, about three to four months' worth**"
+  ]
+ },
+ "phys_at_d2_26a": {
+  "s": [
+   79,
+   77
+  ],
+  "p": [
+   116,
+   115
+  ],
+  "q": [
+   "**Say a hypothyroid child isn't diagnosed until four and a half years of age, and only then starts receiving T4. Their bones start to grow again, so they gain height again, because the long bones haven't fused (that doesn't happen until the teenage years and beyond). What doesn't get back to normal is the development of the brain, the neural tissue.**"
+  ]
+ },
+ "phys_at_d2_26b": {
+  "s": [
+   79
+  ],
+  "p": [
+   116
+  ],
+  "q": [
+   "**That's why in the United States today, when a baby is born, one of the first things we do is a blood test to make sure the thyroid gland is functioning properly; if the baby doesn't have proper thyroid levels, we immediately put the child on supplemental T4.**"
+  ]
+ },
+ "phys_at_d2_27": {
+  "s": [
+   74,
+   75
+  ],
+  "p": [
+   109,
+   110
+  ],
+  "q": [
+   "**Heat production and CO₂ rise because the metabolic rate is up, and systemic vascular resistance and diastolic blood pressure fall. But overall it affects the heart: heart rate and cardiac output increase.**"
+  ]
+ },
+ "phys_at_d2_28a": {
+  "s": [
+   73,
+   75
+  ],
+  "p": [
+   108,
+   107,
+   110
+  ],
+  "q": [
+   "**Together these set the basal metabolic rate. With high T3, glucose production, protein synthesis and degradation, lipogenesis and lipolysis are all accelerated, more so lipolysis and protein degradation, and all this activity increases oxygen consumption.**",
+   "**With increased thyroid hormone, cholesterol and triglyceride levels fall, because lipolysis outpaces lipogenesis. The opposite occurs in hypothyroidism: more lipogenesis than lipolysis.**"
+  ]
+ },
+ "phys_at_d2_28b": {
+  "s": [
+   73,
+   75
+  ],
+  "p": [
+   107,
+   111
+  ],
+  "q": [
+   "**With increased thyroid hormone, cholesterol and triglyceride levels fall, because lipolysis outpaces lipogenesis. The opposite occurs in hypothyroidism: more lipogenesis than lipolysis.**",
+   "**Another sign is weight gain right away; that's one of the first symptoms.**"
+  ]
+ },
+ "phys_at_d2_29a": {
+  "s": [
+   85,
+   82
+  ],
+  "p": [
+   129,
+   122
+  ],
+  "q": [
+   "**Their blood tests show high thyroid hormone but low TSH. TSH is so low because the antibodies are binding the receptors, so the pituitary says, \"I don't need to make more TSH, you're already getting the response.\" It's acting on that feedback loop from the pituitary.**",
+   "**The hypothalamus secretes TRH, which tells the pituitary to make TSH. TSH tells the thyroid gland to make the hormones: it binds its receptor on the follicular cells, and the follicular cells make T4 and T3. These go out to the peripheral tissues, where T4 is converted to T3, and if there's enough, T4 and T3 in the bloodstream feed back to the hypothalamus and the pituitary to regulate how much the thyroid produces.**"
+  ]
+ },
+ "phys_at_d2_29b": {
+  "s": [
+   84,
+   82
+  ],
+  "p": [
+   127,
+   122
+  ],
+  "q": [
+   "**These individuals show signs of hypothyroidism. They'll have high TSH, because the pituitary is trying to respond, saying \"make more thyroid hormone, please,\" but lower levels of T4 and T3. And you'll see TPO and/or thyroglobulin antibodies in the blood**"
+  ]
+ },
+ "phys_at_d2_30": {
+  "s": [
+   84,
+   85
+  ],
+  "p": [
+   127,
+   128
+  ],
+  "q": [
+   "**With it you get increased iodine trapping, increased synthesis and secretion of thyroid hormones, and over time an enlarged thyroid gland, because the antibody keeps binding the TSH receptor telling the cells to make more, and the gland compensates by growing.**"
+  ]
+ },
+ "phys_at_d2_31": {
+  "s": [
+   81,
+   83
+  ],
+  "p": [
+   121,
+   123
+  ],
+  "q": [
+   "**The fancy salts in supermarkets, like pink Himalayan salt, are not iodized, so if you rely only on those you won't get enough iodine.**",
+   "**With iodine deficiency you get goiter formation. You're not making enough thyroid hormone, so the pituitary makes more TSH, and that causes growth of the thyroid gland**"
+  ]
+ },
+ "phys_at_d2_32a": {
+  "s": [
+   84,
+   75
+  ],
+  "p": [
+   127,
+   111
+  ],
+  "q": [
+   "**These individuals show signs of hypothyroidism. They'll have high TSH, because the pituitary is trying to respond, saying \"make more thyroid hormone, please,\" but lower levels of T4 and T3. And you'll see TPO and/or thyroglobulin antibodies in the blood**",
+   "**The opposite occurs in the hypothyroid patient. Instead of heat, they say they're freezing**"
+  ]
+ },
+ "phys_at_d2_32b": {
+  "s": [
+   85,
+   86
+  ],
+  "p": [
+   129
+  ],
+  "q": [
+   "**Their blood tests show high thyroid hormone but low TSH. TSH is so low because the antibodies are binding the receptors, so the pituitary says, \"I don't need to make more TSH, you're already getting the response.\" It's acting on that feedback loop from the pituitary.**"
+  ]
+ },
+ "phys_at_d2_33": {
+  "s": [
+   88,
+   89
+  ],
+  "p": [
+   131,
+   132
+  ],
+  "q": [
+   "**What are the common oral manifestations of hypothyroidism? Remember, everything is slowed down. Think of it as less, less.**",
+   "**What about a patient with hyperthyroidism? Everything is sped up: think of it as aging rapidly.**"
+  ]
+ },
+ "phys_at_d2_34": {
+  "s": [
+   49,
+   18
+  ],
+  "p": [
+   84,
+   83
+  ],
+  "q": [
+   "**So be familiar with 21-hydroxylase deficiency: low aldosterone, low cortisol, high androgens, which leads to abnormal, very early puberty and ambiguous genitalia in females.**"
+  ]
+ },
+ "phys_at_d2_35": {
+  "s": [
+   85,
+   86
+  ],
+  "p": [
+   128,
+   129
+  ],
+  "q": [
+   "**The other disease we see often is Graves disease, which is hyperthyroidism. It's due to B lymphocytes making antibodies that bind the TSH receptor.**",
+   "**Their blood tests show high thyroid hormone but low TSH. TSH is so low because the antibodies are binding the receptors, so the pituitary says, \"I don't need to make more TSH, you're already getting the response.\" It's acting on that feedback loop from the pituitary.**",
+   "**With it you get increased iodine trapping, increased synthesis and secretion of thyroid hormones, and over time an enlarged thyroid gland, because the antibody keeps binding the TSH receptor telling the cells to make more, and the gland compensates by growing.**",
+   "**it's affecting the extracellular matrix proteins in the eyes.**"
+  ]
+ },
+ "phys_at_d2_36": {
+  "s": [
+   68,
+   69
+  ],
+  "p": [
+   99,
+   100,
+   98
+  ],
+  "q": [
+   "**You need thyroglobulin as the backbone: the hormones are actually constructed on it. On thyroglobulin, iodination occurs with thyroid peroxidase (TPO) helping, then coupling**",
+   "**They're not stored as free hormones; they're stored on the thyroglobulin molecule. That's why thyroglobulin is so important.**",
+   "**When the body needs the hormones in the circulation, the follicular cells take up the iodinated thyroglobulin, hydrolyze it and release T4 and T3 into the circulation.**"
+  ]
+ },
+ "phys_at_d2_37": {
+  "s": [
+   49,
+   50
+  ],
+  "p": [
+   84,
+   85
+  ],
+  "q": [
+   "**So be familiar with 21-hydroxylase deficiency: low aldosterone, low cortisol, high androgens, which leads to abnormal, very early puberty and ambiguous genitalia in females.**",
+   "**What to know: low aldosterone, low cortisol, high androgens and high 11-deoxycorticosterone. Know that.**"
+  ]
+ },
+ "phys_at_d2_38": {
+  "s": [
+   23,
+   26
+  ],
+  "p": [
+   34,
+   38
+  ],
+  "q": [
+   "**The main function of aldosterone is to increase sodium reabsorption and potassium excretion in the kidneys**",
+   "**It also affects acid-base transporters, the sodium-hydrogen exchanger and the H⁺-ATPase.**",
+   "**And the effect of hyperkalemia is limited to the zona glomerulosa; it doesn't affect the rest of the adrenal gland.**"
+  ]
+ },
+ "phys_at_d2_39": {
+  "s": [
+   44,
+   45,
+   46
+  ],
+  "p": [
+   74,
+   75
+  ],
+  "q": [
+   "**α₁ is related to constriction of blood vessels. β₁ increases heart rate and stroke volume, increases renin release from the kidneys, and raises blood pressure. β₂ is a dilator: it relaxes smooth muscle, whether in the cardiovascular system, which affects blood pressure, or in the respiratory tree, which helps respiration.**",
+   "**How does the adrenal gland decide to release norepinephrine or epinephrine? Two ways. First, there are different types of chromaffin cells: 80% of chromaffin cells in the medulla have PNMT and 20% do not. That's why 80% of what the adrenal medulla releases is epinephrine and 20% is norepinephrine. Second, there are different neural signaling pathways to the different chromaffin cell subtypes**"
+  ]
+ },
+ "phys_at_d2_40": {
+  "s": [
+   73,
+   74,
+   75
+  ],
+  "p": [
+   106,
+   107,
+   108,
+   109
+  ],
+  "q": [
+   "**Together these set the basal metabolic rate. With high T3, glucose production, protein synthesis and degradation, lipogenesis and lipolysis are all accelerated, more so lipolysis and protein degradation, and all this activity increases oxygen consumption.**",
+   "**With increased thyroid hormone, cholesterol and triglyceride levels fall, because lipolysis outpaces lipogenesis. The opposite occurs in hypothyroidism: more lipogenesis than lipolysis.**",
+   "**With too much thyroid hormone, the balance tips toward proteolysis, so over time you see a net loss of muscle.**",
+   "**Heat production and CO₂ rise because the metabolic rate is up, and systemic vascular resistance and diastolic blood pressure fall. But overall it affects the heart: heart rate and cardiac output increase.**"
+  ]
+ },
+ "phys_at_d2_41": {
+  "s": [
+   81,
+   82
+  ],
+  "p": [
+   119,
+   120
+  ],
+  "q": [
+   "**The pituitary regulates thyroid hormones through TSH, thyroid-stimulating hormone. The hypothalamus stimulates the release of TSH with thyrotropin-releasing hormone, TRH. And T3 and T4 levels provide feedback to both the hypothalamus and the pituitary.**",
+   "**TRH is a tripeptide, released by the hypothalamus, and it travels to the pituitary. You'll never find it in the circulation, because it's only in the brain.**",
+   "**TSH increases iodine trapping.**",
+   "**The TSH receptor is on the thyroid follicular cells. TSH from the pituitary is in the bloodstream, because it has to travel to the thyroid gland, so we use it to measure thyroid activity.**"
+  ]
+ },
+ "phys_at_d3_01a": {
+  "s": [
+   18,
+   49,
+   50
+  ],
+  "p": [
+   84,
+   85
+  ],
+  "q": [
+   "**But here's the catch: the block backs up the pathway, intermediates such as pregnenolone and progesterone increase, and 11-deoxycorticosterone increases. That molecule has some mineralocorticoid activity.**",
+   "**It has about 10% of the mineralocorticoid activity of aldosterone**",
+   "**If 21-hydroxylase is knocked out, we don't produce aldosterone: low aldosterone. It's also in this part of the pathway in the fasciculata, so we also don't produce cortisol. All those precursors get shunted over: they enter the circulation, go on to the zona reticularis, and we get overproduction of the sex hormones.**"
+  ]
+ },
+ "phys_at_d3_01b": {
+  "s": [
+   50
+  ],
+  "p": [
+   85
+  ],
+  "q": [
+   "So there is high mineralocorticoid activity, not through aldosterone, but through 11-deoxycorticosterone."
+  ]
+ },
+ "phys_at_d3_02a": {
+  "s": [
+   14,
+   49
+  ],
+  "p": [
+   19,
+   17,
+   84
+  ],
+  "q": [
+   "**Cortisol is a regulator: high levels inhibit ACTH release.**",
+   "**For aldosterone, ACTH is just a minor, transient, acute regulator, but it is the main regulator of cortisol and the sex androgens.**"
+  ]
+ },
+ "phys_at_d3_02b": {
+  "s": [
+   14,
+   36
+  ],
+  "p": [
+   59,
+   19
+  ],
+  "q": [
+   "and **cortisol loops back around with an inhibitory effect.**",
+   "**The release trigger is the same as for cortisol: ACTH. The same triggers that upregulate cortisol also upregulate these sex hormones.**"
+  ]
+ },
+ "phys_at_d3_03a": {
+  "s": [
+   23,
+   24
+  ],
+  "p": [
+   35
+  ],
+  "q": [
+   "**That opens calcium channels in the membrane; calcium comes in and activates kinases, and the kinases stimulate the steroidogenic enzymes and StAR**"
+  ]
+ },
+ "phys_at_d3_03b": {
+  "s": [
+   23,
+   24
+  ],
+  "p": [
+   34,
+   36
+  ],
+  "q": [
+   "**Potassium is a primary, independent regulator of aldosterone.**",
+   "**It doesn't need ACTH to upregulate aldosterone.**"
+  ]
+ },
+ "phys_at_d3_04a": {
+  "s": [
+   48,
+   26
+  ],
+  "p": [
+   80,
+   33
+  ],
+  "q": [
+   "**Secondary hyperaldosteronism is not really a problem with the adrenal gland: something outside it causes the gland to produce too much aldosterone. An example is renal artery stenosis: the vessels into the kidney are narrowed, the kidney senses reduced perfusion, angiotensin II gets turned on too much, and you get too much aldosterone.**"
+  ]
+ },
+ "phys_at_d3_04b": {
+  "s": [
+   48,
+   26
+  ],
+  "p": [
+   80,
+   33
+  ],
+  "q": [
+   "**Primary hyperaldosteronism, Conn syndrome, usually an adenoma: increased aldosterone caused by a problem in the adrenal gland itself.**",
+   "**Aldosterone has effects elsewhere, but by far its main effect is in the kidneys, on sodium handling: it increases sodium reabsorption and potassium excretion.**"
+  ]
+ },
+ "phys_at_d3_05a": {
+  "s": [
+   48,
+   14
+  ],
+  "p": [
+   78,
+   19
+  ],
+  "q": [
+   "**Cushing syndrome: way too much cortisol, usually caused by a pituitary or adrenal tumor.**",
+   "**Cortisol is a regulator: high levels inhibit ACTH release.**"
+  ]
+ },
+ "phys_at_d3_05b": {
+  "s": [
+   48,
+   15
+  ],
+  "p": [
+   78,
+   15
+  ],
+  "q": [
+   "**Cushing syndrome: way too much cortisol, usually caused by a pituitary or adrenal tumor.**",
+   "**For glucocorticoids, primarily cortisol, it's ACTH and the availability of cholesterol.**"
+  ]
+ },
+ "phys_at_d3_06a": {
+  "s": [
+   48
+  ],
+  "p": [
+   79,
+   38
+  ],
+  "q": [
+   "**Addison's disease: Cushing's is too much cortisol; with Addison's you've got to add more, because there's not enough. Not enough cortisol, aldosterone and androgens. It's usually caused by autoimmune destruction of the adrenal glands.**",
+   "**The main function of aldosterone is to increase sodium reabsorption and potassium excretion in the kidneys**"
+  ]
+ },
+ "phys_at_d3_06b": {
+  "s": [
+   31,
+   48
+  ],
+  "p": [
+   46,
+   79
+  ],
+  "q": [
+   "**It helps the body respond to danger and injury by controlling inflammation and increasing blood glucose, fatty acids and amino acids.**",
+   "**Strictly, it's neither good nor bad, but without it, we die.**"
+  ]
+ },
+ "phys_at_d3_07a": {
+  "s": [
+   33,
+   32
+  ],
+  "p": [
+   52,
+   49
+  ],
+  "q": [
+   "**Its anti-inflammatory effect works by inhibiting NF-κB, a transcription factor that turns on pro-inflammatory cytokines; suppressing it suppresses inflammation. It provides immunosuppression by lowering lymphocytes and eosinophils.**",
+   "**weight gain; health risks such as hypertension and heart disease; insulin resistance and type 2 diabetes; physical change; muscle breakdown; weakened immunity; and mental health effects.**"
+  ]
+ },
+ "phys_at_d3_07b": {
+  "s": [
+   33
+  ],
+  "p": [
+   54,
+   57
+  ],
+  "q": [
+   "**It inhibits osteoblast function, reducing bone formation, and increases bone resorption by indirectly stimulating osteoclast activity.**"
+  ]
+ },
+ "phys_at_d3_08a": {
+  "s": [
+   30
+  ],
+  "p": [
+   45
+  ],
+  "q": [
+   "**Cortisol is released into the blood, but most of it is bound by proteins. About 90% is bound to corticosteroid-binding globulin, CBG, and serves as reserve cortisol. Some is bound to albumin. Only about 3 to 4% is free, and that is the active cortisol.**"
+  ]
+ },
+ "phys_at_d3_08b": {
+  "s": [
+   30
+  ],
+  "p": [
+   45
+  ],
+  "q": [
+   "The protein-bound cortisol serves as a backup reservoir."
+  ]
+ },
+ "phys_at_d3_09a": {
+  "s": [
+   39
+  ],
+  "p": [
+   65
+  ],
+  "q": [
+   "**Before menopause, circulating estrogen comes mainly from the ovaries; after menopause it comes mainly from peripheral tissues, specifically adipose tissue.**",
+   "**The adrenal gland releases the same precursors (DHEA, DHEA-S as the reservoir, androstenedione, very little testosterone), and they go to the same peripheral tissues, which make estrogen and testosterone.**"
+  ]
+ },
+ "phys_at_d3_09b": {
+  "s": [
+   38
+  ],
+  "p": [
+   64
+  ],
+  "q": [
+   "**In males, 95% of testosterone comes from the testes and 5% from peripheral tissues after conversion of the adrenal androgen precursors.**"
+  ]
+ },
+ "phys_at_d3_10a": {
+  "s": [
+   37
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**A developmental milestone: adrenarche is the structural maturation of the zona reticularis. The zona reticularis doesn't really produce adrenal androgens until around age 6 to 8. Before then it's not doing much, and around 6 to 8 it starts producing these sex hormones. That's called adrenarche. Be familiar with that.**"
+  ]
+ },
+ "phys_at_d3_10b": {
+  "s": [
+   37
+  ],
+  "p": [
+   61
+  ],
+  "q": [
+   "**When DHEA is made, it is often sulfated: a sulfate group is added. Why? DHEA-S, with the sulfate, has a much longer half-life. Plain DHEA doesn't stick around long, about 15 to 30 minutes, but DHEA-S sticks around for 10 to 20 hours, and it binds to albumin. So DHEA-S serves as a long-lasting, much more stable reservoir**"
+  ]
+ },
+ "phys_at_d3_11a": {
+  "s": [
+   12,
+   44
+  ],
+  "p": [
+   13,
+   73
+  ],
+  "q": [
+   "**The first enzymes are stimulated by the sympathetic nervous system, and norepinephrine is formed. The conversion of norepinephrine to epinephrine is stimulated by cortisol: cortisol made in the cortex comes through the circulation to the medulla and stimulates epinephrine formation by stimulating the activity of the enzyme PNMT.**",
+   "**Some of the cortical hormones, particularly cortisol from the zona fasciculata, are carried down to the medulla, where they affect the production of catecholamines**"
+  ]
+ },
+ "phys_at_d3_11b": {
+  "s": [
+   44,
+   48
+  ],
+  "p": [
+   74,
+   81
+  ],
+  "q": [
+   "**How does the adrenal gland decide to release norepinephrine or epinephrine? Two ways. First, there are different types of chromaffin cells: 80% of chromaffin cells in the medulla have PNMT and 20% do not. That's why 80% of what the adrenal medulla releases is epinephrine and 20% is norepinephrine. Second, there are different neural signaling pathways to the different chromaffin cell subtypes**",
+   "**the tumor cells themselves produce the hormone, because they originate from the particular cell type of that region**"
+  ]
+ },
+ "phys_at_d3_12a": {
+  "s": [
+   45,
+   46
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**α₁ is related to constriction of blood vessels. β₁ increases heart rate and stroke volume, increases renin release from the kidneys, and raises blood pressure. β₂ is a dilator: it relaxes smooth muscle, whether in the cardiovascular system, which affects blood pressure, or in the respiratory tree, which helps respiration.**"
+  ]
+ },
+ "phys_at_d3_12b": {
+  "s": [
+   45,
+   46
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**α₁ is related to constriction of blood vessels. β₁ increases heart rate and stroke volume, increases renin release from the kidneys, and raises blood pressure. β₂ is a dilator: it relaxes smooth muscle, whether in the cardiovascular system, which affects blood pressure, or in the respiratory tree, which helps respiration.**",
+   "**So the effect of norepinephrine or epinephrine depends on which adrenergic receptor is activated, and different regions of the body have different adrenergic receptors.**"
+  ]
+ },
+ "phys_at_d3_13a": {
+  "s": [
+   46,
+   48
+  ],
+  "p": [
+   81,
+   76,
+   75
+  ],
+  "q": [
+   "**Targeting the medulla is pheochromocytoma: too much norepinephrine and epinephrine, caused by an adrenal medulla tumor.**",
+   "**the lungs: bronchiole dilation improves respiration; the heart: increased heart rate and contractility; vascular smooth muscle constricts or dilates; the GI tract: digestion is inhibited; the liver: increased gluconeogenesis**"
+  ]
+ },
+ "phys_at_d3_13b": {
+  "s": [
+   48
+  ],
+  "p": [
+   81
+  ],
+  "q": [
+   "Usually in these tumors, the rest of the cortex or medulla isn't producing more"
+  ]
+ },
+ "phys_at_d3_14a": {
+  "s": [
+   65,
+   66
+  ],
+  "p": [
+   94,
+   95
+  ],
+  "q": [
+   "**Reverse T3 has no biological function.**",
+   "**You are not required to know where type 1 or type 2 is found, but you should know that these deiodinases are in peripheral tissues throughout the body, and that type 3 produces reverse T3, which has no biological activity.**"
+  ]
+ },
+ "phys_at_d3_14b": {
+  "s": [
+   66,
+   67,
+   71
+  ],
+  "p": [
+   95,
+   96,
+   104
+  ],
+  "q": [
+   "**People who have had their thyroid gland removed, for cancer or something else, still have normal levels of thyroid hormone if they take oral T4, because the T4 is converted to T3 in the peripheral tissues**",
+   "**In a cell with very low deiodinase, T4 isn't converted to T3, so there's no binding or activity of the heterodimer on the gene and no transcription. In a cell with high deiodinase activity, T4 is converted to T3, and it is T3 that binds the receptor-RXR heterodimer complex and turns on gene transcription.**"
+  ]
+ },
+ "phys_at_d3_15a": {
+  "s": [
+   83
+  ],
+  "p": [
+   124,
+   123,
+   93
+  ],
+  "q": [
+   "**because many of them are on lithium.**",
+   "**With iodine deficiency you get goiter formation. You're not making enough thyroid hormone, so the pituitary makes more TSH, and that causes growth of the thyroid gland**"
+  ]
+ },
+ "phys_at_d3_15b": {
+  "s": [
+   83
+  ],
+  "p": [
+   124,
+   108
+  ],
+  "q": [
+   "**Goiter can also form with excess TSH, as from a pituitary tumor, or with certain drugs**",
+   "**And all that energy is released as heat, so the hyperthyroid patient feels warm, often clammy, sometimes sweating even when it's cold outside.**"
+  ]
+ },
+ "phys_at_d3_16a": {
+  "s": [
+   84
+  ],
+  "p": [
+   126,
+   127
+  ],
+  "q": [
+   "**These individuals show signs of hypothyroidism. They'll have high TSH, because the pituitary is trying to respond, saying \"make more thyroid hormone, please,\" but lower levels of T4 and T3. And you'll see TPO and/or thyroglobulin antibodies in the blood**",
+   "**The most common hypothyroidism in the United States today is Hashimoto thyroiditis. It's an abnormal autoimmune response in which the body makes antibodies to TPO and/or thyroglobulin, and over time the antibodies slowly destroy thyroid function.**"
+  ]
+ },
+ "phys_at_d3_16b": {
+  "s": [
+   85,
+   86
+  ],
+  "p": [
+   129
+  ],
+  "q": [
+   "**Their blood tests show high thyroid hormone but low TSH. TSH is so low because the antibodies are binding the receptors, so the pituitary says, \"I don't need to make more TSH, you're already getting the response.\" It's acting on that feedback loop from the pituitary.**"
+  ]
+ },
+ "phys_at_d3_17a": {
+  "s": [
+   68,
+   69,
+   83
+  ],
+  "p": [
+   98,
+   125,
+   123
+  ],
+  "q": [
+   "**A specialized cotransporter on the basolateral membrane of the follicular cells moves the iodide ion into the cell**",
+   "**Congenital defects also occur, in the transporter, the TPO enzyme, thyroglobulin, or the pendrin gene**"
+  ]
+ },
+ "phys_at_d3_17b": {
+  "s": [
+   68,
+   69
+  ],
+  "p": [
+   99,
+   100
+  ],
+  "q": [
+   "**When the body needs T3 and T4, the cell takes up the whole thyroglobulin complex, cleaves T4 and T3 off it, releases them into the circulation, and the thyroglobulin is reused.**",
+   "**They're not stored as free hormones; they're stored on the thyroglobulin molecule. That's why thyroglobulin is so important.**"
+  ]
+ },
+ "phys_at_d3_18a": {
+  "s": [
+   73,
+   75
+  ],
+  "p": [
+   108,
+   110
+  ],
+  "q": [
+   "**Together these set the basal metabolic rate. With high T3, glucose production, protein synthesis and degradation, lipogenesis and lipolysis are all accelerated, more so lipolysis and protein degradation, and all this activity increases oxygen consumption.**",
+   "**and increases respiration and appetite.**"
+  ]
+ },
+ "phys_at_d3_18b": {
+  "s": [
+   73
+  ],
+  "p": [
+   105,
+   108
+  ],
+  "q": [
+   "**Thyroid hormones increase the number and activity of mitochondria in cells, and they increase active ion transport through membranes.**",
+   "So the patient comes in breathing heavier, because the metabolic rate is up."
+  ]
+ },
+ "phys_at_d3_19a": {
+  "s": [
+   74,
+   75
+  ],
+  "p": [
+   109,
+   100
+  ],
+  "q": [
+   "**With increased T3 and T4, the heart beats harder and stronger, and over time the patient develops cardiomyopathy.**"
+  ]
+ },
+ "phys_at_d3_19b": {
+  "s": [
+   74,
+   75
+  ],
+  "p": [
+   109
+  ],
+  "q": [
+   "**Heat production and CO₂ rise because the metabolic rate is up, and systemic vascular resistance and diastolic blood pressure fall. But overall it affects the heart: heart rate and cardiac output increase.**"
+  ]
+ },
+ "phys_at_d3_20a": {
+  "s": [
+   88
+  ],
+  "p": [
+   131
+  ],
+  "q": [
+   "**What are the common oral manifestations of hypothyroidism? Remember, everything is slowed down. Think of it as less, less.**",
+   "**And you might see an undersized or small jaw (micrognathia), because hypothyroidism affects bone development**"
+  ]
+ },
+ "phys_at_d3_20b": {
+  "s": [
+   89
+  ],
+  "p": [
+   132
+  ],
+  "q": [
+   "**What about a patient with hyperthyroidism? Everything is sped up: think of it as aging rapidly.**",
+   "**They're more susceptible to caries and periodontal disease. They may show burning mouth syndrome. They'll have accelerated dental eruption**"
+  ]
+ },
+ "phys_at_d3_21a": {
+  "s": [
+   70
+  ],
+  "p": [
+   102
+  ],
+  "q": [
+   "**For example, TBG can be elevated in pregnancy or with oral estrogen therapy, drug use or hepatitis, and decreased in nephrotic syndrome. Yet the levels of free T4 and free T3 remain the same**"
+  ],
+  "x": [
+   {
+    "k": "intro-endocrine-hpa",
+    "n": "Intro to Endocrine and Hypothalamus-Pituitary Axis",
+    "s": [
+     25,
+     45
+    ],
+    "p": [
+     59
+    ],
+    "q": [
+     "So **the free concentration can be completely normal: during pregnancy you're euthyroid, normal functioning, while the total levels are off because the binding proteins are off.**"
+    ]
+   }
+  ]
+ },
+ "phys_at_d3_21b": {
+  "s": [
+   70
+  ],
+  "p": [
+   102
+  ],
+  "q": [
+   "**Your body wants to keep thyroid hormone levels constant, stabilized, not fluctuating.**"
+  ]
+ },
+ "phys_at_d3_22a": {
+  "s": [
+   81,
+   83
+  ],
+  "p": [
+   121,
+   123
+  ],
+  "q": [
+   "**The fancy salts in supermarkets, like pink Himalayan salt, are not iodized, so if you rely only on those you won't get enough iodine.**",
+   "**With iodine deficiency you get goiter formation. You're not making enough thyroid hormone, so the pituitary makes more TSH, and that causes growth of the thyroid gland**"
+  ]
+ },
+ "phys_at_d3_22b": {
+  "s": [
+   68
+  ],
+  "p": [
+   97
+  ],
+  "q": [
+   "**the excess is rapidly excreted by the kidneys.**"
+  ]
+ },
+ "phys_atq_01": {
+  "s": [
+   11
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "**In the zona glomerulosa, think about salt handling: mineralocorticoids.**"
+  ]
+ },
+ "phys_atq_02": {
+  "s": [
+   11
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "**In the zona fasciculata, think about sugar handling: glucocorticoids, the primary one being cortisol.**"
+  ]
+ },
+ "phys_atq_03": {
+  "s": [
+   23
+  ],
+  "p": [
+   14,
+   34
+  ],
+  "q": [
+   "**Hyperkalemia also affects it: high potassium increases aldosterone, which helps excrete potassium.**"
+  ]
+ },
+ "phys_atq_04": {
+  "s": [
+   15
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "**The cortical cells have a receptor, the melanocortin 2 receptor, MC2R. ACTH activates MC2R, which activates adenylyl cyclase, which converts ATP to cyclic AMP, and that activates protein kinase A, PKA.**"
+  ]
+ },
+ "phys_atq_05": {
+  "s": [
+   15,
+   16
+  ],
+  "p": [
+   22,
+   23
+  ],
+  "q": [
+   "**It increases uptake of LDL through the LDL receptors. It increases cholesterol esterase, to break cholesterol esters down into cholesterol. It increases StAR, steroidogenic acute regulatory protein, which shuttles cholesterol into the mitochondria. And PKA directly increases all the steroidogenesis enzymes needed to produce the hormone end products from cholesterol.**",
+   "**The hormones are made in the mitochondria and the smooth endoplasmic reticulum**"
+  ]
+ },
+ "phys_atq_06": {
+  "s": [
+   30
+  ],
+  "p": [
+   41
+  ],
+  "q": [
+   "**Cortisol's release trigger is ACTH.**"
+  ]
+ },
+ "phys_atq_07": {
+  "s": [
+   29
+  ],
+  "p": [
+   41,
+   43
+  ],
+  "q": [
+   "**cortisol itself, which has negative feedback: high levels inhibit ACTH**"
+  ]
+ },
+ "phys_atq_08": {
+  "s": [
+   43
+  ],
+  "p": [
+   69
+  ],
+  "q": [
+   "**The main regulator of norepinephrine and epinephrine is the sympathetic nervous system. Cortisol helps regulate epinephrine generation. And where the cortex depended on cholesterol availability, here it's tyrosine.**"
+  ]
+ },
+ "phys_atq_09": {
+  "s": [
+   44
+  ],
+  "p": [
+   73
+  ],
+  "q": [
+   "**So the sympathetic nervous system drives most of the pathway, except epinephrine generation, which cortisol stimulates by upregulating PNMT.**"
+  ]
+ },
+ "phys_atq_10": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   38
+  ],
+  "q": [
+   "**The main function of aldosterone is to increase sodium reabsorption and potassium excretion in the kidneys**"
+  ]
+ },
+ "phys_atq_11": {
+  "s": [
+   33
+  ],
+  "p": [
+   51
+  ],
+  "q": [
+   "**It stimulates hepatic gluconeogenesis, so it increases glucose generation, and it inhibits glucose from being taken up, so glucose stays in the circulation**"
+  ]
+ },
+ "phys_atq_12": {
+  "s": [
+   32,
+   33
+  ],
+  "p": [
+   49,
+   51
+  ],
+  "q": [
+   "**weight gain; health risks such as hypertension and heart disease; insulin resistance and type 2 diabetes; physical change; muscle breakdown; weakened immunity; and mental health effects.**"
+  ]
+ },
+ "phys_atq_13": {
+  "s": [
+   40
+  ],
+  "p": [
+   66
+  ],
+  "q": [
+   "**bone health (bone formation); anabolism (increased protein synthesis and lean muscle mass); metabolism (insulin sensitivity); erythropoiesis**"
+  ]
+ },
+ "phys_atq_14": {
+  "s": [
+   49
+  ],
+  "p": [
+   83,
+   84
+  ],
+  "q": [
+   "**So be familiar with 21-hydroxylase deficiency: low aldosterone, low cortisol, high androgens, which leads to abnormal, very early puberty and ambiguous genitalia in females.**",
+   "**21-hydroxylase deficiency covers 95% of the cases of congenital adrenal hyperplasia. Be familiar with that enzyme. I'm not requiring you to memorize all these enzymes except the ones associated with these diseases.**"
+  ]
+ },
+ "phys_atq_15": {
+  "s": [
+   50
+  ],
+  "p": [
+   85
+  ],
+  "q": [
+   "**What to know: low aldosterone, low cortisol, high androgens and high 11-deoxycorticosterone. Know that.**"
+  ]
+ },
+ "phys_thq_01": {
+  "s": [
+   73
+  ],
+  "p": [
+   105
+  ],
+  "q": [
+   "**One of their main functions is to set the basal metabolic rate, which we see through heat production and oxygen consumption.**"
+  ]
+ },
+ "phys_thq_02": {
+  "s": [
+   85
+  ],
+  "p": [
+   128,
+   129
+  ],
+  "q": [
+   "**Hyperthyroid patients show weight loss, sweating, heat intolerance, a forceful heartbeat, muscle weakness and wasting over time, difficulty concentrating, and changes in skin and hair. They often develop bulging eyes.**"
+  ]
+ },
+ "phys_thq_03": {
+  "s": [
+   81,
+   82
+  ],
+  "p": [
+   119,
+   120
+  ],
+  "q": [
+   "**The pituitary regulates thyroid hormones through TSH, thyroid-stimulating hormone. The hypothalamus stimulates the release of TSH with thyrotropin-releasing hormone, TRH. And T3 and T4 levels provide feedback to both the hypothalamus and the pituitary.**",
+   "**TRH is a tripeptide, released by the hypothalamus, and it travels to the pituitary. You'll never find it in the circulation, because it's only in the brain.**"
+  ]
+ },
+ "phys_thq_04": {
+  "s": [
+   68,
+   69
+  ],
+  "p": [
+   94,
+   99
+  ],
+  "q": [
+   "**You need thyroglobulin as the backbone: the hormones are actually constructed on it. On thyroglobulin, iodination occurs with thyroid peroxidase (TPO) helping, then coupling**",
+   "**All the thyroid hormones are made on the backbone of the amino acid tyrosine.**"
+  ]
+ },
+ "phys_thq_05": {
+  "s": [
+   88
+  ],
+  "p": [
+   131
+  ],
+  "q": [
+   "**And you might see an undersized or small jaw (micrognathia), because hypothyroidism affects bone development**"
+  ]
+ }
+}

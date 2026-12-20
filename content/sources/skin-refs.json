@@ -1,0 +1,1387 @@
+{
+"hist_sk_d1_01": {
+"s": [
+3,
+2
+],
+"p": [
+1,
+2
+],
+"q": [
+"so the skin is also **sensory**",
+"So there's something special about the skin that allows it to be protective and, at the same time, sensory."
+]
+},
+"hist_sk_d1_02": {
+"s": [
+3,
+4
+],
+"p": [
+6,
+7,
+2,
+9
+],
+"q": [
+"**These are the APCs of the skin.**",
+"we'll talk about **melanocytes** as one of the dendritic cells",
+"The skin is a **stratified squamous epithelium**.",
+"Below that you have the **hypodermis**, which is a lot of **adipose tissue**."
+]
+},
+"hist_sk_d1_03": {
+"s": [
+5,
+13,
+17
+],
+"p": [
+10,
+42
+],
+"q": [
+"Exactly right: **the basal layer**. That's because you don't want them exposed to the harsh environment.",
+"**Stratum basale: typically a single layer of cells. It's the niche for stem cells.**"
+]
+},
+"hist_sk_d1_04": {
+"s": [
+13,
+5
+],
+"p": [
+11
+],
+"q": [
+"They have receptors for certain growth factors, and they secrete certain growth factors.",
+"**The special molecular niche of the skin is that basal layer.**"
+]
+},
+"hist_sk_d1_05": {
+"s": [
+4
+],
+"p": [
+9
+],
+"q": [
+"The dermis is where you have a lot of **vasculature**, **nerves**, some of the **sweat glands** and so forth."
+]
+},
+"hist_sk_d1_06": {
+"s": [
+6
+],
+"p": [
+14,
+15
+],
+"q": [
+"**whose surface cells are packed with dense keratin to form a tough, protective outer layer**",
+"**keratin is the major intermediate filament protein of epithelial tissue**"
+]
+},
+"hist_sk_d1_07": {
+"s": [
+7
+],
+"p": [
+18,
+17
+],
+"q": [
+"**The advantage is it retains toughness but can heal quicker.**",
+"the **outer surface is dead cells that lack nuclei**"
+]
+},
+"hist_sk_d1_08": {
+"s": [
+8
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"**In thin skin it's much thinner, and it lacks the stratum lucidum**",
+"**thick skin is thicker and has a stratum lucidum**",
+"**There are no hair follicles in thick skin.**",
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**"
+]
+},
+"hist_sk_d1_09": {
+"s": [
+8
+],
+"p": [
+21
+],
+"q": [
+"**thick skin is the palms of the hands, the soles of the feet, your digits**"
+]
+},
+"hist_sk_d1_10": {
+"s": [
+8
+],
+"p": [
+22,
+77
+],
+"q": [
+"the hair shaft is basically an **invagination of the epidermis**"
+]
+},
+"hist_sk_d1_11": {
+"s": [
+10,
+11,
+9
+],
+"p": [
+24,
+25,
+29
+],
+"q": [
+"On top of that we have about **three layers of cells with dark granules**",
+"The bottom part, right above the stratum granulosum, is called the **stratum lucidum**."
+]
+},
+"hist_sk_d1_12": {
+"s": [
+18,
+10
+],
+"p": [
+27,
+43
+],
+"q": [
+"**the cells shrink, but they're still holding onto each other**",
+"**It's an artifact**"
+]
+},
+"hist_sk_d1_13": {
+"s": [
+19
+],
+"p": [
+44,
+25
+],
+"q": [
+"**The two types of granules are keratohyalin granules and lamellar bodies**"
+]
+},
+"hist_sk_d1_14": {
+"s": [
+10,
+11
+],
+"p": [
+29,
+20
+],
+"q": [
+"I consider it a **transition zone**, and it's really **part of the stratum corneum**."
+]
+},
+"hist_sk_d1_15": {
+"s": [
+9,
+13
+],
+"p": [
+24
+],
+"q": [
+"**The basement membrane is the interface between the epidermis and the underlying dermis.**",
+"if there's a defect in the basement membrane, you can get the **lifting off of the skin**"
+]
+},
+"hist_sk_d1_16": {
+"s": [
+13,
+12,
+14
+],
+"p": [
+33,
+32
+],
+"q": [
+"the **integrins are bound to the laminin, which is attached to collagen type IV**",
+"and the **keratin filaments** attaching to it",
+"it's **only in the basal keratinocytes**"
+]
+},
+"hist_sk_d1_17": {
+"s": [
+12,
+14
+],
+"p": [
+32,
+35
+],
+"q": [
+"The adhesion molecule I want you to focus on is called **desmoglein**.",
+"they basically **anchor together**"
+]
+},
+"hist_sk_d1_18": {
+"s": [
+14,
+12,
+23
+],
+"p": [
+34,
+35,
+51
+],
+"q": [
+"**Desmosomes attach keratinocytes together throughout the epidermis**",
+"There is a **linker protein**, and it binds to a **keratin filament**.",
+"they're **connected by desmosomes**, sometimes called **corneodesmosomes**",
+"**the isoforms of desmoglein differ from the basal to the superficial layers**"
+]
+},
+"hist_sk_d1_19": {
+"s": [
+15,
+16
+],
+"p": [
+37,
+39
+],
+"q": [
+"**desmoglein 3 is more basal, and desmoglein 1 is more superficial**",
+"**desmoglein 3: it's greatest at the basal layer, and it peters out**"
+]
+},
+"hist_sk_d1_20": {
+"s": [
+14
+],
+"p": [
+36
+],
+"q": [
+"**Desmoglein 2 turns out to be a major protein in cardiac tissue**",
+"**if you have a defect in desmoglein 1, you're not necessarily going to have a cardiomyopathy**"
+]
+},
+"hist_sk_d1_21": {
+"s": [
+16
+],
+"p": [
+40
+],
+"q": [
+"**In the oral mucosa, desmoglein 3 appears to be all throughout, and desmoglein 1 is at the superficial end and tapers off.**"
+]
+},
+"hist_sk_d1_22": {
+"s": [
+16,
+15
+],
+"p": [
+39
+],
+"q": [
+"if you **lose desmoglein 1**, the superficial cells are not going to be anchored to each other, and **you get a superficial blister**"
+]
+},
+"hist_sk_d1_23": {
+"s": [
+20,
+19
+],
+"p": [
+45,
+46
+],
+"q": [
+"**Keratohyalin granules are membrane-less granules containing a protein called profilaggrin.**",
+"**during the transition from the stratum granulosum to the stratum corneum, the keratohyalin granules, which contain profilaggrin, break apart, releasing filaggrin to bundle the keratin filaments together**"
+]
+},
+"hist_sk_d1_24": {
+"s": [
+20
+],
+"p": [
+46,
+45
+],
+"q": [
+"**flattening and strengthening the cells to create a strong barrier**",
+"**Filament aggregating protein.**"
+]
+},
+"hist_sk_d1_25": {
+"s": [
+21
+],
+"p": [
+47,
+48
+],
+"q": [
+"These are **membrane-bound** bodies, or granules.",
+"**The lamellar bodies have lipids in them, and they serve as a water barrier.**"
+]
+},
+"hist_sk_d1_26": {
+"s": [
+22
+],
+"p": [
+49
+],
+"q": [
+"**in between them are layers of lipids: that's the mortar**"
+]
+},
+"hist_sk_d1_27": {
+"s": [
+23
+],
+"p": [
+50,
+51
+],
+"q": [
+"**That's because the plasma membrane has undergone a cross-linking, where proteins and lipids are cross-linked together, and it becomes a detergent-resistant shell.**",
+"**the cells don't fall apart in the presence of detergents**"
+]
+},
+"hist_sk_d1_28": {
+"s": [
+23,
+22
+],
+"p": [
+51,
+49,
+17
+],
+"q": [
+"**differentiated dead keratinocytes**",
+"They are **filled with keratin**",
+"sometimes called **corneodesmosomes**",
+"**the bricks are the dead corneocytes: no nuclei, just bundles of keratin**"
+]
+},
+"hist_sk_d1_29": {
+"s": [
+24
+],
+"p": [
+52,
+53
+],
+"q": [
+"**\"dendritic\" doesn't necessarily mean part of the nervous system. It just means the cell has processes that look like a dendritic tree.**"
+]
+},
+"hist_sk_d1_30": {
+"s": [
+25,
+31
+],
+"p": [
+53,
+59
+],
+"q": [
+"**Langerhans cells can be within various layers because they're mobile**"
+]
+},
+"hist_sk_d1_31": {
+"s": [
+27,
+26
+],
+"p": [
+55
+],
+"q": [
+"**inject these melanosomes, pigmented granules, into neighboring keratinocytes**",
+"**forming a cap above the nucleus to protect the DNA**"
+]
+},
+"hist_sk_d1_32": {
+"s": [
+28,
+25
+],
+"p": [
+56
+],
+"q": [
+"**upon movement they release their neurotransmitter to stimulate an afferent axon**"
+]
+},
+"hist_sk_d1_33": {
+"s": [
+30,
+29,
+31
+],
+"p": [
+57,
+58
+],
+"q": [
+"**migrate into the dermis and get into the lymphatic system, and go to a lymph node**",
+"**activate a T-cell response**"
+]
+},
+"hist_sk_d1_34": {
+"s": [
+32,
+31,
+30
+],
+"p": [
+59,
+57,
+56
+],
+"q": [
+"one is called **CD1a**",
+"**they look like tennis rackets**"
+]
+},
+"hist_sk_d1_35": {
+"s": [
+34
+],
+"p": [
+63,
+61,
+62
+],
+"q": [
+"**The papillary layer is the most superficial layer, more of a loose connective tissue**",
+"**B prime has much finer collagen**",
+"it looks like **the dermis is encroaching into the epidermis**"
+]
+},
+"hist_sk_d1_36": {
+"s": [
+34
+],
+"p": [
+63
+],
+"q": [
+"**The reticular layer has much thicker collagen fibers: type I collagen, and also elastic fibers to give elasticity to the skin.**"
+]
+},
+"hist_sk_d1_37": {
+"s": [
+36
+],
+"p": [
+66,
+68
+],
+"q": [
+"Here a **myelinated axon loses its myelin sheath** and goes in, and it's **surrounded by a capsule**."
+]
+},
+"hist_sk_d1_38": {
+"s": [
+36
+],
+"p": [
+66
+],
+"q": [
+"**when you move your skin, you're tugging on that capsule, which influences the signal from the axon in the center**"
+]
+},
+"hist_sk_d1_39": {
+"s": [
+36
+],
+"p": [
+65
+],
+"q": [
+"**most present in thick, hairless skin, such as the fingertips, palms and soles**"
+]
+},
+"hist_sk_d1_40": {
+"s": [
+37
+],
+"p": [
+68
+],
+"q": [
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+},
+"hist_sk_d1_41": {
+"s": [
+38,
+39
+],
+"p": [
+70,
+74
+],
+"q": [
+"notice where the duct goes: **right to the epidermis itself**"
+]
+},
+"hist_sk_d1_42": {
+"s": [
+39
+],
+"p": [
+72,
+74
+],
+"q": [
+"**distributed over most of the body**",
+"with a **small lumen**",
+"The **ductal system** is a **stratified cuboidal epithelium**, with **no myoepithelial cells**"
+]
+},
+"hist_sk_d1_43": {
+"s": [
+41,
+40
+],
+"p": [
+75,
+76
+],
+"q": [
+"**the product is made and stored within these lumens**",
+"**merocrine secretion, which is basically simple exocytosis**",
+"**ductal system is very similar to the eccrine sweat gland's, though it empties into a different region (the hair follicle), and it does not reabsorb ions**",
+"its product is **pheromones**"
+]
+},
+"hist_sk_d1_44": {
+"s": [
+43,
+42
+],
+"p": [
+80,
+78
+],
+"q": [
+"**large, pale staining cells: those are the cells of your sebaceous glands**",
+"**the whole cell breaks apart, and the whole product is released**"
+]
+},
+"hist_sk_d1_45": {
+"s": [
+42,
+43
+],
+"p": [
+78,
+79
+],
+"q": [
+"There are **basal cells around the gland, and they replenish the gland**",
+"these **nuclei on the perimeter are the nuclei of the basal cells that replenish the gland**"
+]
+},
+"hist_sk_d1_46": {
+"s": [
+42,
+43
+],
+"p": [
+77,
+79
+],
+"q": [
+"**outgrowth of the external root sheath of a hair follicle**",
+"**nestled between the arrector pili muscle and the hair follicle is the sebaceous gland**"
+]
+},
+"hist_sk_d1_47": {
+"s": [
+42
+],
+"p": [
+77
+],
+"q": [
+"**it prevents the evaporation of sweat**"
+]
+},
+"hist_sk_d1_48": {
+"s": [
+39,
+38
+],
+"p": [
+71,
+74
+],
+"q": [
+"**the remodeling occurs within the ductal system**",
+"there's **reabsorption of some ions**"
+]
+},
+"hist_sk_d1_49": {
+"s": [
+5
+],
+"p": [
+12
+],
+"q": [
+"it functions as a **permeability barrier by preventing water loss**"
+]
+},
+"hist_sk_d2_01a": {
+"s": [
+8,
+40,
+41
+],
+"p": [
+23,
+22
+],
+"q": [
+"**an apocrine gland's material is fed into the hair shaft itself**",
+"**There are no hair follicles in thick skin.**"
+]
+},
+"hist_sk_d2_01b": {
+"s": [
+8
+],
+"p": [
+20,
+23
+],
+"q": [
+"**In thin skin it's much thinner, and it lacks the stratum lucidum**",
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**"
+]
+},
+"hist_sk_d2_02a": {
+"s": [
+7
+],
+"p": [
+3,
+18
+],
+"q": [
+"**The healing process in the oral cavity is much more rapid.**",
+"**The advantage is it retains toughness but can heal quicker.**"
+]
+},
+"hist_sk_d2_02b": {
+"s": [
+7,
+6
+],
+"p": [
+18,
+19
+],
+"q": [
+"the **outer surface cells retain shrunken nuclei**",
+"**Both are ortho-keratinized**"
+]
+},
+"hist_sk_d2_03": {
+"s": [
+18,
+10
+],
+"p": [
+27,
+43
+],
+"q": [
+"**the cells shrink, but they're still holding onto each other**",
+"**It's an artifact**"
+]
+},
+"hist_sk_d2_04a": {
+"s": [
+13,
+9
+],
+"p": [
+24,
+33
+],
+"q": [
+"if there's a defect in the basement membrane, you can get the **lifting off of the skin**",
+"the **integrins are bound to the laminin, which is attached to collagen type IV**"
+]
+},
+"hist_sk_d2_04b": {
+"s": [
+14,
+12
+],
+"p": [
+35,
+31
+],
+"q": [
+"**defects in any of these molecules can weaken the desmosomal contact**",
+"**keratinocytes are linked to each other via desmosomes**"
+]
+},
+"hist_sk_d2_05a": {
+"s": [
+16,
+15
+],
+"p": [
+39
+],
+"q": [
+"if you **lose desmoglein 3, there's enough desmoglein 1 still compensating**"
+]
+},
+"hist_sk_d2_05b": {
+"s": [
+16
+],
+"p": [
+40,
+39
+],
+"q": [
+"**if you lose desmoglein 1, you have enough desmoglein 3 to compensate, and you won't see a blister in the oral cavity, even though you may see the blister on the skin.**"
+]
+},
+"hist_sk_d2_06": {
+"s": [
+15,
+16
+],
+"p": [
+37,
+39
+],
+"q": [
+"**the basal layers do not express much desmoglein 1**",
+"**you get a superficial blister**"
+]
+},
+"hist_sk_d2_07a": {
+"s": [
+20,
+21,
+22
+],
+"p": [
+46,
+48,
+49
+],
+"q": [
+"you're bundling the keratin filaments together to start forming the bricks",
+"So now you're going to have a brick with layers of lipid in between"
+]
+},
+"hist_sk_d2_07b": {
+"s": [
+20
+],
+"p": [
+45,
+46
+],
+"q": [
+"When profilaggrin is broken into its pieces, the filaggrin **bundles the keratin filaments together**.",
+"**flattening and strengthening the cells to create a strong barrier**"
+]
+},
+"hist_sk_d2_08": {
+"s": [
+21,
+22
+],
+"p": [
+48
+],
+"q": [
+"**The lamellar bodies have lipids in them, and they serve as a water barrier.**"
+]
+},
+"hist_sk_d2_09a": {
+"s": [
+24,
+26,
+30
+],
+"p": [
+52,
+54,
+57
+],
+"q": [
+"**\"dendritic\" doesn't necessarily mean part of the nervous system. It just means the cell has processes that look like a dendritic tree.**",
+"It has **processes that can extend and try to capture antigens**."
+]
+},
+"hist_sk_d2_09b": {
+"s": [
+25
+],
+"p": [
+53
+],
+"q": [
+"**Melanocytes are in the basal layer**",
+"**Merkel cells are basal**"
+]
+},
+"hist_sk_d2_10": {
+"s": [
+27
+],
+"p": [
+55
+],
+"q": [
+"**cap the nucleus to absorb the UV and prevent DNA damage**"
+]
+},
+"hist_sk_d2_11": {
+"s": [
+25,
+31,
+30
+],
+"p": [
+53,
+57,
+59
+],
+"q": [
+"**Langerhans cells can be within various layers because they're mobile**",
+"That's why they're all over the place."
+]
+},
+"hist_sk_d2_12a": {
+"s": [
+36,
+37
+],
+"p": [
+65,
+68
+],
+"q": [
+"The **Meissner corpuscle** is important for **light touch**.",
+"The **Pacinian corpuscle** is more important for **deep touch, deep pressure**."
+]
+},
+"hist_sk_d2_12b": {
+"s": [
+37,
+36
+],
+"p": [
+68,
+67
+],
+"q": [
+"**lamellar cells** flanking it",
+"This is a **Meissner corpuscle within a dermal papilla**."
+]
+},
+"hist_sk_d2_13": {
+"s": [
+34,
+36
+],
+"p": [
+62,
+63,
+67
+],
+"q": [
+"**in some of these dermal papillae you will see sensory cells**",
+"This is a **Meissner corpuscle within a dermal papilla**."
+]
+},
+"hist_sk_d2_14": {
+"s": [
+34
+],
+"p": [
+61,
+63
+],
+"q": [
+"**B double prime has much thicker bundles of collagen**",
+"**The papillary layer is the most superficial layer, more of a loose connective tissue**",
+"**The reticular layer has much thicker collagen fibers: type I collagen, and also elastic fibers to give elasticity to the skin.**"
+]
+},
+"hist_sk_d2_15a": {
+"s": [
+40,
+41
+],
+"p": [
+75,
+76
+],
+"q": [
+"**These are the lumens of the secretory portions of apocrine sweat glands.**",
+"**ductal system is very similar to the eccrine sweat gland's, though it empties into a different region (the hair follicle), and it does not reabsorb ions**"
+]
+},
+"hist_sk_d2_15b": {
+"s": [
+40,
+39
+],
+"p": [
+75,
+74
+],
+"q": [
+"these are patches of eccrine sweat glands, much **lighter staining, with small lumens**",
+"there's **reabsorption of some ions**"
+]
+},
+"hist_sk_d2_16a": {
+"s": [
+39,
+41,
+43
+],
+"p": [
+74,
+76,
+80
+],
+"q": [
+"and there are **myoepithelial cells**",
+"**No myoepithelial cells around them.**"
+]
+},
+"hist_sk_d2_16b": {
+"s": [
+39,
+41
+],
+"p": [
+74,
+76
+],
+"q": [
+"there's **reabsorption of some ions**",
+"**ductal system is very similar to the eccrine sweat gland's, though it empties into a different region (the hair follicle), and it does not reabsorb ions**"
+]
+},
+"hist_sk_d2_17": {
+"s": [
+39,
+38
+],
+"p": [
+74,
+71
+],
+"q": [
+"**both have myoepithelial cells, and both have a reabsorption property**",
+"That's very similar to what you'll hear from Dr. DeSenso about the **salivary glands**"
+]
+},
+"hist_sk_d2_18": {
+"s": [
+41,
+42
+],
+"p": [
+76,
+78,
+80
+],
+"q": [
+"**merocrine secretion, which is basically simple exocytosis**",
+"**the whole cell breaks apart, and the whole product is released**"
+]
+},
+"hist_sk_d2_19": {
+"s": [
+25
+],
+"p": [
+53
+],
+"q": [
+"**Melanocytes are in the basal layer**, important for **UV protection**. **Merkel cells are basal**, for **potential sensation**."
+]
+},
+"hist_sk_d2_20": {
+"s": [
+33
+],
+"p": [
+60
+],
+"q": [
+"you **may or may not hear about the stratum granulosum or keratohyalin granules**"
+]
+},
+"hist_sk_d2_21": {
+"s": [
+23,
+21,
+22
+],
+"p": [
+51,
+48
+],
+"q": [
+"they're **connected by desmosomes**, sometimes called **corneodesmosomes**",
+"**The lamellar bodies have lipids in them, and they serve as a water barrier.**"
+]
+},
+"hist_sk_d3_01a": {
+"s": [
+16,
+15
+],
+"p": [
+39,
+40
+],
+"q": [
+"**you get a superficial blister**",
+"**if you lose desmoglein 1, you have enough desmoglein 3 to compensate, and you won't see a blister in the oral cavity, even though you may see the blister on the skin.**"
+]
+},
+"hist_sk_d3_01b": {
+"s": [
+16
+],
+"p": [
+41,
+39
+],
+"q": [
+"**a loss of desmoglein 3 will give you a blister in the oral cavity where it may not in the skin**",
+"**lose desmoglein 3, there's enough desmoglein 1 still compensating**"
+]
+},
+"hist_sk_d3_02a": {
+"s": [
+16
+],
+"p": [
+39,
+40,
+36
+],
+"q": [
+"**losing both desmoglein 1 and desmoglein 3, and then you get a deep blister**",
+"**the major desmogleins in skin are desmoglein 1 and desmoglein 3**"
+]
+},
+"hist_sk_d3_02b": {
+"s": [
+14
+],
+"p": [
+36
+],
+"q": [
+"**Desmoglein 2 turns out to be a major protein in cardiac tissue**",
+"Isoforms make a difference"
+]
+},
+"hist_sk_d3_03a": {
+"s": [
+15,
+16
+],
+"p": [
+37,
+39
+],
+"q": [
+"**desmoglein 3 is more basal, and desmoglein 1 is more superficial**",
+"**lose desmoglein 3, there's enough desmoglein 1 still compensating**"
+]
+},
+"hist_sk_d3_03b": {
+"s": [
+15,
+16
+],
+"p": [
+37,
+40
+],
+"q": [
+"**the basal layers do not express much desmoglein 1**",
+"**if you lose desmoglein 1, you have enough desmoglein 3 to compensate, and you won't see a blister in the oral cavity, even though you may see the blister on the skin.**"
+]
+},
+"hist_sk_d3_04a": {
+"s": [
+21,
+22,
+5
+],
+"p": [
+48,
+49,
+12
+],
+"q": [
+"they **start secreting the lipids**",
+"**The lamellar bodies have lipids in them, and they serve as a water barrier.**",
+"it functions as a **permeability barrier by preventing water loss**"
+]
+},
+"hist_sk_d3_04b": {
+"s": [
+20,
+21
+],
+"p": [
+46,
+48
+],
+"q": [
+"It brings together keratin fibers in the outermost layers to form tight bundles, **flattening and strengthening the cells to create a strong barrier**",
+"**The lamellar bodies have lipids in them, and they serve as a water barrier.**"
+]
+},
+"hist_sk_d3_05a": {
+"s": [
+8,
+39
+],
+"p": [
+20,
+23,
+70
+],
+"q": [
+"**thick skin is thicker and has a stratum lucidum**",
+"**In thin skin we have eccrine sweat glands and apocrine sweat glands, whereas in thick skin you only see eccrine.**",
+"**right to the epidermis itself**"
+]
+},
+"hist_sk_d3_05b": {
+"s": [
+8,
+41,
+38
+],
+"p": [
+23,
+76,
+70
+],
+"q": [
+"**limited distribution: the axillary region, regions of the breast, the eyelids, the perianal region**",
+"it's **delivered to the apical portion of a hair shaft**"
+]
+},
+"hist_sk_d3_06a": {
+"s": [
+27,
+26
+],
+"p": [
+55
+],
+"q": [
+"**inject these melanosomes, pigmented granules, into neighboring keratinocytes**",
+"**cap the nucleus to absorb the UV and prevent DNA damage**"
+]
+},
+"hist_sk_d3_06b": {
+"s": [
+30,
+29,
+31
+],
+"p": [
+57,
+58
+],
+"q": [
+"**activate a T-cell response**",
+"**migrate into the dermis and get into the lymphatic system, and go to a lymph node**"
+]
+},
+"hist_sk_d3_07a": {
+"s": [
+32,
+29
+],
+"p": [
+59,
+57
+],
+"q": [
+"**they look like tennis rackets**",
+"**Langerhans cell, the antigen-presenting cell**"
+]
+},
+"hist_sk_d3_07b": {
+"s": [
+28,
+25
+],
+"p": [
+56
+],
+"q": [
+"**upon movement they release their neurotransmitter to stimulate an afferent axon**"
+]
+},
+"hist_sk_d3_08a": {
+"s": [
+37,
+36
+],
+"p": [
+68,
+66
+],
+"q": [
+"Histologically, they say it **looks like a cut onion**.",
+"The capsule appears to have some attachment to the basal keratinocytes"
+]
+},
+"hist_sk_d3_08b": {
+"s": [
+36
+],
+"p": [
+66,
+65
+],
+"q": [
+"**when you move your skin, you're tugging on that capsule, which influences the signal from the axon in the center**"
+]
+},
+"hist_sk_d3_09a": {
+"s": [
+40,
+41
+],
+"p": [
+75,
+76
+],
+"q": [
+"**limited distribution: the axillary region, regions of the breast, the eyelids, the perianal region**",
+"**goes right to the hair shaft**"
+]
+},
+"hist_sk_d3_09b": {
+"s": [
+39,
+41,
+38
+],
+"p": [
+71,
+74,
+76
+],
+"q": [
+"The other thing I want you to recognize is that **the sweat from an eccrine sweat gland, the initial product that's created, is different from what's put on the surface of the skin. It's remodeled**",
+"**ductal system is very similar to the eccrine sweat gland's, though it empties into a different region (the hair follicle), and it does not reabsorb ions**"
+]
+},
+"hist_sk_d3_10a": {
+"s": [
+43,
+42
+],
+"p": [
+78,
+79,
+77
+],
+"q": [
+"There are **basal cells around the gland, and they replenish the gland**",
+"**it prevents the evaporation of sweat**"
+]
+},
+"hist_sk_d3_10b": {
+"s": [
+39,
+41,
+43
+],
+"p": [
+73,
+76,
+80
+],
+"q": [
+"**Myoepithelial cells are important for contractile activity, to expel the product into the ductal system.**",
+"**No myoepithelial cells around them.**"
+]
+},
+"hist_sk_d3_11a": {
+"s": [
+13,
+9,
+17
+],
+"p": [
+33,
+24,
+42
+],
+"q": [
+"That's the hemidesmosome, and it's **only in the basal keratinocytes**.",
+"you can get the **lifting off of the skin**",
+"**Stratum basale: typically a single layer of cells. It's the niche for stem cells.**"
+]
+},
+"hist_sk_d3_11b": {
+"s": [
+13,
+14,
+16
+],
+"p": [
+33,
+35,
+39
+],
+"q": [
+"**defects in any of these molecules can weaken the desmosomal contact**",
+"the superficial cells are not going to be anchored to each other"
+]
+}
+}

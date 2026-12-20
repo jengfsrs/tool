@@ -1,0 +1,113 @@
+{
+"lecture": "Blood Cell Formation (Lab)",
+"paras": [
+{
+"h": "Lab manual: objectives (p 84)",
+"t": "Describe the organization of the bone marrow and the role of specific microenvironment and factors (and signaling pathways) that influence blood cell formation.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 84)",
+"t": "Identify and characterize stem cells present in bone marrow smear. Describe the sequence of differentiation of cells during erythropoiesis, granulopoiesis, and platelet formation.",
+"li": true
+},
+{
+"h": "Lab manual: #30 Human marrow smear, Wright's stain (pp 86-87)",
+"t": "In a smear the general architecture of the marrow is lost as the cells are spread onto the slide. Search for an area where the erythrocytes are pink and round (poorly preserved cells are frequently angular)."
+},
+{
+"h": "Lab manual: #30 Human marrow smear, Wright's stain (pp 86-87)",
+"t": "Neutrophils, eosinophils and basophils are stored in large numbers in bone marrow. Try to distinguish these mature forms among the immature and developing granulocytes. Plasma cells are found in bone marrow, but may be difficult to discern amongst the immature and developing granulocytes. In this type of preparation they generally display a \"pale\" juxtanuclear area, the Golgi zone, in a deeply basophilic cytoplasm. The nucleus is heteropyknotic and eccentrically placed."
+},
+{
+"h": "Lab manual: #30 Human marrow smear, Wright's stain (pp 86-87)",
+"t": "Myeloblasts, lymphoblasts and proerythroblasts are 3 immature cell types that are morphologically similar. They are 15 to 20 micrometers in diameter, and possess a large nucleus, with dispersed chromatin and one or more nucleoli, and basophilic cytoplasm."
+},
+{
+"h": "Lab manual: #30 Human marrow smear, Wright's stain (pp 86-87)",
+"t": "Basophilic, polychromatophilic and orthochromatic erythroblasts represent \"stages\" of increasing red cell maturation characterized by increasing nuclear pyknosis, decreasing cytoplasmic basophilia and decreasing cell size. These characteristics can perhaps be best appreciated by finding fields that enable you to compare cells belonging to at least 2 of the 3 \"stages\" of erythroid maturation."
+},
+{
+"h": "Lab manual: #30 Human marrow smear, Wright's stain (pp 86-87)",
+"t": "Myelocytes and metamyelocytes are classified according to an increasing accumulation of specific granules (neutrophilic, eosinophilic or basophilic) and nuclear configuration. Look for the C-shaped nucleus in neutrophilic metamyelocytes or band cells. Are the granules in this cell type clearly discernible?"
+},
+{
+"h": "Lab manual: #30 Human marrow smear, Wright's stain (pp 86-87)",
+"t": "The large cells, 25 to 75 micrometers, are megakaryocytes in increasing stages of maturation. The nucleus is multilobed and is situated in a basophilic cytoplasm that eventually \"sheds\" platelets."
+},
+{
+"h": "Lab manual: cytologic changes during development of erythrocytes (p 88)",
+"t": "Proerythroblast. 15-20 µm diameter, basophilic cytoplasm, large nucleus, finely granular chromatin, prominent nucleoli."
+},
+{
+"h": "Lab manual: cytologic changes during development of erythrocytes (p 88)",
+"t": "Basophilic erythroblast. 12-16 µm diameter, deeply basophilic cytoplasm, nucleus smaller, with coarsely clumped chromatin, no nucleoli."
+},
+{
+"h": "Lab manual: cytologic changes during development of erythrocytes (p 88)",
+"t": "Polychromatophilic erythroblast. 10-12 µm diameter, cytoplasm varies from blue-gray to slate-gray. Nucleus small with a denser more compact chromatin structure."
+},
+{
+"h": "Lab manual: cytologic changes during development of erythrocytes (p 88)",
+"t": "Acidophilic erythroblast. 8-10 µm diameter, small pyknotic nucleus, acidophilic or slightly grayed cytoplasm."
+},
+{
+"h": "Lab manual: cytologic changes during development of erythrocytes (p 88)",
+"t": "Reticulocyte. Slightly larger than mature erythrocyte, acidophilic cytoplasm contains remnants of ribonucleoprotein stainable as a network or web. Red blood corpuscle."
+},
+{
+"h": "Lab manual: maturation sequence (p 89)",
+"t": "Maturation sequence chart: A. cell size, B. nuclear size, C. nuclear chromatic structure, D. composite (top to bottom: rubriblast, prorubricyte, rubricyte, metarubricyte, diffusely basophilic erythrocyte, erythrocyte)."
+},
+{
+"h": "Lab manual: study questions, blood cell formation (p 89)",
+"t": "Compare the morphology of eosinophilic promyelocytes and metamyelocytes.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, blood cell formation (p 89)",
+"t": "Define the characteristics of the multipotential hematopoietic stem cell.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, blood cell formation (p 89)",
+"t": "Indicate several morphologic differences between granulopoiesis and megakaryopoiesis.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, blood cell formation (p 89)",
+"t": "Define the chemical basis for the polychromatophilic staining of erythroblasts.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, blood cell formation (p 89)",
+"t": "Define the following terms: stroma, erythropoietin, band cell, red marrow, platelet demarcation channel.",
+"li": true
+},
+{
+"h": "Lab presentation: granulopoiesis (images 1-3)",
+"t": "Using image 1, explain morphological changes during the different stages of granulopoiesis. Discuss changes in cytoplasmic coloring, when non-specific (azurophilic) granules appear, when specific granules appear. At which stage can you distinguish cells of each specific lineage (neutrophils, eosinophils, basophils)? Explain. Using image 2, describe the change in nuclear shape throughout the progressive stages of granulopoiesis.",
+"li": true
+},
+{
+"h": "Lab presentation: granulopoiesis (images 1-3)",
+"t": "Image 3, granulopoiesis, Giemsa stain: Define Giemsa stain. Describe histological features of the progressive stages. Compare and contrast features of developing cells of the neutrophilic and eosinophilic lineages.",
+"li": true
+},
+{
+"h": "Lab presentation: bone marrow smears (images 4-6)",
+"t": "Images 4, 5, and 6 are taken from the NYMC slide collection, human bone marrow smear. Based on morphological appearances of the labeled cells (part of granulopoiesis), indicate how you would classify cells 1 to 5.",
+"li": true
+},
+{
+"h": "Lab presentation: erythropoiesis (images 7-8)",
+"t": "Using image 7, explain morphological changes during the different stages of erythropoiesis. Discuss changes in cytoplasmic coloring, changes in nuclear features, and cell size. Image 8: describe histological features of the progressive stages of erythropoiesis.",
+"li": true
+},
+{
+"h": "Lab presentation: megakaryocyte (image 9)",
+"t": "Image 9: Describe histological features and function of the megakaryocyte.",
+"li": true
+}
+]
+}

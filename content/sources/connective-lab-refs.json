@@ -1,0 +1,697 @@
+{
+"hist_ct_lab1_01": {
+"s": [
+1,
+2
+],
+"p": [
+0,
+4,
+41
+],
+"q": [
+"The mucosa consists of a simple columnar epithelium and the underlying loose connective tissue called the lamina propria."
+]
+},
+"hist_ct_lab1_02": {
+"s": [
+1,
+2
+],
+"p": [
+0,
+3,
+41
+],
+"q": [
+"The mucosa consists of the epithelium plus its lamina propria."
+]
+},
+"hist_ct_lab1_03": {
+"s": [
+1,
+2,
+3,
+4
+],
+"p": [
+0,
+2,
+42,
+43
+],
+"q": [
+"these nuclei belong to cells such as small lymphocytes, plasma cells and fibroblasts",
+"This layer has a higher fiber-to-cell ratio than the connective tissue of the lamina propria."
+]
+},
+"hist_ct_lab1_04": {
+"s": [
+3,
+4
+],
+"p": [
+2,
+43
+],
+"q": [
+"This layer has a higher fiber-to-cell ratio than the connective tissue of the lamina propria."
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab1_05": {
+"s": [
+3,
+4
+],
+"p": [
+8,
+9,
+43
+],
+"q": [
+"the central core of a plica circularis is composed of dense connective tissue and comprises the submucosa of the jejunum"
+]
+},
+"hist_ct_lab1_06": {
+"s": [
+3,
+4
+],
+"p": [
+6,
+9,
+42
+],
+"q": [
+"A villus is made up of simple columnar epithelium and the underlying loose connective tissue, the lamina propria."
+]
+},
+"hist_ct_lab1_07": {
+"s": [
+3,
+4
+],
+"p": [
+7,
+42
+],
+"q": [
+"these nuclei belong to cells such as small lymphocytes, plasma cells and fibroblasts"
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab1_08": {
+"s": [
+5,
+9
+],
+"p": [
+10,
+27,
+44
+],
+"q": [
+"Dense irregular connective tissue is also seen in the capsule and trabeculae"
+]
+},
+"hist_ct_lab1_09": {
+"s": [
+5
+],
+"p": [
+10,
+44
+],
+"q": [
+"These connective tissue structures provide support for the numerous free cells (lymphocytes and plasma cells) of the organ."
+]
+},
+"hist_ct_lab1_10": {
+"s": [
+6,
+7
+],
+"p": [
+13,
+18
+],
+"q": [
+"The tendon proper is composed of dense regular connective tissue, which is surrounded by a dense irregular connective tissue capsule."
+]
+},
+"hist_ct_lab1_11": {
+"s": [
+6
+],
+"p": [
+16,
+45
+],
+"q": [
+"Fibroblasts are the only cell type present in tendons."
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab1_12": {
+"s": [
+6,
+7
+],
+"p": [
+13,
+17
+],
+"q": [
+"Describe the major structural and function differences between dense regular and irregular connective tissue."
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab1_13": {
+"s": [
+8,
+9
+],
+"p": [
+19,
+20,
+27
+],
+"q": [
+"the cells are more loosely arranged in this region of the lymph node, allowing you to recognize the cytoplasmic processes of reticular cells"
+]
+},
+"hist_ct_lab1_14": {
+"s": [
+9
+],
+"p": [
+21,
+46
+],
+"q": [
+"reticular cells have very large round euchromatic nuclei and eosinophilic cytoplasm"
+]
+},
+"hist_ct_lab1_15": {
+"s": [
+8,
+9
+],
+"p": [
+22,
+23
+],
+"q": [
+"there is a structural network of type III collagen fibers"
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab1_16": {
+"s": [
+9
+],
+"p": [
+23,
+24,
+47
+],
+"q": [
+"they are argyrophilic and can be visualized using a silver-stain; these fibers appear black"
+]
+},
+"hist_ct_lab1_17": {
+"s": [
+8,
+9
+],
+"p": [
+23,
+47
+],
+"q": [
+"throughout the spleen, lymph node, and bone marrow there is a structural network of type III collagen fibers.",
+"These fibers are not identified using H&E stain"
+]
+},
+"hist_ct_lab1_18": {
+"s": [
+10,
+11
+],
+"p": [
+28,
+32,
+48
+],
+"q": [
+"fibroblasts have large, oval pale staining nuclei, but the cytoplasm cannot be readily defined"
+]
+},
+"hist_ct_lab1_19": {
+"s": [
+10,
+11
+],
+"p": [
+28,
+48
+],
+"q": [
+"Their round nuclei contain dense patches of chromatin and are eccentrically placed within the cell."
+]
+},
+"hist_ct_lab1_20": {
+"s": [
+10,
+11
+],
+"p": [
+28,
+48
+],
+"q": [
+"Lymphocytes (small spherical nuclei staining dark; small cytoplasmic rim) are also prevalent."
+]
+},
+"hist_ct_lab1_21": {
+"s": [
+12
+],
+"p": [
+31,
+32
+],
+"q": [
+"What is the one major cell type in the dense connective tissue?"
+]
+},
+"hist_ct_lab1_22": {
+"s": [
+13
+],
+"p": [
+33
+],
+"q": [
+"Where are the nuclei and organelles positioned?"
+],
+"c": [
+"Connective Tissue lecture outline",
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Adipose Tissue chapter)"
+]
+},
+"hist_ct_lab1_23": {
+"s": [
+13
+],
+"p": [
+34,
+35
+],
+"q": [
+"Describe differences in cellular features between white and brown adipose tissue."
+],
+"c": [
+"Connective Tissue lecture outline",
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Adipose Tissue chapter)"
+]
+},
+"hist_ct_lab1_24": {
+"s": [
+14
+],
+"p": [
+37,
+40,
+49
+],
+"q": [
+"The prominent large cells with their distinctive purple granules are the mast cells."
+]
+},
+"hist_ct_lab1_25": {
+"s": [
+14
+],
+"p": [
+39,
+49
+],
+"q": [
+"The stain (Giemsa) binds to heparin within the mast cell granules."
+]
+},
+"hist_ct_lab2_01": {
+"s": [
+1,
+2
+],
+"p": [
+0,
+4,
+41
+],
+"q": [
+"The gallbladder is made up of a mucosa, muscularis and a serosa."
+]
+},
+"hist_ct_lab2_02": {
+"s": [
+1,
+2
+],
+"p": [
+0,
+41
+],
+"q": [
+"The serosa is a layer of loose connective tissue covered by mesothelium."
+]
+},
+"hist_ct_lab2_03": {
+"s": [
+1,
+2
+],
+"p": [
+0,
+41
+],
+"q": [
+"The mucosa consists of the epithelium plus its lamina propria."
+]
+},
+"hist_ct_lab2_04": {
+"s": [
+1,
+2
+],
+"p": [
+2,
+41
+],
+"q": [
+"The mucosa consists of a simple columnar epithelium and the underlying loose connective tissue called the lamina propria."
+]
+},
+"hist_ct_lab2_05": {
+"s": [
+3,
+4
+],
+"p": [
+6,
+8,
+42,
+43
+],
+"q": [
+"Hence, nuclei of fibroblasts appear elongated and of varying widths."
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab2_06": {
+"s": [
+3,
+4
+],
+"p": [
+8,
+43
+],
+"q": [
+"Dense irregular connective tissue constitutes the submucosal layer of the jejunum."
+]
+},
+"hist_ct_lab2_07": {
+"s": [
+3,
+4
+],
+"p": [
+42
+],
+"q": [
+"The nuclei of these cells will be seen in all planes in the section."
+]
+},
+"hist_ct_lab2_08": {
+"s": [
+5,
+9
+],
+"p": [
+10,
+27,
+44
+],
+"q": [
+"Trabeculae are extensions of the capsule into the cortex of the node."
+]
+},
+"hist_ct_lab2_09": {
+"s": [
+5
+],
+"p": [
+11,
+43
+],
+"q": [
+"Note the cell:fiber ratio and compare to that of loose connective tissue of the villi discussed above."
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab2_10": {
+"s": [
+7
+],
+"p": [
+13,
+18
+],
+"q": [
+"which is surrounded by a dense irregular connective tissue capsule"
+]
+},
+"hist_ct_lab2_11": {
+"s": [
+6,
+7
+],
+"p": [
+15,
+45
+],
+"q": [
+"Where the tendon is pulled apart it is possible to recognize individual collagen bundles with nuclei at their surface."
+]
+},
+"hist_ct_lab2_12": {
+"s": [
+6,
+7
+],
+"p": [
+13,
+16,
+45
+],
+"q": [
+"Fibroblasts are the only cell type present in tendons."
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab2_13": {
+"s": [
+9
+],
+"p": [
+27
+],
+"q": [
+"Image 7 marks the dense irregular connective tissue capsule, the central region (medulla), the cortex and the trabeculae of a lymph node"
+]
+},
+"hist_ct_lab2_14": {
+"s": [
+9
+],
+"p": [
+19,
+46
+],
+"q": [
+"The processes of adjacent cells make contact, thus forming a network."
+]
+},
+"hist_ct_lab2_15": {
+"s": [
+8
+],
+"p": [
+19
+],
+"q": [
+"Note, the cells are more loosely arranged in this region of the lymph node, allowing you to recognize the cytoplasmic processes of reticular cells."
+]
+},
+"hist_ct_lab2_16": {
+"s": [
+8,
+9
+],
+"p": [
+19,
+22,
+46
+],
+"q": [
+"reticular cells have very large round euchromatic nuclei and eosinophilic cytoplasm"
+]
+},
+"hist_ct_lab2_17": {
+"s": [
+9
+],
+"p": [
+23
+],
+"q": [
+"These fibers are not identified using H&E stain; they are argyrophilic and can be visualized using a silver-stain; these fibers appear black."
+]
+},
+"hist_ct_lab2_18": {
+"s": [
+9
+],
+"p": [
+47,
+19,
+22,
+23,
+45
+],
+"q": [
+"together these form a stroma providing a supporting framework for looser cells (as in lymph nodes)",
+"The processes connect together, forming a network that extends towards the dense irregular connective tissue of the capsule and trabeculae.",
+"What type of collagen is being 'secreted' by these cells?",
+"throughout the spleen, lymph node, and bone marrow there is a structural network of type III collagen fibers",
+"Fibroblasts are the only cell type present in tendons."
+]
+},
+"hist_ct_lab2_19": {
+"s": [
+11
+],
+"p": [
+28,
+32
+],
+"q": [
+"Lymphocytes (small spherical nuclei staining dark; small cytoplasmic rim) are also prevalent."
+]
+},
+"hist_ct_lab2_20": {
+"s": [
+12
+],
+"p": [
+31,
+32,
+48
+],
+"q": [
+"they are predominantly lymphocytes"
+]
+},
+"hist_ct_lab2_21": {
+"s": [
+12
+],
+"p": [
+31
+],
+"q": [
+"Point out regions of these tissues and explain why you made this identification."
+],
+"c": [
+"Connective Tissue lecture outline"
+]
+},
+"hist_ct_lab2_22": {
+"s": [
+10,
+11,
+14
+],
+"p": [
+28,
+48,
+49
+],
+"q": [
+"These cells are seen in large numbers along the blood vessels."
+]
+},
+"hist_ct_lab2_23": {
+"s": [
+13
+],
+"p": [
+33
+],
+"q": [
+"Explain the staining characteristics of white adipose tissue."
+],
+"c": [
+"Connective Tissue lecture outline",
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Adipose Tissue chapter)"
+]
+},
+"hist_ct_lab2_24": {
+"s": [
+13
+],
+"p": [
+33,
+35
+],
+"q": [
+"Where are the nuclei and organelles positioned?"
+],
+"c": [
+"Connective Tissue lecture outline",
+"Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Adipose Tissue chapter)"
+]
+},
+"hist_ct_lab2_25": {
+"s": [
+14
+],
+"p": [
+40,
+49
+],
+"q": [
+"The largest vessels filled with brown material (red blood cells) are the veins."
+]
+}
+}

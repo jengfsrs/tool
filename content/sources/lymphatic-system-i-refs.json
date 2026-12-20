@@ -1,0 +1,1049 @@
+{
+ "hist_ly1_01": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   14,
+   15
+  ],
+  "q": [
+   "**To educate T cells. So the thymus lacks B-cell-rich regions.**",
+   "**Both have T- and B-cell-rich regions**."
+  ]
+ },
+ "hist_ly1_02": {
+  "s": [
+   41
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**there is a vasculature. The vasculature is not bringing in pathogens.**",
+   "**there is a vasculature. The vasculature is not bringing in pathogens.** It brings **nutrients and oxygen to the tissue**, and it's also **the way naive lymphocytes repopulate the tissue**."
+  ]
+ },
+ "hist_ly1_03": {
+  "s": [
+   29
+  ],
+  "p": [
+   33,
+   34
+  ],
+  "q": [
+   "**if a cell is CD20 positive, it's a B cell**.",
+   "**B cells are for humoral immunity: they put out a factor, the antibody, into the humor**, in this case blood."
+  ]
+ },
+ "hist_ly1_04": {
+  "s": [
+   7,
+   8
+  ],
+  "p": [
+   10,
+   12,
+   28
+  ],
+  "q": [
+   "So the **primary lymphoid tissues are the bone marrow and the thymus**.",
+   "Secondary lymphoid tissue can be broken up into **encapsulated lymphoid tissue, like lymph nodes and spleen**, which have a **dense irregular connective tissue capsule**, versus **diffuse lymphatic tissue**, which is the **mucosa-associated lymphoid tissue, MALT**, which comes in different examples."
+  ]
+ },
+ "hist_ly1_05": {
+  "s": [
+   37
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**Plasma cells can be generated and sit in the medulla, secreting antibodies into the lymph itself**, and the antibodies get into the circulation."
+  ]
+ },
+ "hist_ly1_06": {
+  "s": [
+   23
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "lymph pierces the capsule, and **below the capsule is a space called the subcapsular sinus**.",
+   "It drains through sinus spaces in the cortex, sometimes called the **cortical sinuses**, then into the **medullary sinuses**, and then out through the **efferent lymph vessel**."
+  ]
+ },
+ "hist_ly1_07": {
+  "s": [
+   18
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "**Many of them are connected in series.** The **first lymph node coming out of a tissue is sometimes called the sentinel lymph node**.",
+   "If there's a tumor and they want to ask whether it has **metastasized**, they can **sample that first lymph node**."
+  ]
+ },
+ "hist_ly1_08": {
+  "s": [
+   29,
+   30,
+   33
+  ],
+  "p": [
+   34,
+   35,
+   40
+  ],
+  "q": [
+   "**help B cells get activated: T helper cells, which are CD3 and CD4 double positive**.",
+   "In many cases **the B cell can't be activated directly by the pathogen; it needs help from the T cell, particularly the CD4-positive T cell**.",
+   "**stains pretty deeply but lacks follicles. That's the deep cortex.** These reactions, **capture by the antigen-presenting cell, activation of the T cell, which activates the B cell, all occur in the deep cortex**."
+  ]
+ },
+ "hist_ly1_09": {
+  "s": [
+   5,
+   6,
+   7
+  ],
+  "p": [
+   7,
+   9,
+   10,
+   11
+  ],
+  "q": [
+   "**The B-cell lineage is essentially completed in the bone marrow**, whereas **T-cell progenitor cells leave the bone marrow and go to the thymus, where they complete their maturation and education**.",
+   "In primary lymphoid organs, **the stromal cells provide the environment for stem cells to proliferate and differentiate**.",
+   "So the **primary lymphoid tissues are the bone marrow and the thymus**.",
+   "A **secondary lymphoid tissue is the site of generation of effector cells, particularly plasma cells**."
+  ]
+ },
+ "hist_ly1_10": {
+  "s": [
+   30,
+   32
+  ],
+  "p": [
+   35,
+   37,
+   39
+  ],
+  "q": [
+   "In many cases **the B cell can't be activated directly by the pathogen; it needs help from the T cell, particularly the CD4-positive T cell**.",
+   "**an antigen is captured and processed by an APC, it activates a T helper cell, the T helper cell activates a B cell, and the B cell proliferates and differentiates into a plasma cell**."
+  ]
+ },
+ "hist_ly1_11": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   13,
+   14
+  ],
+  "q": [
+   "That's because **one is filtering lymph (the lymph node) and one is filtering blood (the spleen)**.",
+   "**Both have T- and B-cell-rich regions**.",
+   "So the lymph node and spleen both have capsules."
+  ]
+ },
+ "hist_ly1_12": {
+  "s": [
+   42,
+   43
+  ],
+  "p": [
+   51,
+   52,
+   53
+  ],
+  "q": [
+   "Here, an arteriole comes in and forms capillaries, and **in the post-capillary region, the post-capillary venule, the endothelial cells appear cuboidal**.",
+   "They are a **specialized form of post-capillary venule in the paracortex (deep cortex) that facilitates lymphocyte homing from the systemic circulation to the lymph nodes. Naive T and B cells, which have not been activated, constantly enter the lymph nodes through the post-capillary venules.**",
+   "**specialized form of post-capillary venule in the paracortex (deep cortex) that facilitates lymphocyte homing from the systemic circulation to the lymph nodes. Naive T and B cells, which have not been activated, constantly enter the lymph nodes through the post-capillary venules.**",
+   "**Nothing gets back into the blood that way; things get back into the blood only through the efferent lymph vessel.**"
+  ]
+ },
+ "hist_ly1_13": {
+  "s": [
+   35
+  ],
+  "p": [
+   43,
+   53
+  ],
+  "q": [
+   "So the activated B cell enters the follicle, the cells in the middle **clear out to form the mantle**, and within the follicle the cells **proliferate; we call them centroblasts**.",
+   "this is a primary follicle, and this is a secondary follicle, and **the clearing zone in the center is known as the germinal center**."
+  ]
+ },
+ "hist_ly1_14": {
+  "s": [
+   32
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "**A macrophage, or sometimes what's called a dendritic cell. These are phagocytes**: they can **phagocytose the foreign particle, and inside the cell it's fragmented**.",
+   "Here the antigen, in green, is taken up by the APC, and **a fragment of that foreign particle is displayed on the MHC II complex**."
+  ]
+ },
+ "hist_ly1_15": {
+  "s": [
+   25,
+   26
+  ],
+  "p": [
+   29,
+   30
+  ],
+  "q": [
+   "These are **reticular fibers, type III collagen**.",
+   "**The major collagen in the capsule and trabeculae, which are dense irregular connective tissue, is type I.**"
+  ]
+ },
+ "hist_ly1_16": {
+  "s": [
+   34,
+   35
+  ],
+  "p": [
+   44
+  ],
+  "q": [
+   "That's because you have **secondary follicles**.",
+   "Lymph nodes get **larger because of proliferation of T and B cells**, and they can **hurt because the capsule can expand only so much**."
+  ]
+ },
+ "hist_ly1_17": {
+  "s": [
+   33,
+   37
+  ],
+  "p": [
+   40,
+   47
+  ],
+  "q": [
+   "We call it T-cell-rich even though B cells get activated there.",
+   "**The activated B cells go to the outer cortex, the B-cell-rich regions**, where they proliferate and differentiate."
+  ]
+ },
+ "hist_ly1_18": {
+  "s": [
+   17
+  ],
+  "p": [
+   19,
+   22
+  ],
+  "q": [
+   "The vessel coming out of lymph node one, what type is it?",
+   "**Efferent.** But it's going into lymph node two, so what type is it?",
+   "**afferent means carrying to, and efferent means carrying away**, relative to a plane of reference, and **here the reference is the lymph node itself**."
+  ]
+ },
+ "hist_ly1_19": {
+  "s": [
+   34,
+   35,
+   36
+  ],
+  "p": [
+   41,
+   43,
+   44,
+   46
+  ],
+  "q": [
+   "So when you see **primary follicles, they are resting; secondary follicles mean an immune response is occurring**.",
+   "So the activated B cell enters the follicle, the cells in the middle **clear out to form the mantle**, and within the follicle the cells **proliferate; we call them centroblasts**.",
+   "**deep cortex, T-cell-rich region; follicles, B-cell-rich regions**."
+  ]
+ },
+ "hist_ly1_20": {
+  "s": [
+   17
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "If I'm walking around and tissue fluid comes out in my ankles, the **skeletal muscle around these lymph vessels compresses them and forces the fluid up**.",
+   "there's no compression, because **the lymph vessels themselves don't have muscle in their walls**, so they **require the surrounding skeletal muscle**.",
+   "**Just like veins, lymph vessels have valves.**"
+  ]
+ },
+ "hist_ly1_21": {
+  "s": [
+   20,
+   25,
+   26,
+   27
+  ],
+  "p": [
+   25,
+   29,
+   30,
+   31
+  ],
+  "q": [
+   "**The major collagen in the capsule and trabeculae, which are dense irregular connective tissue, is type I.**",
+   "They **give further rigidity to the structure of the organ**.",
+   "**Reticular cells are a type of fibroblast, and they secrete the type III collagen.**",
+   "**With an H&E stain, will you see these reticular fibers? No, you need the special stain.**"
+  ]
+ },
+ "hist_ly1_22": {
+  "s": [
+   7,
+   30
+  ],
+  "p": [
+   11,
+   36
+  ],
+  "q": [
+   "Lymphoid tissue **brings all the players together to have an effective immune response**.",
+   "So **the purpose of secondary lymphoid tissue is to create an environment that allows effective capturing of antigens and presenting them, in some form, to the patrolling lymphocytes**."
+  ]
+ },
+ "hist_ly1_23": {
+  "s": [
+   34,
+   36
+  ],
+  "p": [
+   43
+  ],
+  "q": [
+   "As they move up toward the center, **they stop proliferating and are selected to live; these are centrocytes. The others undergo apoptosis.**"
+  ]
+ },
+ "hist_ly1_24": {
+  "s": [
+   14,
+   15
+  ],
+  "p": [
+   17,
+   18
+  ],
+  "q": [
+   "**Tissue fluid is extracellular fluid found between the cells of tissues. Plasma forms tissue fluid from substances that ultrafilter from the capillaries into the intercellular spaces.**",
+   "**Tissue fluid is extracellular fluid found between the cells of tissues. Plasma forms tissue fluid from substances that ultrafilter from the capillaries into the intercellular spaces.**",
+   "**Some of it goes back into the capillary bed, but some drains into the blind ends of lymphatic vessels.**",
+   "**Before it goes back in, it gets filtered through the lymph nodes.**"
+  ]
+ },
+ "hist_ly1_25": {
+  "s": [
+   23
+  ],
+  "p": [
+   27,
+   12
+  ],
+  "q": [
+   "If you hear the term **subcapsular sinus, think lymph node: not spleen, not thymus**."
+  ]
+ },
+ "hist_ly2_01": {
+  "s": [
+   16,
+   23
+  ],
+  "p": [
+   18,
+   19,
+   27
+  ],
+  "q": [
+   "In the next picture, tissue fluid comes out of the capillary bed bringing **nutrients and oxygen to the cells**, and much of it goes into **lymphatic capillaries**, which eventually drop the fluid into the **thoracic duct**, which leads to the heart.",
+   "lymph pierces the capsule, and **below the capsule is a space called the subcapsular sinus**.",
+   "It drains through sinus spaces in the cortex, sometimes called the **cortical sinuses**, then into the **medullary sinuses**, and then out through the **efferent lymph vessel**."
+  ]
+ },
+ "hist_ly2_02": {
+  "s": [
+   20,
+   22,
+   23,
+   24
+  ],
+  "p": [
+   19,
+   25,
+   27,
+   29
+  ],
+  "q": [
+   "**The major collagen in the capsule and trabeculae, which are dense irregular connective tissue, is type I.**",
+   "They **perforate the dense irregular connective tissue capsule**, the fluid **percolates through the lymph node**, and it leaves through the **efferent lymph vessel**.",
+   "They **give further rigidity to the structure of the organ**.",
+   "lymph pierces the capsule, and **below the capsule is a space called the subcapsular sinus**."
+  ]
+ },
+ "hist_ly2_03": {
+  "s": [
+   29
+  ],
+  "p": [
+   33,
+   34
+  ],
+  "q": [
+   "Others are **cytotoxic T cells, which kill cells directly: CD3 and CD8 double positive**.",
+   "In contrast, **all T cells have the CD3 antigen, which is part of the T-cell receptor**, so **CD3 positive means a T cell**."
+  ]
+ },
+ "hist_ly2_04": {
+  "s": [
+   5
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "**The B-cell lineage is essentially completed in the bone marrow**, whereas **T-cell progenitor cells leave the bone marrow and go to the thymus, where they complete their maturation and education**.",
+   "**The B-cell lineage is essentially completed in the bone marrow**, whereas **T-cell progenitor cells leave the bone marrow and go to the thymus, where they complete their maturation and education**."
+  ]
+ },
+ "hist_ly2_05": {
+  "s": [
+   20,
+   27
+  ],
+  "p": [
+   24,
+   31
+  ],
+  "q": [
+   "**Reticular cells are a type of fibroblast, and they secrete the type III collagen.** So your **stroma is the capsule (type I), the trabeculae (type I), and the reticular cells, which make the type III reticular fibers**.",
+   "I always say **the stroma is the framework**: the walls, the ceiling, the beams, even the chairs."
+  ]
+ },
+ "hist_ly2_06": {
+  "s": [
+   7,
+   8
+  ],
+  "p": [
+   7,
+   11,
+   12
+  ],
+  "q": [
+   "A **secondary lymphoid tissue is the site of generation of effector cells, particularly plasma cells**.",
+   "Secondary lymphoid tissue can be broken up into **encapsulated lymphoid tissue, like lymph nodes and spleen**, which have a **dense irregular connective tissue capsule**, versus **diffuse lymphatic tissue**, which is the **mucosa-associated lymphoid tissue, MALT**, which comes in different examples.",
+   "Secondary lymphoid tissue can be broken up into **encapsulated lymphoid tissue, like lymph nodes and spleen**, which have a **dense irregular connective tissue capsule**, versus **diffuse lymphatic tissue**, which is the **mucosa-associated lymphoid tissue, MALT**, which comes in different examples."
+  ]
+ },
+ "hist_ly2_07": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   38
+  ],
+  "q": [
+   "First the antigen is processed and T and B cells become activated: **steps 1 and 2**.",
+   "Then the **B cell proliferates, is selected, and becomes a plasma cell: step 3**."
+  ]
+ },
+ "hist_ly2_08": {
+  "s": [
+   36
+  ],
+  "p": [
+   43,
+   45
+  ],
+  "q": [
+   "As they move up toward the center, **they stop proliferating and are selected to live; these are centrocytes. The others undergo apoptosis.**"
+  ]
+ },
+ "hist_ly2_09": {
+  "s": [
+   33
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "**round, circular profiles. These are called follicles, and they are part of the outer cortex.** Below that is a region that still **stains pretty deeply but lacks follicles. That's the deep cortex.**",
+   "So **B-cell activation occurs in the deep cortex**."
+  ]
+ },
+ "hist_ly2_10": {
+  "s": [
+   30,
+   32
+  ],
+  "p": [
+   36,
+   39
+  ],
+  "q": [
+   "On its surface it carries a special class of molecules, the **major histocompatibility complexes**, and **MHC II is always linked to APCs**.",
+   "**A macrophage, or sometimes what's called a dendritic cell. These are phagocytes**: they can **phagocytose the foreign particle, and inside the cell it's fragmented**.",
+   "That **activates a CD4-positive T cell**, and the activated helper cell goes on to **activate B cells**."
+  ]
+ },
+ "hist_ly2_11": {
+  "s": [
+   6
+  ],
+  "p": [
+   9,
+   24
+  ],
+  "q": [
+   "In primary lymphoid organs, **the stromal cells provide the environment for stem cells to proliferate and differentiate**.",
+   "we normally define **stromal cells as structural and the parenchyma as the functional part** of a tissue or organ."
+  ]
+ },
+ "hist_ly2_12": {
+  "s": [
+   35,
+   36
+  ],
+  "p": [
+   43,
+   44,
+   53
+  ],
+  "q": [
+   "this is a primary follicle, and this is a secondary follicle, and **the clearing zone in the center is known as the germinal center**.",
+   "**If you hear germinal center, you have an activated follicle and an immune response.**",
+   "**they stop proliferating and are selected to live; these are centrocytes. The others undergo apoptosis.** Then they **differentiate into either a plasma cell or a memory cell**."
+  ]
+ },
+ "hist_ly2_13": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   15,
+   14,
+   12
+  ],
+  "q": [
+   "**To educate T cells. So the thymus lacks B-cell-rich regions.**",
+   "**Both have T- and B-cell-rich regions**."
+  ]
+ },
+ "hist_ly2_14": {
+  "s": [
+   17,
+   18,
+   19
+  ],
+  "p": [
+   5,
+   18,
+   19,
+   21,
+   23
+  ],
+  "q": [
+   "**Many of them are connected in series.**",
+   "As it percolates, cells like **macrophages and dendritic cells, which have long processes, grab onto pathogens and sample them**.",
+   "**Before it goes back in, it gets filtered through the lymph nodes.**",
+   "There are no written guidelines specifying when further evaluation is necessary, and with such a high frequency, **oral health care providers need to be able to determine when lymphadenopathy should be investigated further**."
+  ]
+ },
+ "hist_ly2_15": {
+  "s": [
+   34,
+   35
+  ],
+  "p": [
+   42,
+   43
+  ],
+  "q": [
+   "All the lymphocytes in it **move out of the way to let the activated B cell proliferate and differentiate**.",
+   "So the activated B cell enters the follicle, the cells in the middle **clear out to form the mantle**, and within the follicle the cells **proliferate; we call them centroblasts**."
+  ]
+ },
+ "hist_ly2_16": {
+  "s": [
+   30,
+   32
+  ],
+  "p": [
+   35,
+   37,
+   39
+  ],
+  "q": [
+   "In many cases **the B cell can't be activated directly by the pathogen; it needs help from the T cell, particularly the CD4-positive T cell**.",
+   "Here the antigen, in green, is taken up by the APC, and **a fragment of that foreign particle is displayed on the MHC II complex**."
+  ]
+ },
+ "hist_ly2_17": {
+  "s": [
+   26
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "This meshwork runs through the lymph node and also the spleen, and it **participates in organizing T and B cells into specific regions**."
+  ]
+ },
+ "hist_ly2_18": {
+  "s": [
+   16,
+   21
+  ],
+  "p": [
+   19,
+   25
+  ],
+  "q": [
+   "**afferent means carrying to, and efferent means carrying away**, relative to a plane of reference, and **here the reference is the lymph node itself**.",
+   "They **perforate the dense irregular connective tissue capsule**, the fluid **percolates through the lymph node**, and it leaves through the **efferent lymph vessel**."
+  ]
+ },
+ "hist_ly2_19": {
+  "s": [
+   42,
+   17
+  ],
+  "p": [
+   53,
+   18
+  ],
+  "q": [
+   "**If these lymphocytes don't remain, they get back to the vasculature through the efferent lymph.**",
+   "**If these lymphocytes don't remain, they get back to the vasculature through the efferent lymph.** HEVs are one-way doors."
+  ]
+ },
+ "hist_ly2_20": {
+  "s": [
+   34,
+   36
+  ],
+  "p": [
+   45
+  ],
+  "q": [
+   "an **activated B cell in the deep cortex migrates to a primary follicle**, the **mantle zone** clears out, B cells start **proliferating as centroblasts**, then they **stop and become centrocytes** and differentiate into **plasma cells, or memory cells, which means that the next time you see this pathogen you don't have to start from scratch**."
+  ]
+ },
+ "hist_ly2_21": {
+  "s": [
+   38
+  ],
+  "p": [
+   48
+  ],
+  "q": [
+   "**The nucleus is displaced to one side**, and the cell is **chock-full of rough ER**, with a **Golgi apparatus** area.",
+   "**Ribosomes and RNA**.",
+   "Same principle, so **the cytoplasm stains basophilic**."
+  ]
+ },
+ "hist_ly2_22": {
+  "s": [
+   17
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "That's why people sitting on airplanes too long get **swollen ankles**: there's no compression, because **the lymph vessels themselves don't have muscle in their walls**, so they **require the surrounding skeletal muscle**.",
+   "there's no compression, because **the lymph vessels themselves don't have muscle in their walls**, so they **require the surrounding skeletal muscle**."
+  ]
+ },
+ "hist_ly2_23": {
+  "s": [
+   37
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**Plasma cells can be generated and sit in the medulla, secreting antibodies into the lymph itself**, and the antibodies get into the circulation."
+  ]
+ },
+ "hist_ly2_24": {
+  "s": [
+   29
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**B cells are for humoral immunity: they put out a factor, the antibody, into the humor**, in this case blood."
+  ]
+ },
+ "hist_ly2_25": {
+  "s": [
+   27
+  ],
+  "p": [
+   31
+  ],
+  "q": [
+   "This is an H&E of part of a lymph node, and you see **cells with a large euchromatic nucleus sending out cellular processes**.",
+   "**Reticular cells are a type of fibroblast, and they secrete the type III collagen.**"
+  ]
+ },
+ "hist_ly3_01": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   14,
+   15
+  ],
+  "q": [
+   "The spleen **doesn't have a cortex and medulla; it just has a repeating pattern** as we go across.",
+   "That's because **one is filtering lymph (the lymph node) and one is filtering blood (the spleen)**."
+  ]
+ },
+ "hist_ly3_02": {
+  "s": [
+   32,
+   33
+  ],
+  "p": [
+   37,
+   39,
+   40
+  ],
+  "q": [
+   "That **activates a CD4-positive T cell**, and the activated helper cell goes on to **activate B cells**.",
+   "So **B-cell activation occurs in the deep cortex**."
+  ]
+ },
+ "hist_ly3_03": {
+  "s": [
+   25,
+   26,
+   27
+  ],
+  "p": [
+   29,
+   30,
+   31
+  ],
+  "q": [
+   "**The major collagen in the capsule and trabeculae, which are dense irregular connective tissue, is type I.** If you use a **special stain, a silver stain**, these lines appear.",
+   "**With an H&E stain, will you see these reticular fibers? No, you need the special stain.**"
+  ]
+ },
+ "hist_ly3_04": {
+  "s": [
+   30
+  ],
+  "p": [
+   36
+  ],
+  "q": [
+   "The first step is **antigen capture, done by antigen-presenting cells (APCs)**."
+  ]
+ },
+ "hist_ly3_05": {
+  "s": [
+   37
+  ],
+  "p": [
+   40,
+   47,
+   52
+  ],
+  "q": [
+   "**Plasma cells can be generated and sit in the medulla, secreting antibodies into the lymph itself**, and the antibodies get into the circulation.",
+   "So **B-cell activation occurs in the deep cortex**."
+  ]
+ },
+ "hist_ly3_06": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   14,
+   55
+  ],
+  "q": [
+   "**Does the spleen have an afferent lymph vessel? No, because it's not filtering lymph.**",
+   "The spleen **doesn't have a cortex and medulla; it just has a repeating pattern** as we go across.",
+   "Next week I'll tell you that **the spleen has, in part, an open circulation, the only tissue that is not closed**.",
+   "**Both have T- and B-cell-rich regions**."
+  ]
+ },
+ "hist_ly3_07": {
+  "s": [
+   35
+  ],
+  "p": [
+   42,
+   43
+  ],
+  "q": [
+   "**That's the secondary follicle**, and the people in the rim watching passively are the **mantle region (mantle zone)**.",
+   "So the activated B cell enters the follicle, the cells in the middle **clear out to form the mantle**, and within the follicle the cells **proliferate; we call them centroblasts**."
+  ]
+ },
+ "hist_ly3_08": {
+  "s": [
+   29,
+   37
+  ],
+  "p": [
+   33,
+   46
+  ],
+  "q": [
+   "**if a cell is CD20 positive, it's a B cell**.",
+   "**deep cortex, T-cell-rich region; follicles, B-cell-rich regions**."
+  ]
+ },
+ "hist_ly3_09": {
+  "s": [
+   22,
+   40
+  ],
+  "p": [
+   26
+  ],
+  "q": [
+   "On the histological image, **the cortex is highly packed with lymphocytes and the medulla, the central region, is less stained**."
+  ]
+ },
+ "hist_ly3_10": {
+  "s": [
+   6,
+   7,
+   8
+  ],
+  "p": [
+   10,
+   12
+  ],
+  "q": [
+   "So the **primary lymphoid tissues are the bone marrow and the thymus**.",
+   "Secondary lymphoid tissue can be broken up into **encapsulated lymphoid tissue, like lymph nodes and spleen**, which have a **dense irregular connective tissue capsule**, versus **diffuse lymphatic tissue**, which is the **mucosa-associated lymphoid tissue, MALT**, which comes in different examples.",
+   "One will be the **tonsils**."
+  ]
+ },
+ "hist_ly3_11": {
+  "s": [
+   19
+  ],
+  "p": [
+   23
+  ],
+  "q": [
+   "There are no written guidelines specifying when further evaluation is necessary, and with such a high frequency, **oral health care providers need to be able to determine when lymphadenopathy should be investigated further**.",
+   "What this says is that **you are the first line of defense** in many cases, because not everyone will be feeling the lymph nodes in the head and neck."
+  ]
+ },
+ "hist_ly3_12": {
+  "s": [
+   40,
+   42
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "They are a **specialized form of post-capillary venule in the paracortex (deep cortex) that facilitates lymphocyte homing from the systemic circulation to the lymph nodes. Naive T and B cells, which have not been activated, constantly enter the lymph nodes through the post-capillary venules.**"
+  ]
+ },
+ "hist_ly3_13": {
+  "s": [
+   35
+  ],
+  "p": [
+   44,
+   53
+  ],
+  "q": [
+   "**If you hear germinal center, you have an activated follicle and an immune response.**"
+  ]
+ },
+ "hist_ly3_14": {
+  "s": [
+   15,
+   17
+  ],
+  "p": [
+   4,
+   18,
+   20
+  ],
+  "q": [
+   "**Just like veins, lymph vessels have valves.**",
+   "there's no compression, because **the lymph vessels themselves don't have muscle in their walls**, so they **require the surrounding skeletal muscle**.",
+   "**Some of it goes back into the capillary bed, but some drains into the blind ends of lymphatic vessels.**",
+   "You'll hear in anatomy that from the lower extremities it drains up into the **thoracic duct**, which drains back into the vena cava and the circulatory system."
+  ]
+ },
+ "hist_ly3_15": {
+  "s": [
+   30,
+   32
+  ],
+  "p": [
+   37,
+   39,
+   45
+  ],
+  "q": [
+   "**an antigen is captured and processed by an APC, it activates a T helper cell, the T helper cell activates a B cell, and the B cell proliferates and differentiates into a plasma cell**.",
+   "an **activated B cell in the deep cortex migrates to a primary follicle**, the **mantle zone** clears out, B cells start **proliferating as centroblasts**, then they **stop and become centrocytes** and differentiate into **plasma cells, or memory cells, which means that the next time you see this pathogen you don't have to start from scratch**."
+  ]
+ },
+ "hist_ly3_16": {
+  "s": [
+   21,
+   22
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "**afferent means carrying to, and efferent means carrying away**, relative to a plane of reference, and **here the reference is the lymph node itself**.",
+   "They **perforate the dense irregular connective tissue capsule**, the fluid **percolates through the lymph node**, and it leaves through the **efferent lymph vessel**."
+  ]
+ },
+ "hist_ly3_17": {
+  "s": [
+   42,
+   43
+  ],
+  "p": [
+   52,
+   55
+  ],
+  "q": [
+   "**specialized form of post-capillary venule in the paracortex (deep cortex) that facilitates lymphocyte homing from the systemic circulation to the lymph nodes. Naive T and B cells, which have not been activated, constantly enter the lymph nodes through the post-capillary venules.**"
+  ]
+ },
+ "hist_ly3_18": {
+  "s": [
+   20,
+   25
+  ],
+  "p": [
+   25,
+   29
+  ],
+  "q": [
+   "The capsule also sends **long invaginations** inward.",
+   "Newman called **trabeculae, made of dense irregular connective tissue**."
+  ]
+ },
+ "hist_ly3_19": {
+  "s": [
+   42
+  ],
+  "p": [
+   51,
+   55
+  ],
+  "q": [
+   "Here, an arteriole comes in and forms capillaries, and **in the post-capillary region, the post-capillary venule, the endothelial cells appear cuboidal**."
+  ]
+ },
+ "hist_ly3_20": {
+  "s": [
+   34,
+   35
+  ],
+  "p": [
+   41,
+   42,
+   44
+  ],
+  "q": [
+   "This one is **homogeneous and dense**; that one has a **central core that's less dense**.",
+   "The activated B cell **migrates to a primary follicle, which is non-reactive at that point: a cluster of B cells**.",
+   "So when you see **primary follicles, they are resting; secondary follicles mean an immune response is occurring**."
+  ]
+ },
+ "hist_ly3_21": {
+  "s": [
+   29
+  ],
+  "p": [
+   33,
+   34
+  ],
+  "q": [
+   "In contrast, **all T cells have the CD3 antigen, which is part of the T-cell receptor**, so **CD3 positive means a T cell**.",
+   "Others are **cytotoxic T cells, which kill cells directly: CD3 and CD8 double positive**."
+  ]
+ },
+ "hist_ly3_22": {
+  "s": [
+   7
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "It's very hard for a cell to find that needle unless it's captured in a microenvironment where all the players are together, and that's what lymphoid tissue does."
+  ]
+ },
+ "hist_ly3_23": {
+  "s": [
+   34,
+   36
+  ],
+  "p": [
+   43,
+   45
+  ],
+  "q": [
+   "So the activated B cell enters the follicle, the cells in the middle **clear out to form the mantle**, and within the follicle the cells **proliferate; we call them centroblasts**.",
+   "an **activated B cell in the deep cortex migrates to a primary follicle**, the **mantle zone** clears out, B cells start **proliferating as centroblasts**, then they **stop and become centrocytes** and differentiate into **plasma cells, or memory cells, which means that the next time you see this pathogen you don't have to start from scratch**.",
+   "As they move up toward the center, **they stop proliferating and are selected to live; these are centrocytes. The others undergo apoptosis.**"
+  ]
+ },
+ "hist_ly3_24": {
+  "s": [
+   14,
+   15
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "**Some of it goes back into the capillary bed, but some drains into the blind ends of lymphatic vessels.**",
+   "**Some of it goes back into the capillary bed, but some drains into the blind ends of lymphatic vessels.** These are **separate from the vascular system proper**, but they're a way of bringing that fluid back and dumping it into the vasculature."
+  ]
+ },
+ "hist_ly3_25": {
+  "s": [
+   24,
+   26
+  ],
+  "p": [
+   28,
+   29,
+   31
+  ],
+  "q": [
+   "What type of collagen does it make? **Type III collagen.**",
+   "**The major collagen in the capsule and trabeculae, which are dense irregular connective tissue, is type I.**"
+  ]
+ }
+}

@@ -1,0 +1,1847 @@
+{
+"phys_og_d1_01": {
+"s": [
+3
+],
+"p": [
+1
+],
+"q": [
+"Another term for the cephalic phase is **sham feeding**",
+"sensory inputs (thinking, smell, vision, hearing) send afferents"
+]
+},
+"phys_og_d1_02": {
+"s": [
+3
+],
+"p": [
+3
+],
+"q": [
+"**primarily mediated by the neurocrine pathway**",
+"it **does not involve the endocrine pathway or the paracrine pathway**"
+]
+},
+"phys_og_d1_03": {
+"s": [
+3
+],
+"p": [
+2
+],
+"q": [
+"Activation of **cranial nerves VII and IX** is responsible for **stimulating saliva**",
+"Activation of **cranial nerve X, the vagus**"
+]
+},
+"phys_og_d1_04": {
+"s": [
+3
+],
+"p": [
+4
+],
+"q": [
+"**carbohydrate digestion starts in the mouth**",
+"because saliva contains **α-amylase**"
+]
+},
+"phys_og_d1_05": {
+"s": [
+4
+],
+"p": [
+7
+],
+"q": [
+"the **largest pair** of salivary glands",
+"**innervated by cranial nerve IX, the glossopharyngeal nerve**",
+"it makes **25% of the saliva**"
+]
+},
+"phys_og_d1_06": {
+"s": [
+4
+],
+"p": [
+9
+],
+"q": [
+"They make **70% of the saliva**",
+"Their nature is **mixed, mucous and serous**"
+]
+},
+"phys_og_d1_07": {
+"s": [
+4
+],
+"p": [
+8
+],
+"q": [
+"Its secretion is **mucous** in nature",
+"innervated by the **facial nerve, cranial nerve VII**",
+"But it contains **lingual lipase**"
+]
+},
+"phys_og_d1_08": {
+"s": [
+4
+],
+"p": [
+7,
+9
+],
+"q": [
+"The nature of its secretion is **serous**, not mucous",
+"innervated the same way as the sublingual gland, by the **facial nerve**"
+]
+},
+"phys_og_d1_09": {
+"s": [
+5,
+12
+],
+"p": [
+10,
+31
+],
+"q": [
+"there are **two enzymes**",
+"**at least two digestive enzymes, α-amylase and lingual lipase**"
+]
+},
+"phys_og_d1_10": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"four electrolytes, **sodium, potassium, chloride and bicarbonate**, with **water**"
+]
+},
+"phys_og_d1_11": {
+"s": [
+6
+],
+"p": [
+12
+],
+"q": [
+"**the primary secretion is isotonic**",
+"**isotonic primary secretion with both the organic portion, synthesized by the acinar cells, and the inorganic components**"
+]
+},
+"phys_og_d1_12": {
+"s": [
+6
+],
+"p": [
+12
+],
+"q": [
+"their **paracellular junctions are very loose**",
+"they have **water channels**"
+]
+},
+"phys_og_d1_13": {
+"s": [
+7
+],
+"p": [
+15
+],
+"q": [
+"That electrical gradient provides the driving force to open the **potassium channel**",
+"**loose paracellular junction allows sodium**"
+]
+},
+"phys_og_d1_14": {
+"s": [
+6
+],
+"p": [
+13
+],
+"q": [
+"**sodium chloride is absorbed, and potassium and bicarbonate are secreted**"
+]
+},
+"phys_og_d1_15": {
+"s": [
+6
+],
+"p": [
+13
+],
+"q": [
+"the **ductal paracellular junctions are very tight, without water channels**"
+]
+},
+"phys_og_d1_16": {
+"s": [
+8
+],
+"p": [
+17
+],
+"q": [
+"**chloride-bicarbonate exchanger**",
+"**sodium-hydrogen exchange**",
+"**hydrogen exchanging with potassium**"
+]
+},
+"phys_og_d1_17": {
+"s": [
+8
+],
+"p": [
+18,
+19
+],
+"q": [
+"Carbon dioxide passes very easily through the epithelial cells",
+"**leaves the water behind**",
+"**Water accumulation.**"
+]
+},
+"phys_og_d1_18": {
+"s": [
+6,
+12
+],
+"p": [
+14,
+33
+],
+"q": [
+"**Hypotonic is unique to saliva in the entire GI tract: all the other exocrine gland secretions are isotonic, except saliva.**",
+"which I said is **unique among GI secretions**"
+]
+},
+"phys_og_d1_19": {
+"s": [
+9
+],
+"p": [
+20
+],
+"q": [
+"**sodium and chloride concentrations in saliva are lower than in plasma**",
+"**Potassium is always high.**"
+]
+},
+"phys_og_d1_20": {
+"s": [
+9
+],
+"p": [
+20
+],
+"q": [
+"**potassium seems not to be affected by changes in secretion rate**"
+]
+},
+"phys_og_d1_21": {
+"s": [
+9
+],
+"p": [
+21,
+23,
+22
+],
+"q": [
+"In the **basal state, saliva is a little bit acidic**",
+"it becomes **less hypotonic**, not more hypotonic",
+"**approaches isotonicity but is still hypotonic**",
+"**additional active secretion of bicarbonate by both the acinar and the ductal cells**"
+]
+},
+"phys_og_d1_22": {
+"s": [
+10,
+12
+],
+"p": [
+24,
+33
+],
+"q": [
+"**both parasympathetic and sympathetic nerves stimulate salivary secretion**",
+"**stimulated by both parasympathetic and sympathetic nerves: neurogenic control only**"
+]
+},
+"phys_og_d1_23": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"binding **muscarinic receptors** on the salivary gland to increase **calcium mobilization**"
+]
+},
+"phys_og_d1_24": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"Norepinephrine binding the **α receptor** works by the same mechanism as muscarinic receptor activation",
+"the **β receptor increases cellular cAMP**"
+]
+},
+"phys_og_d1_25": {
+"s": [
+10
+],
+"p": [
+25
+],
+"q": [
+"**nausea also stimulates the parasympathetic nerves to increase saliva**",
+"**during sleep salivary secretion is the least**"
+]
+},
+"phys_og_d1_26": {
+"s": [
+11
+],
+"p": [
+27
+],
+"q": [
+"that is a function of **high blood supply**"
+]
+},
+"phys_og_d1_27": {
+"s": [
+11
+],
+"p": [
+28
+],
+"q": [
+"converts plasma **kininogen into bradykinin**",
+"**bradykinin is a very strong vasodilator**"
+]
+},
+"phys_og_d2_01a": {
+"s": [
+3,
+12
+],
+"p": [
+2,
+30
+],
+"q": [
+"Activation of **cranial nerve X, the vagus**",
+"Salivary secretion goes through cranial nerves VII and IX"
+]
+},
+"phys_og_d2_01b": {
+"s": [
+12
+],
+"p": [
+30
+],
+"q": [
+"the rest of the secretion (gastric, pancreatic) through cranial nerve X",
+"Salivary secretion goes through cranial nerves VII and IX"
+]
+},
+"phys_og_d2_02": {
+"s": [
+3,
+12
+],
+"p": [
+3,
+30
+],
+"q": [
+"it **does not involve the endocrine pathway or the paracrine pathway**",
+"all the cephalic secretory responses are mediated by the neurocrine pathway"
+]
+},
+"phys_og_d2_03a": {
+"s": [
+4
+],
+"p": [
+7
+],
+"q": [
+"**innervated by cranial nerve IX, the glossopharyngeal nerve**",
+"that 25% **contains α-amylase**"
+]
+},
+"phys_og_d2_03b": {
+"s": [
+4
+],
+"p": [
+9
+],
+"q": [
+"innervated the same way as the sublingual gland, by the **facial nerve**",
+"They make **70% of the saliva**"
+]
+},
+"phys_og_d2_04": {
+"s": [
+6,
+8
+],
+"p": [
+12,
+13,
+19
+],
+"q": [
+"their **paracellular junctions are very loose**",
+"the **ductal paracellular junctions are very tight, without water channels**",
+"**Water accumulation.**"
+]
+},
+"phys_og_d2_05a": {
+"s": [
+6,
+8
+],
+"p": [
+13,
+19
+],
+"q": [
+"**water movement is restricted in the ductal system**",
+"because the structure of the ducts **restricts water outflow**"
+]
+},
+"phys_og_d2_05b": {
+"s": [
+8
+],
+"p": [
+18
+],
+"q": [
+"a reaction run by **carbonic anhydrase**",
+"That is the basis of the hypotonicity"
+]
+},
+"phys_og_d2_06": {
+"s": [
+7
+],
+"p": [
+16
+],
+"q": [
+"**the function of the basolateral channels is to maintain the electrochemical balance between the two sides of the cell**"
+]
+},
+"phys_og_d2_07a": {
+"s": [
+9
+],
+"p": [
+23
+],
+"q": [
+"there is **less time for ionic modification and less time for water accumulation**"
+]
+},
+"phys_og_d2_07b": {
+"s": [
+9
+],
+"p": [
+22
+],
+"q": [
+"**additional active secretion of bicarbonate by both the acinar and the ductal cells**"
+]
+},
+"phys_og_d2_08": {
+"s": [
+9
+],
+"p": [
+22,
+23
+],
+"q": [
+"my saliva should be more alkaline than yours",
+"Right now my saliva is less hypotonic than yours"
+]
+},
+"phys_og_d2_09": {
+"s": [
+10
+],
+"p": [
+24,
+26,
+25
+],
+"q": [
+"**both parasympathetic and sympathetic nerves stimulate salivary secretion**",
+"**only a neurocrine-mediated response**",
+"works by the same mechanism as muscarinic receptor activation",
+"**nausea also stimulates the parasympathetic nerves to increase saliva**"
+]
+},
+"phys_og_d2_10": {
+"s": [
+11,
+10
+],
+"p": [
+28,
+26
+],
+"q": [
+"also **increase the blood supply**",
+"binding **muscarinic receptors** on the salivary gland to increase **calcium mobilization**"
+]
+},
+"phys_og_d2_11": {
+"s": [
+4
+],
+"p": [
+7
+],
+"q": [
+"carbohydrate digestion in the mouth is mainly mediated by the parotid gland releasing α-amylase"
+]
+},
+"phys_og_d3_01a": {
+"s": [
+3,
+12
+],
+"p": [
+2,
+30
+],
+"q": [
+"Activation of **cranial nerves VII and IX** is responsible for **stimulating saliva**",
+"So cutting these nerves blocks the cephalic response"
+]
+},
+"phys_og_d3_01b": {
+"s": [
+10
+],
+"p": [
+26,
+24
+],
+"q": [
+"binding **muscarinic receptors** on the salivary gland to increase **calcium mobilization**",
+"**both parasympathetic and sympathetic nerves stimulate salivary secretion**"
+]
+},
+"phys_og_d3_02a": {
+"s": [
+9
+],
+"p": [
+22,
+23
+],
+"q": [
+"**additional active secretion of bicarbonate by both the acinar and the ductal cells**",
+"there is **less time for ionic modification and less time for water accumulation**"
+]
+},
+"phys_og_d3_02b": {
+"s": [
+10,
+12
+],
+"p": [
+25,
+32
+],
+"q": [
+"**during sleep salivary secretion is the least**",
+"**slower passage at low secretion rates results in more hypotonicity**"
+]
+},
+"phys_og_d3_03a": {
+"s": [
+8
+],
+"p": [
+17,
+18
+],
+"q": [
+"**sodium-hydrogen exchange**",
+"**Hydrogen binds bicarbonate to form carbonic acid**"
+]
+},
+"phys_og_d3_03b": {
+"s": [
+8,
+9
+],
+"p": [
+17,
+22
+],
+"q": [
+"**chloride-bicarbonate exchanger**",
+"bicarbonate is exchanged for the absorption of chloride"
+]
+},
+"phys_og_d3_04a": {
+"s": [
+4
+],
+"p": [
+7
+],
+"q": [
+"it makes **25% of the saliva**",
+"carbohydrate digestion in the mouth is mainly mediated by the parotid gland releasing α-amylase"
+]
+},
+"phys_og_d3_04b": {
+"s": [
+4
+],
+"p": [
+9,
+7
+],
+"q": [
+"They make **70% of the saliva**",
+"that 25% **contains α-amylase**"
+]
+},
+"phys_og_d3_05a": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"Norepinephrine binding the **α receptor** works by the same mechanism as muscarinic receptor activation",
+"the **β receptor increases cellular cAMP**"
+]
+},
+"phys_og_d3_05b": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"to increase **calcium mobilization**",
+"the **β receptor increases cellular cAMP**"
+]
+},
+"phys_og_d3_06a": {
+"s": [
+11
+],
+"p": [
+28
+],
+"q": [
+"converts plasma **kininogen into bradykinin**",
+"also **increase the blood supply**"
+]
+},
+"phys_og_d3_06b": {
+"s": [
+11
+],
+"p": [
+27,
+28
+],
+"q": [
+"that is a function of **high blood supply**",
+"All of this produces the high blood supply of the salivary glands"
+]
+},
+"phys_og_d3_07a": {
+"s": [
+12,
+9
+],
+"p": [
+32,
+20
+],
+"q": [
+"**slower passage at low secretion rates results in more hypotonicity**",
+"**potassium seems not to be affected by changes in secretion rate**"
+]
+},
+"phys_og_d3_07b": {
+"s": [
+6
+],
+"p": [
+12,
+14
+],
+"q": [
+"**the primary secretion is isotonic**",
+"**modifying the isotonic primary secretion into a hypotonic secondary, or final, secretion**"
+]
+},
+"phys_og_d2_12": {
+"s": [
+9,
+8
+],
+"p": [
+20,
+19,
+23
+],
+"q": [
+"**sodium and chloride concentrations in saliva are lower than in plasma**",
+"**Water accumulation.**",
+"there is **less time for ionic modification and less time for water accumulation**",
+"**potassium seems not to be affected by changes in secretion rate**"
+]
+},
+"phys_og_d1_28": {
+"s": [
+13
+],
+"p": [
+36
+],
+"q": [
+"innervated by **cranial nerve V, the trigeminal nerve**",
+"the **mandibular branch (V3)**"
+]
+},
+"phys_og_d1_29": {
+"s": [
+13
+],
+"p": [
+35
+],
+"q": [
+"the **lateral pterygoid, is the abduction**"
+]
+},
+"phys_og_d1_30": {
+"s": [
+14
+],
+"p": [
+39
+],
+"q": [
+"**prevent food from entering the nose**"
+]
+},
+"phys_og_d1_31": {
+"s": [
+14
+],
+"p": [
+39
+],
+"q": [
+"**prevent food from entering the trachea**"
+]
+},
+"phys_og_d1_32": {
+"s": [
+14,
+17
+],
+"p": [
+39,
+46
+],
+"q": [
+"**initiates the primary peristalsis of the esophagus**",
+"**initiated by the swallowing-induced pharynx contraction**"
+]
+},
+"phys_og_d1_33": {
+"s": [
+17
+],
+"p": [
+46
+],
+"q": [
+"**not caused by the swallow; it is caused by esophageal distension**"
+]
+},
+"phys_og_d1_34": {
+"s": [
+15
+],
+"p": [
+41
+],
+"q": [
+"**striated muscle is innervated by the somatic nervous system**",
+"**synapses directly with the striated muscle, not through the ENS**"
+]
+},
+"phys_og_d1_35": {
+"s": [
+15
+],
+"p": [
+41
+],
+"q": [
+"**have to synapse with the ENS first**",
+"**dorsal motor nucleus**"
+]
+},
+"phys_og_d1_36": {
+"s": [
+16
+],
+"p": [
+44
+],
+"q": [
+"**stimulating motor neuron releasing acetylcholine**"
+]
+},
+"phys_og_d1_37": {
+"s": [
+16
+],
+"p": [
+45
+],
+"q": [
+"**inhibitory motor neuron releasing nitric oxide and VIP**"
+]
+},
+"phys_og_d1_38": {
+"s": [
+16
+],
+"p": [
+42
+],
+"q": [
+"**propulsion and protection**"
+]
+},
+"phys_og_d1_39": {
+"s": [
+16
+],
+"p": [
+43
+],
+"q": [
+"**closing of the UES and the LES**"
+]
+},
+"phys_og_d1_40": {
+"s": [
+18
+],
+"p": [
+48
+],
+"q": [
+"**LES is below the diaphragm**"
+]
+},
+"phys_og_d1_41": {
+"s": [
+18
+],
+"p": [
+49,
+48
+],
+"q": [
+"**15 mmHg, half of normal**",
+"it can reach **30 mmHg**"
+]
+},
+"phys_og_d1_42": {
+"s": [
+19
+],
+"p": [
+50
+],
+"q": [
+"**pregnant women in the later stage**",
+"Progesterone **relaxes smooth muscle**"
+]
+},
+"phys_og_d1_43": {
+"s": [
+23
+],
+"p": [
+54
+],
+"q": [
+"**accommodates a large volume without significant increases in gastric pressure**"
+]
+},
+"phys_og_d1_44": {
+"s": [
+23
+],
+"p": [
+55
+],
+"q": [
+"**intragastric pressure rises in parallel with the gastric volume**",
+"**vagus-dependent response**"
+]
+},
+"phys_og_d1_45": {
+"s": [
+23
+],
+"p": [
+55
+],
+"q": [
+"**ENS inhibitory motor neuron releasing VIP and nitric oxide**"
+]
+},
+"phys_og_d1_46": {
+"s": [
+24
+],
+"p": [
+56
+],
+"q": [
+"**both the afferent and the efferent run in the vagus nerves**"
+]
+},
+"phys_og_d1_47": {
+"s": [
+24,
+23
+],
+"p": [
+58,
+59,
+55
+],
+"q": [
+"**enhanced by stomach distension**",
+"**enhanced by feedback from the duodenum**",
+"**same result**"
+]
+},
+"phys_og_d1_48": {
+"s": [
+24
+],
+"p": [
+60
+],
+"q": [
+"**any factor or mechanism that increases fundus relaxation slows gastric emptying**"
+]
+},
+"phys_og_d1_49": {
+"s": [
+31
+],
+"p": [
+73
+],
+"q": [
+"**accommodation seems to happen only in the stomach**"
+]
+},
+"phys_og_d1_50": {
+"s": [
+25
+],
+"p": [
+61
+],
+"q": [
+"its major function is **propulsion**"
+]
+},
+"phys_og_d1_51": {
+"s": [
+25
+],
+"p": [
+62
+],
+"q": [
+"**pyloric sphincter is closed**"
+]
+},
+"phys_og_d1_52": {
+"s": [
+25
+],
+"p": [
+62
+],
+"q": [
+"**grinding** the food",
+"**mixing** the food with the gastric secretion"
+]
+},
+"phys_og_d1_53": {
+"s": [
+25
+],
+"p": [
+63
+],
+"q": [
+"**CCK contracts the pyloric sphincter**",
+"**one, the vago-vagal reflex enhancing fundus relaxation; two, contracting the pyloric sphincter**"
+]
+},
+"phys_og_d1_54": {
+"s": [
+26,
+27
+],
+"p": [
+65
+],
+"q": [
+"**phase III, the strong contractions**"
+]
+},
+"phys_og_d1_55": {
+"s": [
+26,
+27
+],
+"p": [
+65
+],
+"q": [
+"**only in the stomach and the small intestine**"
+]
+},
+"phys_og_d1_56": {
+"s": [
+26,
+27
+],
+"p": [
+67,
+66
+],
+"q": [
+"**released cyclically**",
+"**motilin initiates the MMC**"
+]
+},
+"phys_og_d1_57": {
+"s": [
+26,
+27
+],
+"p": [
+66
+],
+"q": [
+"**clears the remaining gastric contents**",
+"**pyloric sphincter and the ileocecal sphincter are fully opened**"
+]
+},
+"phys_og_d1_58": {
+"s": [
+29
+],
+"p": [
+69
+],
+"q": [
+"**solid food has a much lower rate of gastric emptying than liquid**"
+]
+},
+"phys_og_d1_59": {
+"s": [
+29
+],
+"p": [
+70
+],
+"q": [
+"**fat and protein, which delay, slow down, gastric emptying**"
+]
+},
+"phys_og_d1_60": {
+"s": [
+30
+],
+"p": [
+71
+],
+"q": [
+"**reducing the peristaltic strength**",
+"**opens the pyloric sphincter increases gastric emptying**"
+]
+},
+"phys_og_d1_61": {
+"s": [
+30
+],
+"p": [
+72
+],
+"q": [
+"**gastric emptying is controlled by the motility pattern, by the physical form and composition of the food, and by feedback from the duodenum**"
+]
+},
+"phys_og_d1_62": {
+"s": [
+32,
+33
+],
+"p": [
+79
+],
+"q": [
+"**(3) intrinsic factor, GIF**"
+]
+},
+"phys_og_d1_63": {
+"s": [
+31,
+32,
+33
+],
+"p": [
+76,
+79
+],
+"q": [
+"end of the ileum",
+"**Without intrinsic factor, even with vitamin B12 present, it cannot be absorbed.**"
+]
+},
+"phys_og_d1_64": {
+"s": [
+32,
+33
+],
+"p": [
+80
+],
+"q": [
+"we call such an enzyme a **zymogen**",
+"**presence of acid, H⁺, pepsinogen is activated to pepsin**"
+]
+},
+"phys_og_d1_65": {
+"s": [
+32,
+33
+],
+"p": [
+78
+],
+"q": [
+"Gastrin diffuses into the blood circulation"
+]
+},
+"phys_og_d1_66": {
+"s": [
+32,
+33
+],
+"p": [
+82
+],
+"q": [
+"**not digestion but forming a protective barrier**"
+]
+},
+"phys_og_d1_67": {
+"s": [
+34,
+36
+],
+"p": [
+83,
+86
+],
+"q": [
+"**secrete H⁺ from a low concentration to a high concentration**",
+"it is **pumped** into the lumen"
+]
+},
+"phys_og_d1_68": {
+"s": [
+36
+],
+"p": [
+86
+],
+"q": [
+"**pumped** into the lumen by the H⁺,K⁺-ATPase"
+]
+},
+"phys_og_d1_69": {
+"s": [
+35
+],
+"p": [
+84
+],
+"q": [
+"**immediately activates the secretory process**",
+"**greatly increases the surface area**"
+]
+},
+"phys_og_d1_70": {
+"s": [
+36
+],
+"p": [
+88
+],
+"q": [
+"**HCO₃⁻ has to be secreted basolaterally in exchange for Cl⁻**"
+]
+},
+"phys_og_d1_71": {
+"s": [
+36
+],
+"p": [
+89
+],
+"q": [
+"**basolateral release of HCO₃⁻ in response to the luminal secretion of H⁺**",
+"**urine also becomes alkaline**"
+]
+},
+"phys_og_d1_72": {
+"s": [
+36
+],
+"p": [
+87
+],
+"q": [
+"**hypokalemia**",
+"**metabolic alkalosis**"
+]
+},
+"phys_og_d1_73": {
+"s": [
+36
+],
+"p": [
+86
+],
+"q": [
+"**K⁺ is always high in gastric secretion**"
+]
+},
+"phys_og_d1_74": {
+"s": [
+37
+],
+"p": [
+91
+],
+"q": [
+"**ACh and GRP, the neural control**",
+"**histamine, the paracrine control**"
+]
+},
+"phys_og_d1_75": {
+"s": [
+37
+],
+"p": [
+90
+],
+"q": [
+"**GRP stimulates the G cells**"
+]
+},
+"phys_og_d1_76": {
+"s": [
+37
+],
+"p": [
+92
+],
+"q": [
+"**antral pH falls below 3**"
+]
+},
+"phys_og_d1_77": {
+"s": [
+37
+],
+"p": [
+93
+],
+"q": [
+"All three are **inhibitory**",
+"**Basically, only gastrin stimulates.**"
+]
+},
+"phys_og_d1_78": {
+"s": [
+38
+],
+"p": [
+94
+],
+"q": [
+"Secretin and CCK **inhibit the parietal cell, but they still stimulate the chief cell**"
+]
+},
+"phys_og_d1_79": {
+"s": [
+39
+],
+"p": [
+98
+],
+"q": [
+"**micro-alkaline zone**"
+]
+},
+"phys_og_d1_80": {
+"s": [
+39
+],
+"p": [
+97
+],
+"q": [
+"prostaglandins **stimulate mucus release**"
+]
+},
+"phys_og_d1_81": {
+"s": [
+40
+],
+"p": [
+102
+],
+"q": [
+"**not due to increased acid secretion, but to impairment of the gastric mucosal barrier**",
+"**Helicobacter pylori**"
+]
+},
+"phys_og_d1_82": {
+"s": [
+40
+],
+"p": [
+101
+],
+"q": [
+"**duodenal ulcer is usually due to increased acid**",
+"**The protective barrier is present only in the stomach**"
+]
+},
+"phys_og_d1_83": {
+"s": [
+40
+],
+"p": [
+103
+],
+"q": [
+"**Pernicious anemia is not due to the lack of acid; it is due to the lack of intrinsic factor.**"
+]
+},
+"phys_og_d1_84": {
+"s": [
+40
+],
+"p": [
+103
+],
+"q": [
+"**Without acid there is no feedback**"
+]
+},
+"phys_og_d1_85": {
+"s": [
+40
+],
+"p": [
+104
+],
+"q": [
+"usually due to a **gastrinoma**",
+"**basal and stimulated acid are significantly increased**"
+]
+},
+"phys_og_d2_13a": {
+"s": [
+23
+],
+"p": [
+55
+],
+"q": [
+"The curve with nitric oxide blocked is the same as the vagotomy curve"
+]
+},
+"phys_og_d2_13b": {
+"s": [
+24
+],
+"p": [
+58
+],
+"q": [
+"fullness could be the indicator that the **gastric pressure has started to increase**"
+]
+},
+"phys_og_d2_14": {
+"s": [
+23
+],
+"p": [
+55
+],
+"q": [
+"because the final mediator is inhibited",
+"because the vagus has to synapse with the ENS to be functional"
+]
+},
+"phys_og_d2_15a": {
+"s": [
+24,
+25
+],
+"p": [
+59,
+63
+],
+"q": [
+"**CCK increases fundus relaxation through the vago-vagal reflex**",
+"**CCK contracts the pyloric sphincter**"
+]
+},
+"phys_og_d2_15b": {
+"s": [
+25
+],
+"p": [
+63
+],
+"q": [
+"**one, the vago-vagal reflex enhancing fundus relaxation; two, contracting the pyloric sphincter**"
+]
+},
+"phys_og_d2_16": {
+"s": [
+29,
+30,
+24
+],
+"p": [
+69,
+71,
+60
+],
+"q": [
+"**solid food has a much lower rate of gastric emptying than liquid**",
+"**opens the pyloric sphincter increases gastric emptying**",
+"**any factor or mechanism that increases fundus relaxation slows gastric emptying**"
+]
+},
+"phys_og_d2_17": {
+"s": [
+26,
+27
+],
+"p": [
+64,
+67
+],
+"q": [
+"**only in the fasted state**",
+"when we start eating, this response is terminated"
+]
+},
+"phys_og_d2_18a": {
+"s": [
+29
+],
+"p": [
+69
+],
+"q": [
+"**solid food has a much lower rate of gastric emptying than liquid**"
+]
+},
+"phys_og_d2_18b": {
+"s": [
+29
+],
+"p": [
+70
+],
+"q": [
+"after 10 minutes about **70% remains**"
+]
+},
+"phys_og_d2_19": {
+"s": [
+19
+],
+"p": [
+50
+],
+"q": [
+"Progesterone **relaxes smooth muscle**",
+"even when the LES is not dislocated"
+]
+},
+"phys_og_d2_20": {
+"s": [
+18
+],
+"p": [
+48,
+49
+],
+"q": [
+"The **abdominal pressure is much higher than the chest pressure**",
+"**15 mmHg, half of normal**"
+]
+},
+"phys_og_d2_21a": {
+"s": [
+15
+],
+"p": [
+41
+],
+"q": [
+"**nucleus ambiguus**",
+"**dorsal motor nucleus**"
+]
+},
+"phys_og_d2_21b": {
+"s": [
+15
+],
+"p": [
+41
+],
+"q": [
+"**synapses directly with the striated muscle, not through the ENS**",
+"**have to synapse with the ENS first**"
+]
+},
+"phys_og_d2_22": {
+"s": [
+17
+],
+"p": [
+46
+],
+"q": [
+"**not caused by the swallow; it is caused by esophageal distension**"
+]
+},
+"phys_og_d2_23": {
+"s": [
+36
+],
+"p": [
+88
+],
+"q": [
+"That **maintains the intracellular pH**",
+"**Cl⁻ taken up provides the source to match the H⁺**"
+]
+},
+"phys_og_d2_24": {
+"s": [
+36
+],
+"p": [
+89
+],
+"q": [
+"**alkaline tide in the gastric venous blood**",
+"**urine also becomes alkaline**"
+]
+},
+"phys_og_d2_25a": {
+"s": [
+37
+],
+"p": [
+90
+],
+"q": [
+"**gastrin and ACh both stimulate the ECL cell**"
+]
+},
+"phys_og_d2_25b": {
+"s": [
+37
+],
+"p": [
+92
+],
+"q": [
+"**antral pH falls below 3**",
+"**not directly, through inhibition of the G cells**"
+]
+},
+"phys_og_d2_26": {
+"s": [
+38
+],
+"p": [
+94
+],
+"q": [
+"**all the stimuli that stimulate the parietal cell also stimulate the chief cell**",
+"Secretin and CCK **inhibit the parietal cell, but they still stimulate the chief cell**"
+]
+},
+"phys_og_d2_27a": {
+"s": [
+40
+],
+"p": [
+103
+],
+"q": [
+"**gastrin level is very, very high**",
+"acid secretion is basically **zero**"
+]
+},
+"phys_og_d2_27b": {
+"s": [
+40
+],
+"p": [
+104
+],
+"q": [
+"usually due to a **gastrinoma**",
+"also in the **jejunum**"
+]
+},
+"phys_og_d2_28": {
+"s": [
+40
+],
+"p": [
+103
+],
+"q": [
+"**Pernicious anemia is not due to the lack of acid; it is due to the lack of intrinsic factor.**"
+]
+},
+"phys_og_d2_29": {
+"s": [
+39,
+40
+],
+"p": [
+98,
+101
+],
+"q": [
+"**micro-alkaline zone**",
+"**removed by the blood flow**",
+"**The protective barrier is present only in the stomach**"
+]
+},
+"phys_og_d3_08a": {
+"s": [
+23,
+24
+],
+"p": [
+55,
+58
+],
+"q": [
+"**vagus-dependent response**",
+"fullness could be the indicator that the **gastric pressure has started to increase**"
+]
+},
+"phys_og_d3_08b": {
+"s": [
+23
+],
+"p": [
+55
+],
+"q": [
+"**ENS inhibitory motor neuron releasing VIP and nitric oxide**",
+"**same result**"
+]
+},
+"phys_og_d3_09a": {
+"s": [
+29
+],
+"p": [
+69,
+70
+],
+"q": [
+"**solid food has a much lower rate of gastric emptying than liquid**",
+"**fat and protein, which delay, slow down, gastric emptying**"
+]
+},
+"phys_og_d3_09b": {
+"s": [
+30
+],
+"p": [
+71
+],
+"q": [
+"**feedback from the duodenum** also affects gastric emptying",
+"These three mechanisms, two of them from the duodenum, all **delay gastric emptying**"
+]
+},
+"phys_og_d3_10a": {
+"s": [
+36
+],
+"p": [
+86,
+89
+],
+"q": [
+"it is **pumped** into the lumen by the H⁺,K⁺-ATPase",
+"**basolateral release of HCO₃⁻ in response to the luminal secretion of H⁺**"
+]
+},
+"phys_og_d3_10b": {
+"s": [
+36
+],
+"p": [
+85
+],
+"q": [
+"**intracellular production of H⁺ and HCO₃⁻**"
+]
+},
+"phys_og_d3_11a": {
+"s": [
+37
+],
+"p": [
+90
+],
+"q": [
+"**ACh binds its receptor on the parietal cell directly**",
+"**GRP stimulates the G cells**",
+"**gastrin and ACh both stimulate the ECL cell**"
+]
+},
+"phys_og_d3_11b": {
+"s": [
+37
+],
+"p": [
+92
+],
+"q": [
+"**antral pH falls below 3**",
+"negative feedback"
+]
+},
+"phys_og_d3_12a": {
+"s": [
+40,
+39
+],
+"p": [
+102,
+99
+],
+"q": [
+"**not due to increased acid secretion, but to impairment of the gastric mucosal barrier**",
+"in **balance**"
+]
+},
+"phys_og_d3_12b": {
+"s": [
+40
+],
+"p": [
+103,
+104
+],
+"q": [
+"**Without acid there is no feedback**",
+"their parietal cells are normal"
+]
+},
+"phys_og_d3_13a": {
+"s": [
+20,
+19
+],
+"p": [
+51,
+50
+],
+"q": [
+"its basic nature is **reduced LES tone**",
+"Progesterone **relaxes smooth muscle**"
+]
+},
+"phys_og_d3_13b": {
+"s": [
+17,
+16
+],
+"p": [
+47,
+45
+],
+"q": [
+"their **mechanisms are the same**",
+"**inhibitory motor neuron releasing nitric oxide and VIP**"
+]
+}
+}

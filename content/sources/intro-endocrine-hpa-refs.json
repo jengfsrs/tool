@@ -1,0 +1,1897 @@
+{
+ "phys_ie_d1_01": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   6,
+   7
+  ],
+  "q": [
+   "**An endocrine hormone is a chemical substance that's released into the bloodstream and delivered by bulk flow to its target tissues.**"
+  ]
+ },
+ "phys_ie_d1_02": {
+  "s": [
+   5
+  ],
+  "p": [
+   7,
+   8
+  ],
+  "q": [
+   "**A paracrine substance is secreted in response to a stimulus and released into the interstitial space, but it never leaves the interstitial space.**",
+   "**an autocrine substance acts on the same cell type that released it.**",
+   "**it's a way for the cell to monitor the level of hormone in the interstitium surrounding it**"
+  ]
+ },
+ "phys_ie_d1_03": {
+  "s": [
+   21,
+   7
+  ],
+  "p": [
+   6,
+   2,
+   47
+  ],
+  "q": [
+   "**If a cell doesn't have a receptor, it's not a target for that hormone.**",
+   "**Hormone receptors are really important because they determine whether a particular tissue is a target for that hormone.**",
+   "**The big thing is that the target tissue has to have receptors. To talk about the action of a hormone, we have to know which tissues have receptors for it.**"
+  ]
+ },
+ "phys_ie_d1_04": {
+  "s": [
+   5
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "**An exocrine substance is released into a compartment that's contiguous with the external environment, mostly the GI tract.**"
+  ]
+ },
+ "phys_ie_d1_05": {
+  "s": [
+   5
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "**Prolactin is a good example: stimulation of the breast is neural, sending a signal up to the central nervous system, which controls the release of prolactin as a typical hormone from cells in the pituitary.**"
+  ]
+ },
+ "phys_ie_d1_06": {
+  "s": [
+   7,
+   27
+  ],
+  "p": [
+   14,
+   63
+  ],
+  "q": [
+   "**The key thing about second messengers is that one interaction with the receptor can lead to multiple second messengers, and each of those can interact with multiple steps in the signaling pathway. At every step we get amplification.**",
+   "**The key thing about second messengers is that one interaction with the receptor can lead to multiple second messengers, and each of those can interact with multiple steps in the signaling pathway. At every step we get amplification.** So a few molecules of hormone interacting with the cell can produce a really big response."
+  ]
+ },
+ "phys_ie_d1_07": {
+  "s": [
+   7
+  ],
+  "p": [
+   13,
+   15
+  ],
+  "q": [
+   "**modifying the rate of intracellular protein synthesis**",
+   "**They can change the rate of an enzyme's activity. They can alter plasma membrane transport via second messengers; this is really important for our peptide hormones.**",
+   "**Hormones can also induce secretory activity: one hormone acts on a tissue and alters its secretory activity.**"
+  ]
+ },
+ "phys_ie_d1_08": {
+  "s": [
+   4
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "**The advantage of the nervous system is that it's very fast**"
+  ]
+ },
+ "phys_ie_d1_09": {
+  "s": [
+   10
+  ],
+  "p": [
+   20,
+   21,
+   22
+  ],
+  "q": [
+   "**When we talk about growth, we're talking about an increase in mass.**",
+   "**We can have growth by hyperplasia, an increased number of cells, or growth by hypertrophy, where the cells that are there just get bigger.**",
+   "Do you get more heart cells?",
+   "**Development, on the other hand, deals with the maturity of a tissue.**"
+  ]
+ },
+ "phys_ie_d1_10": {
+  "s": [
+   10
+  ],
+  "p": [
+   22
+  ],
+  "q": [
+   "**Thyroid hormone is really important for normal development. In its absence you get heart defects, intellectual disability, and weakness in skeletal muscle. It's not that the tissues aren't there; they're not functioning normally.**"
+  ]
+ },
+ "phys_ie_d1_11": {
+  "s": [
+   9
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "**All of these sex hormones and their receptors are present in both males and females.**"
+  ]
+ },
+ "phys_ie_d1_12": {
+  "s": [
+   11
+  ],
+  "p": [
+   23
+  ],
+  "q": [
+   "**They contribute to the maintenance of cardiovascular function: to have normal cardiovascular function you need normal body fluid volumes; it affects preload and all of those things.**"
+  ]
+ },
+ "phys_ie_d1_13": {
+  "s": [
+   12
+  ],
+  "p": [
+   25,
+   26
+  ],
+  "q": [
+   "**It promotes efficient storage of calories.**",
+   "**The anabolic action builds up: it puts excess calories into storage. The other side is providing energy when food isn't there, the catabolic processes that take things out of storage.**"
+  ]
+ },
+ "phys_ie_d1_14": {
+  "s": [
+   17
+  ],
+  "p": [
+   35
+  ],
+  "q": [
+   "**your growth hormone levels now are not very different than they were right before your pubertal growth spurt, but you're not growing very much.**",
+   "**growth hormone not only promotes growth and stature, it also has a major metabolic effect. In adults it's almost exclusively the metabolic effect: growth hormone stimulates the breakdown of lipids and the release of free fatty acids.**"
+  ]
+ },
+ "phys_ie_d1_15": {
+  "s": [
+   17
+  ],
+  "p": [
+   34
+  ],
+  "q": [
+   "**Insulin also has a paracrine action. Right within the pancreas, insulin not only enters the bloodstream as a classic hormone, it also controls to some degree the secretion of glucagon.**"
+  ]
+ },
+ "phys_ie_d1_16": {
+  "s": [
+   17
+  ],
+  "p": [
+   33
+  ],
+  "q": [
+   "**We think of insulin as controlling glucose, but diabetics also have very poor circulation, microcirculatory problems, and neurogenic problems, because insulin seems to be part of this growth promotion.**"
+  ]
+ },
+ "phys_ie_d1_17": {
+  "s": [
+   14,
+   15
+  ],
+  "p": [
+   29,
+   30,
+   31
+  ],
+  "q": [
+   "**The adrenal gland is like you took two endocrine tissues and put them together. The adrenal cortex releases steroids, particularly cortisol and aldosterone. The adrenal medulla is almost a separate endocrine tissue, and it mainly releases the amines, the catecholamines norepinephrine and epinephrine.**",
+   "**These are major organizers and coordinators of energy utilization.**",
+   "We can also view the ovary as a hormone tissue: it releases the steroid hormones estrogen and progesterone and is a major controller of the menstrual cycle in females."
+  ]
+ },
+ "phys_ie_d1_18": {
+  "s": [
+   13,
+   39
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "**In females, oxytocin is very important for milk letdown and for uterine contractions in parturition.**"
+  ]
+ },
+ "phys_ie_d1_19": {
+  "s": [
+   18
+  ],
+  "p": [
+   37,
+   38
+  ],
+  "q": [
+   "This includes hormones like growth hormone, prolactin, insulin, parathyroid hormone and the catecholamines.",
+   "**I would put thyroid hormone into this group. Even though thyroid hormone is technically made from amino acids, for all practical purposes it looks like a steroid: its actions look like a steroid, its solubility looks like a steroid.**"
+  ]
+ },
+ "phys_ie_d1_20": {
+  "s": [
+   18
+  ],
+  "p": [
+   38
+  ],
+  "q": [
+   "**I would put thyroid hormone into this group. Even though thyroid hormone is technically made from amino acids, for all practical purposes it looks like a steroid: its actions look like a steroid, its solubility looks like a steroid.**"
+  ]
+ },
+ "phys_ie_d1_21": {
+  "s": [
+   19
+  ],
+  "p": [
+   41,
+   39,
+   43
+  ],
+  "q": [
+   "**Often a pre-prohormone is formed, a big molecule that is then cleaved into a bunch of fragments, and one of these fragments is the actual active hormone.**",
+   "**Often a pre-prohormone is formed, a big molecule that is then cleaved into a bunch of fragments, and one of these fragments is the actual active hormone.** The final processing often occurs in a secretory granule.",
+   "The other big thing is that there are secretory granules, so **there is a storage form of peptides.** During the secretory phase we release not only the hormone but also the fragments and cleavage products, and **these fragments can serve as an important marker for the hormone.**"
+  ]
+ },
+ "phys_ie_d1_22": {
+  "s": [
+   19
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "**Every time you secrete a molecule of insulin, you secrete a C-peptide, and because of its characteristics in plasma it's often easier to measure. So we can use C-peptide as a surrogate for insulin secretion.**",
+   "**You can look at C-peptide to see whether they're making their own.**"
+  ]
+ },
+ "phys_ie_d1_23": {
+  "s": [
+   20
+  ],
+  "p": [
+   44,
+   40
+  ],
+  "q": [
+   "**The precursor is cholesterol, and synthesis occurs in the mitochondria. The synthesis rate is proportional to the secretory rate. There are no storage granules. If you need more sex steroid, you have to synthesize more sex steroid; there's no preformed store.**"
+  ]
+ },
+ "phys_ie_d1_24": {
+  "s": [
+   20
+  ],
+  "p": [
+   45
+  ],
+  "q": [
+   "**It's lipid soluble, so it dissolves in your adipose tissue, and it takes a long time to be cleared from the body.**",
+   "**That also means the plasma levels of a steroid don't change very fast: it's dissolved in the tissue. Take it out of the bloodstream and more just leaves the adipose tissue and comes back into solution.**"
+  ]
+ },
+ "phys_ie_d1_25": {
+  "s": [
+   25
+  ],
+  "p": [
+   56,
+   57,
+   58,
+   60,
+   61
+  ],
+  "q": [
+   "**Peptides in general are water soluble.**",
+   "**Peptides have a fairly organized storage, the secretory granules; not so for steroids.**",
+   "**The half-life of peptides tends to be very short. They're water soluble and small, they're taken up by the liver and excreted by the kidney.**",
+   "**Peptides have receptors on the membrane of the target tissue, so the hormone doesn't have to get into the cell; it just binds very quickly. Steroids tend to have intracellular receptors, and their major mechanism of action is a change in gene product: they get into the nucleus and change transcription and translation.**"
+  ]
+ },
+ "phys_ie_d1_26": {
+  "s": [
+   25,
+   41
+  ],
+  "p": [
+   60,
+   97
+  ],
+  "q": [
+   "**The half-life of peptides tends to be very short. They're water soluble and small, they're taken up by the liver and excreted by the kidney.**"
+  ]
+ },
+ "phys_ie_d1_27": {
+  "s": [
+   25,
+   29
+  ],
+  "p": [
+   62
+  ],
+  "q": [
+   "**With peptides we often have more receptors than are needed for the maximum response. We call those spare receptors.**",
+   "**by having spare receptors we can change the sensitivity to a hormone**",
+   "**Steroids typically have no spare receptors.**"
+  ]
+ },
+ "phys_ie_d1_28": {
+  "s": [
+   25
+  ],
+  "p": [
+   64
+  ],
+  "q": [
+   "**Peptides act quickly. Release epinephrine and within tens of seconds it can begin to act: it's delivered into plasma, it isn't bound to anything, and it has a membrane receptor, so it doesn't have to get into cells. Steroids are pretty slow. First, if you want more of the steroid you have to synthesize more, since there's no storage. Then once it's out, it has to get into the cell, bind the genome, initiate transcription, and make messenger RNA and new proteins.**"
+  ]
+ },
+ "phys_ie_d1_29": {
+  "s": [
+   25
+  ],
+  "p": [
+   65
+  ],
+  "q": [
+   "**The duration of action of a peptide tends to be very short. You release the peptide, it produces an action, then it's gone, and the duration pretty much mimics the half-life. It's really different for a steroid: the duration of a steroid's action correlates with the proteins synthesized in response to it.**",
+   "**The hormone could be gone, but the proteins synthesized in response to it are still there, so it can have a relatively long duration of action.**"
+  ]
+ },
+ "phys_ie_d1_30": {
+  "s": [
+   21
+  ],
+  "p": [
+   46,
+   47,
+   50
+  ],
+  "q": [
+   "**They are present in the circulation at very low concentrations.**",
+   "**Hormones have to be directed somehow to their site of action, and one of the things that does that is very specific, high-affinity receptors.**",
+   "**the release rate and plasma levels are controlled by peripheral feedback.**"
+  ]
+ },
+ "phys_ie_d1_31": {
+  "s": [
+   21
+  ],
+  "p": [
+   49
+  ],
+  "q": [
+   "**We can also have local formation in the tissue.**",
+   "**the hormonal action of growth hormone leads to the release of a secondary hormone that exerts a paracrine action.**"
+  ]
+ },
+ "phys_ie_d1_32": {
+  "s": [
+   25
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**In fact, what determines the action of the hormone is its free concentration.**"
+  ]
+ },
+ "phys_ie_d1_33": {
+  "s": [
+   25
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The body does its negative feedback on the free concentration. So if suddenly more of the hormone is bound, the gland synthesizes and releases more of the steroid to keep the free plasma level normal.**"
+  ]
+ },
+ "phys_ie_d1_34": {
+  "s": [
+   22
+  ],
+  "p": [
+   51,
+   52
+  ],
+  "q": [
+   "**Most hormones are controlled by negative feedback.**",
+   "**Negative feedback leads to a state of constancy.**",
+   "**Positive feedback, on the other hand, means the effect leads to even more of the substance. Positive feedback is pretty rare, and all of the examples of positive feedback I'm aware of involve reproductive actions.**"
+  ]
+ },
+ "phys_ie_d1_35": {
+  "s": [
+   22,
+   23
+  ],
+  "p": [
+   52,
+   53
+  ],
+  "q": [
+   "**that's a positive feedback action of estrogen. Estrogen causes release of LH, which causes more estrogen, which causes more LH, more estrogen.**",
+   "**parturition (delivery of the baby) is positive feedback, milk letdown in lactation is positive feedback, and the mid-cycle surge controlling ovulation is positive feedback.**"
+  ]
+ },
+ "phys_ie_d1_36": {
+  "s": [
+   22
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**to move the glucose in the opposite direction.**",
+   "**There's nothing magic about the pluses and minuses in negative feedback: the stimulus is moved in the direction opposite to the one that initiated the process.**"
+  ]
+ },
+ "phys_ie_d1_37": {
+  "s": [
+   24
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**Hormones are rarely secreted at a constant rate.**",
+   "**We talk about pulsatile release resulting in cycling of the hormone.**"
+  ]
+ },
+ "phys_ie_d1_38": {
+  "s": [
+   23,
+   45
+  ],
+  "p": [
+   54,
+   103
+  ],
+  "q": [
+   "**We can also have long-loop feedback.**",
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d1_39": {
+  "s": [
+   28,
+   29
+  ],
+  "p": [
+   69,
+   70,
+   68
+  ],
+  "q": [
+   "**Affinity is how well the ligand, the hormone, binds with the receptor. It's just chemistry. It doesn't matter whether you have two receptors or 2,000 receptors; they bind with the same affinity.**",
+   "**Sensitivity, on the other hand, is a measure of the biological action.**",
+   "**Anything that interferes, from binding to the receptor to the actual cellular response, can change the sensitivity, because sensitivity is about how much hormone concentration produces a response.**"
+  ]
+ },
+ "phys_ie_d1_40": {
+  "s": [
+   28,
+   29
+  ],
+  "p": [
+   70
+  ],
+  "q": [
+   "**a decrease in EC50 is an increase in sensitivity.**"
+  ]
+ },
+ "phys_ie_d1_41": {
+  "s": [
+   29
+  ],
+  "p": [
+   72
+  ],
+  "q": [
+   "These are tough to use, because what you determine as the threshold depends on how good your assay is."
+  ]
+ },
+ "phys_ie_d1_42": {
+  "s": [
+   30
+  ],
+  "p": [
+   73,
+   74
+  ],
+  "q": [
+   "**The ED50 (the effective dose for a 50% response; some call it EC50, same thing) is the same for all three curves. The maximum is changing, but not the concentration at which we get half the maximum.**",
+   "**When you down-regulate with no spare receptors, the maximum response decreases, the affinity doesn't change and the sensitivity doesn't change. In fact the EC50 equals the measure of affinity: you get half the response when half the receptors are occupied.**"
+  ]
+ },
+ "phys_ie_d1_43": {
+  "s": [
+   31
+  ],
+  "p": [
+   75,
+   76
+  ],
+  "q": [
+   "**but now as we down-regulate it takes more and more hormone to get the same half of the maximum. The maximum hasn't changed; it's just how much hormone we need to achieve it.**",
+   "**What we change is the sensitivity. When we down-regulate and lose total receptors, the tissue is less sensitive.**"
+  ]
+ },
+ "phys_ie_d1_44": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   74,
+   76
+  ],
+  "q": [
+   "**When you down-regulate with no spare receptors, the maximum response decreases, the affinity doesn't change and the sensitivity doesn't change. In fact the EC50 equals the measure of affinity: you get half the response when half the receptors are occupied.**"
+  ]
+ },
+ "phys_ie_d1_45": {
+  "s": [
+   32
+  ],
+  "p": [
+   77
+  ],
+  "q": [
+   "**The biological response is the end result of the receptor-hormone interaction, and there can be lots of steps in between. The biological response is due to the receptor characteristics, the hormone concentration and the effector system.**"
+  ]
+ },
+ "phys_ie_d1_46": {
+  "s": [
+   33
+  ],
+  "p": [
+   78,
+   80,
+   81
+  ],
+  "q": [
+   "**They're pretty sensitive, because they're measuring the actual biological response, but they're often not very specific.**",
+   "**Chemical assays are very specific and accurate. The problem is they're not very sensitive and they're slow.**",
+   "**For the first time they could measure the concentration in plasma without a special concentrating step.**"
+  ]
+ },
+ "phys_ie_d1_47": {
+  "s": [
+   34
+  ],
+  "p": [
+   82,
+   83
+  ],
+  "q": [
+   "**It could be a problem with hormone production: with the biochemical pathways of synthesis, or with the feedback regulation that keeps levels constant. That could happen at the endocrine gland directly or at an intermediate step.**",
+   "**Or there could be nothing wrong with the hormone, but resistance to the hormone, most often associated with a problem in the receptors. There could be a loss of receptor coupling to the effector system.**",
+   "**And there could be abnormalities of hormone transport or half-life: if a hormone is primarily removed by the kidneys and you're in renal failure, that changes the hormone's half-life and causes problems.**"
+  ]
+ },
+ "phys_ie_d1_48": {
+  "s": [
+   39
+  ],
+  "p": [
+   88
+  ],
+  "q": [
+   "**Where is oxytocin made? In the hypothalamus. Where is oxytocin secreted? The posterior pituitary.**"
+  ]
+ },
+ "phys_ie_d1_49": {
+  "s": [
+   39
+  ],
+  "p": [
+   88,
+   89
+  ],
+  "q": [
+   "**The key thing is that these chemical factors, I'll call them hormones, are synthesized in cell bodies located in the hypothalamus and moved by axonal transport, the nerve cell itself moving them, to the posterior pituitary, where they are released.**",
+   "**their transport along the axon to the terminals is facilitated by proteins called neurophysins.**"
+  ]
+ },
+ "phys_ie_d1_50": {
+  "s": [
+   38,
+   40
+  ],
+  "p": [
+   87,
+   90
+  ],
+  "q": [
+   "**Neural connections primarily control the posterior pituitary, whereas there is a hypothalamic-hypophyseal portal circulation to the anterior pituitary.**",
+   "**Two capillary networks in series is called a portal circulation; in this case it's the hypothalamic-hypophyseal portal system.**"
+  ]
+ },
+ "phys_ie_d1_51": {
+  "s": [
+   40
+  ],
+  "p": [
+   91,
+   92
+  ],
+  "q": [
+   "**At the same time, this localized circulation maintains the pulsatile release.**",
+   "**So for normal function it's important to maintain the pattern of hormone release. If I took the hormone and released it into the entire circulation, we would lose that rapid signaling pattern. By putting it into this very localized, very small circulation, the secretory pattern is delivered intact to the pituitary.**"
+  ]
+ },
+ "phys_ie_d1_52": {
+  "s": [
+   40
+  ],
+  "p": [
+   91
+  ],
+  "q": [
+   "**The pattern is made up of two things, a pulse frequency and a pulse amplitude, and it turns out that's important. A continuous release of the hormone often leads to down-regulation of the receptors in the target tissue.**",
+   "**Desensitization. So if you give a constant output of the hormone, you often desensitize the target tissue.**"
+  ]
+ },
+ "phys_ie_d1_53": {
+  "s": [
+   39
+  ],
+  "p": [
+   89
+  ],
+  "q": [
+   "**It's the hypothalamus that monitors the osmolality of plasma and controls the secretion of ADH into the circulation for the periphery.**"
+  ]
+ },
+ "phys_ie_d1_54": {
+  "s": [
+   41
+  ],
+  "p": [
+   97
+  ],
+  "q": [
+   "**The secretion of these hormones is typical of peptide hormones. They're stored in secretory granules and released in response to a rise in intracellular calcium.**",
+   "**These hormones are typically degraded by the liver or the kidney, so patients with renal failure or liver failure can have altered responses because the half-lives are changed.**"
+  ]
+ },
+ "phys_ie_d1_55": {
+  "s": [
+   37,
+   13
+  ],
+  "p": [
+   86,
+   27
+  ],
+  "q": [
+   "**The pituitary is often referred to as the master gland because many of its targets are themselves endocrine tissues.**",
+   "**Follicle-stimulating hormone, luteinizing hormone, thyroid-stimulating hormone and adrenocorticotropic hormone are all hormones whose major action is to work on other endocrine tissues.**"
+  ]
+ },
+ "phys_ie_d1_56": {
+  "s": [
+   42,
+   43
+  ],
+  "p": [
+   98,
+   101
+  ],
+  "q": [
+   "**The first group is the glycoproteins: FSH, LH and TSH.**",
+   "**The specificity for the receptors appears to come from differences in the beta chain: there's a beta LH, a beta FSH, a beta TSH. The alpha chain is produced in excess, so the beta chain is rate limiting: when you need more TSH, you produce more of the TSH beta chain.**"
+  ]
+ },
+ "phys_ie_d1_57": {
+  "s": [
+   42
+  ],
+  "p": [
+   100,
+   96
+  ],
+  "q": [
+   "**The key is that all of these arise from the same prohormone, pro-opiomelanocortin, forever after known as POMC.**"
+  ]
+ },
+ "phys_ie_d1_58": {
+  "s": [
+   42
+  ],
+  "p": [
+   100
+  ],
+  "q": [
+   "**overproduction of ACTH is often associated with excess production of the prohormone, since you need more of it to synthesize ACTH. So not only do you get more ACTH, you can begin to get more of these other hormones, and the one that particularly shows up is melanocyte-stimulating hormone. With hyperproduction of ACTH and cortisol, you often get excessive pigmentation. It's not because of the cortisol or the ACTH so much as the production of melanocyte-stimulating hormone that is part of the same molecule.**"
+  ]
+ },
+ "phys_ie_d1_59": {
+  "s": [
+   42
+  ],
+  "p": [
+   99
+  ],
+  "q": [
+   "**these are hormones that affect growth**",
+   "**Growth hormone's big effect is increased stature. Prolactin acts on the breast to increase breast development, particularly important during pregnancy.**"
+  ]
+ },
+ "phys_ie_d1_60": {
+  "s": [
+   40,
+   42
+  ],
+  "p": [
+   94
+  ],
+  "q": [
+   "**Endorphins were named as endogenous morphine-like substances.**",
+   "**The endorphins are likely part of the reward pathway.**"
+  ]
+ },
+ "phys_ie_d1_61": {
+  "s": [
+   44
+  ],
+  "p": [
+   102
+  ],
+  "q": [
+   "**There are three major sites where there can be problems. If the problem is in the peripheral tissue, we call it a primary problem. If the problem lies in the pituitary that controls it, we call it secondary. In theory there could be tertiary problems, at the hypothalamus; they're pretty rare.**",
+   "**secondary hypothyroidism, where the problem is with the pituitary, which isn't secreting the hormone that controls the thyroid gland.**"
+  ]
+ },
+ "phys_ie_d1_62": {
+  "s": [
+   45,
+   44
+  ],
+  "p": [
+   103
+  ],
+  "q": [
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d1_63": {
+  "s": [
+   45
+  ],
+  "p": [
+   104
+  ],
+  "q": [
+   "**Prolactin is probably the exception. Prolactin has very little peripheral feedback regulation, so we call it open-loop control. Prolactin is released in response to stimulation of the breast, and as long as there's stimulation it keeps being released; there's no feedback that breaks that stimulation.**"
+  ]
+ },
+ "phys_ie_d1_64": {
+  "s": [
+   46
+  ],
+  "p": [
+   106
+  ],
+  "q": [
+   "**This could be the basis of feed-forward regulation.**",
+   "**You use feed-forward: it's the middle of November, it's going to be chilly, so you put on the jacket before you actually have the stimulus. In feed-forward regulation we are predicting**"
+  ]
+ },
+ "phys_ie_d1_65": {
+  "s": [
+   46
+  ],
+  "p": [
+   105,
+   107,
+   108
+  ],
+  "q": [
+   "**The primary regulation is from the central nervous system**",
+   "**The central nervous system often provides a set point, the level at which the body attempts to maintain the hormone concentration.**",
+   "**The release of these hypothalamic factors occurs in bursts.**",
+   "**Like typical peptides, they work through second messengers: cyclic AMP is classic, and phosphatidylinositol (PI) turnover is another.**"
+  ]
+ },
+ "phys_ie_d1_66": {
+  "s": [
+   46
+  ],
+  "p": [
+   105
+  ],
+  "q": [
+   "**It sets a basal level: the basal control of these pituitary hormones is likely a tonic effect of the hypothalamus. This allows integration of both internal and external signals**"
+  ]
+ },
+ "phys_ie_d2_01a": {
+  "s": [
+   25
+  ],
+  "p": [
+   58,
+   61,
+   17
+  ],
+  "q": [
+   "**For transport, peptides just dissolve in the water and go. Because steroids are not very soluble, they often have carrier proteins that carry them in the plasma.**",
+   "**Peptides have receptors on the membrane of the target tissue, so the hormone doesn't have to get into the cell; it just binds very quickly. Steroids tend to have intracellular receptors, and their major mechanism of action is a change in gene product: they get into the nucleus and change transcription and translation.**"
+  ]
+ },
+ "phys_ie_d2_01b": {
+  "s": [
+   25
+  ],
+  "p": [
+   57,
+   64,
+   17
+  ],
+  "q": [
+   "**Peptides have a fairly organized storage, the secretory granules; not so for steroids.**",
+   "**Peptides act quickly. Release epinephrine and within tens of seconds it can begin to act: it's delivered into plasma, it isn't bound to anything, and it has a membrane receptor, so it doesn't have to get into cells. Steroids are pretty slow. First, if you want more of the steroid you have to synthesize more, since there's no storage. Then once it's out, it has to get into the cell, bind the genome, initiate transcription, and make messenger RNA and new proteins.**"
+  ]
+ },
+ "phys_ie_d2_02": {
+  "s": [
+   20,
+   25
+  ],
+  "p": [
+   44,
+   64
+  ],
+  "q": [
+   "**The precursor is cholesterol, and synthesis occurs in the mitochondria. The synthesis rate is proportional to the secretory rate. There are no storage granules. If you need more sex steroid, you have to synthesize more sex steroid; there's no preformed store.**",
+   "**Peptides act quickly. Release epinephrine and within tens of seconds it can begin to act: it's delivered into plasma, it isn't bound to anything, and it has a membrane receptor, so it doesn't have to get into cells. Steroids are pretty slow. First, if you want more of the steroid you have to synthesize more, since there's no storage. Then once it's out, it has to get into the cell, bind the genome, initiate transcription, and make messenger RNA and new proteins.**"
+  ]
+ },
+ "phys_ie_d2_03a": {
+  "s": [
+   25
+  ],
+  "p": [
+   65,
+   63
+  ],
+  "q": [
+   "**The hormone could be gone, but the proteins synthesized in response to it are still there, so it can have a relatively long duration of action.**"
+  ]
+ },
+ "phys_ie_d2_03b": {
+  "s": [
+   25
+  ],
+  "p": [
+   65,
+   60
+  ],
+  "q": [
+   "**The duration of action of a peptide tends to be very short. You release the peptide, it produces an action, then it's gone, and the duration pretty much mimics the half-life. It's really different for a steroid: the duration of a steroid's action correlates with the proteins synthesized in response to it.**"
+  ]
+ },
+ "phys_ie_d2_04a": {
+  "s": [
+   25
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "Estrogens are known in many cases to stimulate the carrier proteins, so during pregnancy there are a lot of them.",
+   "**the free concentration can be completely normal: during pregnancy you're euthyroid, normal functioning, while the total levels are off because the binding proteins are off.**"
+  ]
+ },
+ "phys_ie_d2_04b": {
+  "s": [
+   25
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**the free concentration can be completely normal: during pregnancy you're euthyroid, normal functioning, while the total levels are off because the binding proteins are off.** Women who go on birth control pills often get a rise in some of these carrier proteins, and a blood sample a week or so later might look like an excess of hormone.",
+   "**The body does its negative feedback on the free concentration. So if suddenly more of the hormone is bound, the gland synthesizes and releases more of the steroid to keep the free plasma level normal.**"
+  ]
+ },
+ "phys_ie_d2_05": {
+  "s": [
+   25
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The body does its negative feedback on the free concentration. So if suddenly more of the hormone is bound, the gland synthesizes and releases more of the steroid to keep the free plasma level normal.**"
+  ]
+ },
+ "phys_ie_d2_06a": {
+  "s": [
+   31
+  ],
+  "p": [
+   75,
+   76
+  ],
+  "q": [
+   "**when we increase the total number of receptors, we typically make the tissue more sensitive.**",
+   "We haven't changed the affinity, which is just the chemical property of the receptor, measured by the Kd."
+  ]
+ },
+ "phys_ie_d2_06b": {
+  "s": [
+   31
+  ],
+  "p": [
+   75,
+   76
+  ],
+  "q": [
+   "**but now as we down-regulate it takes more and more hormone to get the same half of the maximum. The maximum hasn't changed; it's just how much hormone we need to achieve it.**",
+   "**What we change is the sensitivity. When we down-regulate and lose total receptors, the tissue is less sensitive.**"
+  ]
+ },
+ "phys_ie_d2_07": {
+  "s": [
+   30
+  ],
+  "p": [
+   73,
+   74
+  ],
+  "q": [
+   "**The ED50 (the effective dose for a 50% response; some call it EC50, same thing) is the same for all three curves. The maximum is changing, but not the concentration at which we get half the maximum.**",
+   "**When you down-regulate with no spare receptors, the maximum response decreases, the affinity doesn't change and the sensitivity doesn't change. In fact the EC50 equals the measure of affinity: you get half the response when half the receptors are occupied.**"
+  ]
+ },
+ "phys_ie_d2_08": {
+  "s": [
+   31
+  ],
+  "p": [
+   75,
+   70
+  ],
+  "q": [
+   "**so curve A is more sensitive than curve C.**",
+   "**a decrease in EC50 is an increase in sensitivity.**"
+  ]
+ },
+ "phys_ie_d2_09": {
+  "s": [
+   28,
+   32
+  ],
+  "p": [
+   68,
+   69,
+   77
+  ],
+  "q": [
+   "**Anything that interferes, from binding to the receptor to the actual cellular response, can change the sensitivity, because sensitivity is about how much hormone concentration produces a response.**",
+   "**Affinity is how well the ligand, the hormone, binds with the receptor. It's just chemistry. It doesn't matter whether you have two receptors or 2,000 receptors; they bind with the same affinity.**"
+  ]
+ },
+ "phys_ie_d2_10": {
+  "s": [
+   30
+  ],
+  "p": [
+   74,
+   69
+  ],
+  "q": [
+   "**This is down-regulation. As we down-regulate, we get a lower maximum.**",
+   "**Affinity is how well the ligand, the hormone, binds with the receptor. It's just chemistry. It doesn't matter whether you have two receptors or 2,000 receptors; they bind with the same affinity.**"
+  ]
+ },
+ "phys_ie_d2_11a": {
+  "s": [
+   40
+  ],
+  "p": [
+   91
+  ],
+  "q": [
+   "**The pattern is made up of two things, a pulse frequency and a pulse amplitude, and it turns out that's important. A continuous release of the hormone often leads to down-regulation of the receptors in the target tissue.**",
+   "**Desensitization. So if you give a constant output of the hormone, you often desensitize the target tissue.**"
+  ]
+ },
+ "phys_ie_d2_11b": {
+  "s": [
+   40
+  ],
+  "p": [
+   91,
+   92
+  ],
+  "q": [
+   "**Desensitization. So if you give a constant output of the hormone, you often desensitize the target tissue.** In fact, this is believed to be one of the mechanisms of action of birth control pills: you take a constant amount of estrogen, and that leads to down-regulation, desensitization, in the signaling pathway.",
+   "**the gonadotropins controlling normal ovarian function, LH and FSH, really require very precise timing and sequencing of these releases.**"
+  ]
+ },
+ "phys_ie_d2_12": {
+  "s": [
+   40
+  ],
+  "p": [
+   92,
+   91
+  ],
+  "q": [
+   "**So for normal function it's important to maintain the pattern of hormone release. If I took the hormone and released it into the entire circulation, we would lose that rapid signaling pattern. By putting it into this very localized, very small circulation, the secretory pattern is delivered intact to the pituitary.**"
+  ]
+ },
+ "phys_ie_d2_13a": {
+  "s": [
+   39
+  ],
+  "p": [
+   88,
+   89
+  ],
+  "q": [
+   "**The key thing is that these chemical factors, I'll call them hormones, are synthesized in cell bodies located in the hypothalamus and moved by axonal transport, the nerve cell itself moving them, to the posterior pituitary, where they are released.**",
+   "**Where is oxytocin made? In the hypothalamus. Where is oxytocin secreted? The posterior pituitary.**"
+  ]
+ },
+ "phys_ie_d2_13b": {
+  "s": [
+   39
+  ],
+  "p": [
+   88
+  ],
+  "q": [
+   "**It's controlled primarily from the supraoptic nuclei, and from the paraventricular nucleus**",
+   "**The key thing is that these chemical factors, I'll call them hormones, are synthesized in cell bodies located in the hypothalamus and moved by axonal transport, the nerve cell itself moving them, to the posterior pituitary, where they are released.**"
+  ]
+ },
+ "phys_ie_d2_14a": {
+  "s": [
+   44,
+   45
+  ],
+  "p": [
+   102,
+   103
+  ],
+  "q": [
+   "**primary hypothyroidism, a lack of thyroid hormone due to a problem with the thyroid gland**",
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d2_14b": {
+  "s": [
+   44,
+   45
+  ],
+  "p": [
+   102,
+   103
+  ],
+  "q": [
+   "**secondary hypothyroidism, where the problem is with the pituitary, which isn't secreting the hormone that controls the thyroid gland.**",
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d2_15": {
+  "s": [
+   45,
+   5
+  ],
+  "p": [
+   104,
+   10
+  ],
+  "q": [
+   "**Prolactin is probably the exception. Prolactin has very little peripheral feedback regulation, so we call it open-loop control. Prolactin is released in response to stimulation of the breast, and as long as there's stimulation it keeps being released; there's no feedback that breaks that stimulation.**",
+   "**Prolactin is a good example: stimulation of the breast is neural, sending a signal up to the central nervous system, which controls the release of prolactin as a typical hormone from cells in the pituitary.**"
+  ]
+ },
+ "phys_ie_d2_16a": {
+  "s": [
+   43,
+   42
+  ],
+  "p": [
+   101,
+   98
+  ],
+  "q": [
+   "**each combines with the common alpha chain to give the full biologically active hormone**",
+   "**they have two chains, an alpha chain and a beta chain.**"
+  ]
+ },
+ "phys_ie_d2_16b": {
+  "s": [
+   43,
+   42
+  ],
+  "p": [
+   98,
+   101
+  ],
+  "q": [
+   "**The specificity for the receptors appears to come from differences in the beta chain: there's a beta LH, a beta FSH, a beta TSH. The alpha chain is produced in excess, so the beta chain is rate limiting: when you need more TSH, you produce more of the TSH beta chain.**"
+  ]
+ },
+ "phys_ie_d2_17": {
+  "s": [
+   42
+  ],
+  "p": [
+   96,
+   100
+  ],
+  "q": [
+   "**We bring them up because the same prohormone that gives rise to ACTH also contains the sequence for the endorphins. So in a pathology with excess ACTH, you might also get excess of these other hormones.**",
+   "**overproduction of ACTH is often associated with excess production of the prohormone, since you need more of it to synthesize ACTH. So not only do you get more ACTH, you can begin to get more of these other hormones, and the one that particularly shows up is melanocyte-stimulating hormone. With hyperproduction of ACTH and cortisol, you often get excessive pigmentation. It's not because of the cortisol or the ACTH so much as the production of melanocyte-stimulating hormone that is part of the same molecule.**"
+  ]
+ },
+ "phys_ie_d2_18a": {
+  "s": [
+   19
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "**Every time you secrete a molecule of insulin, you secrete a C-peptide, and because of its characteristics in plasma it's often easier to measure. So we can use C-peptide as a surrogate for insulin secretion.**",
+   "**You can look at C-peptide to see whether they're making their own.**"
+  ]
+ },
+ "phys_ie_d2_18b": {
+  "s": [
+   19
+  ],
+  "p": [
+   42,
+   43
+  ],
+  "q": [
+   "**Every time you secrete a molecule of insulin, you secrete a C-peptide, and because of its characteristics in plasma it's often easier to measure. So we can use C-peptide as a surrogate for insulin secretion.**",
+   "**these fragments can serve as an important marker for the hormone.**"
+  ]
+ },
+ "phys_ie_d2_19": {
+  "s": [
+   34,
+   41
+  ],
+  "p": [
+   82,
+   97,
+   65
+  ],
+  "q": [
+   "**And there could be abnormalities of hormone transport or half-life: if a hormone is primarily removed by the kidneys and you're in renal failure, that changes the hormone's half-life and causes problems.**",
+   "**These hormones are typically degraded by the liver or the kidney, so patients with renal failure or liver failure can have altered responses because the half-lives are changed.**"
+  ]
+ },
+ "phys_ie_d2_20": {
+  "s": [
+   22
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "**that's a positive feedback action of estrogen. Estrogen causes release of LH, which causes more estrogen, which causes more LH, more estrogen.**",
+   "So positive feedback is a situation where the control is accelerated by its own output, leading to episodic events."
+  ]
+ },
+ "phys_ie_d2_21": {
+  "s": [
+   5
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "**it's a way for the cell to monitor the level of hormone in the interstitium surrounding it**"
+  ]
+ },
+ "phys_ie_d2_22": {
+  "s": [
+   33
+  ],
+  "p": [
+   79,
+   78
+  ],
+  "q": [
+   "**Anything else in the injection that affected blood pressure would affect the number of Goldblatt units.**"
+  ]
+ },
+ "phys_ie_d2_23": {
+  "s": [
+   33,
+   21
+  ],
+  "p": [
+   80,
+   46
+  ],
+  "q": [
+   "**Chemical assays are very specific and accurate. The problem is they're not very sensitive and they're slow.**",
+   "**They are present in the circulation at very low concentrations.**"
+  ]
+ },
+ "phys_ie_d2_24": {
+  "s": [
+   17,
+   24
+  ],
+  "p": [
+   35,
+   55
+  ],
+  "q": [
+   "**growth hormone not only promotes growth and stature, it also has a major metabolic effect. In adults it's almost exclusively the metabolic effect: growth hormone stimulates the breakdown of lipids and the release of free fatty acids.** When you start to exercise or you're under a lot of stress, growth hormone gets released.",
+   "every time you're under stress or you exercise, you get a little burst of growth hormone."
+  ]
+ },
+ "phys_ie_d2_25": {
+  "s": [
+   18,
+   25
+  ],
+  "p": [
+   38,
+   58,
+   61
+  ],
+  "q": [
+   "**I would put thyroid hormone into this group. Even though thyroid hormone is technically made from amino acids, for all practical purposes it looks like a steroid: its actions look like a steroid, its solubility looks like a steroid.**",
+   "**For transport, peptides just dissolve in the water and go. Because steroids are not very soluble, they often have carrier proteins that carry them in the plasma.**"
+  ]
+ },
+ "phys_ie_d2_26": {
+  "s": [
+   46
+  ],
+  "p": [
+   106
+  ],
+  "q": [
+   "**This could be the basis of feed-forward regulation.**",
+   "**You use feed-forward: it's the middle of November, it's going to be chilly, so you put on the jacket before you actually have the stimulus. In feed-forward regulation we are predicting**"
+  ]
+ },
+ "phys_ie_d2_27": {
+  "s": [
+   23,
+   45
+  ],
+  "p": [
+   103,
+   54
+  ],
+  "q": [
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**",
+   "**We can also have long-loop feedback.**"
+  ]
+ },
+ "phys_ie_d2_28": {
+  "s": [
+   20,
+   25
+  ],
+  "p": [
+   45,
+   60
+  ],
+  "q": [
+   "**It's lipid soluble, so it dissolves in your adipose tissue, and it takes a long time to be cleared from the body.**",
+   "**Steroids have very long half-lives. They're bound to carrier proteins, it takes a long time to clear them from the body, and they dissolve in other tissues like adipose tissue.**"
+  ]
+ },
+ "phys_ie_d2_29": {
+  "s": [
+   34,
+   32
+  ],
+  "p": [
+   82,
+   77
+  ],
+  "q": [
+   "**Or there could be nothing wrong with the hormone, but resistance to the hormone, most often associated with a problem in the receptors. There could be a loss of receptor coupling to the effector system.**",
+   "**The biological response is the end result of the receptor-hormone interaction, and there can be lots of steps in between. The biological response is due to the receptor characteristics, the hormone concentration and the effector system.** If we make cyclic AMP, and it activates protein kinase A, and that activates some enzyme, all of those things contribute to the sensitivity."
+  ]
+ },
+ "phys_ie_d2_30": {
+  "s": [
+   25
+  ],
+  "p": [
+   57,
+   61,
+   59,
+   65
+  ],
+  "q": [
+   "**Peptides have a fairly organized storage, the secretory granules; not so for steroids.**",
+   "**Peptides have receptors on the membrane of the target tissue, so the hormone doesn't have to get into the cell; it just binds very quickly. Steroids tend to have intracellular receptors, and their major mechanism of action is a change in gene product: they get into the nucleus and change transcription and translation.**",
+   "**In fact, what determines the action of the hormone is its free concentration.**",
+   "**The duration of action of a peptide tends to be very short. You release the peptide, it produces an action, then it's gone, and the duration pretty much mimics the half-life. It's really different for a steroid: the duration of a steroid's action correlates with the proteins synthesized in response to it.**"
+  ]
+ },
+ "phys_ie_d2_31": {
+  "s": [
+   38,
+   39,
+   40,
+   41
+  ],
+  "p": [
+   87,
+   88,
+   91,
+   97
+  ],
+  "q": [
+   "**Neural connections primarily control the posterior pituitary, whereas there is a hypothalamic-hypophyseal portal circulation to the anterior pituitary.**",
+   "**The key thing is that these chemical factors, I'll call them hormones, are synthesized in cell bodies located in the hypothalamus and moved by axonal transport, the nerve cell itself moving them, to the posterior pituitary, where they are released.**",
+   "**At the same time, this localized circulation maintains the pulsatile release.**",
+   "**The secretion of these hormones is typical of peptide hormones. They're stored in secretory granules and released in response to a rise in intracellular calcium.**"
+  ]
+ },
+ "phys_ie_d2_32": {
+  "s": [
+   31,
+   29
+  ],
+  "p": [
+   62,
+   75,
+   76
+  ],
+  "q": [
+   "**by having spare receptors we can change the sensitivity to a hormone**",
+   "**but now as we down-regulate it takes more and more hormone to get the same half of the maximum. The maximum hasn't changed; it's just how much hormone we need to achieve it.**",
+   "**And with spare receptors, the EC50 doesn't occur when half the receptors are bound; it occurs at some other value**"
+  ]
+ },
+ "phys_ie_d2_33": {
+  "s": [
+   44,
+   45
+  ],
+  "p": [
+   102,
+   103
+  ],
+  "q": [
+   "**There are three major sites where there can be problems. If the problem is in the peripheral tissue, we call it a primary problem. If the problem lies in the pituitary that controls it, we call it secondary. In theory there could be tertiary problems, at the hypothalamus; they're pretty rare.**",
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d2_34": {
+  "s": [
+   40,
+   46
+  ],
+  "p": [
+   91,
+   92,
+   108
+  ],
+  "q": [
+   "**The pattern is made up of two things, a pulse frequency and a pulse amplitude, and it turns out that's important. A continuous release of the hormone often leads to down-regulation of the receptors in the target tissue.**",
+   "**So for normal function it's important to maintain the pattern of hormone release. If I took the hormone and released it into the entire circulation, we would lose that rapid signaling pattern. By putting it into this very localized, very small circulation, the secretory pattern is delivered intact to the pituitary.**",
+   "**the frequency and amplitude of those bursts are very important in carrying the information from the hypothalamus to the pituitary.**"
+  ]
+ },
+ "phys_ie_d2_35": {
+  "s": [
+   17
+  ],
+  "p": [
+   34,
+   35,
+   36
+  ],
+  "q": [
+   "**Insulin also has a paracrine action. Right within the pancreas, insulin not only enters the bloodstream as a classic hormone, it also controls to some degree the secretion of glucagon.**",
+   "**growth hormone not only promotes growth and stature, it also has a major metabolic effect. In adults it's almost exclusively the metabolic effect: growth hormone stimulates the breakdown of lipids and the release of free fatty acids.**",
+   "**One hormone can have multiple effects, and it goes the other way too: a single effect like controlling glucose involves multiple hormones, so there can be some redundancy.**"
+  ]
+ },
+ "phys_ie_d2_36": {
+  "s": [
+   22,
+   23,
+   45
+  ],
+  "p": [
+   51,
+   52,
+   103,
+   104
+  ],
+  "q": [
+   "**Negative feedback leads to a state of constancy.**",
+   "So positive feedback is a situation where the control is accelerated by its own output, leading to episodic events.",
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**",
+   "**Prolactin is probably the exception. Prolactin has very little peripheral feedback regulation, so we call it open-loop control. Prolactin is released in response to stimulation of the breast, and as long as there's stimulation it keeps being released; there's no feedback that breaks that stimulation.**"
+  ]
+ },
+ "phys_ie_d3_01a": {
+  "s": [
+   25
+  ],
+  "p": [
+   64,
+   65
+  ],
+  "q": [
+   "**Peptides act quickly. Release epinephrine and within tens of seconds it can begin to act: it's delivered into plasma, it isn't bound to anything, and it has a membrane receptor, so it doesn't have to get into cells. Steroids are pretty slow. First, if you want more of the steroid you have to synthesize more, since there's no storage. Then once it's out, it has to get into the cell, bind the genome, initiate transcription, and make messenger RNA and new proteins.**",
+   "**The hormone could be gone, but the proteins synthesized in response to it are still there, so it can have a relatively long duration of action.**"
+  ]
+ },
+ "phys_ie_d3_01b": {
+  "s": [
+   25
+  ],
+  "p": [
+   64,
+   65,
+   60
+  ],
+  "q": [
+   "**Peptides act quickly. Release epinephrine and within tens of seconds it can begin to act: it's delivered into plasma, it isn't bound to anything, and it has a membrane receptor, so it doesn't have to get into cells. Steroids are pretty slow. First, if you want more of the steroid you have to synthesize more, since there's no storage. Then once it's out, it has to get into the cell, bind the genome, initiate transcription, and make messenger RNA and new proteins.**",
+   "**The duration of action of a peptide tends to be very short. You release the peptide, it produces an action, then it's gone, and the duration pretty much mimics the half-life. It's really different for a steroid: the duration of a steroid's action correlates with the proteins synthesized in response to it.**"
+  ]
+ },
+ "phys_ie_d3_02a": {
+  "s": [
+   25
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "Estrogens are known in many cases to stimulate the carrier proteins, so during pregnancy there are a lot of them.",
+   "**The body does its negative feedback on the free concentration. So if suddenly more of the hormone is bound, the gland synthesizes and releases more of the steroid to keep the free plasma level normal.**"
+  ]
+ },
+ "phys_ie_d3_02b": {
+  "s": [
+   25
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**you can have problems with the carrier proteins that show up looking like a problem with the hormone, when in fact the hormone is just fine.**",
+   "**The body does its negative feedback on the free concentration. So if suddenly more of the hormone is bound, the gland synthesizes and releases more of the steroid to keep the free plasma level normal.**"
+  ]
+ },
+ "phys_ie_d3_03a": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   74,
+   75,
+   76
+  ],
+  "q": [
+   "**When you down-regulate with no spare receptors, the maximum response decreases, the affinity doesn't change and the sensitivity doesn't change. In fact the EC50 equals the measure of affinity: you get half the response when half the receptors are occupied.**",
+   "**but now as we down-regulate it takes more and more hormone to get the same half of the maximum. The maximum hasn't changed; it's just how much hormone we need to achieve it.**"
+  ]
+ },
+ "phys_ie_d3_03b": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   74,
+   75
+  ],
+  "q": [
+   "**when we increase the total number of receptors, we typically make the tissue more sensitive.**",
+   "**This is down-regulation. As we down-regulate, we get a lower maximum.**"
+  ]
+ },
+ "phys_ie_d3_04a": {
+  "s": [
+   31,
+   28
+  ],
+  "p": [
+   75,
+   76
+  ],
+  "q": [
+   "**What we change is the sensitivity. When we down-regulate and lose total receptors, the tissue is less sensitive.**",
+   "**but now as we down-regulate it takes more and more hormone to get the same half of the maximum. The maximum hasn't changed; it's just how much hormone we need to achieve it.**"
+  ]
+ },
+ "phys_ie_d3_04b": {
+  "s": [
+   32,
+   28
+  ],
+  "p": [
+   68,
+   77
+  ],
+  "q": [
+   "**Anything that interferes, from binding to the receptor to the actual cellular response, can change the sensitivity, because sensitivity is about how much hormone concentration produces a response.**",
+   "**The biological response is the end result of the receptor-hormone interaction, and there can be lots of steps in between. The biological response is due to the receptor characteristics, the hormone concentration and the effector system.** If we make cyclic AMP, and it activates protein kinase A, and that activates some enzyme, all of those things contribute to the sensitivity."
+  ]
+ },
+ "phys_ie_d3_05a": {
+  "s": [
+   40,
+   46
+  ],
+  "p": [
+   91,
+   92,
+   108
+  ],
+  "q": [
+   "**The pattern is made up of two things, a pulse frequency and a pulse amplitude, and it turns out that's important. A continuous release of the hormone often leads to down-regulation of the receptors in the target tissue.**",
+   "**the gonadotropins controlling normal ovarian function, LH and FSH, really require very precise timing and sequencing of these releases.**"
+  ]
+ },
+ "phys_ie_d3_05b": {
+  "s": [
+   31,
+   40
+  ],
+  "p": [
+   91,
+   75
+  ],
+  "q": [
+   "**The pattern is made up of two things, a pulse frequency and a pulse amplitude, and it turns out that's important. A continuous release of the hormone often leads to down-regulation of the receptors in the target tissue.**",
+   "**but now as we down-regulate it takes more and more hormone to get the same half of the maximum. The maximum hasn't changed; it's just how much hormone we need to achieve it.**"
+  ]
+ },
+ "phys_ie_d3_06a": {
+  "s": [
+   44,
+   45
+  ],
+  "p": [
+   102,
+   103
+  ],
+  "q": [
+   "**primary hypothyroidism, a lack of thyroid hormone due to a problem with the thyroid gland**",
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d3_06b": {
+  "s": [
+   44,
+   45
+  ],
+  "p": [
+   102,
+   103
+  ],
+  "q": [
+   "**secondary hypothyroidism, where the problem is with the pituitary, which isn't secreting the hormone that controls the thyroid gland.**",
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d3_07a": {
+  "s": [
+   45,
+   23
+  ],
+  "p": [
+   103,
+   54,
+   15
+  ],
+  "q": [
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**",
+   "**Hormones can also induce secretory activity: one hormone acts on a tissue and alters its secretory activity.**"
+  ]
+ },
+ "phys_ie_d3_07b": {
+  "s": [
+   45,
+   42
+  ],
+  "p": [
+   103,
+   100
+  ],
+  "q": [
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**",
+   "**The key is that all of these arise from the same prohormone, pro-opiomelanocortin, forever after known as POMC.**"
+  ]
+ },
+ "phys_ie_d3_08a": {
+  "s": [
+   42
+  ],
+  "p": [
+   100,
+   96
+  ],
+  "q": [
+   "**overproduction of ACTH is often associated with excess production of the prohormone, since you need more of it to synthesize ACTH. So not only do you get more ACTH, you can begin to get more of these other hormones, and the one that particularly shows up is melanocyte-stimulating hormone. With hyperproduction of ACTH and cortisol, you often get excessive pigmentation. It's not because of the cortisol or the ACTH so much as the production of melanocyte-stimulating hormone that is part of the same molecule.**",
+   "**We bring them up because the same prohormone that gives rise to ACTH also contains the sequence for the endorphins. So in a pathology with excess ACTH, you might also get excess of these other hormones.**"
+  ]
+ },
+ "phys_ie_d3_08b": {
+  "s": [
+   42,
+   44,
+   45
+  ],
+  "p": [
+   100,
+   102,
+   103
+  ],
+  "q": [
+   "**overproduction of ACTH is often associated with excess production of the prohormone, since you need more of it to synthesize ACTH. So not only do you get more ACTH, you can begin to get more of these other hormones, and the one that particularly shows up is melanocyte-stimulating hormone. With hyperproduction of ACTH and cortisol, you often get excessive pigmentation. It's not because of the cortisol or the ACTH so much as the production of melanocyte-stimulating hormone that is part of the same molecule.**",
+   "**There are three major sites where there can be problems. If the problem is in the peripheral tissue, we call it a primary problem. If the problem lies in the pituitary that controls it, we call it secondary. In theory there could be tertiary problems, at the hypothalamus; they're pretty rare.**"
+  ]
+ },
+ "phys_ie_d3_09a": {
+  "s": [
+   45
+  ],
+  "p": [
+   104
+  ],
+  "q": [
+   "**Prolactin is probably the exception. Prolactin has very little peripheral feedback regulation, so we call it open-loop control. Prolactin is released in response to stimulation of the breast, and as long as there's stimulation it keeps being released; there's no feedback that breaks that stimulation.**"
+  ]
+ },
+ "phys_ie_d3_09b": {
+  "s": [
+   45
+  ],
+  "p": [
+   103,
+   104
+  ],
+  "q": [
+   "**These axes are generally controlled by negative feedback: a signal from the periphery feeds back to control what's happening in the pituitary. The peripheral target organs limit the stimulation of the pituitary by the hypothalamus. Feedback from the periphery probably occurs both at the level of the pituitary and at the level of the hypothalamus, and it's negative.**"
+  ]
+ },
+ "phys_ie_d3_10a": {
+  "s": [
+   39
+  ],
+  "p": [
+   89,
+   88,
+   28
+  ],
+  "q": [
+   "**It's the hypothalamus that monitors the osmolality of plasma and controls the secretion of ADH into the circulation for the periphery.**",
+   "ADH regulates water reabsorption in the kidney, and that helps regulate the osmolality of plasma."
+  ]
+ },
+ "phys_ie_d3_10b": {
+  "s": [
+   38,
+   40
+  ],
+  "p": [
+   87,
+   90,
+   88
+  ],
+  "q": [
+   "**Neural connections primarily control the posterior pituitary, whereas there is a hypothalamic-hypophyseal portal circulation to the anterior pituitary.**",
+   "**Two capillary networks in series is called a portal circulation; in this case it's the hypothalamic-hypophyseal portal system.**"
+  ]
+ },
+ "phys_ie_d3_11a": {
+  "s": [
+   19,
+   34
+  ],
+  "p": [
+   42,
+   82
+  ],
+  "q": [
+   "**Every time you secrete a molecule of insulin, you secrete a C-peptide, and because of its characteristics in plasma it's often easier to measure. So we can use C-peptide as a surrogate for insulin secretion.**",
+   "**Or there could be nothing wrong with the hormone, but resistance to the hormone, most often associated with a problem in the receptors. There could be a loss of receptor coupling to the effector system.**"
+  ]
+ },
+ "phys_ie_d3_11b": {
+  "s": [
+   19,
+   34
+  ],
+  "p": [
+   42,
+   82
+  ],
+  "q": [
+   "**Every time you secrete a molecule of insulin, you secrete a C-peptide, and because of its characteristics in plasma it's often easier to measure. So we can use C-peptide as a surrogate for insulin secretion.**",
+   "**It could be a problem with hormone production: with the biochemical pathways of synthesis, or with the feedback regulation that keeps levels constant. That could happen at the endocrine gland directly or at an intermediate step.**"
+  ]
+ },
+ "phys_ie_d3_12a": {
+  "s": [
+   34,
+   41
+  ],
+  "p": [
+   82,
+   97,
+   65
+  ],
+  "q": [
+   "**And there could be abnormalities of hormone transport or half-life: if a hormone is primarily removed by the kidneys and you're in renal failure, that changes the hormone's half-life and causes problems.**",
+   "**The duration of action of a peptide tends to be very short. You release the peptide, it produces an action, then it's gone, and the duration pretty much mimics the half-life. It's really different for a steroid: the duration of a steroid's action correlates with the proteins synthesized in response to it.**"
+  ]
+ },
+ "phys_ie_d3_12b": {
+  "s": [
+   41
+  ],
+  "p": [
+   97,
+   65
+  ],
+  "q": [
+   "**These hormones are typically degraded by the liver or the kidney, so patients with renal failure or liver failure can have altered responses because the half-lives are changed.**",
+   "**The duration of action of a peptide tends to be very short. You release the peptide, it produces an action, then it's gone, and the duration pretty much mimics the half-life. It's really different for a steroid: the duration of a steroid's action correlates with the proteins synthesized in response to it.**"
+  ]
+ },
+ "phys_ie_d3_13a": {
+  "s": [
+   42,
+   43
+  ],
+  "p": [
+   98
+  ],
+  "q": [
+   "**The specificity for the receptors appears to come from differences in the beta chain: there's a beta LH, a beta FSH, a beta TSH. The alpha chain is produced in excess, so the beta chain is rate limiting: when you need more TSH, you produce more of the TSH beta chain.**"
+  ]
+ },
+ "phys_ie_d3_13b": {
+  "s": [
+   42,
+   43
+  ],
+  "p": [
+   98,
+   101
+  ],
+  "q": [
+   "**The specificity for the receptors appears to come from differences in the beta chain: there's a beta LH, a beta FSH, a beta TSH. The alpha chain is produced in excess, so the beta chain is rate limiting: when you need more TSH, you produce more of the TSH beta chain.**",
+   "**each combines with the common alpha chain to give the full biologically active hormone**"
+  ]
+ },
+ "phys_ie_d3_14a": {
+  "s": [
+   22
+  ],
+  "p": [
+   53,
+   51
+  ],
+  "q": [
+   "**to move the glucose in the opposite direction.**",
+   "**Negative feedback leads to a state of constancy.**"
+  ]
+ },
+ "phys_ie_d3_14b": {
+  "s": [
+   22
+  ],
+  "p": [
+   53,
+   51
+  ],
+  "q": [
+   "**to move the glucose in the opposite direction.**",
+   "**There's nothing magic about the pluses and minuses in negative feedback: the stimulus is moved in the direction opposite to the one that initiated the process.**"
+  ]
+ },
+ "phys_ie_d3_15a": {
+  "s": [
+   33
+  ],
+  "p": [
+   78,
+   81
+  ],
+  "q": [
+   "**They're pretty sensitive, because they're measuring the actual biological response, but they're often not very specific.**",
+   "**It uses an antibody that binds the hormone so you can measure it, and it was a huge breakthrough. It's rapid and sensitive, and with good antibodies it's relatively specific.**"
+  ]
+ },
+ "phys_ie_d3_15b": {
+  "s": [
+   33,
+   21
+  ],
+  "p": [
+   80,
+   81,
+   46
+  ],
+  "q": [
+   "**Chemical assays are very specific and accurate. The problem is they're not very sensitive and they're slow.**",
+   "**For the first time they could measure the concentration in plasma without a special concentrating step.**"
+  ]
+ },
+ "phys_ie_d3_16a": {
+  "s": [
+   25,
+   45
+  ],
+  "p": [
+   59,
+   103
+  ],
+  "q": [
+   "**The body does its negative feedback on the free concentration. So if suddenly more of the hormone is bound, the gland synthesizes and releases more of the steroid to keep the free plasma level normal.**",
+   "**you can have problems with the carrier proteins that show up looking like a problem with the hormone, when in fact the hormone is just fine.**"
+  ]
+ },
+ "phys_ie_d3_16b": {
+  "s": [
+   25,
+   44,
+   45
+  ],
+  "p": [
+   59,
+   102,
+   103
+  ],
+  "q": [
+   "**In fact, what determines the action of the hormone is its free concentration.**",
+   "**primary hypothyroidism, a lack of thyroid hormone due to a problem with the thyroid gland**"
+  ]
+ }
+}

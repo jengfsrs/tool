@@ -1,0 +1,728 @@
+{
+"lecture": "Nervous Tissue",
+"paras": [
+{
+"h": "Introduction (slides 1 to 3)",
+"t": "Can we start? Today we'll talk about the histology of the nervous system. Here are the learning objectives. You can read them; I won't read them for you."
+},
+{
+"h": "Introduction (slides 1 to 3)",
+"t": "The nervous system has two parts, the **central nervous system (CNS)** and the **peripheral nervous system (PNS)**. They have similarities and differences. In general, it's the system that handles all communication with the outside world: your body takes information in, and then responds to it. Its parts communicate with **electrical signals**, so it's an electrically responsive tissue. The heart is similar, but other tissues in the body don't really communicate by electrical signals. That's special to the nervous system and the heart."
+},
+{
+"h": "Introduction (slides 1 to 3)",
+"t": "The **CNS** is the **brain and the spinal cord**. Everything in the skull is brain: the **cerebrum** (the big brain) and the **cerebellum** (the small brain at the back). The **retina** also belongs to the CNS. The spinal cord is the extension of what's in the skull."
+},
+{
+"h": "Introduction (slides 1 to 3)",
+"t": "The **PNS** is **everything outside the CNS**. It has a **somatic** part, which receives sensory input from the surrounding world, and an **autonomic** part, the motor part: your body's unconscious response to signals from outside. The **enteric nervous system**, in your gut, is also considered a separate system; it regulates the gut."
+},
+{
+"h": "1. Connective tissue coverings › CNS: the meninges (slide 4)",
+"t": "The CNS regulates everything in your body: breathing, heartbeat, eating, drinking, your hormones. So it needs protective tissue, and nature made it: the **meninges**. The anatomists who described them named them after the protector. Can you guess who protects you the most in your life? Your **mother**. So the layers are called **mater**, with one T. People sometimes write it with a double T, which is wrong. Think of maternity, one T. Same word. There are three layers:"
+},
+{
+"h": "1. Connective tissue coverings › CNS: the meninges (slide 4)",
+"t": "**Dura mater**: the outermost layer, really, really durable. If you touch the dura in anatomy lab, you'll see you can't break it. It has **two layers stuck together**, and between them are **channels that drain venous blood**. They work like veins but aren't real veins with walls; they're just channels between the two layers of dura. [Editor's note: these are the dural venous sinuses.]",
+"li": true
+},
+{
+"h": "1. Connective tissue coverings › CNS: the meninges (slide 4)",
+"t": "**Arachnoid mater**: a very thin layer whose cells are joined by **tight junctions**. That prevents the **cerebrospinal fluid (CSF)** circulating below it from escaping where it shouldn't. [Editor's note: the slide adds that it has a spider web-like appearance.]",
+"li": true
+},
+{
+"h": "1. Connective tissue coverings › CNS: the meninges (slide 4)",
+"t": "**Pia mater**: the layer that **can't be detached from the brain**; it sits right on the brain and spinal cord. It keeps the brain tissue from soaking in the CSF and dissolving, keeps the brain in shape, and gives the spinal cord the stiffness it needs. It's also **vascular**.",
+"li": true
+},
+{
+"h": "1. Connective tissue coverings › PNS: nerve coverings (slide 5)",
+"t": "The PNS also has three layers. Imagine a peripheral nerve as an **electrical cable**."
+},
+{
+"h": "1. Connective tissue coverings › PNS: nerve coverings (slide 5)",
+"t": "**Endoneurium**: wraps each individual **nerve fiber**, the axon of a neuron. It's electrically active, so it needs insulation so the signal doesn't jump to the wire next to it. **Endo means inside**, the innermost layer.",
+"li": true
+},
+{
+"h": "1. Connective tissue coverings › PNS: nerve coverings (slide 5)",
+"t": "**Perineurium**: it's never one neuron that receives or sends the information; it's always a group. Fibers with the **same function** are wrapped together by the perineurium into a unit, separated from fibers with other functions. [Editor's note: the slide calls these bundles fascicles.]",
+"li": true
+},
+{
+"h": "1. Connective tissue coverings › PNS: nerve coverings (slide 5)",
+"t": "**Epineurium**: the outer layer of the whole cable. **Epi means outside**, the outermost layer of a peripheral nerve.",
+"li": true
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "There are generally two types of cells. **Neurons** carry the electrical signals and do the job; they're in both the CNS and PNS. Neurons have a lot of work to do, so they need **supporting cells**, which have slightly different names in each part of the nervous system."
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "| Function | CNS | PNS | | --- | --- | --- | | Support | Astrocytes | Satellite cells | | Immune | Microglia | Other immune cells | | Myelin | Oligodendrocytes | Schwann cells | | CSF | Ependymal cells | None | | Development | Radial glia | None |",
+"tbl": [
+[
+"Function",
+"CNS",
+"PNS"
+],
+[
+"Support",
+"Astrocytes",
+"Satellite cells"
+],
+[
+"Immune",
+"Microglia",
+"Other immune cells"
+],
+[
+"Myelin",
+"Oligodendrocytes",
+"Schwann cells"
+],
+[
+"CSF",
+"Ependymal cells",
+"None"
+],
+[
+"Development",
+"Radial glia",
+"None"
+]
+]
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "**Astrocytes** are the **most numerous** cells in the CNS, with a supportive function. For example, when two neurons communicate they release a neurotransmitter. If it stayed around too long, the signal could overexcite and cause dysfunction. Astrocytes help **clear the neurotransmitter**.",
+"li": true
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "**Satellite cells** in the PNS have similar supportive functions. Not much difference; just the name.",
+"li": true
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "**Microglia** are the immune cells of the CNS. They sense problems like an injury or infection in the brain. Immune cells in the periphery don't have a special name.",
+"li": true
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "**Myelin.** The fastest way to transport a signal is to have it jump rather than go slowly and continuously from one place to the next. So most signaling fibers are covered with **myelin**, an electrically inactive covering, and the signal jumps between the spots that aren't covered. Myelin is made by **oligodendrocytes** in the CNS and by **Schwann cells** in the PNS. They're different because each part of the nervous system makes myelin a little differently; we'll discuss that. [Editor's note: the recording says \"by the one cells.\"]",
+"li": true
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "**Ependymal cells.** The CNS has cavities inside it, the **ventricles**, where **CSF** circulates and cushions the brain and spinal cord. Ependymal cells **produce the CSF**. The PNS doesn't need them.",
+"li": true
+},
+{
+"h": "2. Cells of the nervous system (slide 6)",
+"t": "**Radial glia.** In the embryo, neurons are born in certain places and **migrate** to their final destination: some to the cortex, some to the hippocampus. Radial glia direct where they climb and end up. Afterward they lose that function but stay around. Normally they're not reactivated, but after brain injury, or for reasons we don't know, they can be, and because it's a developmental tissue it can grow without control and become a **source of brain cancer**. [Editor's note: the slide notes that most primary CNS tumors arise from glial cells.] Ah, you've already talked about it. Okay.",
+"li": true
+},
+{
+"h": "3. The neuron doctrine (slide 7)",
+"t": "This is **Santiago Ramón y Cajal**; you probably know the name. He was the **father of neuroanatomy**. He described neurons and drew neural tissue, and he received the **Nobel Prize in 1906** for his work on the nervous system. He made four general rules for the nervous system, the **neuron doctrine**:"
+},
+{
+"h": "3. The neuron doctrine (slide 7)",
+"t": "The fundamental functional unit of the nervous system is the **neuron**, the excitable cell that sends signals and communicates electrically.",
+"li": true
+},
+{
+"h": "3. The neuron doctrine (slide 7)",
+"t": "Neurons communicate with each other at **synapses**, the places where they touch.",
+"li": true
+},
+{
+"h": "3. The neuron doctrine (slide 7)",
+"t": "Synapses are **specialized**. A neuron doesn't communicate with a random neuron; which neurons connect is predetermined. Imagine neurons start dying. The surviving ones lose their partners and look for new connections, and that can cause more pathology: they connect to the wrong neurons and the signals go the wrong way.",
+"li": true
+},
+{
+"h": "3. The neuron doctrine (slide 7)",
+"t": "Signals go in **one direction**. A sensory signal from outside goes into your nervous system and never goes back. A motor response goes from the nervous system out and never flows back.",
+"li": true
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11)",
+"t": "The CNS is distinguished by how it's built. **Gray matter** is the **cell bodies**, which aren't covered with myelin. **White matter** is the **fibers covered with myelin**. Myelin is basically fat, and fat is white, like lard. In fresh tissue, gray matter really is gray and white matter really is white. Much of the nervous system is described by appearance, so you could describe it yourself."
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11)",
+"t": "Cell bodies receive electrical signals, so you don't want them insulated with myelin. Axons have the myelin cover, and the signal is transmitted at the places where the cover is missing. On the stained slide, the cell bodies take up the stain; the white matter, with no cell bodies, stays unstained."
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11)",
+"t": "In the **brain**, the **gray matter is outside** and the white matter inside. In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**. That's set by development, by how the spinal cord closes."
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11)",
+"t": "In the **PNS**, cell bodies sit in a **ganglion**, and the fibers going out form the **nerve**. For example, the **trigeminal nerve**, which will be your almighty nerve for the rest of your life, has a ganglion with its cell bodies."
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11)",
+"t": "|  | CNS | PNS | | --- | --- | --- | | Gray matter | Cortices and/or nuclei | Ganglia | | White matter | Tracts | Nerves |",
+"tbl": [
+[
+"",
+"CNS",
+"PNS"
+],
+[
+"Gray matter",
+"Cortices and/or nuclei",
+"Ganglia"
+],
+[
+"White matter",
+"Tracts",
+"Nerves"
+]
+]
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11) › Cortex (slide 10)",
+"t": "In the CNS, cells are organized either in **layers** or in **clusters**. Layers are called a **cortex**, meaning bark, an outer layer. Anatomists in the 18th and 19th centuries thought the cortex just covered the important inner nuclei that did all the work. Then in the mid-19th century a neurologist, **John Hughlings Jackson**, said the cortex actually has very important functions. Now we know the cortex does all these processes, so they were very wrong before."
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11) › Cortex (slide 10)",
+"t": "The cortex has nice layers. Remember that neurons migrate along radial glia to end up in the right place. If that goes wrong, neurons end up in the wrong layer, say neurons meant for layer 2 end up in layer 6, and cluster there. Then you can clearly say the person has a **migration disorder**. Those neurons are badly dysfunctional and make wrong connections, causing deficits and conditions like **epilepsy**."
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11) › Cortex (slide 10)",
+"t": "The big brain is the **cerebral cortex**; the small brain is the **cerebellum** (cerebellum means small brain). The cerebellum is phylogenetically old, so it has fewer layers: **3 layers** in older structures like the cerebellum, and **6 layers in the neocortex** (\"new cortex\"), which is most of the brain. [Editor's note: the slide gives the cerebral cortex as 3 to 6 layers.]"
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11) › Cortex (slide 10)",
+"t": "Fun fact: the cerebellum is small compared with the brain, but it has **twice as many cells** as the rest of the CNS: about two thirds of the neurons are in the cerebellum and one third in everything else. They're really small, tightly packed cells. **You don't need to know these details.**"
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11) › Nuclei (slide 11)",
+"t": "Other parts of the CNS are organized in clusters, called **nuclei**. Many neurons clustered in one structure form a nucleus. Here's the **red nucleus** in the midbrain; you don't need to know that one in particular, but you can see the cluster. Here's another cluster, the **substantia nigra**. People with neurodegeneration there have **Parkinson's disease**. It's a structure responsible for movement, and when those clustered neurons degenerate and disappear, the person has Parkinson's."
+},
+{
+"h": "4. Gray and white matter (slides 8 to 11) › Nuclei (slide 11)",
+"t": "In the spinal cord, white matter is outside and nuclei are inside. The cord receives different information, like pain, touch, and temperature, and each function has its own small nucleus that passes it on to the brain, so you respond when you step on something sharp or hard. These nuclei are much smaller than in the cerebrum and are packed in the middle of the cord."
+},
+{
+"h": "5. Golgi staining (slide 12)",
+"t": "Here are Ramón y Cajal's drawings. Remember, he's the one who made the doctrine you have to learn. He used a special stain called **Golgi staining**, after another scientist who came up with **staining with silver**. Silver makes neurons appear dark brown to black. The interesting thing is that it **stains neurons randomly**, not all of them. Nobody knows which neurons will stain or why. But that helped Cajal draw: in his silver-stained slices he could see what a single neuron looks like, a cell body with processes on both sides. If every neuron were stained, they'd be packed and overlapping and he couldn't have made such nice drawings. So remember that important stain, the silver stain."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16)",
+"t": "So how is the neuron structured? The neuron is the main unit of the nervous system. It is **electrically excitable**: it receives electrical signals and sends them further."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16)",
+"t": "[Editor's note: the clicker stopped working here for a moment. \"Probably the battery.\"]"
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16)",
+"t": "The neuron has three parts:"
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16)",
+"t": "**Cell body (soma).**",
+"li": true
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16)",
+"t": "**Dendrites.** These are protrusions out of the cell body. They are really just extensions of the cell body. Remember that, because it matters in the next slides.",
+"li": true
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16)",
+"t": "**Axon.** One single wire coming out of the cell body. It is not a protrusion of the cell body; it is attached to it. It can be short or long depending on how far the neuron projects. A neuron in your cortex can send one wire all the way down to the spinal cord. For me that would be about **60 cm**, but for some people it can be **0.9 to 1.2 m**. So it can be a really, really long fiber.",
+"li": true
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16)",
+"t": "[Editor's note: the lecturer said \"two feet\" and \"three or four feet\"; converted to metric.]"
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Soma (perikaryon) and dendrites",
+"t": "The soma of the cell is also called the **perikaryon**. You don't really need to remember that name, but if somebody says perikaryon, you know it means the cell body."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Soma (perikaryon) and dendrites",
+"t": "The soma is the **metabolic center**. It has the nucleus, nucleolus, mitochondria, endoplasmic reticulum, all the organelles you know from biology. There is **one single nucleus** somewhere in the middle of the cell with **one nucleolus** next to it. It is not like white blood cells with several nuclei. Neurons have just one nucleus, and it is inside the cell body."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Soma (perikaryon) and dendrites",
+"t": "Because the dendrites are protrusions of the soma, they contain **similar organelles**, except the nucleus and nucleolus: mitochondria, endoplasmic reticulum, microfilaments and so on."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Soma (perikaryon) and dendrites",
+"t": "Dendrites, and also the cell body, **receive** electrical information. Since the dendrites are mostly the receivers of information from other neurons, they need more surface area. That is done by **spines**, the little things on the dendrites. Depending on how much information the cell should receive, spines can **disappear or reappear**. They are regulated by the functional requirements of the cell."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Under the electron microscope (slide 15)",
+"t": "You don't need to learn this; it is just to demonstrate. Under EM you find different organelles inside the cell body and dendrites: microtubules, mitochondria, endoplasmic reticulum, microfilaments. You can also see a **synapse**, which is the communication with another cell. This is the distinction from the axon: **this part of the cell contains the organelles**."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Nissl staining (slide 16)",
+"t": "This part of the cell can also be stained by **Nissl stain**, which stains the **Nissl substance**. Only **neurons** contain Nissl substance. If you use the Nissl stain anywhere else in the body, the cells will not stain."
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Nissl staining (slide 16)",
+"t": "[Editor's note: the lecturer first said Nissl substance is specific to the central nervous system, then corrected to \"only neurons\".]"
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Nissl staining (slide 16)",
+"t": "| Nissl substance |  | | --- | --- | | What it is | **Rough endoplasmic reticulum** | | Function | **Protein synthesis** (proteins important for the neuron) | | Stain type | **Basophilic** (e.g., cresyl violet or thionine; you don't need to know the examples) | | Where | **Soma and dendrites**; absent in the **axon hillock and axon** |",
+"tbl": [
+[
+"Nissl substance",
+""
+],
+[
+"What it is",
+"**Rough endoplasmic reticulum**"
+],
+[
+"Function",
+"**Protein synthesis** (proteins important for the neuron)"
+],
+[
+"Stain type",
+"**Basophilic** (e.g., cresyl violet or thionine; you don't need to know the examples)"
+],
+[
+"Where",
+"**Soma and dendrites**; absent in the **axon hillock and axon**"
+]
+]
+},
+{
+"h": "6. Neuron structure: soma and dendrites (slides 13 to 16) › Nissl staining (slide 16)",
+"t": "So with this stain you nicely see the soma and dendrites, but the axon is missing. You only see the protrusions, not the continuation into the axon."
+},
+{
+"h": "7. The axon (slides 17 to 19)",
+"t": "The slide shows a peripheral axon, but it is the same in the central nervous system. You have the long wire coming out of the cell body."
+},
+{
+"h": "7. The axon (slides 17 to 19)",
+"t": "**Axon hillock.** Where the axon attaches. It belongs to the cell body, but it is already **very poor in organelles**, getting ready for the axon, which really has no organelles.",
+"li": true
+},
+{
+"h": "7. The axon (slides 17 to 19)",
+"t": "**Initial segment.** Important, because **this is where the electrical signal starts** before it is transmitted.",
+"li": true
+},
+{
+"h": "7. The axon (slides 17 to 19)",
+"t": "**Myelin.** Wraps around the axon. Most neurons have myelin because you want to transfer the signal very quickly.",
+"li": true
+},
+{
+"h": "7. The axon (slides 17 to 19)",
+"t": "**Presynaptic terminal.** The end of the axon. **You should know this**, because it communicates with the next neuron. It commonly contains **vesicles with neurotransmitter**.",
+"li": true
+},
+{
+"h": "7. The axon (slides 17 to 19)",
+"t": "**Growth cone.** At the end of a peripheral nerve. If the nerve is damaged, it regrows from that place. This is **not present in the central nervous system**, which cannot regenerate; a damaged CNS axon stays damaged and never regrows.",
+"li": true
+},
+{
+"h": "7. The axon (slides 17 to 19)",
+"t": "[Editor's note: slide 17 simply lists the growth cone as the axonal tip responsible for growth. The CNS vs PNS regeneration point matches slide 34.]"
+},
+{
+"h": "7. The axon (slides 17 to 19) › Why speed matters",
+"t": "Just think: I want to pick this up. Look how easily I pick it up. First I see the thing. Then my brain calculates how far it is from my hand, how heavy it is, and how I should pick it up. If I miscalculate, I put in too much force or too little, and it goes flying, hits somebody, spills your coffee. And all of this is processed within seconds."
+},
+{
+"h": "7. The axon (slides 17 to 19) › Why speed matters",
+"t": "A person who has a problem in the **cerebellum**, the little brain, cannot do that. They will be reaching somewhere, the hand will be shaking, and when they finally reach it they won't be able to pick it up, because that structure did not calculate all these things. Every single thing you do, broken down into little steps, is many, many processes the brain has to do. So you need the signals transmitted really quickly, and for that we have **myelin**."
+},
+{
+"h": "7. The axon (slides 17 to 19) › Myelin and nodes of Ranvier",
+"t": "Myelin has interruptions called the **nodes of Ranvier**, which are the electrically sensitive parts of the axon. The signal starts in the initial segment and then **jumps** from node to node instead of propagating through the whole nerve, so propagation is much faster. Some nerves have no myelin, and they transmit information slowly."
+},
+{
+"h": "7. The axon (slides 17 to 19) › Myelin and nodes of Ranvier",
+"t": "The synapse is where the electrical signal is transferred from one cell to another. The end of the axon is the **presynapse**, and the other cell is the **postsynaptic**, receiving cell. Neurotransmitter is released from the vesicles and transmits the signal."
+},
+{
+"h": "7. The axon (slides 17 to 19) › Axon under the electron microscope (slide 18)",
+"t": "You see a really poor representation of organelles: some mitochondria and some **microtubules** for transporting things from the cell body, which makes the important proteins for the axon. Otherwise there isn't much."
+},
+{
+"h": "7. The axon (slides 17 to 19) › Demyelinating diseases",
+"t": "If myelin disappears, for example with inflammatory processes, you get disease:"
+},
+{
+"h": "7. The axon (slides 17 to 19) › Demyelinating diseases",
+"t": "| Location | Disease | | --- | --- | | CNS | **Multiple sclerosis**. Patients cannot move too fast, because without myelin the signal propagates slowly. | | PNS | **Guillain-Barré syndrome**, again loss of myelin. |",
+"tbl": [
+[
+"Location",
+"Disease"
+],
+[
+"CNS",
+"**Multiple sclerosis**. Patients cannot move too fast, because without myelin the signal propagates slowly."
+],
+[
+"PNS",
+"**Guillain-Barré syndrome**, again loss of myelin."
+]
+]
+},
+{
+"h": "8. Myelin-producing cells (slide 20)",
+"t": "Two types of cells produce myelin. Both are glial (supporting) cells."
+},
+{
+"h": "8. Myelin-producing cells (slide 20)",
+"t": "| Location | Cell | Myelin segments | Axons | | --- | --- | --- | --- | | CNS | **Oligodendrocyte** | Many (up to **60**) | Many | | PNS | **Schwann cell** | Single | Single |",
+"tbl": [
+[
+"Location",
+"Cell",
+"Myelin segments",
+"Axons"
+],
+[
+"CNS",
+"**Oligodendrocyte**",
+"Many (up to **60**)",
+"Many"
+],
+[
+"PNS",
+"**Schwann cell**",
+"Single",
+"Single"
+]
+]
+},
+{
+"h": "8. Myelin-producing cells (slide 20)",
+"t": "Each oligodendrocyte is responsible for many myelin segments, on different axons and on different parts of the same axon. So if one oligodendrocyte dies, a lot of neurons have a problem."
+},
+{
+"h": "8. Myelin-producing cells (slide 20)",
+"t": "In the peripheral nervous system, each myelinated segment has its **own Schwann cell**. If one Schwann cell dies, who cares? The other Schwann cells cover the next part of the myelin, and the next, and the next. That is the big difference between the peripheral and central nervous systems."
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "The axon contains **motor proteins** that deliver things along the axon in both directions."
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "**Toward the cell body (retrograde).** The axon cannot get rid of its own debris and used material, so any trash from the axon is transported to the cell body, which takes care of it.",
+"li": true
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "**Away from the cell body (anterograde).** Proteins that nourish the axon are made in the cell body and carried out to the axon by a different motor protein.",
+"li": true
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "[Editor's note: slide 21 names the motors. **Anterograde = kinesin; retrograde = dynein.** The lecturer did not name them.]"
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "This plays a role in disease:"
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "**Rabies.** If a person is bitten by an animal with rabies, the virus travels by axonal transport from the bite site **to the cell body** (retrograde) and destroys the cell body.",
+"li": true
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "**Shingles.** The person had chickenpox earlier, and the virus stays in the body of the neuron. When the person is stressed, the virus wakes up and travels **from the cell body to the nerve ending** (anterograde) and shows up as bumps on the skin.",
+"li": true
+},
+{
+"h": "9. Axonal transport (slide 21)",
+"t": "[Editor's note: the recording says \"smallpox\". Shingles is reactivation of the varicella-zoster virus, the chickenpox virus, so this was corrected.]"
+},
+{
+"h": "10. Neuron classification (slide 22)",
+"t": "Neurons are classified by their appearance. **Every neuron has only one axon.** The axon can split at the end, but it is always one axon; the other branches are dendrites."
+},
+{
+"h": "10. Neuron classification (slide 22)",
+"t": "| Type | Structure | Where | | --- | --- | --- | | **Multipolar** | Many processes receiving information (dendrites), one axon | Typical neuron of the **CNS** | | **Bipolar** | One dendrite (split at the end) and one axon (split at the end) | **Retina only**, never anywhere else | | **Pseudounipolar** | Cell body with one process that splits into two sides: one side receives, the other sends | **PNS**, e.g., the trigeminal nerve |",
+"tbl": [
+[
+"Type",
+"Structure",
+"Where"
+],
+[
+"**Multipolar**",
+"Many processes receiving information (dendrites), one axon",
+"Typical neuron of the **CNS**"
+],
+[
+"**Bipolar**",
+"One dendrite (split at the end) and one axon (split at the end)",
+"**Retina only**, never anywhere else"
+],
+[
+"**Pseudounipolar**",
+"Cell body with one process that splits into two sides: one side receives, the other sends",
+"**PNS**, e.g., the trigeminal nerve"
+]
+]
+},
+{
+"h": "10. Neuron classification (slide 22)",
+"t": "For the trigeminal example, the cell body sits in the **ganglion**. One side gets information from the sensory system and passes it through the axon to the next neuron."
+},
+{
+"h": "11. Glial cells (slides 23 to 25)",
+"t": "The supporting tissue is called **glia**, which translates as **glue**. The old anatomists thought it was just glue around the cells to make up the mass. Now we know glia have a lot of functions, and glia can also be the source of bad things in the brain when something goes wrong."
+},
+{
+"h": "11. Glial cells (slides 23 to 25)",
+"t": "[Editor's note: slide 23 adds that most primary CNS tumors arise from glial cells (**gliomas**), that **astrocytes are about 50%** of glia and **microglia about 15%**.]"
+},
+{
+"h": "11. Glial cells (slides 23 to 25) › CNS glia",
+"t": "**Astrocytes.** Support the neurons: clean up and transport neurotransmitter, and have metabolic functions. The tumor that comes from astrocytes is called an **astroglioma**. You don't need to know that, but if you hear \"astro\", you know it comes from astrocytes.",
+"li": true
+},
+{
+"h": "11. Glial cells (slides 23 to 25) › CNS glia",
+"t": "**Microglia.** The immune cells. They usually do not produce tumors; they fight tumors. But they can go wrong too, because the inflammatory response can go too far. First you produce **pro-inflammatory cytokines** to respond, and then **anti-inflammatory** signals must stop that production. If the pro-inflammatory side keeps working and the anti-inflammatory side doesn't, it gets out of control, and you get things like allergies, where the immune response is not balanced.",
+"li": true
+},
+{
+"h": "11. Glial cells (slides 23 to 25) › CNS glia",
+"t": "**Oligodendrocytes.** Produce myelin, as discussed.",
+"li": true
+},
+{
+"h": "11. Glial cells (slides 23 to 25) › CNS glia",
+"t": "**Ependymal cells.** Inside the ventricles; they produce **cerebrospinal fluid**.",
+"li": true
+},
+{
+"h": "11. Glial cells (slides 23 to 25) › CNS glia",
+"t": "**Radial glia.** Work only during development.",
+"li": true
+},
+{
+"h": "11. Glial cells (slides 23 to 25) › CNS glia",
+"t": "[Editor's note: slide 24 adds that radial glia are **progenitor cells** that go dormant after development and can give rise to **glioblastoma, oligodendroglioma and ependymoma**, and that ependymal cells line the ventricles and central canal and have **cilia**.]"
+},
+{
+"h": "11. Glial cells (slides 23 to 25) › PNS glia (slide 25)",
+"t": "| Cell | Function | | --- | --- | | **Satellite cells** | Similar to astrocytes: the same supportive (nutritional, structural, protective) function, in the PNS | | **Schwann cells** | Produce **myelin** |",
+"tbl": [
+[
+"Cell",
+"Function"
+],
+[
+"**Satellite cells**",
+"Similar to astrocytes: the same supportive (nutritional, structural, protective) function, in the PNS"
+],
+[
+"**Schwann cells**",
+"Produce **myelin**"
+]
+]
+},
+{
+"h": "12. Synapses (slides 26 to 29)",
+"t": "The synapse is the place where the electrical signal is transferred from one cell to another. The cell body or dendrites are the receptive, **postsynaptic** part. The information then goes further through that cell's axon, which makes the next connection on a dendrite or cell body and says \"hey, you should transfer this further\", and it goes on and on."
+},
+{
+"h": "12. Synapses (slides 26 to 29)",
+"t": "Parts of a synapse:"
+},
+{
+"h": "12. Synapses (slides 26 to 29)",
+"t": "**Presynaptic terminal.** The end of the axon of one neuron. It has the **vesicles** storing **neurotransmitter**, the chemical substance that carries the signal further.",
+"li": true
+},
+{
+"h": "12. Synapses (slides 26 to 29)",
+"t": "**Synaptic cleft.** The gap between the two cells.",
+"li": true
+},
+{
+"h": "12. Synapses (slides 26 to 29)",
+"t": "**Postsynaptic site.** The next cell.",
+"li": true
+},
+{
+"h": "12. Synapses (slides 26 to 29)",
+"t": "[Editor's note: slide 26 adds that the postsynaptic site can be a dendrite, soma or axon, giving **axo-dendritic, axo-somatic and axo-axonal** synapses, and that there are two types of synapse, chemical and electrical.]"
+},
+{
+"h": "12. Synapses (slides 26 to 29) › Chemical synapses (slides 27 and 28)",
+"t": "These are the **most common synapses in the CNS**. Neurotransmitter is released from the presynaptic terminal into the cleft. The postsynaptic membrane has **receptors specific** for that neurotransmitter. Binding activates **channels**, which differ depending on whether you want to excite or inhibit the cell. So there are different transmitters."
+},
+{
+"h": "12. Synapses (slides 26 to 29) › Chemical synapses (slides 27 and 28)",
+"t": "|  | Effect | Name | | --- | --- | --- | | Excitation | Cell **depolarizes** | **Excitatory postsynaptic potential (EPSP)** | | Inhibition (stop the signal) | Membrane goes more negative, cell **hyperpolarizes** | **Inhibitory postsynaptic potential (IPSP)** |",
+"tbl": [
+[
+"",
+"Effect",
+"Name"
+],
+[
+"Excitation",
+"Cell **depolarizes**",
+"**Excitatory postsynaptic potential (EPSP)**"
+],
+[
+"Inhibition (stop the signal)",
+"Membrane goes more negative, cell **hyperpolarizes**",
+"**Inhibitory postsynaptic potential (IPSP)**"
+]
+]
+},
+{
+"h": "12. Synapses (slides 26 to 29) › Chemical synapses (slides 27 and 28)",
+"t": "[Editor's note: slides 27 and 28 add that chemical synapses have **no loss of signal**; excitatory receptors let **Na+ and Ca2+ in**; inhibitory receptors let **Cl- in or K+ out**. Examples: **glutamate and acetylcholine** excitatory, **GABA** inhibitory, **dopamine** either.]"
+},
+{
+"h": "12. Synapses (slides 26 to 29) › Electrical synapses (slide 29)",
+"t": "These are **not so common**. They are usually in cells that produce hormones, for example in the **hypothalamus**."
+},
+{
+"h": "12. Synapses (slides 26 to 29) › Electrical synapses (slide 29)",
+"t": "The cells sit right next to each other with **no real synaptic cleft**. The presynaptic and postsynaptic sides each have **half of a channel**. Normally the halves are apart. When you want to transfer the signal, the channels move to each other and **align**, so ions or ATP can pass through. When transmission stops, the halves separate again and the tunnel is disrupted, so nothing can pass."
+},
+{
+"h": "12. Synapses (slides 26 to 29) › Electrical synapses (slide 29)",
+"t": "They are called junctions because the cells are tied right next to each other. The signal is **very fast**, but it is **lost (diminishes)**, because it is not as strong as with a chemical synapse. Mostly it is important for **synchronization**: when hypothalamic cells want to release their hormones together, they use electrical synapses."
+},
+{
+"h": "12. Synapses (slides 26 to 29) › Electrical synapses (slide 29)",
+"t": "[Editor's note: the lecturer said \"tight junctions\". Slide 29 says **gap (tight) junctions**; these are gap junctions. The slide also notes electrical synapses **function only as excitatory**.]"
+},
+{
+"h": "13. The action potential (slides 30 to 32)",
+"t": "The electrical signal that is transferred is the **action potential**, the communication between two cells."
+},
+{
+"h": "13. The action potential (slides 30 to 32)",
+"t": "**All or none.** If the signal is strong enough, with a lot of inputs telling the cell to transfer it, the action potential happens. If the signals are weak, it does not. There is no little action potential; it is always the same.",
+"li": true
+},
+{
+"h": "13. The action potential (slides 30 to 32)",
+"t": "**Unidirectional.** It propagates in one direction, as we learned with the neuron doctrine.",
+"li": true
+},
+{
+"h": "13. The action potential (slides 30 to 32)",
+"t": "It also occurs in **muscle cells**, for example in the heart.",
+"li": true
+},
+{
+"h": "13. The action potential (slides 30 to 32)",
+"t": "[Editor's note: slide 30 defines it as a rapid, transient change in membrane potential where the inside becomes positive, triggered by neurotransmitter binding or depolarization.]"
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Phases",
+"t": "**Depolarization.** When the signal is strong enough, **sodium channels open**, Na+ comes into the cell, and the cell goes more positive. The signal propagates.",
+"li": true
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Phases",
+"t": "**Repolarization.** When it gets too positive, the sodium channels close and **potassium channels open**. K+ goes out, and the cell loses its positive charge.",
+"li": true
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Phases",
+"t": "**Hyperpolarization (refractory period).** Potassium channels **close more slowly** than sodium channels, so too much K+ leaves and the cell overshoots into hyperpolarization. At that moment the cell **cannot receive any electrical signal**.",
+"li": true
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Phases",
+"t": "**Return to resting potential.** Pumps restore the balance and bring the cell back to rest.",
+"li": true
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Phases",
+"t": "[Editor's note: the lecturer said pumps \"exchange the chlorides and the potassium\". Slide 32 says the resting potential is restored by the **Na/K-ATPase pump**, and that depolarization raises the membrane potential to **30 to 40 mV**. Go with the slide.]"
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Phases",
+"t": "So: sodium channels, potassium channels that close slowly, and then pumps restore the resting potential. Very easy."
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Site of generation (slide 31)",
+"t": "|  | Where the AP starts | Direction | | --- | --- | --- | | **CNS** | **Axonal initial segment**, close to the cell body | To the end of the axon | | **PNS (sensory)** | The far end of the neuron, at the receiving side | Through the pseudounipolar cell's single wire, then on into the CNS |",
+"tbl": [
+[
+"",
+"Where the AP starts",
+"Direction"
+],
+[
+"**CNS**",
+"**Axonal initial segment**, close to the cell body",
+"To the end of the axon"
+],
+[
+"**PNS (sensory)**",
+"The far end of the neuron, at the receiving side",
+"Through the pseudounipolar cell's single wire, then on into the CNS"
+]
+]
+},
+{
+"h": "13. The action potential (slides 30 to 32) › Site of generation (slide 31)",
+"t": "[Editor's note: the lecturer described the PNS site as \"the initial part of the cell, at the part of the dendrites\" and then \"periphery starts at the end\". Slide 31 says the PNS sensory AP is generated at the **axonal terminal segment**. Both sites require a high concentration of voltage-gated Na+ and K+ channels.]"
+},
+{
+"h": "14. Propagation (slide 33)",
+"t": "| Axon | Conduction | Speed | | --- | --- | --- | | **Myelinated** | **Saltatory conduction**: the AP jumps from one node of Ranvier to the next | Very fast | | **Unmyelinated** | **Continuous conduction** through the whole axon | Very slow |",
+"tbl": [
+[
+"Axon",
+"Conduction",
+"Speed"
+],
+[
+"**Myelinated**",
+"**Saltatory conduction**: the AP jumps from one node of Ranvier to the next",
+"Very fast"
+],
+[
+"**Unmyelinated**",
+"**Continuous conduction** through the whole axon",
+"Very slow"
+]
+]
+},
+{
+"h": "15. Neurodegeneration (slide 34)",
+"t": "This is the last slide. As we discussed, in the **CNS** it is very hard to regenerate anything, because the axons do not regrow at the end. In the **PNS** regeneration is possible."
+},
+{
+"h": "15. Neurodegeneration (slide 34)",
+"t": "**You should remember the name Wallerian degeneration.** If you sever a nerve, the part that is cut off and disconnected from the cell body **degenerates**, but the part still connected to the cell body **regrows and regenerates**."
+},
+{
+"h": "15. Neurodegeneration (slide 34)",
+"t": "[Editor's note: the recording says \"Valerian\". Slide 34 defines **Wallerian degeneration** as **anterograde degeneration** (the distal segment degenerates) and says PNS regeneration is possible **because Schwann cells support regrowth**; CNS regeneration is poor.]"
+},
+{
+"h": "15. Neurodegeneration (slide 34)",
+"t": "Thank you very much for listening."
+}
+]
+}

@@ -1,0 +1,1616 @@
+{
+"hist_ag_d1_01": {
+"s": [
+1,
+5
+],
+"p": [
+1
+],
+"q": [
+"These are classified as **extramural glands**: they are located **outside the walls of the digestive tract**",
+"The extramural glands are simply **too large to fit in the wall** of the digestive tract."
+]
+},
+"hist_ag_d1_02": {
+"s": [
+3
+],
+"p": [
+4,
+5,
+6,
+3
+],
+"q": [
+"it synthesizes and secretes blood proteins, such as **albumin**",
+"It secretes, or excretes, **bile**, consisting of **bile acids, phospholipids, cholesterol and bilirubin**.",
+"has **both endocrine functions (it secretes blood proteins) and exocrine functions at the same time**",
+"It also **neutralizes and eliminates toxic substances** and excretes them into the bile."
+]
+},
+"hist_ag_d1_03": {
+"s": [
+6
+],
+"p": [
+11
+],
+"q": [
+"A **portal circulation** is one in which blood perfuses through a **capillary bed**, then into a **portal vessel**"
+]
+},
+"hist_ag_d1_04": {
+"s": [
+6
+],
+"p": [
+12
+],
+"q": [
+"Now, this blood hasn't seen the lungs in some time, so it's **relatively deoxygenated**.",
+"a **branch of the aorta (the hepatic artery) supplies oxygenated blood**"
+]
+},
+"hist_ag_d1_05": {
+"s": [
+7,
+9
+],
+"p": [
+13,
+16
+],
+"q": [
+"Branches of the **hepatic artery, the portal vein and the bile duct** enter these spaces and form **triads**.",
+"but there is actually a **fourth vessel** present here: the **lymphatic**."
+]
+},
+"hist_ag_d1_06": {
+"s": [
+8
+],
+"p": [
+15
+],
+"q": [
+"These plates **radiate out from the central vein like spokes on a bicycle**, and **between them are the sinusoids**."
+]
+},
+"hist_ag_d1_07": {
+"s": [
+27,
+26
+],
+"p": [
+50,
+51
+],
+"q": [
+"In **pig and camel liver, we have clear-cut connective tissue septa that demarcate the lobules**.",
+"Here we **have to use our imagination to map out the lobule**."
+]
+},
+"hist_ag_d1_08": {
+"s": [
+28
+],
+"p": [
+52
+],
+"q": [
+"it's not much of a vein at all: there's **no musculature and no adventitia**"
+]
+},
+"hist_ag_d1_09": {
+"s": [
+11,
+10,
+8
+],
+"p": [
+20,
+18,
+15
+],
+"q": [
+"a **sinusoid is basically an enlarged capillary**",
+"there are **fenestrations penetrating the endothelial cells**",
+"these branches **supply each and every sinusoid with blood**",
+"and **between them are the sinusoids**"
+]
+},
+"hist_ag_d1_10": {
+"s": [
+11
+],
+"p": [
+21,
+17
+],
+"q": [
+"Another space is formed **between the endothelial cells and the plates of hepatocytes**.",
+"the **space of Disse**"
+]
+},
+"hist_ag_d1_11": {
+"s": [
+15,
+11
+],
+"p": [
+30,
+21
+],
+"q": [
+"we can see that there is **no barrier beyond the fenestration**, so **plasma can percolate freely through the fenestrations and enter the space of Disse**"
+]
+},
+"hist_ag_d1_12": {
+"s": [
+11,
+14,
+37
+],
+"p": [
+22,
+27,
+71
+],
+"q": [
+"which is the **resident liver macrophage**, found **within the sinusoids**",
+"it actually **forms part of the wall of the sinusoid**",
+"the Kupffer cells **phagocytose those erythrocytes**"
+]
+},
+"hist_ag_d1_13": {
+"s": [
+14
+],
+"p": [
+28,
+29
+],
+"q": [
+"This cell exists **in the space of Disse**, and it **accumulates vitamin A**",
+"Basically, the **hepatic stellate cell is a pericyte**.",
+"**Pericytes have contractility, and they can regulate the tone or diameter of blood vessels.**",
+"**Liver diseases such as cirrhosis can make the hepatic stellate cells convert into another cell type, the myofibroblast.**"
+]
+},
+"hist_ag_d1_14": {
+"s": [
+14,
+13,
+15
+],
+"p": [
+25,
+26
+],
+"q": [
+"**filled with microvilli projecting from the hepatocytes**",
+"**microvilli are a specialization of the apical membrane to increase membrane surface area**"
+]
+},
+"hist_ag_d1_15": {
+"s": [
+13
+],
+"p": [
+24
+],
+"q": [
+"the **fenestrations are gathered together in groups**, and this structure of grouped fenestrations is called a **sieve plate**"
+]
+},
+"hist_ag_d1_16": {
+"s": [
+17,
+16,
+22
+],
+"p": [
+33,
+32,
+34
+],
+"q": [
+"**each hepatocyte forms a groove in its membrane**",
+"the lumen is **sealed off by occluding junctions on either side**, so the fluid inside is trapped",
+"This is the **site of primary bile formation**.",
+"they **exist between hepatocytes and form a network**"
+]
+},
+"hist_ag_d1_17": {
+"s": [
+9
+],
+"p": [
+17
+],
+"q": [
+"they form a space **between the connective tissue in the portal canal and the terminal hepatocytes**",
+"it's **carried away by the lymphatic vessel**"
+]
+},
+"hist_ag_d1_18": {
+"s": [
+22
+],
+"p": [
+34,
+36
+],
+"q": [
+"It is lined **partially by cholangiocytes**",
+"**and partially by hepatocytes**"
+]
+},
+"hist_ag_d1_19": {
+"s": [
+22
+],
+"p": [
+34,
+35
+],
+"q": [
+"the first portion of the duct system is a canal called the **canal of Hering**",
+"These ductules eventually lead to the **portal space**, where we find **bile ducts**."
+]
+},
+"hist_ag_d1_20": {
+"s": [
+10
+],
+"p": [
+18,
+19
+],
+"q": [
+"**blood flows toward the central vein through the sinusoid**",
+"**bile formed by the hepatocytes is conducted out to the portal canal and into the bile duct**"
+]
+},
+"hist_ag_d1_21": {
+"s": [
+22
+],
+"p": [
+37
+],
+"q": [
+"If you have an injury and lose part of your liver, **hepatocytes will undergo cell division** and regenerate it."
+]
+},
+"hist_ag_d1_22": {
+"s": [
+16,
+18
+],
+"p": [
+31,
+32
+],
+"q": [
+"Cholephiles are substances that **collect in the bile**",
+"**collecting in tiny canaliculi**"
+]
+},
+"hist_ag_d1_23": {
+"s": [
+24,
+25
+],
+"p": [
+42,
+43
+],
+"q": [
+"That has **endocrine function**: it produces proteins that find their way into the blood.",
+"**each classical lobule collects its secretions in a central vein**"
+]
+},
+"hist_ag_d1_24": {
+"s": [
+25
+],
+"p": [
+44
+],
+"q": [
+"we get a **triangle with the bile duct in the center**, collecting the **exocrine secretions** of the portal lobule"
+]
+},
+"hist_ag_d1_25": {
+"s": [
+25
+],
+"p": [
+46
+],
+"q": [
+"**Zone 1 is the most richly vascularized of the three, so it receives nutrients and oxygen first.**"
+]
+},
+"hist_ag_d1_26": {
+"s": [
+25
+],
+"p": [
+48
+],
+"q": [
+"it will be **lowest in zone 3, which receives oxygen last**",
+"the **hepatocytes in zone 3 will die out under those conditions**"
+]
+},
+"hist_ag_d1_27": {
+"s": [
+25
+],
+"p": [
+47
+],
+"q": [
+"**those toxins will enter zone 1 first**",
+"we will **lose hepatocytes in zone 1 before zone 2 or 3**"
+]
+},
+"hist_ag_d1_28": {
+"s": [
+29
+],
+"p": [
+54,
+28
+],
+"q": [
+"some hepatocytes are **binucleated**",
+"There's **smooth endoplasmic reticulum, rough endoplasmic reticulum, lysosomes, glycogen granules, mitochondria and Golgi**.",
+"We can see the **bile canaliculi between adjacent hepatocytes**"
+]
+},
+"hist_ag_d1_29": {
+"s": [
+30
+],
+"p": [
+55,
+56
+],
+"q": [
+"**Insulin is released in response to a rise in serum glucose**",
+"**promotes transport of glucose into the hepatocyte**",
+"**synthesized into glycogen**"
+]
+},
+"hist_ag_d1_30": {
+"s": [
+30
+],
+"p": [
+59,
+58
+],
+"q": [
+"This occurs **constitutively, in an unregulated fashion**: as soon as these proteins are synthesized, they're secreted."
+]
+},
+"hist_ag_d1_31": {
+"s": [
+32,
+31
+],
+"p": [
+61
+],
+"q": [
+"the **smooth ER fraction has the enzymes necessary for detoxification**"
+]
+},
+"hist_ag_d1_32": {
+"s": [
+32
+],
+"p": [
+62
+],
+"q": [
+"**if you ingest toxins, your smooth endoplasmic reticulum will hypertrophy**",
+"**smooth ER proliferates, and with it the detoxifying power**"
+]
+},
+"hist_ag_d1_33": {
+"s": [
+35,
+34
+],
+"p": [
+66,
+65
+],
+"q": [
+"LDL particles passing through the bloodstream **bind to these receptors**",
+"which wind up in a **clathrin-coated pit**"
+]
+},
+"hist_ag_d1_34": {
+"s": [
+35
+],
+"p": [
+67
+],
+"q": [
+"Now the **LDL particles cannot be endocytosed**, and they **accumulate in the circulatory system and lead to cardiovascular disease**."
+]
+},
+"hist_ag_d1_35": {
+"s": [
+33
+],
+"p": [
+68
+],
+"q": [
+"**find deposits of cholesterol, bind them and transport them back to the liver**",
+"**sends the cholesterol into the bile**"
+]
+},
+"hist_ag_d1_36": {
+"s": [
+37
+],
+"p": [
+71
+],
+"q": [
+"Kupffer cells can **recognize red blood cells that are too old**",
+"This releases **hemoglobin, which is converted into bilirubin**."
+]
+},
+"hist_ag_d1_37": {
+"s": [
+36
+],
+"p": [
+70
+],
+"q": [
+"**bile acids reabsorbed in the intestines find their way back to the hepatocyte**"
+]
+},
+"hist_ag_d1_38": {
+"s": [
+38
+],
+"p": [
+73,
+10
+],
+"q": [
+"**water is transported out of the bile, concentrating it**",
+"**greatly increases the emulsifying power of the bile**"
+]
+},
+"hist_ag_d1_39": {
+"s": [
+39
+],
+"p": [
+74,
+75
+],
+"q": [
+"then a **lamina propria that's richly vascularized**",
+"There's **no submucosa**, but there is a **muscularis externa**.",
+"The **smooth muscle cells in the muscularis externa have receptors for cholecystokinin (CCK)**"
+]
+},
+"hist_ag_d1_40": {
+"s": [
+39,
+57
+],
+"p": [
+75
+],
+"q": [
+"**calcium levels rise in the smooth muscle cells and they contract**"
+]
+},
+"hist_ag_d1_41": {
+"s": [
+40
+],
+"p": [
+77
+],
+"q": [
+"**Sodium is transported out of the cytosol into the space between the epithelial cells**",
+"**chloride follows to maintain electroneutrality**"
+]
+},
+"hist_ag_d1_42": {
+"s": [
+42,
+43,
+44
+],
+"p": [
+79,
+80
+],
+"q": [
+"It has a **head, which lies within the curve of the duodenum**",
+"It has a **capsule on the outside, but it's so thin it's hardly visible**.",
+"which **divide the lobe of the pancreas into individual lobules**",
+"In the septa we find **nerves and ducts**."
+]
+},
+"hist_ag_d1_43": {
+"s": [
+46,
+45,
+48
+],
+"p": [
+83,
+85,
+82
+],
+"q": [
+"In the pancreas you have the **centroacinar cells** I've just mentioned.",
+"Parotid glands have **striated ducts**; we **don't see those in the pancreas**.",
+"**in the pancreas these cells are missing**",
+"**zymogen granules in the apical cytoplasm**",
+"We see **secretory cells surrounding a very small central lumen**."
+]
+},
+"hist_ag_d1_44": {
+"s": [
+48,
+45
+],
+"p": [
+86
+],
+"q": [
+"**the centroacinar cell is actually a duct cell**, a duct cell of what's called the **intercalated duct**"
+]
+},
+"hist_ag_d1_45": {
+"s": [
+49
+],
+"p": [
+89
+],
+"q": [
+"We can see the **round nucleus**, the **rough ER**, the **Golgi**, **condensing vacuoles**",
+"**zymogen granules produced by the Golgi, stored in the apical cytoplasm**"
+]
+},
+"hist_ag_d1_46": {
+"s": [
+50,
+57
+],
+"p": [
+91,
+92,
+100
+],
+"q": [
+"These are in a **proenzyme form, so they're inactive**.",
+"We also have **lipases** for the lipids we ingest, **nucleases** for RNA and DNA, and **amylase** to digest carbohydrates.",
+"It **cleaves trypsinogen and activates it**",
+"a **rise in intracellular calcium that triggers exocytosis of zymogen granules**"
+]
+},
+"hist_ag_d1_47": {
+"s": [
+49
+],
+"p": [
+90
+],
+"q": [
+"There are also **occluding junctions** here that keep these enzymes, which are digestive enzymes, **from digesting the pancreas itself**."
+]
+},
+"hist_ag_d1_48": {
+"s": [
+51
+],
+"p": [
+93
+],
+"q": [
+"The **first portion of the molecule is a signal sequence**, which can **dock to the rough endoplasmic reticulum**.",
+"the **signal peptide is cleaved by a signal peptidase within the lumen**"
+]
+},
+"hist_ag_d1_49": {
+"s": [
+53,
+54,
+56
+],
+"p": [
+96,
+97,
+98
+],
+"q": [
+"we can see that this occurs **in the rough endoplasmic reticulum**",
+"**free polysomes in the cytoplasm do not produce these proteins**"
+]
+},
+"hist_ag_d1_50": {
+"s": [
+57
+],
+"p": [
+99
+],
+"q": [
+"**receptors on the intercalated duct cells**, which **produce the alkaline fluid**"
+]
+},
+"hist_ag_d1_51": {
+"s": [
+57
+],
+"p": [
+100,
+101
+],
+"q": [
+"a **rise in intracellular calcium that triggers exocytosis of zymogen granules**",
+"which **also causes a rise in intracellular calcium**"
+]
+},
+"hist_ag_d1_52": {
+"s": [
+58
+],
+"p": [
+102,
+104
+],
+"q": [
+"We can see the **cells are smaller and more closely packed** than in the exocrine pancreas.",
+"but **with this staining we can't tell the difference**"
+]
+},
+"hist_ag_d1_53": {
+"s": [
+61,
+60
+],
+"p": [
+105
+],
+"q": [
+"But **70%, the majority, secrete insulin; these are B cells, or beta cells**."
+]
+},
+"hist_ag_d1_54": {
+"s": [
+58,
+60,
+61
+],
+"p": [
+102,
+104,
+105
+],
+"q": [
+"but **with this staining we can't tell the difference**",
+"We **can identify the different cells using immunocytochemistry**.",
+"About **25% secrete glucagon; these are A cells, or alpha cells**.",
+"**D cells, secrete somatostatin, which actually inhibits glucagon and insulin secretion**"
+]
+},
+"hist_ag_d1_55": {
+"s": [
+25
+],
+"p": [
+45
+],
+"q": [
+"we get a **diamond-shaped acinus**",
+"It is then subdivided into zones: **zone 1, zone 2 and zone 3**."
+]
+},
+"hist_ag_d1_56": {
+"s": [
+63
+],
+"p": [
+107
+],
+"q": [
+"This proinsulin is **processed in the Golgi**, where the **connecting peptide is cleaved**",
+"leaving the **two chains connected by disulfide linkages**"
+]
+},
+"hist_ag_d1_57": {
+"s": [
+64,
+65
+],
+"p": [
+109,
+110
+],
+"q": [
+"It's a **rise in serum glucose**.",
+"if you **increase the glucose level surrounding the islets, calcium levels suddenly go up**"
+]
+},
+"hist_ag_d1_58": {
+"s": [
+62
+],
+"p": [
+106
+],
+"q": [
+"The insulin within these secretory granules has a characteristic **crystalline appearance**",
+"there's a characteristic **clear zone** around it"
+]
+},
+"hist_ag_d2_01a": {
+"s": [
+10
+],
+"p": [
+18,
+19
+],
+"q": [
+"**blood flows toward the central vein through the sinusoid**",
+"**bile formed by the hepatocytes is conducted out to the portal canal and into the bile duct**"
+]
+},
+"hist_ag_d2_01b": {
+"s": [
+12,
+10
+],
+"p": [
+23,
+18
+],
+"q": [
+"the blue dye **penetrates each and every sinusoid and then enters and fills the central vein**"
+]
+},
+"hist_ag_d2_02": {
+"s": [
+11,
+9,
+23
+],
+"p": [
+21,
+17,
+25,
+40
+],
+"q": [
+"Another space is formed **between the endothelial cells and the plates of hepatocytes**.",
+"This is where **lymph forms**",
+"**filled with microvilli projecting from the hepatocytes**",
+"**If it were a space of Disse, there would be endothelial cells**, but we don't see those."
+]
+},
+"hist_ag_d2_03a": {
+"s": [
+23,
+22
+],
+"p": [
+39,
+36
+],
+"q": [
+"Because the **lumen is completely surrounded with cholangiocytes**, it has to be either an intrahepatic bile ductule or a bile duct.",
+"So we would say this is an **intrahepatic bile ductule**"
+]
+},
+"hist_ag_d2_03b": {
+"s": [
+23
+],
+"p": [
+40
+],
+"q": [
+"**If it were a space of Disse, there would be endothelial cells**, but we don't see those.",
+"So this would actually be a **space of Mall**."
+]
+},
+"hist_ag_d2_04a": {
+"s": [
+22
+],
+"p": [
+36
+],
+"q": [
+"the **canal of Hering is only partially lined by cholangiocytes and partially by hepatocytes**"
+]
+},
+"hist_ag_d2_04b": {
+"s": [
+22,
+27
+],
+"p": [
+36
+],
+"q": [
+"The **bile duct is surrounded with connective tissue in the portal canal**."
+]
+},
+"hist_ag_d2_05": {
+"s": [
+22
+],
+"p": [
+37
+],
+"q": [
+"**stem cells that can produce both cholangiocytes and hepatocytes**",
+"you can **still get regeneration of liver from the stem cells in the canal of Hering**"
+]
+},
+"hist_ag_d2_06a": {
+"s": [
+25,
+24
+],
+"p": [
+43,
+42
+],
+"q": [
+"**each classical lobule collects its secretions in a central vein**",
+"That has **endocrine function**"
+]
+},
+"hist_ag_d2_06b": {
+"s": [
+25
+],
+"p": [
+44
+],
+"q": [
+"we get a **triangle with the bile duct in the center**"
+]
+},
+"hist_ag_d2_07": {
+"s": [
+25
+],
+"p": [
+46,
+47,
+48
+],
+"q": [
+"**metabolism of these hepatocytes** for nutrients and so on is **greater than in zones 2 and 3**",
+"we will **lose hepatocytes in zone 1 before zone 2 or 3**",
+"the **hepatocytes in zone 3 will die out under those conditions**"
+]
+},
+"hist_ag_d2_08a": {
+"s": [
+14
+],
+"p": [
+29
+],
+"q": [
+"Fibroblasts **secrete collagen**, and this leads to **fibrosis of the liver**.",
+"they can actually **shut down blood flow by occluding the sinusoids**"
+]
+},
+"hist_ag_d2_08b": {
+"s": [
+14
+],
+"p": [
+28
+],
+"q": [
+"These projections have some **contractility**.",
+"**Pericytes have contractility, and they can regulate the tone or diameter of blood vessels.**"
+]
+},
+"hist_ag_d2_09": {
+"s": [
+30,
+17
+],
+"p": [
+58,
+33,
+21
+],
+"q": [
+"**released into the space of Disse by exocytosis**",
+"**transported across the canalicular membrane and excreted into the lumen**"
+]
+},
+"hist_ag_d2_10": {
+"s": [
+30,
+57
+],
+"p": [
+59,
+100
+],
+"q": [
+"This occurs **constitutively, in an unregulated fashion**",
+"such as **insulin, which requires calcium to trigger exocytosis**"
+]
+},
+"hist_ag_d2_11": {
+"s": [
+32
+],
+"p": [
+62,
+63
+],
+"q": [
+"your ability to detoxify it will increase, but **it will also increase for other toxins, such as barbiturates**"
+]
+},
+"hist_ag_d2_12": {
+"s": [
+33,
+34,
+35
+],
+"p": [
+68,
+65,
+64,
+67
+],
+"q": [
+"**find deposits of cholesterol, bind them and transport them back to the liver**",
+"**incorporated into an LDL particle, they can be transported**",
+"are lipoproteins produced, as Dr. Newman told us, **by enterocytes**",
+"**accumulate in the circulatory system and lead to cardiovascular disease**"
+]
+},
+"hist_ag_d2_13a": {
+"s": [
+30
+],
+"p": [
+55,
+56
+],
+"q": [
+"**promotes transport of glucose into the hepatocyte**",
+"which causes the **degradation of glycogen**, and **glucose is transported out of the hepatocyte**"
+]
+},
+"hist_ag_d2_13b": {
+"s": [
+30
+],
+"p": [
+56,
+57
+],
+"q": [
+"which causes the **degradation of glycogen**, and **glucose is transported out of the hepatocyte**",
+"because the **brain needs glucose**"
+]
+},
+"hist_ag_d2_14": {
+"s": [
+37
+],
+"p": [
+71,
+72
+],
+"q": [
+"**bilirubin builds up in the blood, and jaundice occurs**"
+]
+},
+"hist_ag_d2_15": {
+"s": [
+40
+],
+"p": [
+78
+],
+"q": [
+"**don't allow the water to pass back into the lumen**",
+"**toward the lamina propria**, where the **rich vascularization carries the water away**"
+]
+},
+"hist_ag_d2_16": {
+"s": [
+38,
+40,
+6
+],
+"p": [
+73,
+33,
+10,
+75
+],
+"q": [
+"**water is transported out of the bile, concentrating it**",
+"**greatly increases the emulsifying power of the bile**",
+"branching off that is the **cystic duct**, which sends bile into the **gallbladder**",
+"The **smooth muscle cells in the muscularis externa have receptors for cholecystokinin (CCK)**"
+]
+},
+"hist_ag_d2_17": {
+"s": [
+48,
+46
+],
+"p": [
+88,
+87
+],
+"q": [
+"**there are no myoepithelial cells surrounding this lumen**",
+"**centroacinar cells, which produce fluid to wash the contents into the duct system**"
+]
+},
+"hist_ag_d2_18": {
+"s": [
+46,
+48
+],
+"p": [
+83,
+88
+],
+"q": [
+"Parotid glands have **striated ducts**; we **don't see those in the pancreas**.",
+"they can **squeeze the alveolus, much like a tube of toothpaste**"
+]
+},
+"hist_ag_d2_19": {
+"s": [
+50,
+49
+],
+"p": [
+91,
+90,
+92
+],
+"q": [
+"These are in a **proenzyme form, so they're inactive**.",
+"present on the **glycocalyx of the enterocytes**",
+"keep these enzymes, which are digestive enzymes, **from digesting the pancreas itself**",
+"**nucleases** for RNA and DNA"
+]
+},
+"hist_ag_d2_20a": {
+"s": [
+53,
+54,
+55,
+56
+],
+"p": [
+96,
+97,
+98
+],
+"q": [
+"the **silver grains appear over the Golgi**",
+"the silver grains appear in the **condensing vacuoles** produced by the Golgi"
+]
+},
+"hist_ag_d2_20b": {
+"s": [
+55,
+54
+],
+"p": [
+97
+],
+"q": [
+"the silver grains appear in the **condensing vacuoles** produced by the Golgi, and they're not in the Golgi anymore"
+]
+},
+"hist_ag_d2_21a": {
+"s": [
+57
+],
+"p": [
+99,
+100
+],
+"q": [
+"**receptors on the intercalated duct cells**, which **produce the alkaline fluid**"
+]
+},
+"hist_ag_d2_21b": {
+"s": [
+57
+],
+"p": [
+100
+],
+"q": [
+"It travels in the blood to the **gallbladder**, causing its muscle to contract, but it also finds its way to **receptors on the acinar cells in the pancreas**"
+]
+},
+"hist_ag_d2_22": {
+"s": [
+59
+],
+"p": [
+103
+],
+"q": [
+"**hormones produced here to be readily carried away into the circulation**"
+]
+},
+"hist_ag_d2_23": {
+"s": [
+60,
+61
+],
+"p": [
+104,
+105
+],
+"q": [
+"an **antibody against insulin** was used to identify the cells that secrete insulin",
+"But **70%, the majority, secrete insulin; these are B cells, or beta cells**"
+]
+},
+"hist_ag_d2_24": {
+"s": [
+63
+],
+"p": [
+107
+],
+"q": [
+"**both are secreted together by the beta cell**"
+]
+},
+"hist_ag_d2_25": {
+"s": [
+64,
+65
+],
+"p": [
+110,
+109
+],
+"q": [
+"**simultaneously with the rise in calcium, we see secretion of insulin**"
+]
+},
+"hist_ag_d2_26": {
+"s": [
+61
+],
+"p": [
+105
+],
+"q": [
+"**D cells, secrete somatostatin, which actually inhibits glucagon and insulin secretion**"
+]
+},
+"hist_ag_d2_27": {
+"s": [
+6
+],
+"p": [
+12,
+11
+],
+"q": [
+"the relative oxygenation of the blood the liver receives is **less than that received by other organs**"
+]
+},
+"hist_ag_d3_01a": {
+"s": [
+25
+],
+"p": [
+48,
+18
+],
+"q": [
+"let's say we have **cardiovascular disease and our oxygen supply to the liver is compromised**",
+"it will be **lowest in zone 3, which receives oxygen last**"
+]
+},
+"hist_ag_d3_01b": {
+"s": [
+25
+],
+"p": [
+47,
+18
+],
+"q": [
+"**those toxins will enter zone 1 first**, and the hepatocytes in zone 1 will be the **most at risk**"
+]
+},
+"hist_ag_d3_02a": {
+"s": [
+32
+],
+"p": [
+61,
+62
+],
+"q": [
+"**if you ingest toxins, your smooth endoplasmic reticulum will hypertrophy**; it gets bigger, and that fraction will be bigger"
+]
+},
+"hist_ag_d3_02b": {
+"s": [
+32
+],
+"p": [
+62,
+63
+],
+"q": [
+"So the **overall detoxifying power of the liver is increased** in this manner."
+]
+},
+"hist_ag_d3_03a": {
+"s": [
+35
+],
+"p": [
+66,
+67
+],
+"q": [
+"Now the **LDL particles cannot be endocytosed**, and they **accumulate in the circulatory system and lead to cardiovascular disease**"
+]
+},
+"hist_ag_d3_03b": {
+"s": [
+33
+],
+"p": [
+68,
+69
+],
+"q": [
+"**find deposits of cholesterol, bind them and transport them back to the liver**",
+"the vascular system can be cleaned up from these deposits"
+]
+},
+"hist_ag_d3_04a": {
+"s": [
+16,
+22,
+11
+],
+"p": [
+31,
+33,
+34,
+21
+],
+"q": [
+"**transported across the canalicular membrane and excreted into the lumen**",
+"the first portion of the duct system is a canal called the **canal of Hering**"
+]
+},
+"hist_ag_d3_04b": {
+"s": [
+30,
+11,
+10
+],
+"p": [
+58,
+21,
+14
+],
+"q": [
+"**secretions of the hepatocyte can be secreted into the space of Disse, and then through the fenestrations back into the circulation**",
+"is collected in a **central vein**, and that is sent off to the vena cava"
+]
+},
+"hist_ag_d3_05a": {
+"s": [
+57,
+39
+],
+"p": [
+75,
+100
+],
+"q": [
+"When CCK binds these receptors, **calcium levels rise in the smooth muscle cells and they contract**.",
+"that causes a **rise in intracellular calcium that triggers exocytosis of zymogen granules**"
+]
+},
+"hist_ag_d3_05b": {
+"s": [
+40,
+38
+],
+"p": [
+77,
+73
+],
+"q": [
+"The **salt buildup in this intercellular space creates an osmotic gradient**",
+"**greatly increases the emulsifying power of the bile**"
+]
+},
+"hist_ag_d3_06a": {
+"s": [
+48,
+46
+],
+"p": [
+87,
+88,
+90
+],
+"q": [
+"it **produces fluid within the lumen that can wash the contents out into the duct system**",
+"**there are no myoepithelial cells surrounding this lumen**"
+]
+},
+"hist_ag_d3_06b": {
+"s": [
+45,
+46
+],
+"p": [
+82,
+83
+],
+"q": [
+"another type of cell is present near the lumen, or basically in the lumen, which is called the **centroacinar cell**",
+"**in the pancreas these cells are missing**"
+]
+},
+"hist_ag_d3_07a": {
+"s": [
+53,
+54,
+56
+],
+"p": [
+95,
+96,
+98
+],
+"q": [
+"how do you know that **free ribosomes in the cytoplasm** don't produce the proteins",
+"**free polysomes in the cytoplasm do not produce these proteins**"
+]
+},
+"hist_ag_d3_07b": {
+"s": [
+51,
+52
+],
+"p": [
+93,
+94
+],
+"q": [
+"The **first portion of the molecule is a signal sequence**, which can **dock to the rough endoplasmic reticulum**."
+]
+},
+"hist_ag_d3_08a": {
+"s": [
+57
+],
+"p": [
+99,
+100,
+101
+],
+"q": [
+"**receptors on the intercalated duct cells**, which **produce the alkaline fluid**",
+"which **also causes a rise in intracellular calcium** that causes secretion of these enzymes"
+]
+},
+"hist_ag_d3_08b": {
+"s": [
+57
+],
+"p": [
+100,
+101
+],
+"q": [
+"it also finds its way to **receptors on the acinar cells in the pancreas**",
+"**release acetylcholine**, which **also causes a rise in intracellular calcium**"
+]
+},
+"hist_ag_d3_09a": {
+"s": [
+64,
+65,
+30
+],
+"p": [
+109,
+110,
+55
+],
+"q": [
+"And we know that **calcium triggers exocytosis**.",
+"**promotes transport of glucose into the hepatocyte**"
+]
+},
+"hist_ag_d3_09b": {
+"s": [
+61,
+30
+],
+"p": [
+105,
+56,
+57
+],
+"q": [
+"**D cells, secrete somatostatin, which actually inhibits glucagon and insulin secretion**",
+"which causes the **degradation of glycogen**"
+]
+},
+"hist_ag_d3_10a": {
+"s": [
+61,
+60,
+30
+],
+"p": [
+105,
+56
+],
+"q": [
+"About **25% secrete glucagon; these are A cells, or alpha cells**.",
+"which causes the **degradation of glycogen**"
+]
+},
+"hist_ag_d3_10b": {
+"s": [
+60,
+61,
+64
+],
+"p": [
+105,
+109,
+110
+],
+"q": [
+"But **70%, the majority, secrete insulin; these are B cells, or beta cells**",
+"if you **increase the glucose level surrounding the islets, calcium levels suddenly go up**"
+]
+},
+"hist_ag_d3_11a": {
+"s": [
+23,
+9
+],
+"p": [
+40,
+17
+],
+"q": [
+"So this would actually be a **space of Mall**.",
+"This is where **lymph forms**, and as it builds up, it's **carried away by the lymphatic vessel**."
+]
+},
+"hist_ag_d3_11b": {
+"s": [
+22
+],
+"p": [
+36,
+37
+],
+"q": [
+"it holds **stem cells that can produce both cholangiocytes and hepatocytes**"
+]
+},
+"hist_ag_d3_12a": {
+"s": [
+37
+],
+"p": [
+71,
+72
+],
+"q": [
+"**bilirubin builds up in the blood, and jaundice occurs**",
+"Bilirubin is **transported into the hepatocytes** and eventually **secreted into the bile**."
+]
+},
+"hist_ag_d3_12b": {
+"s": [
+37
+],
+"p": [
+71
+],
+"q": [
+"they **exhibit molecules on their surface that Kupffer cells can recognize**",
+"This releases **hemoglobin, which is converted into bilirubin**."
+]
+},
+"hist_ag_d3_13a": {
+"s": [
+30
+],
+"p": [
+55,
+57
+],
+"q": [
+"**promotes transport of glucose into the hepatocyte**",
+"**too much glucose is toxic**"
+]
+},
+"hist_ag_d3_13b": {
+"s": [
+30,
+61
+],
+"p": [
+56,
+57
+],
+"q": [
+"which causes the **degradation of glycogen**",
+"because the **brain needs glucose**, and without it you can go into a coma"
+]
+},
+"hist_agq_01": {
+"s": [
+2,
+66,
+32
+],
+"p": [
+63,
+22,
+73,
+105,
+98
+],
+"q": [
+"**it will also increase for other toxins, such as barbiturates**",
+"found **within the sinusoids**",
+"**water is transported out of the bile, concentrating it**"
+]
+}
+}

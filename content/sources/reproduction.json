@@ -1,0 +1,463 @@
+{
+"lecture": "Reproduction",
+"paras": [
+{
+"h": "Introduction (slides 1-2)",
+"t": "Good morning. Today we start the reproductive system. The material is in these two textbooks, Berne and Levy chapter 44 and Costanzo chapter 10. In my teaching slides I emphasize the important points, the primary concepts, with **key notes or bold words**. Those are the things I really hope students fully understand and memorize."
+},
+{
+"h": "Introduction (slides 1-2)",
+"t": "The third thing is the practice questions, which are posted on Canvas. Please do them. We designed them to cover all the important information we learned, and **if I won't say 100%, I would say 99% of the material that might be tested on our exam** is in them. So after class, do the practice questions."
+},
+{
+"h": "Introduction (slides 1-2)",
+"t": "First I ask a question: what is the specificity of the reproductive system compared with other systems, the cardiovascular system, the renal system and so on? **It is the sex difference**, male versus female. Second question: what causes the sex difference? **Sexual differentiation.** Third question: what is sexual differentiation?"
+},
+{
+"h": "Two sections: fetal differentiation and the reproductive years (slide 3)",
+"t": "Sexual differentiation basically **forms and develops during fetal development, before birth.** But its **functional and structural maturation is established during puberty**, and it then functions through the entire reproductive years under the guidance of the **hypothalamic-pituitary-gonadal axis.**"
+},
+{
+"h": "Two sections: fetal differentiation and the reproductive years (slide 3)",
+"t": "So today we have two sections. First, how sexual differentiation forms during fetal development. Second, how it functions during puberty and the reproductive years, under the support of an active, matured hypothalamic-pituitary-gonadal axis. In section two we include a very brief introduction to sex hormone synthesis and the control of sex hormone release, and then the menstrual cycle."
+},
+{
+"h": "Definition: three steps of sexual differentiation (slide 4)",
+"t": "The definition: sexual differentiation is a process that involves **three steps**, formed one by one."
+},
+{
+"h": "Definition: three steps of sexual differentiation (slide 4)",
+"t": "Step one is **genetic sex**, the composition of the sex chromosomes. If the sex chromosomes are **XY, that is male genetic sex; XX is female genetic sex.**"
+},
+{
+"h": "Definition: three steps of sexual differentiation (slide 4)",
+"t": "When genetic sex forms, the second step is **gonadal sex**: whether the gonads are **testes or ovaries.** If the genetic sex is male, XY, the gonads develop into testes. If the chromosome composition is XX, the gonads develop into ovaries. So we can say that **genetic sex determines gonadal sex.**"
+},
+{
+"h": "Definition: three steps of sexual differentiation (slide 4)",
+"t": "When gonadal sex forms, the third step is **phenotypic sex.** Some textbooks simply say phenotypic sex is expressed as the reproductive system. It is determined first by the **reproductive tract**, which holds multiple reproductive organs; by anatomic position they are divided into **internal and external genitalia.** Second, at puberty, the **secondary sexual characteristics.** And finally the **overall physical appearance**, whether the person looks male or female."
+},
+{
+"h": "Definition: three steps of sexual differentiation (slide 4)",
+"t": "Genetic sex determines gonadal sex. So the next question is: what determines phenotypic sex? Can we simply say that gonadal sex determines phenotypic sex? I hope that after this section you can answer this question."
+},
+{
+"h": "Function at each step: the gonads and their two cell types (slide 5)",
+"t": "Each step has its specific function. The function of genetic sex is easy: XY or XX **determines the sex of the embryo.**"
+},
+{
+"h": "Function at each step: the gonads and their two cell types (slide 5)",
+"t": "Gonadal sex: **the gonads are endocrine glands**, and the major function of an endocrine gland is to release hormones. In both testes and ovaries there are **two types of cells.** One is the **hormone-releasing cell**, similar to those in regular endocrine glands. The other type is unique to the gonads: the **germ cells**, the sperm and the ova."
+},
+{
+"h": "Function at each step: the gonads and their two cell types (slide 5)",
+"t": "The hormone-releasing cells in the gonads have **two important functions.** First, they are responsible for the **support and maturation of the germ cells.** Second, they **release hormones.** In the testis the hormone-releasing cells are the **Leydig cell and the Sertoli cell.** In the ovary they are the **granulosa cell and the theca cell.** These four cells are in bold words. From now on please remember them, because we will talk about these four cells all the time."
+},
+{
+"h": "Function at each step: the gonads and their two cell types (slide 5)",
+"t": "In the testes, these two cells support the maturation of the sperm, and they synthesize and release the male sex hormones. **Testosterone is released from the Leydig cell. Antimüllerian hormone is released from the Sertoli cell.** I put a question mark by antimüllerian hormone, because unlike the Leydig cell, which **produces testosterone continuously through the entire reproductive years** of the male, the **Sertoli cell releases antimüllerian hormone basically only during fetal development**, because this hormone is responsible for the phenotypic formation. After birth, once sexual differentiation has formed, the Sertoli cell basically doesn't release antimüllerian hormone anymore."
+},
+{
+"h": "Function at each step: the gonads and their two cell types (slide 5)",
+"t": "In the female, the hormone-releasing cells do the same two things: development and maturation of the germ cells, the ova or eggs, and synthesis and secretion of the female sex hormones, **estrogen and progesterone. Estrogen is released from the granulosa cell, and progesterone can be released from both the granulosa cell and the theca cell.**"
+},
+{
+"h": "Function at each step: the gonads and their two cell types (slide 5)",
+"t": "Phenotypic sex, as some textbooks say, is the reproductive tract, divided by anatomic location into internal and external genitalia. In males the **internal genitalia** include the **epididymis, vas deferens, seminal vesicles, ejaculatory ducts, prostate and bulbourethral glands**; the **external genitalia** are the **penis and scrotum.** In females the internal genitalia include the **fallopian tubes, uterus and upper one third of the vagina**; the external genitalia include the **clitoris, labia majora, labia minora and lower two thirds of the vagina.** We will talk about the functions of the female organs later, when we talk about maturation."
+},
+{
+"h": "Basic functions of the male reproductive tract (slide 6)",
+"t": "Here I give only one slide, a very brief introduction to the internal genitalia in the male. This is the testis, connected with the epididymis. The **testes produce sperm**, which pass into the epididymis, then the vas deferens, then the ejaculatory duct, and into the urethra."
+},
+{
+"h": "Basic functions of the male reproductive tract (slide 6)",
+"t": "**Epididymis.** The major function of the epididymis is **sperm maturation.** When sperm are released from the testes they are **structurally matured but not functionally matured.** They cannot penetrate an egg at that moment, so they don't yet have the capacity for fertilization. In the epididymis they undergo their **final maturation**, in the body of the epididymis. The epididymis also **stores** the matured sperm, which can be kept in the **tail of the epididymis for several months**, and it **transports** sperm into the vas deferens."
+},
+{
+"h": "Basic functions of the male reproductive tract (slide 6)",
+"t": "**Vas deferens.** Its basic function is **storage of sperm**, the same as the tail of the epididymis, and **transport of sperm into the ejaculatory duct during ejaculation.**"
+},
+{
+"h": "Basic functions of the male reproductive tract (slide 6)",
+"t": "**Seminal vesicles.** They connect with the ejaculatory duct, like the vas deferens. Their major function is to **provide most of the volume of the semen, about 60%.** That secretion mixes with the sperm to form semen. The secretion also provides **nutrition, most importantly fructose**, which is important for sperm support, along with other supportive materials."
+},
+{
+"h": "Basic functions of the male reproductive tract (slide 6)",
+"t": "**Ejaculatory duct.** It **transports the semen into the prostatic urethra** and finally into the urethra, during **emission.**"
+},
+{
+"h": "Basic functions of the male reproductive tract (slide 6)",
+"t": "**Prostate.** It provides **nutritional support**, and importantly it produces **prostate-specific antigen, PSA.** PSA serves as an **index of prostate health.** For example, in prostate cancer or benign prostatic hypertrophy the **circulating PSA level is significantly increased**, because the cancer cells release too much PSA. PSA can also be used as a **monitor after surgery**: once the cancer or the prostate is removed, the level becomes very low, and if some time later you find it rising again, that **indicates possible recurrence or metastasis.**"
+},
+{
+"h": "Basic functions of the male reproductive tract (slide 6)",
+"t": "**Penis.** It is responsible for **erection**, which depends on **nitric oxide and cyclic GMP**: vasodilation increases blood flow into the penis, causing engorgement and erection. I just go through this very fast."
+},
+{
+"h": "Overview of sexual differentiation (slide 7)",
+"t": "This figure is very important. **If you fully understand this figure, you will fully understand how sexual differentiation forms.**"
+},
+{
+"h": "Overview of sexual differentiation (slide 7)",
+"t": "First, a brief review of how genetic sex forms. Before fertilization both the egg and the sperm undergo **meiotic division**: one cell divides into two, and **each cell contains only half of the chromosomes**, 23 instead of 46. These are **haploid germ cells.** One haploid germ cell from the egg and one from the sperm fuse to form a **zygote, a diploid cell with 46 chromosomes**, half from the mother and half from the father."
+},
+{
+"h": "Overview of sexual differentiation (slide 7)",
+"t": "The **mother always provides an X chromosome**: after meiotic division every haploid egg cell carries an X. The father is different. After meiotic division **half of the sperm are X-bearing sperm**, which we call female sperm, and **half are Y-bearing sperm**, male sperm. So **the type of sperm that fertilizes the egg determines the sex of the zygote.** An X-bearing sperm fertilizing an egg forms an XX zygote, female genetic sex. A Y-bearing sperm forms an XY zygote, male."
+},
+{
+"h": "Overview of sexual differentiation (slide 7)",
+"t": "So **the Y chromosome is very important.** The X chromosome is present in the male genetic sex too; the Y is what is essential. Key note one: **the Y chromosome is the determinant for male gonadal sex and male phenotypic sex, because the testis-determining gene is located on the Y chromosome.** Pay attention: **there is only a testis-determining gene, on the Y chromosome. There is no ovary-determining gene on the X chromosome.** If the genetic sex is XY, the testis-determining gene directs the gonads to differentiate into testes. That is the second step."
+},
+{
+"h": "Overview of sexual differentiation (slide 7)",
+"t": "In the testis, the two hormone-releasing cells release two hormones: **antimüllerian hormone from the Sertoli cell and testosterone from the Leydig cell.** In the presence of these two hormones the male phenotype forms. Key note two: **the differentiation of the male phenotype is determined by the presence of these two hormones.** Going upstream: the two hormones are present because the two hormone-releasing cells are present, which is because the testis is present, which is because the Y chromosome carries the testis-determining gene. But the final, lowest mediator is the two hormones."
+},
+{
+"h": "Overview of sexual differentiation (slide 7)",
+"t": "Now the female. **Without a Y chromosome, without the testis-determining gene, the gonads become ovaries.** So **ovary formation is not due to an ovary-forming gene; it is due to the absence of the testis-determining gene.** The ovary's two hormone-releasing cells, granulosa and theca, **do not release these two hormones**: in the ovary there is **no antimüllerian hormone and no testosterone.** Without these two hormones, the female phenotype forms."
+},
+{
+"h": "Overview of sexual differentiation (slide 7)",
+"t": "So the presence of testes gives the male phenotype. Can I then say that the presence of ovaries gives the female phenotype? **No.** If we do an **ovariectomy**, taking off the ovaries, **the female phenotype still forms.** And another study found that if the embryo is XY, so the gonads are testes, and we do a **castration**, taking off the testes, the embryo **still develops into a female.** Key note three: **the differentiation of the female phenotype is independent of the presence of ovaries, but is dependent on the absence of testes**, that is, the absence of the two hormones. Even with XY genetic sex, without testes the embryo develops the female phenotype."
+},
+{
+"h": "Mechanism: the sexually indifferent duct system (slides 8-9)",
+"t": "Here is the mechanism. This is the **sexually indifferent duct system.** Before the phenotype forms there are only **two ducts**, the **Müllerian (paramesonephric) duct** and the **Wolffian (mesonephric) duct.** In the figure the purple one is the Wolffian duct and the green one is the Müllerian duct. **Each phenotype develops from one duct, and the other duct has to regress.** Which duct develops and which regresses depends on what kind of gonads there are."
+},
+{
+"h": "Mechanism: the sexually indifferent duct system (slides 8-9)",
+"t": "If the gonads are testes, they release testosterone and antimüllerian hormone. **In response to testosterone, the Wolffian duct develops into the epididymis, vas deferens, seminal vesicles**, ejaculatory duct and the male tract. So the key note here: **the male genital tract develops from the Wolffian duct**, because the testis releases testosterone that stimulates the Wolffian duct. The other hormone from the testis, from the Sertoli cell, is antimüllerian hormone, and **in response to antimüllerian hormone the Müllerian duct regresses.**"
+},
+{
+"h": "Mechanism: the sexually indifferent duct system (slides 8-9)",
+"t": "In the female the gonads are ovaries, with no testosterone and no antimüllerian hormone. **Without testosterone, the Wolffian duct regresses**, because the Wolffian duct only receives stimulation from testosterone. **Without antimüllerian hormone, the Müllerian duct develops into the oviduct (fallopian tube), the uterus and the vagina.** So of the two ducts in the female, one regresses because of the **deficiency of testosterone**, and the other develops because of the **deficiency of antimüllerian hormone.** The other key point: **the female genital tract develops from the Müllerian duct.**"
+},
+{
+"h": "What determines phenotypic sex? (slide 10)",
+"t": "Now we can answer the question. **Phenotypic sex is determined by the presence or absence of these two hormones.** Presence of the two hormones, the male phenotype forms. Absence of the two hormones, the female phenotype forms. Very simple, but you need to know why. The testes release two hormones: testosterone stimulates the Wolffian duct to develop into the male phenotype, and antimüllerian hormone makes the Müllerian duct degenerate. In the female, without testosterone the Wolffian duct regresses, and without antimüllerian hormone the Müllerian duct develops."
+},
+{
+"h": "What determines phenotypic sex? (slide 10)",
+"t": "That is the first part, how sexual differentiation forms. The next part is how it functions."
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "Before the functions, a very brief introduction to sex hormone synthesis. The sex hormones are progesterone and estrogen (17β-estradiol), the female sex hormones, and the male sex hormones, most importantly testosterone. **Androstenedione is a very weak androgen.** In the pathway **progesterone is the first product, androgen is the second and estrogen is the third.** This happens in **both testes and ovaries: they are synthesized from the same pathway.**"
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "The testes use **cholesterol as the precursor.** The first product is progesterone. Then I underline **two important enzymes, 17α-hydroxylase and 17,20-lyase (CYP17).** We will need them again when we talk about pregnancy. **Only in the presence of these two enzymes can progesterone be converted into androgen**: androstenedione and then testosterone. In the testis the major androgen formed is testosterone."
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "When sufficient testosterone forms in the testes it **diffuses into the blood circulation**, where it initiates all the **androgenic effects**; at puberty these form the **male secondary sexual characteristics** (slide 12)."
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "Circulating testosterone also reaches tissues that **highly express 5α-reductase.** In those tissues testosterone is converted into another androgen, **dihydrotestosterone (DHT).** DHT is very important, because **these specific tissues basically receive stimulation only from DHT, not from testosterone.** For example, sperm production involves testosterone, DHT and estrogen, but **the external genitalia, the penis and scrotum, and the prostate receive stimulation only from DHT.** If a patient has a **deficiency of 5α-reductase** and cannot convert testosterone into DHT, **the development of these organs is impaired.** At puberty there may be **no facial hair**, and without DHT **prostate development is impaired.**"
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "Androstenedione, testosterone and DHT all belong to the androgens, but in terms of potency **androstenedione has only one tenth of the androgenic potency of testosterone, while DHT is three times more potent than testosterone.**"
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "On the other hand, the prostate highly expresses 5α-reductase, and **long-term DHT stimulation in aging men can cause prostatic hypertrophy.** In this situation we can use a **5α-reductase inhibitor** to prevent the conversion of testosterone into DHT and reduce the stimulation of the prostate. That is a treatment for **benign prostatic hypertrophy.** I may ask this question: **which enzyme converts testosterone into dihydrotestosterone? 5α-reductase.**"
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "The second enzyme is **aromatase.** When testosterone diffuses into the circulation, **aromatase converts testosterone into estrogen, E2.** Estrogen has three forms, E1, E2 and E3. **E2, 17β-estradiol, is the major form of estrogen, released from the ovary**; when we just say \"estrogen\" without specifying, we mean E2. **E3, estriol, is mainly produced by the placenta**, which we'll see with pregnancy. **E1, estrone, is a very weak estrogen**, made for example in the skin. Over the reproductive years the ovary produces 17β-estradiol, and in pregnancy the placenta releases estriol; they can be converted into each other, but the most important is E2."
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "What is aromatase? We call it the **tissue-located estrogen synthase**, because it is **located not only in the gonads.** It is in the testes and the ovaries, but also in other tissues and organs such as the **skin, adipose tissue, vascular musculature and bone.** Its function is the **conversion of testosterone into estrogen, E2.**"
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "So in the male, testosterone formed in the testes diffuses into the circulation. In specific tissues 5α-reductase converts it to DHT. And when circulating testosterone goes through tissues such as the skin and the vascular muscle, which contain aromatase, this **extratesticular aromatase** converts it into estrogen. **In males, circulating estrogen is formed mainly by extratesticular aromatase.** What is **testicular aromatase** for? It converts testosterone **within the testes** into estrogen, and **this estrogen functions mainly in spermatogenesis; it does not diffuse into the blood circulation.**"
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "In females it is different. **In females, all the circulating estrogen is released from the ovary**, not converted by peripheral tissue. In the ovary progesterone becomes androgen, then **ovarian aromatase converts all the androgen into estrogen**, which diffuses into the circulation. We will talk about that later."
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "Finally, some tissues need DHT, estrogen and testosterone, and some respond only to DHT. For **bone formation, both testosterone and estrogen are essential.** Bone needs two types of cells: the **osteoblasts, responsible for bone formation**, and the **osteoclasts, responsible for bone resorption**, and the balance between them is very important. **Estrogen promotes the activity of the osteoblasts**, promoting bone formation, **and inhibits the activity of the osteoclasts**, reducing bone resorption. So with estrogen present, **bone formation is greater than bone resorption.** That is the physiological situation in both males and females."
+},
+{
+"h": "Sex hormone synthesis (slide 11)",
+"t": "What happens with **estrogen deficiency**, for example in a **postmenopausal woman** whose ovarian function declines? The promotion of osteoblasts and inhibition of osteoclasts is lost, so **bone resorption becomes greater than bone formation** and bone density is lost. Clinically we call this **osteoporosis.** Dr. Thompson may talk about osteoporosis later, with many factors and mechanisms, but for postmenopausal women I would say **estrogen deficiency is the major reason for osteoporosis.**"
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "Dr. Thompson has already talked about the hypothalamic-pituitary-gonadal axis. Here I focus on the testis, the testicular axis; we'll come back to the ovarian axis later. The testis has two types of cells, Leydig and Sertoli."
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "**Leydig cell.** Its function is to **release testosterone**; it is the only cell that releases testosterone. During **fetal development** this testosterone is responsible for **determining the male phenotype.** **The Leydig cell contains the LH receptor, so testosterone synthesis depends on LH stimulation.** Remember: **in the gonads, if a cell contains the LH receptor, it produces progesterone, which then becomes androgen.** So in response to LH the Leydig cell produces progesterone first, and then, through the pathway, testosterone. **Leydig cell testosterone is also essential for sperm production**, and it diffuses into the circulation, where it is converted by 5α-reductase into DHT or by extratesticular aromatase into estrogen, and causes all the **androgenic responses.**"
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "**Sertoli cell.** **The Sertoli cell contains the FSH receptor.** Remember: **in the gonads, if a cell contains the FSH receptor, its final function is to produce estrogen**, because **aromatase needs to be activated by FSH.** In response to FSH the Sertoli cell does several things:"
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "First, during fetal development it produces **antimüllerian hormone**, responsible for the male phenotype, along with testosterone. After that, antimüllerian hormone is not produced anymore.",
+"li": true
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "Second, structurally the **Sertoli cell surrounds the sperm cells**, so it provides **structural and nutritional support for the sperm.**",
+"li": true
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "Third, the Sertoli cell expresses **testicular aromatase**, which converts testosterone into estrogen. **Sperm production needs both estrogen and testosterone**, and this estrogen comes from the Sertoli cell because the Sertoli cell contains the FSH receptor.",
+"li": true
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "Another important thing: the Sertoli cell releases **androgen-binding protein (ABP).** ABP binds testosterone, so that testosterone is no longer free. Why is that important? **Binding to ABP maintains a high concentration of testosterone within the testes.** **Spermatogenesis needs a testosterone level 50 to 100 times higher than circulating testosterone.** Only free testosterone can diffuse into the blood; **testosterone bound to ABP cannot diffuse into the circulation** and stays within the testes, which is essential for spermatogenesis.",
+"li": true
+},
+{
+"h": "The testicular axis: Leydig and Sertoli cell functions (slide 13)",
+"t": "Finally, the Sertoli cell releases **inhibin.** Inhibin acts upstream to **inhibit FSH.** The interesting thing is that the Sertoli cell needs FSH for stimulation, but it also releases inhibin to inhibit FSH, a kind of **negative feedback.** Just remember: **inhibin inhibits the pituitary release of FSH, basically only FSH, not LH.**",
+"li": true
+},
+{
+"h": "Puberty: pulsatile GnRH (slide 14)",
+"t": "So far we covered fetal development and the basic function of the gonads. Now puberty. **Puberty is evidence of the activation, or maturation, of the hypothalamic-pituitary-gonadal axis.** The hypothalamus contains **GnRH neurons.** When puberty starts, GnRH neurons start to release GnRH, which **stimulates the anterior pituitary to release the gonadotropins, FSH and LH.** These reach their targets, the testes or ovaries, which produce testosterone, or estrogen and progesterone. The female sex hormones initiate **estrogenic effects**; the male sex hormone initiates **androgenic effects.**"
+},
+{
+"h": "Puberty: pulsatile GnRH (slide 14)",
+"t": "Key note: **puberty starts with predominant release of GnRH in a pulsatile manner during the child's sleep.** If I ask when a child starts puberty, there are two things: an **increase in pulsatile GnRH release**, and that increase happens **mainly during sleep.**"
+},
+{
+"h": "Puberty: pulsatile GnRH (slide 14)",
+"t": "Importantly, the release is **pulsatile**: release for a certain period, then stop, then release again. **Only pulsatile GnRH release can stimulate the gonadotropic cells to release FSH and LH. Continuous GnRH, without the pulsatile pattern, inhibits the pituitary release of gonadotropins.** Why?"
+},
+{
+"h": "Puberty: pulsatile GnRH (slide 14)",
+"t": "The mechanism: GnRH from the hypothalamus has to bind its receptor, located **on the gonadotropic cell surface.** Only GnRH bound to the cell-surface receptor initiates the cellular events that stimulate gonadotropin release. When the surface receptors are fully occupied by GnRH, there are no free receptors on the cell membrane, so **intracellular receptors have to move to the cell membrane surface** to provide additional binding sites. This shift of intracellular receptors onto the cell membrane surface we call **receptor replenishment.** If no surface receptor is available, GnRH cannot bind the intracellular receptors directly, so the cell fails to release gonadotropins. Because of this, **pulsatile rather than continuous GnRH release provides a time frame for receptor replenishment.** The release lasts about **5 to 25 minutes for every 60 to 90 minute pulse cycle**, so about one third of each cycle is secretion, and two thirds is waiting for receptor replenishment."
+},
+{
+"h": "Puberty: pulsatile GnRH (slide 14)",
+"t": "So pulsatile GnRH stimulates gonadotropin release, but **continuous GnRH infusion inhibits it.** The first reason is that there is **no time for receptor replenishment**, with **depletion of surface receptors.** The other is that **continuous GnRH desensitizes the intracellular signaling and downregulates the GnRH receptor.** So continuous GnRH does not promote, it inhibits gonadotropin synthesis and release. This is a key note: **pulsatile release of GnRH is essential for stimulating the pituitary to release gonadotropins.**"
+},
+{
+"h": "Puberty: pulsatile GnRH (slide 14)",
+"t": "Because GnRH release is pulsatile, the gonadotropins FSH and LH are also released in a pulsatile pattern. However, **LH matches the pulsatile pattern of GnRH the best, not FSH.** Think about why. LH release is basically controlled only by GnRH: pulsatile GnRH, pulsatile LH. FSH is also controlled by GnRH, but **FSH has another control mechanism: inhibin from the Sertoli cell locally inhibits FSH release.** So FSH is controlled two ways, by GnRH and by inhibin, and therefore its pulsatile pattern matches GnRH less well than LH's does. Think about why."
+},
+{
+"h": "GnRH and gonadotropins across the lifespan (slide 15)",
+"t": "During fetal life and childhood, before puberty, **GnRH secretion starts quite early, at gestational week 4**, and **FSH and LH secretion at around 10 weeks of gestation**, in the first trimester. [The slide says 10-12 weeks.] **Male and female gonadotropin release then stays very low until puberty.**"
+},
+{
+"h": "GnRH and gonadotropins across the lifespan (slide 15)",
+"t": "**Puberty initiates the increase**, through increased pulsatile GnRH, which drives a parallel pulsatile secretion of FSH and LH, in both males and females. But in the adult period they **do not keep increasing; they are kept at a constant level.** The only difference is that **in the female there is a monthly cyclic burst.** Still, both LH and FSH release are kept at a constant level through the reproductive years, even though GnRH release from the hypothalamus continues in its pulsatile way. Why don't FSH and LH keep increasing? That is the **hormone release control** we'll talk about next: how the body keeps hormone release at a constant level, not too high and not too low."
+},
+{
+"h": "GnRH and gonadotropins across the lifespan (slide 15)",
+"t": "You also see that **in old age, senescence, FSH and LH are even higher than in the reproductive years.** Why? This is also due to the control mechanisms. Key note: **the major difference between the male and female reproductive axes is the female-specific monthly cyclic burst of gonadotropins, a menstruation-dependent phenomenon.**"
+},
+{
+"h": "Control of hormone release: feedback (slide 16)",
+"t": "From upstream to downstream: if we think of the **hypothalamus as the primary activator**, it releases GnRH to the **secondary activator, the pituitary.** The pituitary releases FSH and LH, which reach the **target**, and the target cells produce the **products**, the male and female sex hormones."
+},
+{
+"h": "Control of hormone release: feedback (slide 16)",
+"t": "Control means that when the products reach a certain level, the level the body sets, a **threshold**, and increase beyond it, **the products provide feedback to the upstream.** We call this **feedback regulation**, and it has two kinds, negative and positive."
+},
+{
+"h": "Control of hormone release: feedback (slide 16)",
+"t": "**Negative feedback is the most important mechanism in our body, because only negative feedback can maintain hormone release at a constant level.** For example, when estrogen reaches its threshold it provides negative feedback that **inhibits the hypothalamus and the pituitary**: now it's enough, stop releasing the activator. GnRH, FSH and LH start to fall, so the products won't go too high. After a while the hormones fall, their inhibitory effect is removed, the hypothalamus and pituitary release GnRH and FSH again, and the products increase. This happens all the time, not only for sex hormones; most hormones are under negative feedback control to keep them at a constant level."
+},
+{
+"h": "Control of hormone release: feedback (slide 16)",
+"t": "This also explains why **FSH and LH are higher in old age: it is because of negative feedback.** With aging, **ovarian and testicular function decline**, so sex hormone release falls. When it falls below the threshold, **its inhibitory effect is lost.** The upstream \"thinks\" the products are too low and keeps releasing GnRH and gonadotropins to increase them. So the high FSH and LH in old age are due to the **loss of negative feedback control.**"
+},
+{
+"h": "Control of hormone release: feedback (slide 16)",
+"t": "The other kind is **positive feedback**: when the products reach an even higher level, they **further stimulate the hypothalamus and pituitary to release more GnRH, FSH and LH.** Positive feedback basically happens in the female. Other examples: **parturition (labor) is a positive feedback cascade**: once labor starts, uterine contraction becomes stronger and stronger and keeps going until the baby comes out. **Lactation** is also positive feedback: suckling at the nipple sends neurogenic signals to the pituitary to release oxytocin and prolactin, which increase milk production, again and again. We'll talk about those in the next lecture. In males, the classical example of positive feedback in the body is **coagulation**: from tissue bleeding to clot formation, one clotting factor activates the next until the clot forms."
+},
+{
+"h": "Male: negative feedback of the testicular axis (slide 17)",
+"t": "Now negative feedback in the male and female. The sex difference is that **in the female there is not only negative feedback but also positive feedback.**"
+},
+{
+"h": "Male: negative feedback of the testicular axis (slide 17)",
+"t": "The male. We should be very familiar with this figure. Red is the **plasma testosterone level** and blue is **sperm production.** Testosterone is **very high during fetal development**, because it is responsible for **male phenotype formation.** After birth, especially during childhood, testosterone is **very low.** At **puberty testosterone starts to increase**, as the axis is activated: pulsatile GnRH goes through the portal system into the anterior pituitary, which releases LH and FSH. Quickly again: the Leydig cell, stimulated by LH, produces testosterone. Testosterone **diffuses locally to the Sertoli cell**, which contains the FSH receptor and converts it into estrogen for sperm production. So **testosterone and sperm production increase in parallel during puberty.** Testosterone also diffuses into the circulation, so the plasma testosterone we measure rises in parallel with sperm production."
+},
+{
+"h": "Male: negative feedback of the testicular axis (slide 17)",
+"t": "But in the adult period they don't increase further; **both are maintained at a constant level.** When testosterone reaches its threshold, **testosterone initiates negative feedback that inhibits the hypothalamus from releasing GnRH and inhibits the gonadotropic cells from releasing LH and FSH.** Remember, **testosterone provides negative feedback on both LH and FSH.** At the same time, as testosterone falls, its conversion to estrogen in the Sertoli cell also falls; and the **Sertoli cell produces inhibin, which inhibits FSH**, so aromatase activity and estrogen fall. So **sperm production is also maintained at a constant level.** That is negative feedback."
+},
+{
+"h": "Male: negative feedback of the testicular axis (slide 17)",
+"t": "In **old age** testicular function declines, and **both testosterone and sperm production fall.** That causes a **significant increase in FSH and LH**, because of the loss of this negative feedback."
+},
+{
+"h": "Male: negative feedback of the testicular axis (slide 17)",
+"t": "The key note: **there is negative feedback regulation of the hypothalamic-pituitary-gonadal axis: testosterone released from Leydig cells inhibits GnRH, LH and FSH release, and inhibin released from Sertoli cells inhibits only FSH.** The male is basically under negative feedback control."
+},
+{
+"h": "Female: two cells, two gonadotropins, and both kinds of feedback (slide 18)",
+"t": "The female looks much more complicated. Again there are two types of cells, the **theca cell and the granulosa cell.** **The theca cell contains the LH receptor, just like the Leydig cell.** The difference is that **the granulosa cell also contains the LH receptor.** So **both cells can produce progesterone**: if a cell contains the LH receptor, it produces progesterone."
+},
+{
+"h": "Female: two cells, two gonadotropins, and both kinds of feedback (slide 18)",
+"t": "Progesterone then becomes androgen in the presence of the two enzymes, 17α-hydroxylase and 17,20-lyase. The thing is, **the granulosa cell does not have these two enzymes; only the theca cell does.** So **progesterone synthesized in the granulosa cell diffuses into the theca cell**, and the theca cell also makes its own progesterone, and **the theca cell produces androgen.** Some progesterone also diffuses into the blood."
+},
+{
+"h": "Female: two cells, two gonadotropins, and both kinds of feedback (slide 18)",
+"t": "In the testis, androgen diffuses into the circulation. **In the ovary that doesn't happen: the androgen does not enter the circulation; it all becomes estrogen before leaving the ovary.** Making estrogen requires the FSH receptor, and **the theca cell has no FSH receptor.** So the androgen made in the theca cell **diffuses into the granulosa cell**, which **contains the FSH receptor. FSH activates aromatase**, which **converts all the androgen into estrogen**, and the estrogen is released from the granulosa cell into the circulation. So **only progesterone and estrogen diffuse into the circulation, no androgen**, because all the androgen becomes estrogen in the ovary."
+},
+{
+"h": "Female: two cells, two gonadotropins, and both kinds of feedback (slide 18)",
+"t": "When progesterone and estrogen reach their threshold, they provide **negative feedback**, just like testosterone: they **inhibit GnRH release and LH and FSH release.** Estrogen, like progesterone, inhibits both. Also, **the granulosa cell, like the Sertoli cell, releases inhibin, which locally inhibits FSH.**"
+},
+{
+"h": "Female: two cells, two gonadotropins, and both kinds of feedback (slide 18)",
+"t": "The difference is estrogen. **Progesterone provides only negative feedback, but estrogen provides both negative and positive feedback.** And another thing: the granulosa cell releases not only inhibin, to inhibit FSH, but also **activin, which activates FSH release.** That differs from the Sertoli cell, because the male basically has only negative feedback, while **the female has both negative and positive feedback.** Activin from the granulosa cell drives a positive loop on FSH: more FSH, more estrogen, more FSH."
+},
+{
+"h": "Female: two cells, two gonadotropins, and both kinds of feedback (slide 18)",
+"t": "The key note for the female: **both positive and negative feedback regulation of the hypothalamic-pituitary-gonadal axis exist, and the positive feedback is initiated only by estrogen, not progesterone, during the menstrual cycle.**"
+},
+{
+"h": "The menstrual cycle: ovarian cycle (slide 19)",
+"t": "Now the menstrual cycle. For dental students, why is it important? The menstrual cycle starts at puberty and continues every month through the entire reproductive years, until menopause, more than 40 years. It represents the most active and important period of a woman's lifespan. **Most of your female patients will likely be in their reproductive years**, so they have the menstrual cycle, and as a dentist you need to know their hormone changes, and **whether it is a good time for a dental procedure or not.**"
+},
+{
+"h": "The menstrual cycle: ovarian cycle (slide 19)",
+"t": "The menstrual cycle has two parts: the **ovarian cycle**, and the **uterine changes that follow it.** They are matched, as we'll see. The ovarian cycle first."
+},
+{
+"h": "The menstrual cycle: ovarian cycle (slide 19)",
+"t": "The menstrual cycle is usually **28 days**, divided into three phases: the **follicular phase, the ovulation phase and the luteal phase.** Usually the **follicular phase is 14 days and the luteal phase is the other 14 days.** In different women the **follicular phase can be a little longer or shorter, but the luteal phase usually has to be 14 days, because a short luteal phase can cause infertility.** So the luteal phase is important."
+},
+{
+"h": "The menstrual cycle: ovarian cycle (slide 19)",
+"t": "The **follicular phase**, about 14 days, is responsible for **follicle development**, ending with a mature follicle, followed by ovulation. During follicle development the most important stimulus from the pituitary is **FSH**, follicle-stimulating hormone. **I don't ask you to memorize the different steps of follicle development.** The only thing you need to know is the function of the theca cell and the granulosa cell. Both produce progesterone; progesterone becomes androgen in the theca cell, which diffuses into the granulosa cell to become estrogen. The granulosa cell also releases activin and inhibin, and **activin is released in the follicular phase. Activin stimulates FSH release, FSH release increases, and the estrogen level increases.** That's why **the follicular phase is FSH and estrogen predominant.**"
+},
+{
+"h": "Hormone levels across the cycle (slide 20)",
+"t": "Now the hormone levels, in the ovary and from the hypothalamus and pituitary. During the follicular phase **estrogen increases in response to increased FSH**; FSH is mainly what's released in the follicular phase. At the beginning, as estrogen starts to rise, it provides **negative feedback on FSH release**, so FSH starts to fall. That lasts about **three fourths of the follicular phase**: estrogen-initiated negative feedback."
+},
+{
+"h": "Hormone levels across the cycle (slide 20)",
+"t": "Then, around **day 12, two days before ovulation, the further increased estrogen initiates positive feedback.** FSH and LH increase: **the LH surge is caused by estrogen-initiated positive feedback**, which increases GnRH activity and further increases FSH and LH release. The mechanism of this positive feedback is not very clear, but people believe that when the circulating estrogen level is above about 200 pg/mL for more than about 50 hours, **estrogen upregulates the GnRH receptor.** **With the GnRH receptor upregulated, GnRH activity is enhanced, and FSH and LH increase.** We sometimes call this **sensitizing** the pituitary to GnRH: the gonadotropic cells release more FSH and LH. That is the positive feedback. It drives LH to a surge, with its peak about 16 hours before ovulation."
+},
+{
+"h": "Hormone levels across the cycle (slide 20)",
+"t": "One thing to stress: **the LH surge is essential for ovulation. Without the LH surge, there is no ovulation.** So the **ovulation phase is an LH surge-dependent response**: only when the LH surge happens does ovulation happen. And the LH surge happens because **estrogen reaches a high level and initiates positive feedback.**"
+},
+{
+"h": "Hormone levels across the cycle (slide 20)",
+"t": "When ovulation happens there is a very high level of LH, and **the high LH immediately turns both the granulosa cells and the theca cells into luteal cells.** The major function of LH is to produce progesterone, so **the luteal cells release a large amount of progesterone.** They release estrogen too, because the granulosa-derived luteal cells can still make estrogen, but **the estrogen level is not as high as progesterone.** One reason is that **the granulosa cell releases inhibin during the luteal phase.** Inhibin locally inhibits FSH release, so **aromatase activity is reduced and not all the androgen can be converted to estrogen.** Progesterone accumulates, so progesterone is higher than estrogen. That is one explanation of why both cells can make estrogen and progesterone, yet progesterone is much higher in the luteal phase."
+},
+{
+"h": "Hormone levels across the cycle (slide 20)",
+"t": "So after ovulation, the **luteal phase** provides a large amount of progesterone and estrogen, a high level caused by the LH surge. But as they are produced, **they provide negative feedback, so LH and FSH are inhibited**, significantly. If **no fertilization happens**, LH is inhibited by the high progesterone, and **the corpus luteum loses its LH support.** The corpus luteum's progesterone release is supported by LH; now LH is inhibited by progesterone, so **the corpus luteum regresses.** When it regresses, its progesterone and estrogen are lost, a **sudden reduction.**"
+},
+{
+"h": "Hormone levels across the cycle (slide 20)",
+"t": "The loss of these two hormones has **two important effects.** First, **the uterus loses its hormonal support and the endometrium degenerates and detaches, leading to menstrual bleeding.** That is in the uterus. Second, **the fall of these two hormones removes their inhibitory effect on the pituitary, allowing the pituitary to release FSH and LH again.** The new rise in FSH stimulates new follicle development, and a **new menstrual cycle starts.** So at menstrual bleeding in the uterus, FSH release is starting to rise at the same time, because the sudden fall of the two hormones has removed their inhibition."
+},
+{
+"h": "Uterus: endometrial and cervical cycle (slide 21)",
+"t": "Now the uterus, which responds to the hormonal changes in the ovary. When estrogen and progesterone are lost, detachment happens and causes menstrual bleeding. At the same time FSH rises, and estrogen stimulates **proliferation of the endometrial cells.** After menstrual bleeding, in response to the high estrogen of the follicular phase, the endometrial cells proliferate: that is the **proliferative phase of the uterus.**"
+},
+{
+"h": "Uterus: endometrial and cervical cycle (slide 21)",
+"t": "The high estrogen also changes the **cervical mucus**, which is also important. **High estrogen makes the cervical mucus very thin and watery**, and these changes **benefit sperm entry.** It is most pronounced around ovulation: the cervical mucus stays very watery until about **two days (48 hours) after ovulation**, while estrogen is still high. These cervical mucus changes favor sperm entry."
+},
+{
+"h": "Uterus: endometrial and cervical cycle (slide 21)",
+"t": "After ovulation, as we said, the corpus luteum releases a large amount of progesterone. **Progesterone puts the uterus into the secretory phase**: it **increases secretion, increases vascularization and increases nutrient storage**, all to **prepare to receive a fertilized egg.** So if during those two days the watery mucus lets sperm in and a sperm fertilizes the egg, the egg enters a uterus in the secretory phase, prepared to receive it. And **after ovulation, progesterone prevents more sperm from entering.** [The slide says progesterone makes the mucus viscous and acidic, \"to prevent more sperm entering\".]"
+},
+{
+"h": "Uterus: endometrial and cervical cycle (slide 21)",
+"t": "If no fertilization happens: high progesterone inhibits LH, the corpus luteum regresses, the hormones fall suddenly, and menstruation follows. So **high estrogen causes the proliferative phase, high progesterone causes the secretory phase, and loss of the two hormones leads to menstruation** in the uterus."
+},
+{
+"h": "Uterus: endometrial and cervical cycle (slide 21)",
+"t": "Another hormone, **prostaglandin, increases during menstrual bleeding.** Prostaglandins are synthesized by the vascular and other cells, and during menstrual bleeding they can act in the uterus or diffuse into the blood circulation. There are **constrictor prostaglandins and dilator prostaglandins**, depending on the prostaglandin receptor. **In the uterus they are constrictor prostaglandins**, which we'll see again in parturition: they **contract the uterine muscle**, and constrictor prostaglandins can **enhance ischemia, which promotes detachment of the endometrium.** **In the circulation the prostaglandin is a vasodilator, PGI~2~ (prostacyclin).** During menstrual bleeding PGI~2~ diffuses into the circulation and causes **vasodilation.**"
+},
+{
+"h": "Uterus: endometrial and cervical cycle (slide 21)",
+"t": "This explains why, as a dentist or surgeon, **you avoid dental procedures or surgical operations during the period, to prevent wound bleeding after surgery**: at that moment circulating prostaglandin is increased and causes vasodilation, so an operation may increase the incidence of wound bleeding. So later on, when a woman comes to your office for a dental procedure, ask whether she is in her period. If yes, **delay several days, until she gets into the proliferative phase**, to prevent wound bleeding after surgery."
+},
+{
+"h": "Cycle summary and body temperature (slide 22)",
+"t": "A summary: **the follicular phase in the ovary matches the proliferative phase in the uterus, and ovulation and the luteal phase match the secretory phase.** In the follicular phase the major product is estrogen. At the beginning estrogen provides negative feedback on FSH and LH. Two days before ovulation high estrogen initiates positive feedback, and the LH surge happens. In response to the LH surge, ovulation happens. After ovulation the high LH immediately turns these cells into luteal cells, which provide a large amount of progesterone. Progesterone provides negative feedback that inhibits LH. If no fertilization happens, with high progesterone the uterus is in the secretory phase, but LH can't increase further, the corpus luteum loses LH support and regresses, and the hormones fall suddenly. That causes, first, menstruation, and second, the removal of their inhibition, so FSH starts to increase and a new follicle develops. That is the cycle."
+},
+{
+"h": "Cycle summary and body temperature (slide 22)",
+"t": "Another thing is **body temperature.** Before ovulation the temperature is fairly low, say 37 °C, and **after ovulation body temperature starts to increase.** That is also due to **the high progesterone: progesterone elevates the set point of the thermoregulator in the hypothalamus**, so body temperature rises. This temperature rise can serve as an **index of ovulation.** If a woman wants to become pregnant she can monitor her temperature: when it starts to rise, ovulation has happened, because after ovulation progesterone rises and raises body temperature. So that is the best time for fertilization."
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Finally a summary, which I also posted as practice questions, just repeating what we covered. Here are the testes and the ovaries, and I pair the cells by their features. **The Leydig cell and the theca cell are paired, in the same color, and the Sertoli cell and the granulosa cell are paired.** The Leydig cell and theca cell both have the **LH receptor.** The granulosa cell also has the LH receptor, but it isn't paired with them, so I used a different color. **If a cell contains the LH receptor, it produces mostly progesterone.** The Sertoli cell and the granulosa cell are characterized by the **FSH receptor**, and **if a cell contains the FSH receptor, it is responsible for estrogen formation.** The difference is that **the Sertoli cell's estrogen is mainly for spermatogenesis, while the granulosa cell's estrogen diffuses into the blood circulation.**"
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "**Both the Sertoli cell and the granulosa cell release inhibin**, which inhibits FSH release. **Only the granulosa cell produces activin**, which activates FSH release. **Activin is mainly released during the follicular phase**, to increase estrogen production, **and inhibin mainly during the luteal phase**, to inhibit FSH release."
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "So now you should answer these questions:"
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Leydig cells, theca cells and granulosa cells respond to which gonadotropin to produce what hormone? **They respond to LH, because they all have the LH receptor, and produce progesterone.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Sertoli cells and granulosa cells have the receptor for which gonadotropin, to release what hormone? **FSH, to release estrogen.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Sertoli cells and granulosa cells can inhibit FSH by releasing what? **Inhibin.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Only granulosa cells can directly promote FSH release, by what? **Activin.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Which hormone reaches its highest level before the LH surge? What causes the LH surge? Estrogen-initiated positive feedback. So the hormone highest before the LH surge is **estrogen.** Put another way, **which hormone initiates the positive feedback that causes the LH surge? Estrogen.** That is clearer and more straightforward.",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Which gonadotropin reaches its highest level about two days before ovulation? **LH. Ovulation is an LH-dependent response.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "The midcycle surge of which pituitary hormone is responsible for ovulation? **LH.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "During the menstrual cycle, which hormone prevents, or promotes, sperm penetration through changes in the cervical mucus? Preventing sperm entry must happen after ovulation, so **progesterone prevents sperm entry.** Before or around ovulation, **the high estrogen changes the cervical mucus to welcome sperm.** So **estrogen promotes sperm penetration, and progesterone prevents it.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "Which hormone is predominantly released from the corpus luteum? **Progesterone.**",
+"li": true
+},
+{
+"h": "Summary of sex hormone function and regulation, with practice questions (slide 23)",
+"t": "So we finished today."
+}
+]
+}

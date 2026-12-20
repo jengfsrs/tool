@@ -1,0 +1,1102 @@
+{
+"phys_co1_01": {
+"s": [
+4,
+33
+],
+"p": [
+4,
+92
+],
+"q": [
+"**volume of blood ejected by each ventricle, whether left or right, per minute**",
+"For a normal person of about **70 kg** body weight, cardiac output is about **5,000 mL/min**.",
+"That's why cardiac output equals venous return."
+]
+},
+"phys_co1_02": {
+"s": [
+38,
+30
+],
+"p": [
+103,
+108
+],
+"q": [
+"Now the mean systemic filling pressure has increased to **16**, so you know **circulating blood volume is increased, or venoconstriction occurred**."
+]
+},
+"phys_co1_03": {
+"s": [
+23,
+25
+],
+"p": [
+63,
+64
+],
+"q": [
+"That's why at the scene of a car accident, if you find a person with internal bleeding and low blood pressure, you want that person **lying down in the horizontal position**.",
+"Lying down reduces the hydrostatic pressure and the gravitational pooling effect"
+]
+},
+"phys_co1_04": {
+"s": [
+7
+],
+"p": [
+9,
+10,
+11
+],
+"q": [
+"The first is a **mechanical pump**.",
+"This is the so-called **paced heart**.",
+"But we find that in the paced heart, after heart rate increases to a certain level, stroke volume starts decreasing."
+]
+},
+"phys_co1_05": {
+"s": [
+41,
+40
+],
+"p": [
+113,
+114
+],
+"q": [
+"**Oxygen consumption is 350 mL/min.**",
+"So be careful: **the unit changes here**.",
+"So 350 divided by 7 equals 50, and you need to multiply 50 by 100 mL, because it's per 100 mL, not per 1 mL."
+]
+},
+"phys_co1_06": {
+"s": [
+13,
+14,
+15
+],
+"p": [
+33,
+34,
+35,
+40,
+45,
+90
+],
+"q": [
+"**low pressure, high capacity, high compliance and low resistance**",
+"This is the so-called **peripheral venous pressure (PVP)**, after the capillary network, about **15 mmHg**.",
+"**More than 60%**; if you calculate it, it's roughly **65%**.",
+"The arterial vessels contain only a small fraction of the circulating blood volume",
+"Which vessel has the higher compliance? Obviously the **venous vessel**",
+"The resistance of the venous vessels is actually the smallest."
+]
+},
+"phys_co1_07": {
+"s": [
+12,
+10
+],
+"p": [
+30,
+31,
+23
+],
+"q": [
+"**End-diastolic volume.**",
+"Why can't **end-systolic volume** be used for preload?",
+"**TPR** and **ejection fraction** are not useful measures either.",
+"**End-diastolic pressure.**",
+"**Right atrial pressure** is a very common index of preload.",
+"And **end-diastolic sarcomere length** of cardiac myocytes: yes, it is preload.",
+"the **aortic valve opens at a much higher ventricular pressure**"
+]
+},
+"phys_co1_08": {
+"s": [
+29,
+30
+],
+"p": [
+82,
+83,
+87
+],
+"q": [
+"At **zero right atrial pressure, venous return increases to 5 L/min**.",
+"is the driving pressure for venous return",
+"the **mean systemic filling pressure rises from 7 to about 14 mmHg**",
+"**venous return increases from 5 to 10 L/min**"
+]
+},
+"phys_co1_09": {
+"s": [
+6
+],
+"p": [
+8,
+7
+],
+"q": [
+"It's about 100.",
+"it is **not innervated anymore**",
+"the intrinsic rhythm of the SA node is about **100 to 110 beats/min**"
+]
+},
+"phys_co1_10": {
+"s": [
+21,
+30
+],
+"p": [
+59,
+60,
+62,
+88
+],
+"q": [
+"**increased sympathetic nerve activity causes venoconstriction, and that increases venous return**",
+"Simply, the venous vessels contain more than 60% of the circulating blood volume.",
+"**Venoconstriction.**",
+"So venoconstriction increases the mean systemic filling pressure, increases the pressure gradient, and increases venous return."
+]
+},
+"phys_co1_11": {
+"s": [
+27
+],
+"p": [
+77,
+78
+],
+"q": [
+"**As right atrial pressure increases, cardiac output increases.**",
+"So the preload effect **moves the point along the same curve**.",
+"If contractility increases, the curve moves up and a new curve is generated."
+]
+},
+"phys_co1_12": {
+"s": [
+10,
+9
+],
+"p": [
+23,
+22,
+24
+],
+"q": [
+"**Increasing afterload moves ESV to the right.**",
+"Without a change in EDV, the increased ESV reduces stroke volume."
+]
+},
+"phys_co1_13": {
+"s": [
+34
+],
+"p": [
+93,
+94
+],
+"q": [
+"It shifts the **cardiac function curve upward**.",
+"has **no effect on the vasculature**",
+"Therefore we have a new equilibrium point that **moves along the vascular function curve**.",
+"If we reduce the inotropic effect, by giving a **β-blocker** or decreasing sympathetic nerve activity, the cardiac function curve is suppressed, shifted downward"
+]
+},
+"phys_co1_14": {
+"s": [
+18,
+14
+],
+"p": [
+43,
+45
+],
+"q": [
+"So I've already calculated the pressure gradients for you: **60** for the arterial vessels, **20** for the capillaries, and only **12 mmHg** for the venous vessels.",
+"**flow through all these segments is the same**"
+]
+},
+"phys_co1_15": {
+"s": [
+24,
+25
+],
+"p": [
+65,
+66
+],
+"q": [
+"**PVP is reduced.**",
+"**PVP minus the CVP is the pressure gradient for venous return**",
+"**TPR is afterload.**",
+"if cardiac output is reduced, venous return is reduced"
+]
+},
+"phys_co1_16": {
+"s": [
+8
+],
+"p": [
+13,
+14,
+15
+],
+"q": [
+"One cardiac cycle is cut in half, to **500 ms**.",
+"The major reduction is in diastole: from 600 down to only about **150 ms**.",
+"Most of that reduction is the slow filling phase.",
+"and initially this reduction is mainly in the **reduced filling phase**"
+]
+},
+"phys_co1_17": {
+"s": [
+20,
+29
+],
+"p": [
+51,
+52,
+54,
+81
+],
+"q": [
+"**only one value**",
+"It's a **small positive value**.",
+"and it's about **7 mmHg**",
+"Therefore the mean systemic filling pressure is **proportional to blood volume** and **inversely proportional to vascular compliance**.",
+"For example, **saline infusion**: you open an IV and give a patient saline, and that **increases** circulating blood volume.",
+"So where the vascular function curve intersects the x-axis, we can **read the mean systemic filling pressure directly**."
+]
+},
+"phys_co1_18": {
+"s": [
+40
+],
+"p": [
+110,
+111
+],
+"q": [
+"**oxygen content. It's not a partial pressure, and it's not oxygen saturation.**",
+"**oxygen consumption and divide it by the difference in oxygen content between the arterial blood (pulmonary vein) and the venous blood (pulmonary artery)**"
+]
+},
+"phys_co1_19": {
+"s": [
+6
+],
+"p": [
+7,
+6
+],
+"q": [
+"The heart rate without the effect of the autonomic nervous system has a specific name: the **intrinsic heart rate**.",
+"**atropine** to block acetylcholine and **propranolol** to block β receptors"
+]
+},
+"phys_co1_20": {
+"s": [
+38,
+34
+],
+"p": [
+105,
+104
+],
+"q": [
+"It moves **from N to D**, without any change in the vascular function curve."
+]
+},
+"phys_co1_21": {
+"s": [
+4
+],
+"p": [
+5,
+4
+],
+"q": [
+"Here, the **cardiac index** is cardiac output normalized by **body surface area**."
+]
+},
+"phys_co1_22": {
+"s": [
+27
+],
+"p": [
+77,
+78,
+79
+],
+"q": [
+"**moves the point along the same curve**",
+"If contractility increases, the curve moves up and a new curve is generated.",
+"**As right atrial pressure increases, cardiac output increases.**",
+"**If sympathetic nerve activity increases, the cardiac function curve moves up.**",
+"**Decreasing sympathetic nerve activity suppresses the cardiac function curve.**"
+]
+},
+"phys_co1_23": {
+"s": [
+15,
+4
+],
+"p": [
+37,
+4
+],
+"q": [
+"**Circulating blood volume** is about **7% of body weight**."
+]
+},
+"phys_co1_24": {
+"s": [
+31
+],
+"p": [
+90,
+91
+],
+"q": [
+"Changing TPR has no effect on the mean systemic filling pressure; it stays at 7 mmHg.",
+"With vasodilation, the vascular function curve is **rotated upward, or clockwise**."
+]
+},
+"phys_co1_25": {
+"s": [
+41
+],
+"p": [
+115,
+116
+],
+"q": [
+"Then of course you can also calculate the **TPR** if you want to continue."
+]
+},
+"phys_co2_01": {
+"s": [
+20,
+15
+],
+"p": [
+37,
+54,
+57
+],
+"q": [
+"**Circulating blood volume** is about **7% of body weight**.",
+"For example, **saline infusion**: you open an IV and give a patient saline, and that **increases** circulating blood volume.",
+"You give a drug called a **diuretic**, which increases urine production, and that **decreases** circulating blood volume.",
+"**Increased circulating blood volume increases venous return.**"
+]
+},
+"phys_co2_02": {
+"s": [
+37
+],
+"p": [
+99,
+98
+],
+"q": [
+"When the cardiac function curve is reduced, for example with **spinal anesthesia** in an animal or a person, the cardiac function curve is suppressed.",
+"Therefore the new equilibrium moves **from A to B**."
+]
+},
+"phys_co2_03": {
+"s": [
+40,
+41
+],
+"p": [
+111,
+115
+],
+"q": [
+"In this case, 250 mL divided by 0.05 is **5,000 mL blood/min**.",
+"So stroke volume is cardiac output divided by heart rate"
+]
+},
+"phys_co2_04": {
+"s": [
+5,
+6
+],
+"p": [
+6,
+7,
+25
+],
+"q": [
+"Its neurotransmitter is **acetylcholine**, which acts on **muscarinic receptors** in the sinoatrial node to regulate heart rate.",
+"Its neurotransmitter is **norepinephrine**, which acts on **β1 receptors**, and it also regulates heart rate.",
+"I summarized it here: the intrinsic rhythm of the SA node is about **100 to 110 beats/min**.",
+"**atropine** to block acetylcholine and **propranolol** to block β receptors",
+"So simply from the heart rate, if it's greater than **110 beats/min**, we're 100% sure **sympathetic nerve activity is increased**."
+]
+},
+"phys_co2_05": {
+"s": [
+30,
+31
+],
+"p": [
+87,
+88,
+90,
+89
+],
+"q": [
+"the **mean systemic filling pressure rises from 7 to about 14 mmHg**",
+"**venous return increases from 5 to 10 L/min**",
+"So venoconstriction increases the mean systemic filling pressure, increases the pressure gradient, and increases venous return.",
+"Changing TPR has no effect on the mean systemic filling pressure; it stays at 7 mmHg.",
+"**Hemorrhage or venodilation** is just the opposite"
+]
+},
+"phys_co2_06": {
+"s": [
+10,
+9,
+27
+],
+"p": [
+22,
+20,
+29,
+78
+],
+"q": [
+"**Increasing preload increases EDV without changing ESV**",
+"**diastolic reserve**",
+"**Increasing preload increases stroke volume; that's the Frank-Starling mechanism.**",
+"So the preload effect **moves the point along the same curve**."
+]
+},
+"phys_co2_07": {
+"s": [
+8,
+7
+],
+"p": [
+16,
+17
+],
+"q": [
+"Filling is so short that the heart cannot fill properly.",
+"Reducing preload reduces the Frank-Starling mechanism and reduces stroke volume."
+]
+},
+"phys_co2_08": {
+"s": [
+14,
+15,
+17
+],
+"p": [
+47,
+41,
+34,
+65,
+88
+],
+"q": [
+"Conductance is the reciprocal of resistance.",
+"**ellipsoidal shape**",
+"**increasing cross-sectional area without changing circumference**",
+"**PVP minus the CVP is the pressure gradient for venous return**",
+"We said that sympathetic venoconstriction reduces the size of this reservoir. When it gets smaller, the blood is pushed back to the heart and venous return increases."
+]
+},
+"phys_co2_09": {
+"s": [
+36,
+31
+],
+"p": [
+96,
+90,
+91,
+66
+],
+"q": [
+"Increasing TPR increases afterload.",
+"So the **cardiac function curve is suppressed**.",
+"**rotates the vascular function curve downward, counterclockwise**",
+"**very little effect on the mean systemic filling pressure**"
+]
+},
+"phys_co2_10": {
+"s": [
+4
+],
+"p": [
+5,
+25
+],
+"q": [
+"Here, the **cardiac index** is cardiac output normalized by **body surface area**.",
+"Cardiac output equals heart rate times stroke volume."
+]
+},
+"phys_co2_11": {
+"s": [
+34
+],
+"p": [
+94
+],
+"q": [
+"If we reduce the inotropic effect, by giving a **β-blocker** or decreasing sympathetic nerve activity, the cardiac function curve is suppressed, shifted downward, so the equilibrium point moves downward along the vascular function curve."
+]
+},
+"phys_co2_12": {
+"s": [
+38
+],
+"p": [
+103,
+95,
+108
+],
+"q": [
+"For the normal curve, at the equilibrium point N, you can read the mean systemic filling pressure directly: it's **7**.",
+"Now the mean systemic filling pressure has increased to **16**, so you know **circulating blood volume is increased, or venoconstriction occurred**.",
+"so the new intersection **moves along the cardiac function curve**"
+]
+},
+"phys_co2_13": {
+"s": [
+23,
+25
+],
+"p": [
+63,
+70
+],
+"q": [
+"When a person stands up, because of the hydrostatic effect, the **gravitational effect**, and because the venous vessels are **high-compliance vessels**, more blood **pools in the venous vessels**.",
+"blood pools in my lower extremities and my venous return is reduced"
+]
+},
+"phys_co2_14": {
+"s": [
+41
+],
+"p": [
+115,
+116,
+49
+],
+"q": [
+"You need to know that cardiac output equals stroke volume times heart rate.",
+"Then of course you can also calculate the **TPR** if you want to continue."
+]
+},
+"phys_co2_15": {
+"s": [
+18
+],
+"p": [
+43,
+45,
+46
+],
+"q": [
+"So I've already calculated the pressure gradients for you: **60** for the arterial vessels, **20** for the capillaries, and only **12 mmHg** for the venous vessels.",
+"**flow through all these segments is the same**"
+]
+},
+"phys_co2_16": {
+"s": [
+30,
+31
+],
+"p": [
+89,
+90,
+91
+],
+"q": [
+"**Hemorrhage or venodilation** is just the opposite, summarized at the bottom.",
+"Decreasing circulating blood volume, for example by hemorrhage, **shifts it downward in parallel**.",
+"Changing TPR has no effect on the mean systemic filling pressure; it stays at 7 mmHg."
+]
+},
+"phys_co2_17": {
+"s": [
+7
+],
+"p": [
+11
+],
+"q": [
+"With a further increase in heart rate, stroke volume starts **increasing**, and that results in a greater increase in cardiac output."
+]
+},
+"phys_co2_18": {
+"s": [
+6
+],
+"p": [
+7,
+25,
+27
+],
+"q": [
+"the intrinsic rhythm of the SA node is about **100 to 110 beats/min**",
+"The normal heart rate is mainly controlled by **parasympathetic nerve activity**.",
+"That's why the resting heart rate is way below the intrinsic heart rate."
+]
+},
+"phys_co2_19": {
+"s": [
+25,
+20
+],
+"p": [
+65,
+66,
+69,
+64
+],
+"q": [
+"**PVP is reduced.**",
+"if cardiac output is reduced, venous return is reduced",
+"**venoconstriction increases venous return**",
+"**Increasing circulating blood volume increases venous return.**",
+"so you promote venous blood flow from the lower extremities back to the heart"
+]
+},
+"phys_co2_20": {
+"s": [
+27
+],
+"p": [
+79,
+78
+],
+"q": [
+"**If sympathetic nerve activity increases, the cardiac function curve moves up.**",
+"If contractility increases, the curve moves up and a new curve is generated."
+]
+},
+"phys_co2_21": {
+"s": [
+41
+],
+"p": [
+113,
+114
+],
+"q": [
+"So be careful: **the unit changes here**.",
+"So 350 divided by 7 equals 50, and you need to multiply 50 by 100 mL, because it's per 100 mL, not per 1 mL."
+]
+},
+"phys_co2_22": {
+"s": [
+9,
+10
+],
+"p": [
+20
+],
+"q": [
+"The volume between the maximum EDV and the EDV is called the **diastolic reserve**.",
+"The volume between the two is called the **systolic reserve**."
+]
+},
+"phys_co2_23": {
+"s": [
+16,
+18,
+14
+],
+"p": [
+40,
+45,
+35,
+34
+],
+"q": [
+"Which vessel has the higher compliance? Obviously the **venous vessel**",
+"The resistance of the venous vessels is actually the smallest.",
+"So the venous vessels contain the highest percentage of circulating blood volume.",
+"It's the lowest-pressure section."
+]
+},
+"phys_co2_24": {
+"s": [
+29
+],
+"p": [
+83,
+82
+],
+"q": [
+"The **pressure gradient between the mean systemic filling pressure and the right atrial pressure** is the driving pressure for venous return",
+"So the lower the right atrial pressure, the larger the pressure gradient, and without a change in resistance, venous return increases."
+]
+},
+"phys_co2_25": {
+"s": [
+27
+],
+"p": [
+78,
+79
+],
+"q": [
+"We discussed it as the **length-tension curve**",
+"Fundamentally, it's the same. That was in isolated tissue, in myocytes; here it's the whole heart."
+]
+},
+"phys_co3_01": {
+"s": [
+14,
+17,
+25
+],
+"p": [
+42,
+41,
+34,
+47,
+72
+],
+"q": [
+"You can change their volume over a much larger range compared with arterial vessels.",
+"**ellipsoidal shape**",
+"This is the so-called **peripheral venous pressure (PVP)**, after the capillary network, about **15 mmHg**.",
+"So in other words, the venous system has **high conductance**.",
+"Is the venous system a high-conductance system?"
+]
+},
+"phys_co3_02": {
+"s": [
+38
+],
+"p": [
+106,
+103
+],
+"q": [
+"**N to B** is the **compensated condition of heart failure**: by increasing circulating blood volume, cardiac output can be increased."
+]
+},
+"phys_co3_03": {
+"s": [
+40,
+41
+],
+"p": [
+111,
+114
+],
+"q": [
+"**oxygen consumption and divide it by the difference in oxygen content between the arterial blood (pulmonary vein) and the venous blood (pulmonary artery)**",
+"So 350 divided by 7 equals 50, and you need to multiply 50 by 100 mL, because it's per 100 mL, not per 1 mL."
+]
+},
+"phys_co3_04": {
+"s": [
+6
+],
+"p": [
+7,
+8
+],
+"q": [
+"I summarized it here: the intrinsic rhythm of the SA node is about **100 to 110 beats/min**.",
+"**atropine** to block acetylcholine and **propranolol** to block β receptors",
+"it is **not innervated anymore**",
+"So that heart works at a rate much higher than the normal resting heart rate."
+]
+},
+"phys_co3_05": {
+"s": [
+29
+],
+"p": [
+81,
+83
+],
+"q": [
+"So where the vascular function curve intersects the x-axis, we can **read the mean systemic filling pressure directly**.",
+"It's a small positive number, around **7 mmHg**."
+]
+},
+"phys_co3_06": {
+"s": [
+25,
+23,
+24
+],
+"p": [
+69,
+70,
+71,
+54,
+61
+],
+"q": [
+"**Increasing circulating blood volume increases venous return.**",
+"**venoconstriction increases venous return**",
+"**Venodilation decreases venous return.**",
+"**prolonged standing**",
+"**increased TPR decreases venous return**",
+"You give a drug called a **diuretic**, which increases urine production, and that **decreases** circulating blood volume."
+]
+},
+"phys_co3_07": {
+"s": [
+8
+],
+"p": [
+15,
+13
+],
+"q": [
+"Look at systole: it falls from 400 to **350 ms**, only a little.",
+"The major reduction is in diastole: from 600 down to only about **150 ms**."
+]
+},
+"phys_co3_08": {
+"s": [
+37
+],
+"p": [
+101,
+100
+],
+"q": [
+"So the vascular function curve is shifted upward, and because of the arteriolar constriction it's also **rotated downward**.",
+"the shift **from A to D** shows the effect of exercise"
+]
+},
+"phys_co3_09": {
+"s": [
+10,
+9
+],
+"p": [
+24,
+20,
+79
+],
+"q": [
+"Increased contractility alone **decreases ESV**",
+"**contractility is independent of preload**",
+"The volume between the two is called the **systolic reserve**.",
+"**If sympathetic nerve activity increases, the cardiac function curve moves up.**"
+]
+},
+"phys_co3_10": {
+"s": [
+4
+],
+"p": [
+5
+],
+"q": [
+"Here, the **cardiac index** is cardiac output normalized by **body surface area**."
+]
+},
+"phys_co3_11": {
+"s": [
+20,
+25
+],
+"p": [
+48,
+57
+],
+"q": [
+"**Decreased circulating blood volume reduces venous return.**",
+"Reduced venous return reduces preload, stroke volume is reduced, cardiac output is reduced, and blood pressure may be reduced."
+]
+},
+"phys_co3_12": {
+"s": [
+27
+],
+"p": [
+78,
+77
+],
+"q": [
+"Changing preload increases the force developed in cardiac myocytes.",
+"So the preload effect **moves the point along the same curve**."
+]
+},
+"phys_co3_13": {
+"s": [
+41,
+20
+],
+"p": [
+115,
+116,
+49
+],
+"q": [
+"You need to know that cardiac output equals stroke volume times heart rate.",
+"Then of course you can also calculate the **TPR** if you want to continue."
+]
+},
+"phys_co3_14": {
+"s": [
+35,
+30
+],
+"p": [
+95,
+86
+],
+"q": [
+"**vascular function curve without affecting the cardiac function curve**",
+"**shifted upward in parallel**",
+"so the new intersection **moves along the cardiac function curve**",
+"By increasing circulating blood volume, we increase the mean systemic filling pressure"
+]
+},
+"phys_co3_15": {
+"s": [
+18
+],
+"p": [
+43,
+45,
+46
+],
+"q": [
+"So I've already calculated the pressure gradients for you: **60** for the arterial vessels, **20** for the capillaries, and only **12 mmHg** for the venous vessels.",
+"**flow through all these segments is the same**"
+]
+},
+"phys_co3_16": {
+"s": [
+7
+],
+"p": [
+9,
+10
+],
+"q": [
+"By increasing the pumping rate without changing stroke volume, cardiac output has a **linear relationship** with heart rate."
+]
+},
+"phys_co3_17": {
+"s": [
+30
+],
+"p": [
+89
+],
+"q": [
+"Decreasing circulating blood volume, for example by hemorrhage, **shifts it downward in parallel**."
+]
+},
+"phys_co3_18": {
+"s": [
+6
+],
+"p": [
+25,
+7
+],
+"q": [
+"The normal heart rate is mainly controlled by **parasympathetic nerve activity**.",
+"That's why the resting heart rate is way below the intrinsic heart rate."
+]
+},
+"phys_co3_19": {
+"s": [
+15
+],
+"p": [
+37
+],
+"q": [
+"**Circulating blood volume** is about **7% of body weight**."
+]
+},
+"phys_co3_20": {
+"s": [
+38
+],
+"p": [
+104
+],
+"q": [
+"This is most likely the **exercise** condition."
+]
+},
+"phys_co3_21": {
+"s": [
+12
+],
+"p": [
+30,
+31
+],
+"q": [
+"Why can't **end-systolic volume** be used for preload?",
+"**Right atrial pressure** is a very common index of preload."
+]
+},
+"phys_co3_22": {
+"s": [
+27
+],
+"p": [
+79
+],
+"q": [
+"**Decreasing sympathetic nerve activity suppresses the cardiac function curve.**"
+]
+},
+"phys_co3_23": {
+"s": [
+31
+],
+"p": [
+90
+],
+"q": [
+"The arterial vessels contain only a small fraction of the circulating blood volume; the venous vessels are the major component."
+]
+},
+"phys_co3_24": {
+"s": [
+40
+],
+"p": [
+110,
+109
+],
+"q": [
+"**oxygen content. It's not a partial pressure, and it's not oxygen saturation.**",
+"The oxygen content in the **pulmonary artery**, which contains **venous blood**",
+"We can measure the **oxygen consumption** of the body, how much oxygen is used over a period of time."
+]
+},
+"phys_co3_25": {
+"s": [
+6
+],
+"p": [
+25
+],
+"q": [
+"when your heart rate during exercise is greater than 110 beats/min, we know sympathetic nerve activity is activated"
+]
+}
+}

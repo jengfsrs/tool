@@ -1,0 +1,333 @@
+{
+"lecture": "Cardiovascular System",
+"paras": [
+{
+"h": "Introduction (slide 1)",
+"t": "Today I'm going to be talking about the cardiovascular system, and I think you've heard a lot from the physiologist about cardiovascular, so everybody should be pretty comfortable with everything we're going to talk about. In addition to probably recapping some things you've heard, I will focus in on the **histology and cell biology**, and on some of the themes that we introduced back when we covered muscle, which included cardiac muscle and smooth muscle, which are important in the cardiovascular system."
+},
+{
+"h": "Introduction (slide 1)",
+"t": "At that point we mentioned the theme of **plasticity**: how different tissues, and particularly different muscle types, can adapt to physiological demand and can also be affected structurally and functionally by different pathologies. Those are the overarching themes."
+},
+{
+"h": "Introduction (slide 1)",
+"t": "Specifically, the objectives today are to understand the **cellular and histological organization of the heart and blood vessels** and how it relates to anatomy (you're going to hear a lot about anatomy when you start gross anatomy in a couple of months) and to what you heard in physiology; to begin to appreciate how **structural defects in cellular and histological structure lead to pathologies**; and to understand the capacity for plasticity, which relates to the potential to regenerate the tissues, but also to the adaptation of the heart and the blood vessels to functional demands and to pathological insults."
+},
+{
+"h": "Overview of the circulation (slide 2)",
+"t": "I always like to start, even though you're experts already, with the simplest schematic, because it puts everything in perspective. The heart, obviously, is a **pump with four chambers**, and there are different ways of categorizing the elements of the system and how they're interconnected. Basically, blood vessels interconnect the tissues to the heart. In a human, if you stretched out all of the vasculature in a line, it would be something like 80,000 miles in length, which is kind of incredible. [Editor's note: about 129,000 km.]"
+},
+{
+"h": "Overview of the circulation (slide 2)",
+"t": "**Most of that is what we call the microcirculation**: the components of the vasculature that may be, say, seven or eight cell layers in thickness, which you have to see with a microscope. The microcirculation is what's enclosed in the two rectangles. One microcirculation is the **pulmonary** one, in the tissues of the lungs, where there's exchange and **oxygen is taken up**. Then there's the microcirculation in the peripheral body organs and tissues, where the same thing occurs except that the exchange of oxygen and CO₂ is reversed: oxygen is given off to the tissues and CO₂ is taken up. [Editor's note: the recording says \"oxygen is taken up, CO₂ is given off\" here as well; in the body tissues the blood gives up oxygen and picks up CO₂, as the slide's red-to-blue color change shows.]"
+},
+{
+"h": "Overview of the circulation (slide 2)",
+"t": "We also categorize the circulation as **systemic**, in terms of the macro- and microcirculation that deliver and remove elements from the organs and tissues, and **pulmonary** on the other side, where deoxygenated blood goes to the lungs, gets oxygenated, and comes back to the left side of the heart."
+},
+{
+"h": "The pericardium (slide 3)",
+"t": "When we look at the whole heart, there are a couple of interesting features. The large blood vessels include the **aorta** and its major branches, and the **pulmonary artery**. The pulmonary artery is an artery that actually **carries deoxygenated blood**, as opposed to the aorta and its branches, which deliver oxygenated blood to the tissues. The deoxygenated blood goes out the pulmonary artery to the lungs. [Editor's note: the recording garbles the return route (\"the pulmonary artery is returning oxygenated blood to the right side of the heart\"). Slide 2 shows the pulmonary vein returning oxygenated blood from the lungs to the left atrium.]"
+},
+{
+"h": "The pericardium (slide 3)",
+"t": "The other important feature shown here is that you have blood vessels that **feed the layers of the heart itself**: the **coronary arteries and the cardiac veins**."
+},
+{
+"h": "The pericardium (slide 3)",
+"t": "Then there's the fact that the heart sits in the **pericardial sac**. We'll be looking at the histological layers of the wall of the heart, but the surface layer of the heart, the **epicardium**, which is a **simple squamous epithelium**, actually **reflects around to form the sac**. The fluid that's produced by the lining cells is called **serous fluid**; serous sounds kind of like serum. It's a clear fluid that fills the sac, and it has an important physiological function: it's thought to **dampen the friction that occurs with each beat of the heart**."
+},
+{
+"h": "The pericardium (slide 3)",
+"t": "Sometimes, though, certain factors, like a **viral or bacterial infection or a consequence of cardiac surgery**, stimulate **excessive filling of the sac with serous fluid**, and if not treated, that can actually **lead to failure of the heart, because the heart will be opposed by the pressure of the fluid**. So what often has to happen is that **a needle is inserted and the serous fluid is pulled off**. Normally the heart will respond, whether to treatment for the infection or to the homeostasis that corrects whatever happened after cardiac surgery, and you'll have normal fluid levels."
+},
+{
+"h": "Chambers and valves (slides 4 and 5)",
+"t": "In a cross section of the heart you can see the major blood vessels, with the **vena cava** bringing deoxygenated blood back to the right side of the heart. In these diagrams right and left are reversed, as if you're facing the person. The vena cava, the **largest vein**, is where all the blood coming back from the organs is pooled. It enters the **right atrium**, goes from the top of the heart to the **right ventricle**, is pumped out the **pulmonary artery** to the lungs, gets oxygenated, and comes back on the other side of the heart to the **left atrium** and then the **left ventricle**."
+},
+{
+"h": "Chambers and valves (slides 4 and 5)",
+"t": "These tissues consist not only of a simple squamous epithelium on the outside, because the heart is sitting in a fluid, but also **everything inside the heart is lined by a simple squamous epithelium, an endothelial layer**, since it's exposed to the blood. The **atrial walls are much thinner than the ventricles**, since the only work the atria do when they contract is to **push the blood into the ventricles, which do most of the work**. And obviously the **left ventricle has the thickest walls**, since most of the wall thickness is muscle, and it has to do the most work, pumping all the blood out through the aorta."
+},
+{
+"h": "Chambers and valves (slides 4 and 5)",
+"t": "The other very important features are the **valves**, which occur at the junction of the arteries (the pulmonary artery and the aorta) and also **separate the atria from the ventricles**. On the left side of the heart, the valve between the atrium and the ventricle is the **mitral valve, or bicuspid valve**, named for the number of cusps that make up the valve. On the right side it's the **tricuspid valve**. When the heart beats, the contraction starts at the top and quickly goes to the apex, and **when the ventricles contract, if these valves don't close, the blood would be pushed backwards** and you'd have very inefficient pumping."
+},
+{
+"h": "Chambers and valves (slides 4 and 5)",
+"t": "As we'll see in more detail, the valves are a **mix of different kinds of connective tissue**. They connect by thin structures called **chordae tendineae** to extensions of the wall of the ventricles called **papillary muscles**. The papillary muscles are actual **extensions of the myocardium**, made of cardiac muscle cells, so they're **striated muscle**, and since they're inside and exposed to the blood they're **covered by endothelium**. When the ventricles get the signal to contract, the **papillary muscles contract and pull on the chordae tendineae to keep the leaflets from prolapsing**, kind of inverting. You need a good seal to pump the blood out efficiently from either side of the heart."
+},
+{
+"h": "Chambers and valves (slides 4 and 5)",
+"t": "This is a picture of a real heart that shows the structures we were just talking about: the valve leaflets between the left atrium and the ventricle, and the papillary muscles connecting to the chordae tendineae, which in turn connect to the valve leaflets."
+},
+{
+"h": "The conducting system (slides 6 and 7)",
+"t": "This is a slide I showed a while back when we talked about cardiac muscle, but it's important to review because the part in red illustrates the **conducting system**. We talked about how the cardiac muscle cells in the walls of the chambers are all **electrically coupled by gap junctions**, which are part of the junctional complexes called **intercalated discs**. That's very important because it allows the cells to **contract synchronously**."
+},
+{
+"h": "The conducting system (slides 6 and 7)",
+"t": "However, **if the heart didn't have the conducting system, it would beat very slowly, maybe 20 beats per minute**. The conducting system **paces the beating of the heart to the normal physiological range**, which could be 60 or 70 at rest, and with exercise can go up to 150 beats per minute or whatever. And these are **specialized cardiac muscle cells. They are not nerves**, but they are **influenced by neurotransmitters released from sympathetic and parasympathetic nerves**."
+},
+{
+"h": "The conducting system (slides 6 and 7)",
+"t": "The elements of the conducting system are the **SA node**, which links through coupled cells to the **AV node**, and then the **bundle fibers that go down between the ventricles** and transmit the signal that ends in the **Purkinje fibers**, which are another particular form of cardiac muscle cell, **in the walls of the ventricles, not the atria**."
+},
+{
+"h": "The conducting system (slides 6 and 7)",
+"t": "There are important pathologies where **defects in the conducting system lead to what's called heart block**: someone might seem perfectly healthy, and suddenly the heart starts beating 20 times per minute. It can be because of different pathologies, such as **infection, age-dependent changes, and possibly even genetics**, that cause a defect somewhere in the conducting system, and then it has to be corrected, sometimes surgically or with **pacemakers**."
+},
+{
+"h": "The conducting system (slides 6 and 7)",
+"t": "This slide summarizes the cell types. The **working cardiac muscle cells are striated, with central nuclei, and intercalated discs that contain the gap junctions as well as adherens junctions**. The **nodal cells** are also cardiac muscle cells; they **have some myofibrils, they don't show intercalated discs, but they are gap junction coupled**, and they form a **branching network**. Then there are the **Purkinje fibers**, which terminate in the walls of the ventricles. They're actually **larger than the working myocardial cells**, they **do have visible intercalated discs and myofibrils**, and they tend to have **a lot of glycogen around the nucleus**."
+},
+{
+"h": "The cardiac skeleton (slides 8 and 9)",
+"t": "This is a drawing of the heart with the atria removed. It emphasizes the arrangement of the musculature, and it shows the **cardiac skeleton**, an important supporting structure in the heart. It consists of **disc-shaped elements, rings, formed in humans of dense irregular connective tissue**; some species are thought to have cartilage components in it."
+},
+{
+"h": "The cardiac skeleton (slides 8 and 9)",
+"t": "Its importance is that the muscle fibers are arranged together in almost a **spiral arrangement** when you look at the whole heart. It's thought that this explains why, when the heart beats, it makes a kind of **wringing motion**, facilitated by the spiral arrangement of the cardiac muscle fibers, which **all insert into the rings of the cardiac skeleton**. The valves also insert into these rings: the bicuspid on the left side, the tricuspid on the right side, the valve at the connection of the aorta to the left ventricle, and the pulmonary valve with the pulmonary artery."
+},
+{
+"h": "The cardiac skeleton (slides 8 and 9)",
+"t": "This is the same thing looking down on it, illustrating the cardiac skeleton, or **fibrous skeleton** as it's often called. The names of all the different components you don't have to memorize. [Editor's note: part of this passage is unclear; it mentions components \"called membranous\" that interconnect the rings.] They're not really membranes the way we use the word, like a cell membrane; they're not lipid bilayers."
+},
+{
+"h": "Layers of the heart wall (slides 10 to 12)",
+"t": "Now let's focus on the histological organization of the walls of the heart. This drawing peels away the outer layer of the pericardial sac, takes a piece of the wall of the heart going into the interior, and turns it around, so the outside of the heart, the **epicardium**, is at the bottom. The epicardium has a **simple squamous epithelium on the outside**, then some **connective tissue and some adipocytes**, and there are **blood vessels, the coronary circulation, going through all the layers of the heart**."
+},
+{
+"h": "Layers of the heart wall (slides 10 to 12)",
+"t": "Then there's the **myocardium**, which is **mostly the working myocardial cells**, with some fibroblasts scattered through it. Then there's the **endocardium**, the inside of the heart. In the thick-walled chambers, the ventricles, the endocardium has ridges called **trabeculae carneae**. It's not clear what their function is, but it may have something to do with how blood flows over the exposed inner surface of the chambers. [Editor's note: the recording says \"it's clear what the function is, but it may have something to do with...\"; the hedge suggests \"not clear\".] **In the atria the surface is smooth; the trabeculae carneae are seen just in the right and left ventricles.**"
+},
+{
+"h": "Layers of the heart wall (slides 10 to 12)",
+"t": "This is a nice H&E section that captures many of these features in one section. On the left you can see the **epicardium, simple squamous epithelium, with a lot of fat**. This is all **myocardium**, the muscular layer, and this is the inside of the ventricle and the **mitral valve**. Also in the epicardium you can see the **coronary sinus**, the site where **blood coming from the heart itself, from the coronary veins, pools and gets returned to the right side of the heart** with the other blood coming back from the organs. Up here is part of the atrium, so this is atrial myocardium, and here's a coronary artery. The endothelial layer bounds the inside of the atrial chamber."
+},
+{
+"h": "Layers of the heart wall (slides 10 to 12)",
+"t": "**The valves, like everything else inside the chambers, are bounded by an endothelium.** Here, where it's a little darker, the section has captured a piece of the **cardiac skeleton**, which, like we said, is the **site of insertion and support for both the myocardium and the valves**."
+},
+{
+"h": "Layers of the heart wall (slides 10 to 12)",
+"t": "On the right is a blow-up of the rectangle, capturing endocardium and a little myocardium. You can see the **simple squamous endothelial layer**, mostly nuclei of endothelial cells, and beneath these cells, which **form a good permeability barrier**, are some **fibroblasts**. It's even claimed that there's some **smooth muscle** here, though you couldn't tell by looking at it; certain markers suggest there is some. From here to here is endocardium, and the myocardium starts around here."
+},
+{
+"h": "Layers of the heart wall (slides 10 to 12)",
+"t": "This lower part of the endocardium is called the **subendocardium**. It's **the lower part of the endocardium; it's not below the endocardium**, which could be confusing. Here it's **lighter staining**, and this is because it's mostly **Purkinje fibers**. Remember, those cells are **larger than the working myocardial cells, so the nuclei are further apart**, and they stain a little lighter than the myocardium that starts here, because **they have myofibrils, but not as densely packed** as the working myocardial cells."
+},
+{
+"h": "Layers of the heart wall (slides 10 to 12)",
+"t": "This is the same area stained with a **trichrome stain, which stains the collagen fibers blue**. You can see a lot of the same features. Down here and below is myocardium, separated by a layer of collagen fibers, and from here to here is endocardium, with the simple squamous endothelium at the top. These are **Purkinje fibers in cross section**, and down here are Purkinje fibers cut longitudinally; you can even see the **intercalated discs** in some places. And here's a **nerve fiber**, probably a sympathetic nerve in the wall of the ventricle. **The parasympathetics and sympathetics release substances that can affect the strength and rate of contraction, but they are not necessary for contraction.**"
+},
+{
+"h": "Heart valves (slide 13)",
+"t": "This slide shows the histology of the **mitral valve**. The important features: it's **lined by an endothelial layer exposed to the blood** on the atrial side and on the ventricular side. Then you have **different layers of connective tissue** that have names you don't have to memorize. The important thing is that the **layers have different mixes of collagen and elastin to give the valve the proper mechanical properties**, because these valves bang open and closed every time the heart beats, and they have to have very good **resistance to damage and to changing shape**. That's really the bottom line."
+},
+{
+"h": "Heart valves (slide 13)",
+"t": "Like we said, it's very important that the **valves close completely to prevent backflow of blood as the ventricles squeeze**. **Infections can distort or weaken the structure of the valves.** **Rheumatic fever**, years ago, before there were antibiotics, came from a **bacterial infection**: children would get infected and might recover from the infection, but **there was damage to the valves**. It was very serious. Now that very rarely happens, because kids get treated, with antibiotics, so they usually don't suffer the damage to the valves. [Editor's note: the recording says \"vaccinated or get antibiotics\".]"
+},
+{
+"h": "Heart valves (slide 13)",
+"t": "You can also have effects with **age, where calcification accumulates in the valves. It makes them stiff, so they don't close properly.** These are all important things that happen to the valves and why they're important."
+},
+{
+"h": "Organization of blood vessels (slide 14)",
+"t": "The basic elements of the arteries and veins are summarized here. There's the **macroscopic** part above this line: the **large arteries and veins and the medium-sized arteries and veins**, which you can see. Then there's the **microscopic** part below: **arterioles and venules**, which may be six to eight cell layers in wall thickness, and the **thin-walled capillaries, which are usually one layer of cells**, with a few exceptions."
+},
+{
+"h": "Organization of blood vessels (slide 14)",
+"t": "**The large and medium-sized vessels have a three-layered structure** that's a little like the heart, but not exactly the same. A big difference is that the **outer layer is not bounded by a simple squamous epithelium, because the vessels aren't surrounded by fluid** the way the heart is. You only need the epithelium on the **luminal surface, as a permeability barrier**. The other big difference is that **arteries have a much thicker wall, and the thickness consists of muscle**."
+},
+{
+"h": "Organization of blood vessels (slide 14)",
+"t": "The outer, surface layer of the vessel is called the **adventitia**; the muscular layer is the **media**; and the inner layer, including the luminal surface, is the **intima**. That three-layered structure holds for the macroscopic vessels, but **once you get into the arterioles and venules, you don't see the three-layered architecture anymore**."
+},
+{
+"h": "Organization of blood vessels (slide 14)",
+"t": "The **large arteries are also called elastic** arteries, and the medium-sized arteries are also called **muscular** arteries. On the other side there are the large veins and the medium veins."
+},
+{
+"h": "Microcirculation pathways (slides 15 and 16)",
+"t": "We'll come back to the histology of these vessels, but first let's talk about the microscopic elements of the circulation. When you get to the smallest components, they consist of an **endothelial layer with a discontinuous network of smooth muscle cells outside it**. The smallest arterioles, with the discontinuous smooth muscle, are called **metarterioles**, and on the other side the blood ends up in **venules**."
+},
+{
+"h": "Microcirculation pathways (slides 15 and 16)",
+"t": "There are different scenarios for how the blood goes from the arterial side to the venous side. It can go through the **capillaries, which are single-layered vessels**. Sometimes it goes directly through a capillary called a **thoroughfare channel** from the arterial to the venous side, but often the blood goes through a capillary network. Whether one thing happens or the other is determined by structures called **precapillary sphincters**. They're **smooth muscle that can be triggered to contract, and if they do, the blood is shuttled mostly through the thoroughfare channel. If they're relaxed, the majority of the blood, at least for a period, goes through the capillaries.**"
+},
+{
+"h": "Microcirculation pathways (slides 15 and 16)",
+"t": "This can have certain functions, particularly **heat release**. If it's important to shuttle more blood to the surface, to the skin, for heat release, the sphincters may be relaxed. The **control of the sphincters is thought to be through neurotransmitters released from sympathetic and parasympathetic nerves**. Another phenomenon is just **blushing**: it's involuntary, so if you're embarrassed and you turn red, it's because the involuntary nervous system is controlling whether the blood is preferentially delivered to the capillaries at the surface."
+},
+{
+"h": "Microcirculation pathways (slides 15 and 16)",
+"t": "So that's the basic pathway illustrated here. There are other scenarios. An **arteriovenous shunt**, an AV shunt, can occur in different ways. Sometimes it's **genetic, even a birth defect**, that causes a shuttle from one side to the other, **bypassing a capillary network**. It's also thought that certain **injuries, even knife wounds**, can generate these shunts, and sometimes **the rapid flow of blood from the arterial side to the venous side can be damaging** or lead to problems."
+},
+{
+"h": "Microcirculation pathways (slides 15 and 16)",
+"t": "There's also the scenario where **blood goes through a capillary network and then through another capillary bed**. You hear a lot about this with the **liver, where a portal vein delivers blood from one capillary network to a second**."
+},
+{
+"h": "Blood pressure and peripheral resistance (slide 17)",
+"t": "This slide emphasizes a pretty important point: **where most of the peripheral resistance in the circulatory system comes from**. It shows blood pressure, the high systolic value when the heart beats and the resting diastolic, which is usually measured in a **medium-sized artery**. The aorta is the largest artery, with its branches, but **most of the rest of the arteries in your arms and legs are the medium-sized arteries where blood pressure is measured**."
+},
+{
+"h": "Blood pressure and peripheral resistance (slide 17)",
+"t": "**The pressure doesn't really start to drop much until the blood goes through the arterioles.** As it traverses the arteriolar network it goes way down, and eventually reaches the low-pressure end of the circulation in the veins, but **here's where the massive drop is**. If you think about it, the arterioles, even though they're small, make up a big portion of that 80,000 miles if you lined them up. So **that's where most of the peripheral resistance is, because they have a lot of smooth muscle that can be contracting, and because there are so many miles of them in the body**."
+},
+{
+"h": "Blood pressure and peripheral resistance (slide 17)",
+"t": "So **hypertension medications mostly act by relaxing the tone of the smooth muscle in the walls of the arterioles**. The drugs for high blood pressure really target smooth muscle in the arterioles."
+},
+{
+"h": "Layers of the vessel wall (slide 18)",
+"t": "Again, **the big difference between arteries and veins is the thickness of the media, the muscle layer**."
+},
+{
+"h": "Endothelium (slides 19 to 21)",
+"t": "If we look at the structure of the endothelium in the intima, most of it is a **strong permeability barrier created by the tight junctions coupling the cells**. For substances to pass from the lumen into, say, the media, they **can't just flow through between the cells. They have to go through specific channels or be taken up by specific pathways of endocytosis.** The tight junctions are shown here."
+},
+{
+"h": "Endothelium (slides 19 to 21)",
+"t": "A lot of the arteries in particular have **microvilli**, and there are important structures in the endothelial cells, the **Weibel-Palade bodies**, that contain a lot of substances with important roles **in blood clotting and in preventing clotting**, depending on what happens. This list shows some of them, and you don't have to memorize all of these. But if you look at the functions of these factors secreted by endothelial cells, **they either prevent blood from clotting**, which is usually important, since you don't want blood clots forming, or, since **with an injury you want to prevent excessive bleeding, some of these factors promote coagulation**. Some of these factors are concentrated in the Weibel-Palade bodies."
+},
+{
+"h": "Endothelium (slides 19 to 21)",
+"t": "One factor that's pretty interesting, which you've probably heard a lot about already, is **nitric oxide**. It was originally described as **endothelium-derived relaxing factor**, because it was known that if you gave something like **acetylcholine to an isolated artery, it could cause it to relax. But if you scraped off the endothelium, it would have the opposite effect: it would cause it to contract.** So it was thought that there was a **relaxing factor released by the endothelium that regulated the tone of the underlying smooth muscle**. The surprising discovery, which ended up leading to a Nobel Prize, was that the endothelium-derived relaxing factor is the **gas nitric oxide**. Nitric oxide is now known to be a very important signaling molecule in many different tissues besides blood vessels."
+},
+{
+"h": "Elastic arteries (slides 22 and 24)",
+"t": "Going back to the histology of the macroscopic components of the circulation: this is the **aorta**, the **large elastic artery**, and the aorta and its branches have a very characteristic structure. Here's the **intima**, with the endothelium, and then the first layer of **elastic lamina**. Then in the muscle layer, the **tunica media**, there's a **whole set of elastic laminae**, which are **very characteristic of the aorta and its branches**. They're like **rings on a tree**, with smooth muscle cells between them. There are some fibroblasts in there, but **the major component is smooth muscle cells**. Surprisingly, **the smooth muscle cells actually make most of the extracellular matrix proteins in this layer, the elastin and collagen fibers**. Most of the time we think of fibroblasts making these proteins, but most of it here is made by smooth muscle."
+},
+{
+"h": "Elastic arteries (slides 22 and 24)",
+"t": "Then there's the outer layer, the **adventitia**. In these large arteries, and even some of the medium-sized arteries, you have **nerves and blood vessels in the adventitia**, because the wall is so thick that **it can't just be fed by diffusion**. These vessels of the vessel are called the **vasa vasorum**."
+},
+{
+"h": "Elastic arteries (slides 22 and 24)",
+"t": "Important things can happen with these elastic laminae. There are **aneurysms**, where the wall basically breaks through and blood can leak out. You might think this is simply caused by pressure, but **it's not simply caused by hypertension. It's caused by other things that weaken the structure of the elastic laminae.** I think you heard about **Marfan syndrome**, maybe from Dr. Newman, and how mutations lead to skeletal deformities. Interestingly, there's a **high incidence of aortic aneurysms in people with Marfan syndrome**, and it's due to a **mutation in fibrillin**, one of the proteins important in generating elastic fibers. But some surprising results claim that **even though it's a mutation in fibrillin, it's not because it weakens the elastin directly. It's because the mutated fibrillin binds growth factors that stimulate enzymes to degrade the elastin.** So it's interesting how that works, but it does lead to aneurysms."
+},
+{
+"h": "Elastic arteries (slides 22 and 24)",
+"t": "There's also **aortic dissection**, where you get a **separation of the intima from the media, and blood fills up in between the layers**."
+},
+{
+"h": "Elastic arteries (slides 22 and 24)",
+"t": "And **with age there's probably calcification of these layers**, which can create **stiffening**. One of the important features of the aorta, as you've probably heard in physiology, is that when the left ventricle pumps the blood out into the aorta and then stops contracting, the valves close, but the **aorta expands elastically, and then, with the valve closed to prevent backflow, it recoils and helps push the blood forward**. That's an important physiological function of the elastic laminae, and **with age, calcification can reduce the elasticity of these layers**."
+},
+{
+"h": "Muscular arteries (slides 23 and 24)",
+"t": "**Medium-sized arteries** are similar, **except you only see an internal elastic lamina**, and you **don't see the set of rings of elastic laminae** like in the aorta and its branches. Otherwise it's similar, with **smooth muscle cells and elastic fibers**, and the **adventitia can have some blood vessels and nerves** and connective tissue cells."
+},
+{
+"h": "Muscular arteries (slides 23 and 24)",
+"t": "You can see these features in the H&E sections. The **aorta is on the left, with the elastic laminae very conspicuous**, and a **medium-sized artery is on the right, where you see one internal elastic lamina but no rings**, with smooth muscle cells and similar molecular components."
+},
+{
+"h": "Atherosclerosis (slides 25 and 26)",
+"t": "This is an interesting slide that you should be aware of. In a coronary artery, pathologies can occur that lead to **blockage, occlusion, of the coronary artery**, and basically a heart attack. It's a very complex process that is not completely understood, but it **involves inflammatory responses**. It's often associated with **high levels of LDL, the \"bad cholesterol\", which accumulates in macrophages**, circulating cells that eventually fill up with LDL that gets **oxidized**. Those cells are called **foam cells**, and they **accumulate in the intima**."
+},
+{
+"h": "Atherosclerosis (slides 25 and 26)",
+"t": "Then there are things that occur on the **luminal surface**, which could be triggered by aspects of blood flow and by factors that cause **platelets to stick to the luminal surface**. The combination of factors causes the **formation of a plaque**. The plaque sometimes can **rupture, separate off, move to a narrow region or a branch point, and block blood flow**."
+},
+{
+"h": "Atherosclerosis (slides 25 and 26)",
+"t": "The steps are not completely understood, but one important thing occurs in forming an atherosclerotic plaque: different factors, maybe a combination of oxidized LDL and the inflammatory cells, **trigger the smooth muscle cells in the media to proliferate and to move across the boundary that separates the intima from the media, the internal elastic membrane**. The **smooth muscle cells fill up the intima and contribute to what's called intimal thickening**. So you have this combination: **foam cells filled with oxidized LDL**, things that stick to the luminal surface, and **smooth muscle cells, normally only in the media, now accumulating in the intima**."
+},
+{
+"h": "Atherosclerosis (slides 25 and 26)",
+"t": "The bottom line is that you can **close off the blood flow of the coronary artery, and that part of the heart will die off**. We mentioned this a while back with cardiac muscle: **that part of the heart will not regenerate, because there are no satellite cells in the myocardium**. You may stimulate new blood vessel formation sometimes, or if you catch it early you can unblock it or put a **stent** in the coronary artery."
+},
+{
+"h": "Atherosclerosis (slides 25 and 26)",
+"t": "This shows the same thing, the intimal thickening, with a **green stain that stains areas associated with cholesterol**. The concept, again, is **smooth muscle triggered to proliferate and migrate into the intima, where it normally isn't, and contribute to this pathology**."
+},
+{
+"h": "Veins (slides 27 to 29)",
+"t": "In a **large vein**, the **muscle layer is very thin compared to a large artery**. But something very different **breaks the basic rule in the vena cava** and a couple of the other largest veins, these **thin-walled but large** structures. You have the intimal endothelial lining, the **muscle layer, which is very thin** in the vena cava, and then the adventitia, and look: **you now have smooth muscle in the adventitia**. That's not usual in any of the other vessels. It's arranged in **longitudinally oriented bundles**. Why? It's thought that this is very important in **keeping large veins from collapsing**. They're under **low blood pressure**, and the **longitudinal bundles of smooth muscle are thought to maintain patency**."
+},
+{
+"h": "Veins (slides 27 to 29)",
+"t": "**Medium-sized veins** are similar, but they **don't have the smooth muscle bundles in the adventitia**. Medium-sized veins can be the bulk of the veins in your legs and your arms. One important thing you do have in the medium-sized veins is **valves**. Why is this important? Basically, at low pressure, if you're standing a lot, **a lot of the movement of blood back to the heart takes advantage of skeletal muscle pressing against the veins to help push it up. But that won't really help unless you have valves that prevent backflow between squeezes of the veins.**"
+},
+{
+"h": "Veins (slides 27 to 29)",
+"t": "Sometimes, especially in older people, you see **varicose veins, where the blood pools in the veins**, and people bandage their legs to squeeze the veins. That often comes back to the concept of **calcification of the valves**, like we talked about in the heart, which can occur with aging."
+},
+{
+"h": "Veins (slides 27 to 29)",
+"t": "Here's an H&E section of a medium-sized vein. Again, **the muscle is in the media, but the media is a thin layer**."
+},
+{
+"h": "Arterioles and venules (slide 30)",
+"t": "Now going to the microcirculation, here's an **arteriole in the electron microscope**: blood cells in the middle, the endothelial layer, which is a **single layer of cells**, a **basement membrane**, and some fibroblasts on the outside. And here are H&E sections with arterioles and venules."
+},
+{
+"h": "Capillaries (slides 31 to 33)",
+"t": "The **capillaries are usually a single cell in thickness**. Occasionally there's another cell, which I'll talk about in a second. Capillaries come in basically **three flavors**."
+},
+{
+"h": "Capillaries (slides 31 to 33)",
+"t": "The **continuous capillaries** have very good junctions, **including tight junctions, that create a high permeability barrier**. These are seen in **muscle, nerve and pulmonary tissue**, where you have a very good permeability barrier."
+},
+{
+"h": "Capillaries (slides 31 to 33)",
+"t": "Then you have the **fenestrated capillaries**, which have what are called **fenestrations or diaphragms** that allow penetration, usually of **single molecules or certain small peptides**; sometimes they're called filtration slits. These are prominent in the **GI tract, where food is digested into small molecules that are taken up into the bloodstream**, and in the **endocrine glands, where hormones are released that have to get into the blood**, which is facilitated by the fenestrated capillaries. [Editor's note: the recording says \"diffusion or diaphragms\"; slide 31 labels \"fenestration without diaphragm\" and \"fenestration with diaphragm\".]"
+},
+{
+"h": "Capillaries (slides 31 to 33)",
+"t": "And finally, the **discontinuous capillaries** are thought to have, at least transiently, **literally gaps that can facilitate uptake of big structures to be degraded**. In the **bone marrow and the spleen**, red blood cells can move through these capillaries, or it may be a mechanism for **taking up particles or damaged cells to be degraded**."
+},
+{
+"h": "Capillaries (slides 31 to 33)",
+"t": "There's an interesting feature in certain capillaries: outside the single-cell endothelial layer, in between the endothelial cell layer and the **basement membrane**, is a cell called a **pericyte**. It's thought to have certain structures that might **overlap with stem cell morphology or with a smooth muscle phenotype, where it can actually contract**. So it **may be involved in some regeneration of the microcirculation**, but the **contractile properties of the pericyte** are also interesting. There's even a **model of Alzheimer's disease**, supported by data, arguing that **beta-amyloid**, which is mostly outside of neurons, can circulate, **bind to certain capillaries, and stimulate the pericytes to contract and reduce cerebral blood flow**. So that's an interesting model of a dementia, and it involves this cell called the pericyte."
+},
+{
+"h": "Capillaries (slides 31 to 33)",
+"t": "This is an example of what we're talking about: an electron micrograph of a **fenestrated capillary** showing the fenestrations that support diffusion."
+},
+{
+"h": "Lymphatic vessels (slides 34 and 35)",
+"t": "I'm going to quickly mention the **lymphatics**. They're sometimes considered part of the cardiovascular system, but they're **not like the arteries and veins, where the blood is pushed around by the pumping of the heart**. They're a set of vessels described as **beginning in a blind sac in the space between cells**, the extracellular space in the tissues."
+},
+{
+"h": "Lymphatic vessels (slides 34 and 35)",
+"t": "Some of the extracellular fluid will normally be **taken up by the normal capillaries** and returned up the venous side. But **some of that fluid is taken up in these thin-walled lymphatic vessels, which are unidirectional**. Often with **infection or injury you accumulate a lot of fluid and damaged tissue**, and at that point **a bigger portion of the extracellular fluid is taken up through the lymphatics**."
+},
+{
+"h": "Lymphatic vessels (slides 34 and 35)",
+"t": "So they start off as **blind sac capillaries** and move up a hierarchy of vessels. The **lymph**, as it's called once it's in there, **moves very slowly** and eventually **pools with the blood returning to the right side of the heart**. On the way it goes through the **lymph nodes**, which you'll hear about later in other courses, which basically **filter the fluid and add lymphocytes** to it."
+},
+{
+"h": "Lymphatic vessels (slides 34 and 35)",
+"t": "Because the lymph is moving so slowly and **isn't being pumped directly by the heart**, in order for it to eventually find its way back and pool with the blood through the **thoracic duct**, it **depends on squeezing by the skeletal musculature** to keep moving, and to prevent it from just pooling or flowing backwards **you need valves**. So these are the **valves in the lymphatics**: in between being squeezed and opening, they **close and prevent backflow**."
+},
+{
+"h": "Vasculogenesis and angiogenesis (slides 36 and 37)",
+"t": "The last thing I'll very quickly mention in just a couple of minutes is how you generate new blood vessels, both **in the embryo, during development, and in the adult**."
+},
+{
+"h": "Vasculogenesis and angiogenesis (slides 36 and 37)",
+"t": "It's a complex process that involves a whole bunch of growth factors, and the most famous one is called **VEGF, vascular endothelial growth factor**. It affects a certain kind of precursor or stem cell-like cell, **mesenchymal cells**, triggering expression of some of these factors, and they work with other early cells called **angioblasts**. You don't have to know all the details of this, but basically it **stimulates the formation of a primitive capillary formed by endothelial cells**. Then, based on all the combinatorial signals involved, you can **turn on smooth muscle cells that line the tube**, in some cases, **to create larger vessels**."
+},
+{
+"h": "Vasculogenesis and angiogenesis (slides 36 and 37)",
+"t": "The last thing, which is very important clinically, is **angiogenesis**, a process where **existing vessels can be stimulated to produce branches, even in adult tissue**. This is very important, for example, with **coronary occlusion**, which sometimes can be a **gradual process** in humans, where blood flow to part of the heart starts to become limited. The body may naturally, because of expression of these factors, which can be **triggered by hypoxia, low oxygen supply**, trigger **branching off of existing vessels to create a bypass vessel that bypasses a coronary artery that is closing**. That can be a very important **adaptive response that can actually prevent a heart attack, as long as the blockage is not sudden** and there's time to create a bypass naturally."
+},
+{
+"h": "Vasculogenesis and angiogenesis (slides 36 and 37)",
+"t": "The other very important example where this process plays a role is **tumors**. Cancer cells, say, metastasize to a site and start growing a tumor, or grow a mass of cells at the original site. Originally they can be **fed by diffusion**, but then the mass gets too big, and the **low oxygen tension, hypoxia, triggers the same process**: **VEGF is expressed and you start to make new blood vessels that feed the tumor**. In that case it's a bad thing. So there are drugs out there, **Avastin** was the first, that **block the action of VEGF; it can mop up VEGF**. There are other drugs that **affect the VEGF receptors**, and you can block this pathological process that supports the growth of a tumor."
+},
+{
+"h": "Vasculogenesis and angiogenesis (slides 36 and 37)",
+"t": "Then there are other conditions, like **diabetic retinopathy, where you have too much VEGF, which triggers little vessels that bleed easily**, so you get **bleeding in the eye**, and **macular degeneration**. These are all things you want to be able to control, with drugs like **Eylea**, which Regeneron, across the street, makes; it's **also a VEGF blocker** of a certain type."
+},
+{
+"h": "Vasculogenesis and angiogenesis (slides 36 and 37)",
+"t": "So you have some cases where **stimulating angiogenesis is a good thing, to compensate for a blocked artery in the heart**, but it can be a **bad thing if there's bleeding in the eye or new blood vessels feeding a tumor**. The trick is to make the process **selective**, maybe with different combinations of agents that allow it to occur when it's a good thing but block it when it's, say, a tumor growing. And with that, I am finished."
+}
+]
+}

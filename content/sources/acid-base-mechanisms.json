@@ -1,0 +1,293 @@
+{
+"lecture": "Acid-Base Regulation and Acid-Base Disorders",
+"paras": [
+{
+"h": "Lecture 7: outline and Mary's case (slides 1-3)",
+"t": "The next two hours are dedicated to acid-base regulation. It's on the fringe of being a standalone lecture; there is kidney stuff in here, but there's other stuff too. The first hour sets the stage: acid-base regulation and its components. In the second hour we go over six cases, there's some new stuff in there as well, and I'll work with you on how to make a diagnosis. **That stuff is definitely going to be on the exam.**"
+},
+{
+"h": "Lecture 7: outline and Mary's case (slides 1-3)",
+"t": "The outline: a little background and biochemistry, not too in depth. The different sources and types of acids: there's volatile, and there's non-volatile, also known as fixed acids. Then the body's defenses against changes in pH: buffers and the lungs (you already had pulmonary; there's a reason we give this lecture at the end of the renal section, because it includes the lungs and the kidneys). For the kidneys we'll talk about filtration and excretion of non-volatile fixed acids, secretion of protons, reabsorption and recycling of that critical blood buffer bicarbonate, and generation of new bicarbonate. All of this is critically important to maintain acid-base homeostasis. Then a little about the anion gap, and we finish with a case study."
+},
+{
+"h": "Lecture 7: outline and Mary's case (slides 1-3)",
+"t": "The case study is on diabetes mellitus. Mary is a nine-year-old child brought to the emergency room due to confusion and weakness that has been going on for two days. Her breath has a mild fruity odor. Her blood glucose is 400 mg/dL; normal is about 120, so definitely elevated. Her blood pH is 7.25. That's acidotic. She's diagnosed with type 1 diabetes mellitus, and due to her untreated diabetes she has developed acidosis. **This is a classic case of diabetic ketoacidosis.** Things to think about over the next couple of hours: what led to her acidosis, what systems in the body defend against acidosis, what her body is doing to correct it, and what her anion gap is and why we care."
+},
+{
+"h": "Normal values and the CO₂ reaction (slide 4)",
+"t": "**This slide is critically important. Memorize these values; you definitely need to know them for the exam.** Normal serum pH is 7.4, with a range of 7.35 to 7.45. If the serum pH falls out of that range, we're either acidotic or alkalotic. Normal partial pressure of carbon dioxide is 40 mm Hg (normal range about 36 to 44). Normal bicarbonate is 24 mEq/L (normal range 22 to 26). Know these values; we're going to use them in the case studies."
+},
+{
+"h": "Normal values and the CO₂ reaction (slide 4)",
+"t": "**A critically important equation to know is this one; it comes up repeatedly in acid-base regulation. Carbon dioxide reacts with water, and in the presence of carbonic anhydrase forms carbonic acid, which quickly dissociates into a proton and bicarbonate.** This reaction can go back and forth based on Le Chatelier's principle: whichever substrates are more abundant push the reaction the other way. If we have a lot of CO₂ it pushes the reaction to the right; less pushes it to the left, and vice versa on the other side. **We say that carbon dioxide is an acid because it readily forms carbonic acid.**"
+},
+{
+"h": "Acid-base background and the Henderson-Hasselbalch relationship (slides 5-6)",
+"t": "A little biochemistry. By the Brønsted-Lowry definitions, **an acid is any chemical substance that donates a proton, and a base is any chemical substance that accepts a proton. The concentration of protons is what determines pH.** Proton levels in the body are very low, about 40 nEq/L, and when we express that concentration on a logarithmic scale we get a normal pH of 7.4."
+},
+{
+"h": "Acid-base background and the Henderson-Hasselbalch relationship (slides 5-6)",
+"t": "We can also use the Henderson-Hasselbalch equation to calculate pH if we know bicarbonate and CO₂: pH equals the pKa for carbonic acid (6.1) plus the log of bicarbonate over 0.03 times the partial pressure of CO₂. We use the pKa for carbonic acid because CO₂ reacts with water to form carbonic acid. Clinically we don't measure the actual amount of CO₂; we measure its partial pressure, so the solubility coefficient converts partial pressure into the amount of CO₂."
+},
+{
+"h": "Acid-base background and the Henderson-Hasselbalch relationship (slides 5-6)",
+"t": "**I'm not going to ask you to calculate pH like this on an exam.** You don't need to memorize it for calculation purposes. What I'm showing you is this relationship: **pH is proportional to bicarbonate over pCO₂. If bicarbonate, our base, goes up, or if CO₂, our acid, goes down, then pH goes up and becomes more basic, more alkaline. If we lose base, or we increase our acid, CO₂, then the pH goes down and becomes more acidic.** Know this relationship, and keep in mind it is the concentration of protons that determines pH."
+},
+{
+"h": "Acid-base background and the Henderson-Hasselbalch relationship (slides 5-6)",
+"t": "Under normal daily conditions protons vary by 3 to 5 nEq/L, which gives the normal pH range of 7.35 to 7.45 (the body likes to keep it a bit tighter, about 7.37 to 7.43). If something disrupts that and we have a big change in protons, we become acidotic or alkalotic. You may hear alkalemia and acidemia; acidosis is the process that leads to acidemia, and alkalosis the process that leads to alkalemia. You don't have to worry about that too much. **It's a really sharp cutoff: 7.35 is considered normal, 7.34 is acidotic.** The scale doesn't go down to 5 or up to 9 because our body can't tolerate that big a change. So many processes depend on a normal pH, from protein and carbohydrate synthesis to the cardiovascular and central nervous systems and many enzymatic processes, that if it gets out of whack it can have devastating effects. Acid-base disturbances can occur very quickly, as you'll see in the cases."
+},
+{
+"h": "Volatile and fixed acids (slide 7)",
+"t": "There are two broad categories of acid. **First, volatile acid: that is CO₂. It's generated by the oxidation of carbohydrates, fats and amino acids,** so general metabolism is constantly creating it. **CO₂ doesn't contain a proton; it's considered an acid because it readily reacts with water to form carbonic acid. Our lungs are responsible for getting rid of this CO₂.** A lot is produced every day, so if the respiratory rate slows down or speeds up and we blow off less or more CO₂, that definitely affects serum pH."
+},
+{
+"h": "Volatile and fixed acids (slide 7)",
+"t": "**The other broad category is non-volatile acids, also called fixed acids; I use those terms interchangeably. These are all acids other than CO₂.** There are two subcategories. **Inorganic acids don't contain carbon; they're produced by nutrient and protein metabolism, and include sulfuric acid and phosphoric acid.** Some amino acids contain sulfur, like methionine, so when they're metabolized sulfuric acid is produced; a lot of proteins get phosphorylated, and when they're metabolized phosphoric acid is produced. These are very potent acids, and **the kidneys get rid of these non-volatile fixed acids.** The other subcategory, **organic acids, result from intermediary metabolism and contain carbon: lactic acid, fatty acids, and, if we're burning down fat and using lipids and triglycerides for energy as occurs in diabetes, keto acids.** These also fall under the umbrella of non-volatile fixed acids."
+},
+{
+"h": "Defenses against changes in pH: buffers (slide 8)",
+"t": "**The first line of defense is the plasma buffering systems, which neutralize volatile and non-volatile acids. The bicarbonate system is by far the main one.** The pie chart shows each system's contribution to the buffering capacity of the plasma, and bicarbonate is by far the most dominant. **It works fast. It is our first line of defense against protons, because it's already in the plasma, so any acid it encounters it starts neutralizing and buffering.** **Then the hemoglobin buffering system, inside red blood cells: RBCs take up CO₂ and also bind protons,** so they play a big role, though not as big as bicarbonate. **Protein buffering systems play more of an important role inside cells. The phosphate buffering system is important in the kidney tubules; its main elements are the conjugate bases of phosphoric acid, dihydrogen phosphate and hydrogen phosphate.**"
+},
+{
+"h": "Defenses against changes in pH: buffers (slide 8)",
+"t": "These defenses are often described against acidosis, but they can be adjusted to defend against alkalosis too. **Our body is constantly trying to go to an acidotic state, not because it wants to, but because through metabolism we are constantly generating acids.** So we talk more about acidosis, but we absolutely can become alkalotic, and these systems can be tweaked to combat that as well."
+},
+{
+"h": "Defenses: lungs and kidneys (slides 8-10)",
+"t": "The next line of defense is the lungs, and it's pretty straightforward. **By altering respiratory rate we alter how much CO₂ is removed or retained. The lungs can rapidly remove volatile acid, CO₂, and by removing CO₂ we eliminate carbonic acid. Our central and peripheral chemoreceptors detect changes in CO₂ and protons** and send that message to the respiratory center in the brainstem, which regulates respiration appropriately."
+},
+{
+"h": "Defenses: lungs and kidneys (slides 8-10)",
+"t": "**The third line of defense is the kidneys. They can adjust how much proton and bicarbonate they excrete, and they have the potential to generate a lot of bicarbonate in the face of an acid disturbance, or suppress bicarbonate generation if we're alkalotic. The kidneys play more of a long-term role in regulation, but don't let that confuse you, because they get into the action very quickly.** All of these work together. **Bicarbonate is the first line of defense as a plasma buffer, but it also plays a role in how the lungs and the kidneys defend against changes in pH.**"
+},
+{
+"h": "Defenses: lungs and kidneys (slides 8-10)",
+"t": "**If our proton levels go up, we become acidotic (pH below 7.35), and our lungs respond by increasing respiration. Blowing off more CO₂ reduces our volatile acid load, our proton load, and pH goes back up toward 7.4.** Based on Le Chatelier's principle, blowing off CO₂ pushes the reaction to the left and reduces protons, and the respiratory control center in the brainstem keeps tabs on it. **Conversely, if proton levels are down and pH goes up, we become alkalotic, and the lungs reduce respiration. We retain more CO₂, which increases our volatile acid load and proton load and pushes pH back down to 7.4.** Suppressing the respiratory rate lets CO₂ build up, pushes the reaction to the right, and gives more protons. All we need to know about the lungs is that they adjust respiratory rate to correct the acidotic or alkalotic disturbance."
+},
+{
+"h": "The kidneys' four jobs (slides 11-12)",
+"t": "**What do the kidneys do? They filter and excrete non-volatile fixed acids, and they secrete and excrete protons;** those deal with acid handling. **They reabsorb filtered bicarbonate** (we discussed this with the proximal tubule transporters), **and they generate new bicarbonate, which is coupled to two things: ammonium synthesis and titratable acids.** When our kidneys generate ammonia, bicarbonate is produced, and when they get rid of titratable acids, they are generating new bicarbonate. **It's very important for the kidneys to consistently recycle, that is, reabsorb, filtered bicarbonate, and to generate new bicarbonate to buffer the constant amount of acid our body generates daily.**"
+},
+{
+"h": "The kidneys' four jobs (slides 11-12)",
+"t": "**Bicarbonate has a really low reflection coefficient, so it's easily filtered across the glomerular filtration barrier.** But it's our first line of defense in the plasma, and we don't want to lose it in the urine, **so it's critically important that our proximal tubules reabsorb as much bicarbonate as they can, and if need be generate new bicarbonate.**"
+},
+{
+"h": "The kidneys' four jobs (slides 11-12)",
+"t": "First, filtering non-volatile fixed acids, including their conjugate bases. Plasma comes into the glomerulus, and the fixed acids our bodies have produced by metabolism are filtered and excreted. **If we have some impairment in filtration, those fixed acids build up in our body because we can't filter them and get rid of them.** **Proton secretion: 80% of proton secretion occurs in the proximal tubule,** and some occurs later, particularly in the collecting duct. **80% of filtered bicarbonate gets reabsorbed in the proximal tubule.** And we generate new bicarbonate in the kidneys, coupled to ammonium synthesis and titratable acids."
+},
+{
+"h": "Proximal tubule bicarbonate reabsorption (slide 13)",
+"t": "**Bicarbonate reabsorption in the proximal tubule is coupled to proton secretion; those two things go hand in hand.** This is the exact same slide and setup I gave you for proximal tubule reabsorption. Here's the proximal tubule cell, the apical membrane facing the filtrate, blood on the other side. Bicarbonate gets filtered. **The proximal tubule cells pump out protons, either via the sodium-hydrogen exchanger or the H⁺-ATPase. The proton combines with bicarbonate to form carbonic acid. Carbonic anhydrase types 4 and 14, in the microvilli of the brush border, break carbonic acid down into water and CO₂. Without carbonic anhydrase, carbonic acid forms but just dissociates back into bicarbonate and a proton, so carbonic anhydrase is critically important.** Water enters the cell via aquaporin 1, and CO₂, a gas, diffuses across the membrane. **Inside the cell, carbonic anhydrase type 2 reassociates them into carbonic acid, which quickly dissociates into a proton, which cycles back around, while the bicarbonate gets reabsorbed, either with sodium or in exchange for chloride.**"
+},
+{
+"h": "Proximal tubule bicarbonate reabsorption (slide 13)",
+"t": "You're not reabsorbing the exact same bicarbonate molecule, but you can see how it's coupled to proton secretion. **The catch is that this proton reacts with a molecule of bicarbonate and then cycles back around, so you're not really getting rid of the proton. You're not losing a proton, but you're conserving bicarbonate, which is as effective: you're hanging on to your buffer.** Later in the kidneys you will be losing protons. **Reabsorption of bicarbonate in the proximal tubule is really dependent on proton secretion.**"
+},
+{
+"h": "Collecting duct: generating new bicarbonate (slides 14-15)",
+"t": "Now bicarbonate generation, which mainly occurs in the proximal tubule but also occurs in the collecting duct. First the collecting duct; it's the exact same slide I gave you for collecting duct transporters. **In the intercalated cells, metabolism generates CO₂ and water, and carbonic anhydrase pushes them together into carbonic acid, which quickly dissociates. The bicarbonate gets reabsorbed in exchange for chloride, while the proton gets pumped out via the H⁺-ATPase and the H⁺/K⁺-ATPase.**"
+},
+{
+"h": "Collecting duct: generating new bicarbonate (slides 14-15)",
+"t": "**But this proton needs to bind to something. You're not going to excrete a naked proton into the urine.** If the proton just hangs around the apical membrane, you no longer have a good gradient to push more protons out, so you don't secrete more and you don't drive this reaction forward to reabsorb more bicarbonate. **You need something to grab onto the proton, and that is titratable acids and ammonia. By grabbing onto the proton, you excrete it, you allow the reaction to go forward, and thus you generate new bicarbonate that enters the circulation.** Titratable acids are filtered across the glomerular filtration barrier, so they come from the circulation. **Ammonia is generated and secreted by the nephron.**"
+},
+{
+"h": "Collecting duct: generating new bicarbonate (slides 14-15)",
+"t": "**After reacting with titratable acids and ammonia, the proton is excreted, and one new bicarbonate is gained, not recycled. The bicarbonate did not come from the filtrate; it came from within the cell. That's why we call it a new molecule of bicarbonate. Meanwhile, the proton was lost.** **A big catch is that in the collecting duct there's not much carbonic anhydrase.** It isn't needed there anyway: most carbonic anhydrase helps with bicarbonate reabsorption in the proximal tubule, most bicarbonate is reabsorbed early in the nephron, and there's no need in the collecting duct to reabsorb massive amounts of bicarbonate."
+},
+{
+"h": "Titratable acids (slide 16)",
+"t": "**Titratable acids are simply the conjugate bases of non-volatile fixed acids.** Our body is constantly producing phosphoric acid and sulfuric acid; there are also urate, citrate, uric acid and others. **The main one is phosphoric acid.** As soon as bicarbonate buffers the proton from these acids, the acid becomes a conjugate base. Our kidneys filter it, and now a conjugate base is going through the tubular lumen that can bind other protons, and we excrete them. **Titratable acids are mainly filtered, but they can also be secreted and reabsorbed in different parts of the nephron. During acidosis, and this is important that you understand, the reabsorption of these titratable acids is decreased so that they remain in the nephron filtrate to react with and excrete more protons.**"
+},
+{
+"h": "Titratable acids (slide 16)",
+"t": "Why call them titratable acids? It's how we measure them: by the amount of sodium hydroxide that must be added to a 24-hour urine collection to titrate the urine back to a pH of 7.4. **You don't have to know that; it's just an explanation of why we call them titratable acids.** **During acidosis, titratable acid excretion increases, for two reasons: the kidney keeps them in the lumen by reducing their reabsorption, particularly phosphate, and if fixed acids increase in the circulation, the kidneys filter more of them.**"
+},
+{
+"h": "Ammonia synthesis in the proximal tubule (slide 17)",
+"t": "How about ammonia? **This is the big one.** Where does it come from and how is it tied to bicarbonate generation? **Ammonia generation occurs in the proximal tubule, and you definitely need to know this.** **Our liver produces glutamine, which enters the circulation. Glutamine can enter the proximal tubule cells either from the filtrate, because it gets filtered, or directly from the blood, via transporters; the bulk of it comes from the blood,** about 20% from the filtrate. **Inside the cell it goes to the mitochondria, where the enzyme glutaminase breaks it down into alpha-ketoglutarate and two molecules of ammonium.** NH₃ is ammonia; NH₄⁺ is the ammonium ion. **The alpha-ketoglutarate goes through gluconeogenesis and produces two molecules of bicarbonate, which get reabsorbed along with sodium. So you have two new molecules of bicarbonate.** Glutamine gets broken down and you get bicarbonate."
+},
+{
+"h": "Ammonia synthesis in the proximal tubule (slide 17)",
+"t": "**The ammonium can re-enter the filtrate: as NH₄⁺ it enters in exchange for sodium; as NH₃, a gas, it diffuses across the membrane without a transporter, and then it can pick up a proton somewhere in the lumen and you excrete that proton,** maybe in the proximal tubule, maybe later in the collecting duct. **But the big thing is that this process has generated new bicarbonate. During acidosis, you better believe this process is hyped up: the kidney really increases generation of ammonia and thus bicarbonate.** **A good clue: if you want to know whether someone's kidneys have increased bicarbonate production, look at how much ammonium is in the urine.**"
+},
+{
+"h": "Anion gap: the concept (slides 18-22)",
+"t": "**We have another tool to help diagnose an acid-base disorder, more specifically metabolic acidosis. We can calculate the anion gap for any acidotic or alkalotic disturbance, but it's really useful for metabolic acidosis. It's a diagnostic tool.** It works on the concept that **the plasma remains neutral: the cations in our plasma equal the anions.** Cations are positively charged ions, anions negatively charged, and the anion gap measures changes in cations and anions."
+},
+{
+"h": "Anion gap: the concept (slides 18-22)",
+"t": "**We take the concentration of sodium in the serum and subtract from it the combined concentrations of bicarbonate and chloride.** Plug in normal values: sodium 140, bicarbonate 24, chloride 104. **Do the math and you come up with an anion gap of 12 mEq/L. That is a normal anion gap, with a normal range of 8 to 16. If you see an anion gap anywhere between 8 and 16, that's a normal anion gap.**"
+},
+{
+"h": "Anion gap: the concept (slides 18-22)",
+"t": "But if the plasma remains neutral, why doesn't this equation equal zero? **The anion gap reflects changes in cations versus anions, both measured and unmeasured; that's the catch. For cations we measure sodium, and sodium is a good representation of the total pool of cations in our plasma. For anions we measure bicarbonate and chloride, and while they make up a good bulk of the total anions, there are still other anions that add significantly to the total anion pool. Those unmeasured anions are why we have an anion gap, and why it is normally 12 mEq/L.** It's a good diagnostic tool **because different causes of acidosis affect the anion gap differently: some causes leave a normal anion gap, others increase it.**"
+},
+{
+"h": "Anion gap: the concept (slides 18-22)",
+"t": "**Fixed acids are considered unmeasured anions, because when they lose a proton you have their conjugate base.** Say some metabolic acidosis event increases fixed acids. Our unmeasured anions go up. Who's buffering them? Our first line of defense, bicarbonate, **so as bicarbonate buffers those fixed acids, the bicarbonate level goes down while the unmeasured anions, the fixed acids, go up, and the anion gap changes.**"
+},
+{
+"h": "Anion gap example: diabetic ketoacidosis (slide 23)",
+"t": "**Type 1 diabetes mellitus causes metabolic acidosis; someone with diabetes has to worry about diabetic ketoacidosis. Diabetes causes an increase in keto acids, which are fixed acids.** When cells can't utilize glucose for energy, they metabolize fatty acids, triglycerides and adipose tissue, and the byproduct of breaking down those lipids is keto acids. This is untreated diabetes mellitus, with no insulin to get glucose into the cells. **Bicarbonate starts buffering the increased keto acids, which drives down the bicarbonate level.** Say it goes from a normal 24 down to 10, with sodium and chloride unchanged. **Do the calculation and the anion gap has gone up to 26. That's a big clue: someone has metabolic acidosis with an increased anion gap.**"
+},
+{
+"h": "Causes of metabolic acidosis by anion gap (slide 24)",
+"t": "**The type of change in the anion gap can identify the underlying condition causing the metabolic acidosis.** **With a high anion gap, fixed acids went up for some reason and drove down bicarbonate. Potential causes are generation of lactic acid (anaerobic respiration), diabetes mellitus, poisoning, and chronic renal failure.** Poisoning could be any kind: methanol, drinking too much alcohol, ethylene glycol; a lot falls in this category. **In chronic renal failure, if filtration is impaired and the kidneys can't filter and get rid of fixed acids, they increase, drive down bicarbonate and give a high anion gap.**"
+},
+{
+"h": "Causes of metabolic acidosis by anion gap (slide 24)",
+"t": "**With a normal anion gap metabolic acidosis, something is reducing bicarbonate levels, not fixed acids: we're losing it, for example in the stool. With severe diarrhea, like Mr. Krank, we lose a lot of bicarbonate in the stool. Or the kidneys can't make bicarbonate,** can't undergo ammoniagenesis, and suddenly there's a deficit of bicarbonate, **and that allows fixed acids to go up. It's not that fixed acids drove down bicarbonate; a deficit in bicarbonate allowed fixed acids to go up.** Why is the anion gap normal? **The body tries to maintain electrical neutrality, so with a deficit of negatively charged bicarbonate it hangs on to other anions, chloride being the main one. The kidneys and the intestines compensate for the loss of bicarbonate by increasing chloride reabsorption. This leads to hyperchloremic acidosis: bicarbonate goes down, chloride goes abnormally up, and when you do the math you have a normal anion gap.** **So if you see acidosis with a normal anion gap, think severe diarrhea or renal tubular dysfunction:** something's wrong with the tubules, maybe the proximal tubule, which can't generate, recycle or reabsorb bicarbonate."
+},
+{
+"h": "Causes of metabolic acidosis by anion gap (slide 24)",
+"t": "**What about a low anion gap? We usually don't use a low anion gap to diagnose metabolic acidosis, but we can use it to see if there's a reduction in total plasma proteins. That's because albumin, our most abundant plasma protein, is negatively charged.** We lose albumin with severe bleeding; with liver cirrhosis, since the liver generates albumin; or with nephrotic syndrome, kidney disease in which the glomerular filtration barrier is impaired so proteins leak across into the urine and plasma albumin goes down. **Having lost the negative charge of albumin, our body starts to retain other negatively charged ions such as chloride.** **On the exam I might ask you when you would use a low anion gap: not so much for metabolic acidosis, but to see if someone has lost plasma proteins. So don't ignore it.**"
+},
+{
+"h": "Mary's case answered (slides 25-32)",
+"t": "Back to Mary: nine years old, confusion and weakness for a couple of days, fruity breath, blood glucose skyrocketed to 400 mg/dL, blood pH 7.25, definitely acidotic. **What led to her acidosis? Metabolism of adipose tissue and fatty acids; metabolizing these lipids produces keto acids, which are fixed acids that lower the plasma pH. This is DKA, diabetic ketoacidosis, very common during uncontrolled type 1 diabetes.** It can occur in type 2 with insulin resistance, but it's less common, because there's usually just enough insulin to get glucose into the cells. **The systems defending against her acidosis are the plasma buffers, the lungs and the kidneys.**"
+},
+{
+"h": "Mary's case answered (slides 25-32)",
+"t": "**What is her body doing to correct it? Plasma buffers neutralize the protons generated from the keto acids. The lungs increase the respiratory rate. The cause of her acidosis was an increase in fixed, non-volatile acids, but by blowing off more CO₂ you reduce the body's overall acid load. CO₂ wasn't the initial problem, but blowing it off helps the situation. That's compensation.** **The kidneys: proton secretion and excretion go up. Bicarbonate reabsorption goes up; the kidneys retain as much bicarbonate as they possibly can. Ammonium synthesis, coupled to bicarbonate generation, definitely goes up. Titratable acid excretion, also associated with generating new bicarbonate, goes up.**"
+},
+{
+"h": "Mary's case answered (slides 25-32)",
+"t": "**In her blood: pH down. Bicarbonate down, because the increased keto acids chew away at serum bicarbonate. CO₂ down, because her lungs are compensating by blowing off more CO₂.** **In her urine: pH down, because the kidneys secrete the extra protons and don't let bicarbonate spill into the urine. Bicarbonate down, because the kidneys make sure none escapes into the urine; we really need it to combat acidosis. Ammonium up, because the kidneys are generating more bicarbonate, and titratable acids up as well.** **Her anion gap would be increased, due to the increase in fixed acids and reduced plasma bicarbonate, and that helps identify the cause of her metabolic acidosis, in this case diabetic ketoacidosis.** That wraps up this lecture."
+},
+{
+"h": "Lecture 8: normal values again (slides 33-35)",
+"t": "Now we go over the cases, which highlight what we talked about in the first hour, with some new stuff. These six cases were actual cases at Westchester Medical Center. **Know these values. Normal pH is 7.4, with a range of 7.35 to 7.45; CO₂ normal is 40 mm Hg; bicarbonate normal is 24 mEq/L. You don't have to know so much about the ranges for CO₂ and bicarbonate; know those target numbers, and know this reaction: CO₂ reacts with water to form carbonic acid, which dissociates into a proton and bicarbonate.** You'll need this for the cases and the exam. Below 7.35 is acidosis, above 7.45 is alkalosis, and the body cannot tolerate extreme changes; down below 7 or up around 8 you're in pretty bad shape."
+},
+{
+"h": "Metabolic versus respiratory, and compensation (slides 36-38)",
+"t": "**Acidosis and alkalosis are categorized into two main categories based on cause. If the pH change is due to an imbalance in bicarbonate, it's called metabolic acidosis or alkalosis. If the pH change is due to a CO₂ imbalance (CO₂ is our acid), it's called respiratory acidosis or alkalosis.** **Below 7.35: if it's due to not enough bicarbonate, not enough base, it's metabolic acidosis; if it's due to too much CO₂, too much acid, it's respiratory acidosis. Above 7.45: too much bicarbonate is metabolic alkalosis; not enough CO₂ is respiratory alkalosis.** Those are the four main categories."
+},
+{
+"h": "Metabolic versus respiratory, and compensation (slides 36-38)",
+"t": "**Anytime there's an acidotic or alkalotic disturbance, the body responds to that primary disturbance with a compensatory response, its attempt to correct the pH problem.** The compensatory organ systems are the lungs and the kidneys, along with the plasma buffers. **If the primary disturbance is CO₂ retention or depletion in the lungs, the complementary organ system, the kidneys, responds by generating or consuming bicarbonate to counter it. If we have metabolic acidosis or alkalosis, the problem is too much or not enough bicarbonate, and the lungs compensate by altering ventilation, manipulating CO₂ levels.** The body manipulates either CO₂ or bicarbonate to fix the imbalance."
+},
+{
+"h": "Metabolic versus respiratory, and compensation (slides 36-38)",
+"t": "**Timing of acid-base defenses: on the x-axis is hours, on the y-axis completion of each process. The plasma buffers, our first line of defense, start immediately and complete within a few hours. The respiratory response takes a little longer to complete. The kidneys take even longer, a day up to two days, to really adjust how they handle protons and base. But don't let this fool you: all of these start very rapidly after the initial disruption.** The lungs adjust respiratory rate quickly too; it just takes longer to complete the process, and the kidneys take even longer even though they engage very early on."
+},
+{
+"h": "The flow chart (slide 39)",
+"t": "**Memorize this flow chart for the exam.** It looks like a lot at first, but using it in the cases you'll realize it's not too bad, and it really simplifies making a diagnosis. **First look at the person's pH. If it's below 7.35, they're acidotic, and then you determine whether it's metabolic or respiratory by looking at bicarbonate. If bicarbonate is below 24 mEq/L, they have metabolic acidosis, and we'd expect the complementary organ system, the lungs, to increase respiration and blow off extra CO₂. If they're acidotic but bicarbonate is not below 24, look at CO₂: it should be above 40, and they have respiratory acidosis, too much CO₂, and the kidneys compensate by hanging on to more bicarbonate.**"
+},
+{
+"h": "The flow chart (slide 39)",
+"t": "**If the pH is above 7.45, they're alkalotic. Again look first at bicarbonate. If it's above 24, they have metabolic alkalosis, and the lungs compensate by slowing the respiratory rate and hanging on to more CO₂: too much base, so the lungs hang on to more acid. If bicarbonate doesn't fit, look at CO₂: if it's below 40, that's the problem, respiratory alkalosis, and the kidneys try to fix it by getting rid of more bicarbonate.** In any of these you have one or the other, and then you automatically should have compensation. **There are extreme cases with mixed disturbances; don't worry about those, they're rare and incredibly hard to diagnose.** If you have a primary disturbance, you get this compensation, and the numbers should line up."
+},
+{
+"h": "The star diagram, acute and chronic (slides 40-41)",
+"t": "**The star diagram: you don't need to memorize this,** because you have the flow chart, but we'll use it as a tool. Across the x-axis is arterial blood pH (normal 7.4), up the y-axis bicarbonate (normal 24), and the diagonal lines are pCO₂ (normal 40). Everything left of 7.4 is acidosis, right is alkalosis, and it has six arms. **The metabolic acidosis arm extends left and down: not enough bicarbonate.** The two respiratory acidosis arms, chronic and acute, extend upward, representing higher CO₂. **With chronic, the condition has been going on longer, so the kidneys have had time to compensate; if there's too much CO₂ they increase bicarbonate, so that arm sits at higher bicarbonate, while in acute the kidneys have not had time.** The metabolic alkalosis arm extends up: too much bicarbonate. The respiratory alkalosis arms extend down, representing CO₂ below 40; in acute the kidneys haven't had time, so bicarbonate is still fairly normal, and in chronic they've had time and kick off more bicarbonate."
+},
+{
+"h": "The star diagram, acute and chronic (slides 40-41)",
+"t": "**You'd expect the chronic respiratory alkalosis arm to go way down, but it stops around 12 mEq/L, because in the face of respiratory alkalosis the kidneys get rid of bicarbonate but don't want to completely deplete our bicarbonate pools. It's still our first line of defense, and the body is still constantly making acids, so we have to keep some bicarbonate around.** **So in chronic respiratory acidosis bicarbonate can be higher than in acute, in chronic respiratory alkalosis lower than in acute, and in either chronic case the pH can have returned closer to normal because the kidneys have had time to compensate.**"
+},
+{
+"h": "Order of evaluation and urine pH (slides 42-44)",
+"t": "The order of evaluation: is it acidosis or alkalosis? Is it respiratory or metabolic? If respiratory, acute or chronic: **you don't need to do that; we'll skip number three.** **If it's metabolic acidosis, we have another diagnostic tool, the anion gap: normal is 12 plus or minus 4, so 8 to 16.**"
+},
+{
+"h": "Order of evaluation and urine pH (slides 42-44)",
+"t": "**Urine pH is another tool. Unlike serum pH, which is tight around 7.4, urine pH has a big range, from about 4.5 up to 8 or 9. A normal urine pH is around 6.0 to 7.0, a little more acidic than our plasma.** It's useful because it tells us what the kidneys are doing. **In the face of acidosis, if the kidneys are functioning like they should, the urine should be more acidic; if we're alkalotic and the kidneys are working, the urine should be more alkaline.** No particular number: in acidosis with working kidneys you'd see something like 5.5 or 6.0, definitely not higher than 7. Even without precise values, it's a clue to whether the kidneys are functioning like they should."
+},
+{
+"h": "Case 1: shock (slides 45-49)",
+"t": "Keep the flow chart up and make the diagnosis as we go. **Case 1: a patient brought into the emergency room in profound shock secondary to trauma and blood loss.** Arterial blood gases, ABGs: **pH 7.0, CO₂ 20, O₂ 108, bicarbonate 5.0.** pH 7.0 is below 7.35, so acidotic. Bicarbonate 5.0 is below 24, so the cause is not enough bicarbonate: metabolic acidosis. **We'd expect the lungs to fix the problem: respiratory rate up, CO₂ below 40, and it is, at 20. Metabolic acidosis with respiratory compensation.** Plugged into the star diagram it confirms metabolic acidosis, and at a pH of 7.0 this person is in pretty bad shape."
+},
+{
+"h": "Case 1: shock (slides 45-49)",
+"t": "**Further studies showed an increased anion gap, exceeding 16 mEq/L, with normal BUN, creatinine and blood sugar.** **The increased anion gap tells us fixed acids were increased; that's the culprit driving down bicarbonate.** Which fixed acids were abnormally high: phosphoric, sulfuric, keto or lactic acid? **Cross off keto acids first: blood sugar is normal, so there's nothing to suggest uncontrolled diabetes mellitus.** **Our body constantly makes phosphoric and sulfuric acid through metabolism and the kidneys excrete them, but BUN and creatinine, the two markers we use to assess kidney function, are normal, so the kidneys are getting rid of these fixed acids.** They'd also rise with a problem in protein metabolism or an outrageously high protein diet, but nothing suggests that. **That leaves lactic acid as the answer.**"
+},
+{
+"h": "Case 1: shock (slides 45-49)",
+"t": "**What caused it? Significant blood loss led to hypovolemic shock.** Like Sebastian Bellin, in the airport terminal bombing in Brussels, who lost 50% of his blood and definitely had metabolic acidosis. **He lost all that blood, blood pressure went down, and he had underperfusion of peripheral tissue beds. Those tissue beds can't do aerobic respiration, so they undergo anaerobic respiration and generate lactic acid. Any time you have significant underperfusion, you have lactic acid generation.** So case 1: lactic acid generation because of volume depletion, anaerobic respiration."
+},
+{
+"h": "Case 2: vomiting (slides 50-54)",
+"t": "**Case 2: a patient unknown to you, ABG pH 7.5, CO₂ 48, O₂ 85, bicarbonate 36.2.** pH 7.5, alkalotic. Bicarbonate is elevated at 36.2, so that's the problem: too much bicarbonate. **Since they're alkalotic, the lungs put the brakes on respiration to retain more CO₂, so CO₂ should be above 40, and it is at 48. Metabolic alkalosis with respiratory compensation.**"
+},
+{
+"h": "Case 2: vomiting (slides 50-54)",
+"t": "Most likely the patient has: chronic pulmonary disease with CO₂ retention, uncontrolled diabetes mellitus, hyperventilation from a central nervous system lesion, or pyloric obstruction with vomiting for several days? Don't worry about the pyloric obstruction; look at the vomiting. **Chronic pulmonary disease with CO₂ retention is respiratory, and retaining acid would be respiratory acidosis, the complete opposite. Uncontrolled diabetes leads to keto acids and metabolic acidosis, no. Hyperventilation from a CNS lesion blows off CO₂: alkalosis, but respiratory, not metabolic.** **Vomiting for several days is the answer. The stomach is very acidic, so with several days of vomiting you lose an enormous amount of protons, along with chloride. You don't lose bicarbonate in the vomit; you lose protons, so bicarbonate starts increasing because there are fewer protons to buffer, and you develop metabolic alkalosis.** **Vomiting loses protons; severe diarrhea loses bicarbonate in the stool, so they have opposite effects.** Losing a lot of chloride, this person can also become hypochloremic."
+},
+{
+"h": "Case 2: vomiting (slides 50-54)",
+"t": "**What would plasma aldosterone and ADH be? They've been vomiting four or five days and probably can't hold down much, so it's reasonable to say they're volume contracted, and their ADH and aldosterone would be up, to conserve as much water as possible; water goes hand in hand with sodium reabsorption.** Vomiting leads to volume depletion, isosmotic volume contraction, which triggers increased aldosterone and ADH release. Back on our flow chart, the drop in blood pressure triggers TGF, the baroreceptors detect the decrease in plasma volume, angiotensin II and aldosterone go up, and ADH release goes up. Think about the renal physiology going on too, not just the acid-base."
+},
+{
+"h": "Volume contraction: acidosis or alkalosis? (slides 55-60)",
+"t": "But wait: case 1 was bleeding out and volume contracted, and had metabolic acidosis; this person is volume contracted and has alkalosis. **So can volume contraction cause both acidosis and alkalosis? Yes, absolutely.** **Severe hemorrhaging, like case 1, causes acidosis, because tissue hypoxia increases lactic acid generation, a fixed acid.** **Vomiting leads to alkalosis because of the loss of protons in the vomit.** **Mr. Krank, with severe diarrhea for five days, loses a lot of bicarbonate in the stool, which leads to acidosis;** over time he's also volume contracted with some lactic acid generation, so he's definitely acidotic. **Severe volume depletion or dehydration leads to acidosis too, because underperfusion of peripheral tissue beds turns on anaerobic respiration and lactic acid generation.** **But mild volume depletion or dehydration can lead to alkalosis.**"
+},
+{
+"h": "Volume contraction: acidosis or alkalosis? (slides 55-60)",
+"t": "Why? **With any volume contraction the kidneys respond the same way: they increase water reabsorption through ADH and sodium reabsorption through aldosterone. Decreased plasma volume upregulates angiotensin II, through TGF and the sympathetic nervous system, which triggers the adrenal gland to increase aldosterone. These increase sodium reabsorption in the kidneys by mechanisms that also produce what we call the alkalotic effect: increased proton excretion and bicarbonate reabsorption, which raise pH.** **You don't need to memorize the mechanism,** but it goes with the transporters we covered: **angiotensin II in the proximal tubule increases the sodium-hydrogen exchanger, kicking off more protons and increasing bicarbonate reabsorption, and aldosterone in the collecting duct increases proton excretion and bicarbonate reabsorption. Coupled together, they drive up pH, and this is always happening when you have volume contraction.**"
+},
+{
+"h": "Volume contraction: acidosis or alkalosis? (slides 55-60)",
+"t": "**Then why do you get acidosis? It's a balancing effect, a seesaw. If the other factors, too much lactic acid generation or too much bicarbonate loss, outweigh the alkalotic effect, the person becomes acidotic. With mild volume contraction you're not generating much lactic acid, so the alkalotic effect outweighs any acidotic effect.** **Rigorous exercise without volume contraction leads to acidosis, from lactic acid generated by anaerobic respiration.** Remember Rick the runner from the fluid regulation lecture, who ran a marathon on a hot day, didn't hydrate appropriately, and became volume contracted. **He was probably initially acidotic from lactic acid buildup during rigorous exercise, but after the lactic acid dissipated, assuming no impaired tissue perfusion, he probably became alkalotic because of the alkalotic effect of volume contraction.** Depending on when you measured his pH, he could have been all over the place."
+},
+{
+"h": "Volume contraction: acidosis or alkalosis? (slides 55-60)",
+"t": "**Urine pH: if the kidneys are functioning normally, during acidosis urine pH should be low, because they acidify the urine to help correct the condition. During alkalosis they get rid of more bicarbonate, stop generating bicarbonate and hang on to protons, making urine pH higher. An exception is alkalosis caused by volume contraction,** where the volume contraction response acidifies the urine."
+},
+{
+"h": "Volume contraction: acidosis or alkalosis? (slides 55-60)",
+"t": "**Back to case 2: what electrolyte solution should we give? Vomiting causes isosmotic volume contraction, so the rule of thumb is to give back what they lost: an isotonic solution. Once the vomiting stops and you replace the fluid and electrolytes, the person's acid-base status should return to normal.**"
+},
+{
+"h": "Case 3: COPD (slides 61-65)",
+"t": "**Case 3: ABG pH 7.32, CO₂ 63, O₂ 53, bicarbonate 31.9.** pH 7.32, definitely acidosis. Is bicarbonate below 24? No, it's above. So look at CO₂: 63, which fits. **The cause is too much CO₂, and that explains why bicarbonate is elevated: the kidneys are generating and hanging on to more bicarbonate to combat the overload of volatile acid. Respiratory acidosis.** On the star diagram it falls in the arm of chronic respiratory acidosis, which makes sense because bicarbonate has risen from 24 to about 32; the kidneys have had some time to start correcting it."
+},
+{
+"h": "Case 3: COPD (slides 61-65)",
+"t": "Possible causes: a CNS lesion producing hyperventilation, loss of acidic gastric fluid, uncontrolled diabetes mellitus, or alveolar hypoventilation secondary to COPD, chronic obstructive pulmonary disease, with air trapping. **Start associating these primary causes with whether it's metabolic or respiratory acidosis or alkalosis: breathing too much or not enough, vomiting, diabetes, diarrhea. Those are the main ones.** **Hyperventilating blows off too much CO₂: respiratory, but alkalosis. Vomiting loses protons, a bicarbonate imbalance, metabolic alkalosis, plus the alkalotic effect of volume contraction. Uncontrolled diabetes gives keto acids and metabolic acidosis; this person is acidotic, but due to CO₂, not bicarbonate. That leaves alveolar hypoventilation due to COPD: any pulmonary disease that prevents CO₂ from being blown off results in respiratory acidosis.** Look at the O₂ too: normal is around 90 to 100 mm Hg, and 53 is definitely hypoxemic, so something is very wrong with the lungs. **Rational therapy: fix the pulmonary problem with some kind of artificial respiration, increase the respiratory rate and get oxygen into them.**"
+},
+{
+"h": "Case 4: ventilator set too high (slides 66-70)",
+"t": "**Case 4: a patient in the intensive care unit, ABG pH 7.5, CO₂ 30, O₂ 260, bicarbonate 22.6.** pH 7.5, alkalosis. For metabolic, bicarbonate would have to be over 24; it's 22.6. **CO₂ is below 40, so respiratory alkalosis: not enough volatile acid. The kidneys compensate by getting rid of bicarbonate. It's below 24, but not much below, so it's probably acute; the kidneys haven't had enough time to really push bicarbonate down.** Respiratory alkalosis with metabolic compensation."
+},
+{
+"h": "Case 4: ventilator set too high (slides 66-70)",
+"t": "Most likely you'd find this patient to have: a blood sugar over 300 mg/dL with beta-hydroxybutyrate over 2.0 (that's what's measured clinically for ketones), obvious pulmonary emphysema, a CNS lesion producing hyperventilation, or a respirator providing 40% O₂, a 600 mL tidal volume and 25 breaths per minute. **The high blood sugar and ketones mean diabetic ketoacidosis, metabolic acidosis, so cross it off. Emphysema, where you can't blow off CO₂, would be respiratory acidosis.** **Hyperventilation from a CNS lesion could cause respiratory alkalosis, but O₂ is 260, abnormally high. The best you can do by hyperventilating is get O₂ up to about 130 mm Hg, so there's no way on earth to have this unless they're on a ventilator. That's the clue.** Atmospheric oxygen is about 21%; this respirator gives 40%. Normal tidal volume is around 500 mL, and normal respiratory rate around 12 to 16, so **25 breaths per minute is the big one for blowing off CO₂. The respirator is set too high, the high alveolar ventilation blows off too much CO₂, and that causes respiratory alkalosis.** **How do you fix it? Don't overthink it: adjust the respirator back down and slow the respiratory rate.**"
+},
+{
+"h": "Case 5: chronic kidney disease (slides 71-75)",
+"t": "**Case 5: a patient with chronic glomerulonephritis, bilaterally contracted kidneys and a serum creatinine of 6.8.** Glomerulonephritis is inflammation of the glomerulus, which affects filtration. Bilaterally contracted kidneys means the chronic kidney disease has gone on long enough that the kidneys are shrinking. **Normal serum creatinine is 0.6 to 1.2 mg/dL, so 6.8 is an enormous jump: the kidneys are not functioning like they should, GFR is really low.** **ABG pH 7.30, CO₂ 30, O₂ 102, bicarbonate 11.9.** pH 7.3, acidotic. Bicarbonate below 24, so metabolic acidosis; we'd expect the lungs to compensate by increasing respiratory rate, CO₂ below 40, and it's 30. **Metabolic acidosis with respiratory compensation.**"
+},
+{
+"h": "Case 5: chronic kidney disease (slides 71-75)",
+"t": "**If this patient has impaired function in, say, 90% of his nephrons, what is occurring in those damaged nephrons? Impaired proton secretion, impaired ammonium generation (coupled to bicarbonate generation), impaired reabsorption and generation of bicarbonate, or impaired filtering of fixed acids? All of them. Damaged nephrons have impaired ability to secrete protons, generate ammonia and thus bicarbonate, and recycle bicarbonate, and as GFR declines, indicated by the high serum creatinine, fixed acids are not adequately filtered and removed.** These are signs of end-stage renal disease."
+},
+{
+"h": "Case 5: chronic kidney disease (slides 71-75)",
+"t": "**Would his anion gap be increased? Assume chloride is normal. If the anion gap were normal, we'd expect chloride to be elevated; with chloride normal, the anion gap is increased: fixed acids are increased, driving down bicarbonate.** **Which fixed acids, the unmeasured anions, are increased? All of them, anything our body makes, especially phosphoric and sulfuric acid, because the kidneys can't filter and remove them.** Someone with significant kidney disease can't remove fixed acids, can't generate or recycle bicarbonate and can't excrete hydrogen, and that leads to metabolic acidosis."
+},
+{
+"h": "Case 6: renal tubular acidosis (slides 76-82)",
+"t": "**Case 6: a child with serum creatinine of 0.6, in the normal range, but aminoaciduria and renal glycosuria: amino acids and glucose in the urine, which you shouldn't have. ABG pH 7.30, CO₂ 29, O₂ 104, bicarbonate 13.8.** pH 7.3, acidosis; bicarbonate below 24, metabolic; the lungs compensate, CO₂ below 40 at 29. **Metabolic acidosis with respiratory compensation. Anytime someone has a kidney issue, be thinking about metabolic acidosis, because the kidneys can't do what they normally do.**"
+},
+{
+"h": "Case 6: renal tubular acidosis (slides 76-82)",
+"t": "**The urine pH was 7.0. That's a high urine pH for acidosis.** Serum sodium 139, potassium 3.9, chloride 116, BUN 15, creatinine 0.6. **Did the patient have an excessively high concentration of undetermined anions? That's a fancy way of asking whether the anion gap was elevated. Plug in sodium, bicarbonate and chloride: 139 minus 13.8 plus 116 is about 9. It's normal.** **So fixed acids might be elevated, but they're not the initial primary disturbance. Something is causing not enough bicarbonate, and that allows fixed acids to increase. With an elevated anion gap it's the other way around: high fixed acids drive down bicarbonate.** **For a normal anion gap the potential causes are diarrhea, because we lose bicarbonate, and renal tubular dysfunction.** Nothing here says diarrhea."
+},
+{
+"h": "Case 6: renal tubular acidosis (slides 76-82)",
+"t": "**Serum creatinine looks normal, so GFR looks okay and the glomerular filtration barrier is fine. But look at the impaired reabsorption of amino acids and glucose.** Glycosuria alone might suggest diabetes, but with amino acids it paints a different picture: **glucose and amino acids get filtered and completely reabsorbed in the proximal tubule, so this tells us there's proximal tubular dysfunction, impaired reabsorbing and secreting. That includes proton secretion, bicarbonate reabsorption and generation, and ammonium synthesis, so insufficient bicarbonate is added to the blood to maintain a normal pH. That's the cause of the metabolic acidosis.** **The urine pH is another clue: with metabolic acidosis and kidneys doing what they should, the urine should be much more acidic. A urine pH of 7.0 is way too high, because the kidneys are not secreting protons, which would drive pH down, and they're not reabsorbing bicarbonate, so filtered bicarbonate ends up in the urine and drives pH up.** **So we're thinking renal tubular acidosis, tubular dysfunction.** With different renal diseases, sometimes filtration is affected and sometimes filtration is fine and it's a tubular disease. **There are four types of renal tubular acidosis, and Fanconi syndrome is an example; you don't need to know those. Just recognize that the tubules are not functioning like they should.**"
+},
+{
+"h": "Summary and what to expect on the exam (slide 83)",
+"t": "**To summarize: case 1, hypovolemic shock, metabolic acidosis from lactic acid generation. Case 2, vomiting, loss of stomach acid, metabolic alkalosis. The two pulmonary problems: COPD, couldn't blow off CO₂, respiratory acidosis; the respirator set too high, blowing off too much CO₂, respiratory alkalosis. The two kidney diseases led to metabolic acidosis, because the kidneys couldn't do what they should.**"
+},
+{
+"h": "Summary and what to expect on the exam (slide 83)",
+"t": "**You're going to have questions on the exam about acid-base regulation and acid-base cases similar to these. Be able to work them back and forth: if I give you pH, bicarbonate and CO₂, tell me whether it's metabolic or respiratory acidosis or alkalosis, and predict the cause: vomiting, a pulmonary issue (breathing too much or not enough), severe diarrhea, kidney injury, or diabetes. Conversely, work it backwards: if I say this person has diabetic ketoacidosis, tell me what you'd expect the pH, bicarbonate and CO₂ to be. And understand the regulatory mechanisms, for example what you'd expect in the urine in metabolic acidosis with kidney disease.** That wraps up my renal section."
+}
+]
+}

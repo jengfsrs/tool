@@ -1,0 +1,185 @@
+{
+"lecture": "Lymphatic System I and II (Lab)",
+"paras": [
+{
+"h": "Lab manual: objectives (p 53)",
+"t": "Compare and contrast structural features of spleen, lymph node, unencapsulated lymphoid tissue, and thymus, describing their microscopic organization and functions and the flow of blood and lymph through each. Be able to identify lymphoid tissue and organs.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 53)",
+"t": "Describe unique features and the organization and function of stromal and parenchyma components of lymphoid tissue. Identify aggregates of lymphocytes and connective tissue components related to function.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 53)",
+"t": "Explain the spatial distribution of lymphocytes and antigen presenting cells in the spleen, lymph node, and unencapsulated lymphoid tissue and their role for generating an immune response.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 53)",
+"t": "Identify reticular and plasma cells. Discuss the ultrastructural features of these cells.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 53)",
+"t": "Describe T cell development.",
+"li": true
+},
+{
+"h": "Lab manual: #27 Thymus (p 53)",
+"t": "The thymus is covered with a thin capsule and connective tissue extensions, septa, separate each lobe into lobules. Epithelial reticular cells are present in the cortex as a stromal component but are obscured by the densely packed lymphocytes. The cortical region is densely packed with lymphocytes (thymocytes) but is not segregated into nodules."
+},
+{
+"h": "Lab manual: #27 Thymus (p 53)",
+"t": "The medulla is light-staining because of lower density of lymphocytes and forms a continuous core throughout the lobules. Very euchromatic large nuclei of epithelial reticular cells can be demarcated in the medulla. Thymic corpuscles (Hassall's corpuscles) appear as concentrically arranged eosinophilic material and are distinctive features of the medulla."
+},
+{
+"h": "Lab manual: #27 Thymus (p 53)",
+"t": "The thymus regresses at the time of puberty. While the lymphatic tissue becomes reduced, adipose tissue accumulates within the organ."
+},
+{
+"h": "Lab manual: unencapsulated lymphoid tissue, #49 colon, #22 lingual tonsil, #23 ileum (p 54)",
+"t": "#49 Colon: Non-encapsulated aggregations of lymphocytes are present as spherical nodules within the loose connective tissue of the respiratory and digestive tracts. Find these areas on this slide."
+},
+{
+"h": "Lab manual: unencapsulated lymphoid tissue, #49 colon, #22 lingual tonsil, #23 ileum (p 54)",
+"t": "#22 Lingual tonsils: Several lymphatic nodules are located beneath the surface epithelium at the root of the tongue. The overlying epithelium invaginates into the lymphatic tissue and forms crypts. Look for lymphocytes found in the epithelium (intraepithelial lymphocytes). They are an ingredient of salivary corpuscles observed in smears of saliva."
+},
+{
+"h": "Lab manual: unencapsulated lymphoid tissue, #49 colon, #22 lingual tonsil, #23 ileum (p 54)",
+"t": "#23 Ileum: Several lymphatic nodules (Peyer's patches) extend from a dome at the lumen to a base in the submucosa. The dome epithelium of a nodule should be examined along with a villus epithelium in the same field at high magnification. Goblet cells are usually absent in the dome epithelium. There are far more of intraepithelial lymphocytes in the dome epithelium compared to villus epithelium."
+},
+{
+"h": "Lab manual: #24 Lymph node (p 55)",
+"t": "Lymph nodes are encapsulated with dense irregular connective tissue that extends as trabeculae throughout the lymphatic tissue. Aggregations of lymphatic nodules are in the outer cortex. In the central portion, the medulla, the lymphocytes are not organized into nodules but form medullary cords consisting of reticular cells and lymphoid cells."
+},
+{
+"h": "Lab manual: #24 Lymph node (p 55)",
+"t": "Reticular cells are identifiable with large euchromatic nucleus and branched eosinophilic cytoplasm. Postcapillary venules are present in the deep cortex. Can you find venules with high endothelium?"
+},
+{
+"h": "Lab manual: #24 Lymph node (p 55)",
+"t": "Examine the dense lymphatic tissue of the cortex. Some will be primary follicles with no germinal centers. Can you find a secondary follicle?"
+},
+{
+"h": "Lab manual: #24 Lymph node (p 55)",
+"t": "The loose lymphatic tissue associated with the capsule and trabeculae forms the sinuses through which the lymph percolates as it passes through the organ. Locate and examine the subcapsular (cortical) sinus. Medullary sinuses form a network of channels between the lymphatic tissues of the medullary cords. At high magnification, identify plasma cells and reticular cells."
+},
+{
+"h": "Lab manual: #26, #84, #25 Spleen (p 56)",
+"t": "#26 Spleen: The capsule and trabeculae are prominent features of the spleen. Lymphatic nodules (splenic nodules) are not restricted to certain areas and can be found throughout the organ. These splenic nodules are the white pulp. Are there any germinal centers? What does the presence of germinal centers indicate? Within white pulp, locate the eccentrically located central artery."
+},
+{
+"h": "Lab manual: #26, #84, #25 Spleen (p 56)",
+"t": "The red pulp occupies areas of the spleen between the splenic nodules. Within red pulp, cell aggregations, in the form of splenic cords (of Billroth), occur between blood-filled venous sinusoids."
+},
+{
+"h": "Lab manual: #26, #84, #25 Spleen (p 56)",
+"t": "#84 Spleen (rat): This spleen was perfused with fixative and as a result many of the vessels are empty. Venous sinusoids may be more evident in this preparation than in slide #26. What types of cells line the sinusoids?"
+},
+{
+"h": "Lab manual: #26, #84, #25 Spleen (p 56)",
+"t": "#25 Spleen: This section was stained for reticular fibers. They are found in the capsule, trabeculae and throughout the red pulp."
+},
+{
+"h": "Lab manual: study questions (p 57)",
+"t": "Indicate whether the defensive functions of the following cell types against microbes or tumor cells are specific or non-specific: neutrophils, B cells, macrophages, cytotoxic T cells.",
+"li": true
+},
+{
+"h": "Lab manual: study questions (p 57)",
+"t": "Name the lymphoid organ(s) with a supporting stroma that is: (A) a cytoreticulum of epithelial origin; a component of the barrier to blood-borne foreign particles; a matrix that 'educates' naive lymphocytes to reject transplants. (B) highly enriched in reticular fibers; function to expose foreign particles in body fluids to lymphocytes.",
+"li": true
+},
+{
+"h": "Lab manual: study questions (p 57)",
+"t": "(A) Name the cell type that samples antigens in a follicle-associated epithelium in mucosa associated lymphoid tissue. (B) Name the cell types that contribute components to secretory IgA (sIgA). What are their contributions?",
+"li": true
+},
+{
+"h": "Lab manual: study questions (p 57)",
+"t": "Which thymic component (thymocytes, macrophages, epithelial reticular cells, Hassall's corpuscles): (A) originate in bone marrow (B) are enriched in keratin (C) originate in a pharyngeal pouch (D) are enriched in lysosomes",
+"li": true
+},
+{
+"h": "Lab manual: study questions (p 57)",
+"t": "Nomenclature: epithelial reticular cells, cortex, medulla, thymocytes, Hassall's corpuscles, Peyer's patches, crypts, trabeculae, capsule, reticular cells, postcapillary venules, follicles, sinuses, plasma cells, subcapsular sinus, white pulp, red pulp, splenic cords, sinusoids."
+},
+{
+"h": "Lab presentation: thymus (images 1-2)",
+"t": "The thymus is covered with a thin capsule and connective tissue extensions, septa, separate each lobe into lobules. The cortical region is densely packed with lymphocytes (thymocytes) but is not segregated into nodules/follicles. The medulla is light staining because of lower density of lymphocytes and forms a continuous core throughout the lobules. Thymic corpuscles (Hassall's corpuscles) appear as concentrically arranged eosinophilic material and are distinctive features of the medulla."
+},
+{
+"h": "Lab presentation: thymus (images 1-2)",
+"t": "Using the enlarged images in the Plate section, discuss where positive and negative selections occur using image 1.",
+"li": true
+},
+{
+"h": "Lab presentation: thymus (images 1-2)",
+"t": "In image 2, epithelioreticular cells (aka epithelial reticular cells, aka thymic reticular cells) are identified by the large stained cells with large euchromatic nuclei. Are they found only in the medulla, or are they also present in the cortex. Are epithelioreticular cells found in other lymphoid tissue? Define functions.",
+"li": true
+},
+{
+"h": "Lab presentation: thymus (images 1-2)",
+"t": "Is the thymus considered a primary or secondary lymphoid tissue? Explain.",
+"li": true
+},
+{
+"h": "Lab presentation: tonsils (images 3-7)",
+"t": "Image 3 is an H&E section of the palatine tonsils. Many lymphatic follicles are located beneath the surface epithelium with a T-cell rich region surrounding each follicle. Some of the follicles demonstrate lighter-staining central regions, germinal centers. The overlying epithelium invaginates into the lymphatic tissue and forms crypts. Look for lymphocytes found in the epithelium (intraepithelial lymphocytes). Images: 3 H&E, 4 CD3, 5 CD20, 6 H&E, 7 CD3."
+},
+{
+"h": "Lab presentation: tonsils (images 3-7)",
+"t": "Follow the epithelium and locate a crypt. Note how the epithelium becomes obscured by intraepithelial lymphocytes, which is best seen in image 6, which is an enlargement of the boxed region in image 3.",
+"li": true
+},
+{
+"h": "Lab presentation: tonsils (images 3-7)",
+"t": "On Image 3, point to B-cell rich regions. Which of the other panels support your identification? On Image 3, where would the T-cell rich regions be located? Which of the other panels support your identification?",
+"li": true
+},
+{
+"h": "Lab presentation: tonsils (images 3-7)",
+"t": "Are the intraepithelial lymphocytes mostly T-cells or B-cells? Which of the other panels support your response?",
+"li": true
+},
+{
+"h": "Lab presentation: Peyer's patches (images 8-9)",
+"t": "Several lymphatic nodules (Peyer's patches) extend from a dome at the lumen to a base in the submucosa of the ileum. Goblet cells are usually absent in the dome epithelium. There are far more of intraepithelial lymphocytes in the dome epithelium compared to villus epithelium."
+},
+{
+"h": "Lab presentation: Peyer's patches (images 8-9)",
+"t": "Using the increased magnification (image 9 in the plate section), compare the dome epithelium with the epithelium of the villi. Point out goblet cells in the villus. Define the cell in the dome epithelium that samples the luminal environment. Are the Peyer's patches considered primary or secondary lymph tissue?",
+"li": true
+},
+{
+"h": "Lab presentation: lymph node (image 10)",
+"t": "Lymph nodes are encapsulated with dense irregular connective tissue that extends as trabeculae throughout the lymphatic tissue. Aggregations of lymphatic follicles are in the outer cortex. In the central portion, the medulla, the lymphocytes are not organized into follicles but form medullary cords consisting of reticular cells and lymphoid cells. Reticular cells are identifiable with large euchromatic nucleus and branched eosinophilic cytoplasm. Postcapillary venules are present in the deep cortex (aka paracortex)."
+},
+{
+"h": "Lab presentation: lymph node (image 10)",
+"t": "Point to the following regions using the enlarged image in the plates: capsule, subcapsular sinus, cortex, medulla, B-cell rich region, region that is considered T-cell rich.",
+"li": true
+},
+{
+"h": "Lab presentation: spleen (images 11-15)",
+"t": "Images 11 and 12 are H&E-stained sections of the spleen. The capsule and trabeculae are prominent features of the spleen. Lymphatic follicles (splenic follicles) are not restricted to certain areas and can be found throughout the organ."
+},
+{
+"h": "Lab presentation: spleen (images 11-15)",
+"t": "Identify regions of red pulp and white pulp. Define red pulp. Define white pulp. Are splenic follicles visible? Define the term follicle. Define the functional significance of germinal centers. Image 12 is an enlarged region within the spleen, define splenic cords and splenic sinuses.",
+"li": true
+},
+{
+"h": "Lab presentation: spleen (images 11-15)",
+"t": "Are reticular cells and reticular fibers present in the spleen? If so, what stain is needed to visualize the reticular fibers?",
+"li": true
+},
+{
+"h": "Lab presentation: spleen (images 11-15)",
+"t": "Image 13: silver stain. What is being identified using a silver stain? Do any other organs contain these structures? Image 14: H&E stain. Image 15: CD3 and CD20 staining. Based on image 15, are the B-cell rich regions correctly identified? Are the T-cell rich regions correctly identified? Explain.",
+"li": true
+}
+]
+}

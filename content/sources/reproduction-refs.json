@@ -1,0 +1,1459 @@
+{
+"phys_rs_d1_01": {
+"s": [
+4
+],
+"p": [
+7
+],
+"q": [
+"**genetic sex determines gonadal sex.**"
+]
+},
+"phys_rs_d1_02": {
+"s": [
+7
+],
+"p": [
+26,
+28
+],
+"q": [
+"**there is only a testis-determining gene, on the Y chromosome. There is no ovary-determining gene on the X chromosome.**",
+"**ovary formation is not due to an ovary-forming gene; it is due to the absence of the testis-determining gene.**"
+]
+},
+"phys_rs_d1_03": {
+"s": [
+7
+],
+"p": [
+25
+],
+"q": [
+"**the type of sperm that fertilizes the egg determines the sex of the zygote.**",
+"**mother always provides an X chromosome**"
+]
+},
+"phys_rs_d1_04": {
+"s": [
+5
+],
+"p": [
+12,
+13,
+14
+],
+"q": [
+"**support and maturation of the germ cells.**",
+"**estrogen and progesterone. Estrogen is released from the granulosa cell, and progesterone can be released from both the granulosa cell and the theca cell.**",
+"**Testosterone is released from the Leydig cell. Antimüllerian hormone is released from the Sertoli cell.**"
+]
+},
+"phys_rs_d1_05": {
+"s": [
+10
+],
+"p": [
+33
+],
+"q": [
+"**Phenotypic sex is determined by the presence or absence of these two hormones.**"
+]
+},
+"phys_rs_d1_06": {
+"s": [
+9,
+8
+],
+"p": [
+31
+],
+"q": [
+"**In response to testosterone, the Wolffian duct develops into the epididymis, vas deferens, seminal vesicles**",
+"**the male genital tract develops from the Wolffian duct**"
+]
+},
+"phys_rs_d1_07": {
+"s": [
+9,
+8
+],
+"p": [
+31
+],
+"q": [
+"**in response to antimüllerian hormone the Müllerian duct regresses.**"
+]
+},
+"phys_rs_d1_08": {
+"s": [
+9
+],
+"p": [
+32
+],
+"q": [
+"**Without antimüllerian hormone, the Müllerian duct develops into the oviduct (fallopian tube), the uterus and the vagina.**",
+"**the female genital tract develops from the Müllerian duct.**"
+]
+},
+"phys_rs_d1_09": {
+"s": [
+9
+],
+"p": [
+31,
+32
+],
+"q": [
+"**In response to testosterone, the Wolffian duct develops into the epididymis, vas deferens, seminal vesicles**",
+"**Without antimüllerian hormone, the Müllerian duct develops into the oviduct (fallopian tube), the uterus and the vagina.**"
+]
+},
+"phys_rs_d1_10": {
+"s": [
+6
+],
+"p": [
+17
+],
+"q": [
+"**structurally matured but not functionally matured.**",
+"**final maturation**"
+]
+},
+"phys_rs_d1_11": {
+"s": [
+6
+],
+"p": [
+18,
+19,
+21
+],
+"q": [
+"**provide most of the volume of the semen, about 60%.**",
+"**storage of sperm**",
+"**transport of sperm into the ejaculatory duct during ejaculation.**",
+"**circulating PSA level is significantly increased**"
+]
+},
+"phys_rs_d1_12": {
+"s": [
+6
+],
+"p": [
+21
+],
+"q": [
+"**monitor after surgery**",
+"**indicates possible recurrence or metastasis.**"
+]
+},
+"phys_rs_d1_13": {
+"s": [
+11
+],
+"p": [
+35
+],
+"q": [
+"**progesterone is the first product, androgen is the second and estrogen is the third.**",
+"**both testes and ovaries: they are synthesized from the same pathway.**"
+]
+},
+"phys_rs_d1_14": {
+"s": [
+11
+],
+"p": [
+36
+],
+"q": [
+"**Only in the presence of these two enzymes can progesterone be converted into androgen**"
+]
+},
+"phys_rs_d1_15": {
+"s": [
+11
+],
+"p": [
+40
+],
+"q": [
+"**which enzyme converts testosterone into dihydrotestosterone? 5α-reductase.**"
+]
+},
+"phys_rs_d1_16": {
+"s": [
+11,
+12
+],
+"p": [
+38
+],
+"q": [
+"**the external genitalia, the penis and scrotum, and the prostate receive stimulation only from DHT.**",
+"**the development of these organs is impaired.**"
+]
+},
+"phys_rs_d1_17": {
+"s": [
+11
+],
+"p": [
+39
+],
+"q": [
+"**androstenedione has only one tenth of the androgenic potency of testosterone, while DHT is three times more potent than testosterone.**"
+]
+},
+"phys_rs_d1_18": {
+"s": [
+11,
+18
+],
+"p": [
+41,
+42,
+49,
+76
+],
+"q": [
+"**aromatase converts testosterone into estrogen, E2.**",
+"**skin, adipose tissue, vascular musculature and bone.**",
+"**aromatase needs to be activated by FSH.**",
+"**contains the FSH receptor. FSH activates aromatase**"
+]
+},
+"phys_rs_d1_19": {
+"s": [
+11
+],
+"p": [
+41
+],
+"q": [
+"**E2, 17β-estradiol, is the major form of estrogen, released from the ovary**"
+]
+},
+"phys_rs_d1_20": {
+"s": [
+11
+],
+"p": [
+45
+],
+"q": [
+"**Estrogen promotes the activity of the osteoblasts**",
+"**and inhibits the activity of the osteoclasts**"
+]
+},
+"phys_rs_d1_21": {
+"s": [
+13
+],
+"p": [
+48
+],
+"q": [
+"**The Leydig cell contains the LH receptor, so testosterone synthesis depends on LH stimulation.**"
+]
+},
+"phys_rs_d1_22": {
+"s": [
+23,
+18
+],
+"p": [
+74,
+98
+],
+"q": [
+"The Leydig cell and theca cell both have the",
+"**the granulosa cell also contains the LH receptor.**"
+]
+},
+"phys_rs_d1_23": {
+"s": [
+13,
+23
+],
+"p": [
+49
+],
+"q": [
+"**The Sertoli cell contains the FSH receptor.**",
+"**aromatase needs to be activated by FSH.**"
+]
+},
+"phys_rs_d1_24": {
+"s": [
+13
+],
+"p": [
+53
+],
+"q": [
+"**Binding to ABP maintains a high concentration of testosterone within the testes.**",
+"**Spermatogenesis needs a testosterone level 50 to 100 times higher than circulating testosterone.**"
+]
+},
+"phys_rs_d1_25": {
+"s": [
+13,
+23
+],
+"p": [
+54,
+99
+],
+"q": [
+"**inhibin inhibits the pituitary release of FSH, basically only FSH, not LH.**",
+"**Both the Sertoli cell and the granulosa cell release inhibin**"
+]
+},
+"phys_rs_d1_26": {
+"s": [
+23,
+18
+],
+"p": [
+78,
+99
+],
+"q": [
+"**Only the granulosa cell produces activin**",
+"**activin, which activates FSH release.**"
+]
+},
+"phys_rs_d1_27": {
+"s": [
+13
+],
+"p": [
+13,
+43,
+51
+],
+"q": [
+"**Sertoli cell surrounds the sperm cells**",
+"**Sertoli cell releases antimüllerian hormone basically only during fetal development**",
+"**this estrogen functions mainly in spermatogenesis; it does not diffuse into the blood circulation.**"
+]
+},
+"phys_rs_d1_28": {
+"s": [
+14
+],
+"p": [
+56
+],
+"q": [
+"**puberty starts with predominant release of GnRH in a pulsatile manner during the child's sleep.**"
+]
+},
+"phys_rs_d1_29": {
+"s": [
+14
+],
+"p": [
+57
+],
+"q": [
+"**Only pulsatile GnRH release can stimulate the gonadotropic cells to release FSH and LH. Continuous GnRH, without the pulsatile pattern, inhibits the pituitary release of gonadotropins.**"
+]
+},
+"phys_rs_d1_30": {
+"s": [
+14
+],
+"p": [
+58
+],
+"q": [
+"**intracellular receptors have to move to the cell membrane surface**",
+"**pulsatile rather than continuous GnRH release provides a time frame for receptor replenishment.**"
+]
+},
+"phys_rs_d1_31": {
+"s": [
+14
+],
+"p": [
+60
+],
+"q": [
+"**LH matches the pulsatile pattern of GnRH the best, not FSH.**",
+"**FSH has another control mechanism: inhibin from the Sertoli cell locally inhibits FSH release.**"
+]
+},
+"phys_rs_d1_32": {
+"s": [
+15
+],
+"p": [
+61
+],
+"q": [
+"**GnRH secretion starts quite early, at gestational week 4**",
+"**Male and female gonadotropin release then stays very low until puberty.**"
+]
+},
+"phys_rs_d1_33": {
+"s": [
+16
+],
+"p": [
+66
+],
+"q": [
+"**Negative feedback is the most important mechanism in our body, because only negative feedback can maintain hormone release at a constant level.**"
+]
+},
+"phys_rs_d1_34": {
+"s": [
+17
+],
+"p": [
+71,
+73
+],
+"q": [
+"**testosterone provides negative feedback on both LH and FSH.**",
+"**there is negative feedback regulation of the hypothalamic-pituitary-gonadal axis: testosterone released from Leydig cells inhibits GnRH, LH and FSH release, and inhibin released from Sertoli cells inhibits only FSH.**"
+]
+},
+"phys_rs_d1_35": {
+"s": [
+18
+],
+"p": [
+78
+],
+"q": [
+"**Progesterone provides only negative feedback, but estrogen provides both negative and positive feedback.**"
+]
+},
+"phys_rs_d1_36": {
+"s": [
+19
+],
+"p": [
+82
+],
+"q": [
+"**follicular phase can be a little longer or shorter, but the luteal phase usually has to be 14 days, because a short luteal phase can cause infertility.**"
+]
+},
+"phys_rs_d1_37": {
+"s": [
+19
+],
+"p": [
+83
+],
+"q": [
+"**the follicular phase is FSH and estrogen predominant.**"
+]
+},
+"phys_rs_d1_38": {
+"s": [
+20
+],
+"p": [
+85,
+105
+],
+"q": [
+"**the LH surge is caused by estrogen-initiated positive feedback**",
+"**which hormone initiates the positive feedback that causes the LH surge? Estrogen.**"
+]
+},
+"phys_rs_d1_39": {
+"s": [
+20,
+19
+],
+"p": [
+86
+],
+"q": [
+"**the LH surge is essential for ovulation. Without the LH surge, there is no ovulation.**"
+]
+},
+"phys_rs_d1_40": {
+"s": [
+20
+],
+"p": [
+85
+],
+"q": [
+"**estrogen upregulates the GnRH receptor.**",
+"**With the GnRH receptor upregulated, GnRH activity is enhanced, and FSH and LH increase.**"
+]
+},
+"phys_rs_d1_41": {
+"s": [
+20,
+19
+],
+"p": [
+87
+],
+"q": [
+"**the high LH immediately turns both the granulosa cells and the theca cells into luteal cells.**"
+]
+},
+"phys_rs_d1_42": {
+"s": [
+19,
+23
+],
+"p": [
+87,
+109
+],
+"q": [
+"**the luteal cells release a large amount of progesterone.**",
+"Which hormone is predominantly released from the corpus luteum? **Progesterone.**"
+]
+},
+"phys_rs_d1_43": {
+"s": [
+20
+],
+"p": [
+88
+],
+"q": [
+"**the corpus luteum loses its LH support.**",
+"**the corpus luteum regresses.**"
+]
+},
+"phys_rs_d1_44": {
+"s": [
+21,
+22
+],
+"p": [
+90,
+93
+],
+"q": [
+"**proliferative phase of the uterus.**",
+"**high estrogen causes the proliferative phase, high progesterone causes the secretory phase, and loss of the two hormones leads to menstruation**"
+]
+},
+"phys_rs_d1_45": {
+"s": [
+21,
+20
+],
+"p": [
+88,
+92
+],
+"q": [
+"**increases secretion, increases vascularization and increases nutrient storage**",
+"**they provide negative feedback, so LH and FSH are inhibited**"
+]
+},
+"phys_rs_d1_46": {
+"s": [
+21
+],
+"p": [
+91
+],
+"q": [
+"**High estrogen makes the cervical mucus very thin and watery**",
+"**benefit sperm entry.**"
+]
+},
+"phys_rs_d1_47": {
+"s": [
+21
+],
+"p": [
+94
+],
+"q": [
+"**In the uterus they are constrictor prostaglandins**",
+"**enhance ischemia, which promotes detachment of the endometrium.**",
+"**In the circulation the prostaglandin is a vasodilator, PGI~2~ (prostacyclin).**"
+]
+},
+"phys_rs_d1_48": {
+"s": [
+22
+],
+"p": [
+97
+],
+"q": [
+"**the high progesterone: progesterone elevates the set point of the thermoregulator in the hypothalamus**"
+]
+},
+"phys_rs_d1_49": {
+"s": [
+17
+],
+"p": [
+70
+],
+"q": [
+"Testosterone is **very high during fetal development**, because it is responsible for **male phenotype formation.**"
+]
+},
+"phys_rs_d1_50": {
+"s": [
+20
+],
+"p": [
+88
+],
+"q": [
+"**they provide negative feedback, so LH and FSH are inhibited**"
+]
+},
+"phys_rs_d1_51": {
+"s": [
+20,
+22
+],
+"p": [
+89
+],
+"q": [
+"**the fall of these two hormones removes their inhibitory effect on the pituitary, allowing the pituitary to release FSH and LH again.**"
+]
+},
+"phys_rs_d1_52": {
+"s": [
+11
+],
+"p": [
+44
+],
+"q": [
+"**In females, all the circulating estrogen is released from the ovary**"
+]
+},
+"phys_rs_d2_01a": {
+"s": [
+7,
+9
+],
+"p": [
+29
+],
+"q": [
+"**still develops into a female.**",
+"**the differentiation of the female phenotype is independent of the presence of ovaries, but is dependent on the absence of testes**"
+]
+},
+"phys_rs_d2_01b": {
+"s": [
+7
+],
+"p": [
+29
+],
+"q": [
+"**the female phenotype still forms.**",
+"**the differentiation of the female phenotype is independent of the presence of ovaries, but is dependent on the absence of testes**"
+]
+},
+"phys_rs_d2_02": {
+"s": [
+9,
+8
+],
+"p": [
+31,
+32
+],
+"q": [
+"**In response to testosterone, the Wolffian duct develops into the epididymis, vas deferens, seminal vesicles**",
+"**Without antimüllerian hormone, the Müllerian duct develops into the oviduct (fallopian tube), the uterus and the vagina.**"
+]
+},
+"phys_rs_d2_03a": {
+"s": [
+7
+],
+"p": [
+26,
+28
+],
+"q": [
+"**the Y chromosome is the determinant for male gonadal sex and male phenotypic sex, because the testis-determining gene is located on the Y chromosome.**",
+"**Without a Y chromosome, without the testis-determining gene, the gonads become ovaries.**"
+]
+},
+"phys_rs_d2_03b": {
+"s": [
+7
+],
+"p": [
+26,
+27
+],
+"q": [
+"If the genetic sex is XY, the testis-determining gene directs the gonads to differentiate into testes.",
+"**the differentiation of the male phenotype is determined by the presence of these two hormones.**"
+]
+},
+"phys_rs_d2_04a": {
+"s": [
+11
+],
+"p": [
+40
+],
+"q": [
+"**long-term DHT stimulation in aging men can cause prostatic hypertrophy.**",
+"to prevent the conversion of testosterone into DHT and reduce the stimulation of the prostate."
+]
+},
+"phys_rs_d2_04b": {
+"s": [
+11
+],
+"p": [
+38
+],
+"q": [
+"At puberty there may be **no facial hair**",
+"**prostate development is impaired.**"
+]
+},
+"phys_rs_d2_05": {
+"s": [
+11
+],
+"p": [
+43,
+44
+],
+"q": [
+"**In males, circulating estrogen is formed mainly by extratesticular aromatase.**",
+"**In females, all the circulating estrogen is released from the ovary**"
+]
+},
+"phys_rs_d2_06": {
+"s": [
+11
+],
+"p": [
+46
+],
+"q": [
+"**bone resorption becomes greater than bone formation**",
+"**estrogen deficiency is the major reason for osteoporosis.**"
+]
+},
+"phys_rs_d2_07a": {
+"s": [
+18,
+23
+],
+"p": [
+76
+],
+"q": [
+"**the theca cell has no FSH receptor.**",
+"**diffuses into the granulosa cell**"
+]
+},
+"phys_rs_d2_07b": {
+"s": [
+18
+],
+"p": [
+75
+],
+"q": [
+"**the granulosa cell does not have these two enzymes; only the theca cell does.**",
+"**progesterone synthesized in the granulosa cell diffuses into the theca cell**"
+]
+},
+"phys_rs_d2_08a": {
+"s": [
+13,
+17
+],
+"p": [
+48,
+49
+],
+"q": [
+"**The Leydig cell contains the LH receptor, so testosterone synthesis depends on LH stimulation.**",
+"**The Sertoli cell contains the FSH receptor.**"
+]
+},
+"phys_rs_d2_08b": {
+"s": [
+13,
+17
+],
+"p": [
+48,
+49,
+54
+],
+"q": [
+"**The Sertoli cell contains the FSH receptor.**",
+"the Sertoli cell releases **inhibin.**",
+"**The Leydig cell contains the LH receptor, so testosterone synthesis depends on LH stimulation.**"
+]
+},
+"phys_rs_d2_09": {
+"s": [
+13
+],
+"p": [
+53
+],
+"q": [
+"**testosterone bound to ABP cannot diffuse into the circulation**",
+"**Spermatogenesis needs a testosterone level 50 to 100 times higher than circulating testosterone.**"
+]
+},
+"phys_rs_d2_10": {
+"s": [
+14
+],
+"p": [
+59
+],
+"q": [
+"**no time for receptor replenishment**",
+"**continuous GnRH desensitizes the intracellular signaling and downregulates the GnRH receptor.**"
+]
+},
+"phys_rs_d2_11": {
+"s": [
+14,
+15
+],
+"p": [
+56,
+60
+],
+"q": [
+"**puberty starts with predominant release of GnRH in a pulsatile manner during the child's sleep.**",
+"**LH matches the pulsatile pattern of GnRH the best, not FSH.**"
+]
+},
+"phys_rs_d2_12a": {
+"s": [
+17,
+16
+],
+"p": [
+67,
+72
+],
+"q": [
+"**both testosterone and sperm production fall.**",
+"**significant increase in FSH and LH**",
+"**loss of negative feedback control.**"
+]
+},
+"phys_rs_d2_12b": {
+"s": [
+15,
+16
+],
+"p": [
+63,
+67
+],
+"q": [
+"**in old age, senescence, FSH and LH are even higher than in the reproductive years.**",
+"**its inhibitory effect is lost.**"
+]
+},
+"phys_rs_d2_13": {
+"s": [
+17
+],
+"p": [
+73
+],
+"q": [
+"**there is negative feedback regulation of the hypothalamic-pituitary-gonadal axis: testosterone released from Leydig cells inhibits GnRH, LH and FSH release, and inhibin released from Sertoli cells inhibits only FSH.**"
+]
+},
+"phys_rs_d2_14a": {
+"s": [
+20
+],
+"p": [
+84,
+85
+],
+"q": [
+"**negative feedback on FSH release**",
+"**estrogen upregulates the GnRH receptor.**"
+]
+},
+"phys_rs_d2_14b": {
+"s": [
+20
+],
+"p": [
+85,
+86
+],
+"q": [
+"**day 12, two days before ovulation, the further increased estrogen initiates positive feedback.**",
+"**the LH surge is essential for ovulation. Without the LH surge, there is no ovulation.**"
+]
+},
+"phys_rs_d2_15": {
+"s": [
+20,
+19
+],
+"p": [
+87
+],
+"q": [
+"**the granulosa cell releases inhibin during the luteal phase.**",
+"**aromatase activity is reduced and not all the androgen can be converted to estrogen.**"
+]
+},
+"phys_rs_d2_16a": {
+"s": [
+20,
+22
+],
+"p": [
+89
+],
+"q": [
+"**two important effects.**",
+"**the uterus loses its hormonal support and the endometrium degenerates and detaches, leading to menstrual bleeding.**",
+"**the fall of these two hormones removes their inhibitory effect on the pituitary, allowing the pituitary to release FSH and LH again.**"
+]
+},
+"phys_rs_d2_16b": {
+"s": [
+20,
+21
+],
+"p": [
+88,
+89
+],
+"q": [
+"**the uterus loses its hormonal support and the endometrium degenerates and detaches, leading to menstrual bleeding.**",
+"**they provide negative feedback, so LH and FSH are inhibited**"
+]
+},
+"phys_rs_d2_17": {
+"s": [
+19,
+18
+],
+"p": [
+83
+],
+"q": [
+"**activin is released in the follicular phase. Activin stimulates FSH release, FSH release increases, and the estrogen level increases.**"
+]
+},
+"phys_rs_d2_18": {
+"s": [
+22,
+21
+],
+"p": [
+96
+],
+"q": [
+"**the follicular phase in the ovary matches the proliferative phase in the uterus, and ovulation and the luteal phase match the secretory phase.**"
+]
+},
+"phys_rs_d2_19": {
+"s": [
+21,
+23
+],
+"p": [
+91,
+108
+],
+"q": [
+"**High estrogen makes the cervical mucus very thin and watery**",
+"**estrogen promotes sperm penetration, and progesterone prevents it.**"
+]
+},
+"phys_rs_d2_20": {
+"s": [
+21
+],
+"p": [
+94,
+95
+],
+"q": [
+"**you avoid dental procedures or surgical operations during the period, to prevent wound bleeding after surgery**",
+"**In the circulation the prostaglandin is a vasodilator, PGI~2~ (prostacyclin).**",
+"**delay several days, until she gets into the proliferative phase**"
+]
+},
+"phys_rs_d2_21": {
+"s": [
+22
+],
+"p": [
+97
+],
+"q": [
+"This temperature rise can serve as an **index of ovulation.**",
+"**the high progesterone: progesterone elevates the set point of the thermoregulator in the hypothalamus**"
+]
+},
+"phys_rs_d2_22": {
+"s": [
+23
+],
+"p": [
+98,
+99
+],
+"q": [
+"The granulosa cell also has the LH receptor",
+"**Both the Sertoli cell and the granulosa cell release inhibin**"
+]
+},
+"phys_rs_d2_23": {
+"s": [
+20,
+21
+],
+"p": [
+86,
+87,
+92
+],
+"q": [
+"the **ovulation phase is an LH surge-dependent response**",
+"**the high LH immediately turns both the granulosa cells and the theca cells into luteal cells.**",
+"**the luteal cells release a large amount of progesterone.**",
+"**after ovulation, progesterone prevents more sperm from entering.**"
+]
+},
+"phys_rs_d2_24": {
+"s": [
+18,
+23,
+14
+],
+"p": [
+57,
+79,
+99
+],
+"q": [
+"**both positive and negative feedback regulation of the hypothalamic-pituitary-gonadal axis exist, and the positive feedback is initiated only by estrogen, not progesterone, during the menstrual cycle.**",
+"**and inhibin mainly during the luteal phase**",
+"**Only pulsatile GnRH release can stimulate the gonadotropic cells to release FSH and LH. Continuous GnRH, without the pulsatile pattern, inhibits the pituitary release of gonadotropins.**"
+]
+},
+"phys_rs_d2_25": {
+"s": [
+17,
+11,
+13
+],
+"p": [
+40,
+70,
+71
+],
+"q": [
+"**testosterone provides negative feedback on both LH and FSH.**",
+"the prostate highly expresses 5α-reductase",
+"Testosterone **diffuses locally to the Sertoli cell**",
+"**testosterone and sperm production increase in parallel during puberty.**"
+]
+},
+"phys_rs_d2_26": {
+"s": [
+17,
+18,
+16
+],
+"p": [
+67,
+73,
+78,
+88
+],
+"q": [
+"**there is negative feedback regulation of the hypothalamic-pituitary-gonadal axis: testosterone released from Leydig cells inhibits GnRH, LH and FSH release, and inhibin released from Sertoli cells inhibits only FSH.**",
+"**loss of negative feedback control.**",
+"**activin, which activates FSH release.**",
+"**they provide negative feedback, so LH and FSH are inhibited**"
+]
+},
+"phys_rs_d2_27": {
+"s": [
+18
+],
+"p": [
+76
+],
+"q": [
+"**only progesterone and estrogen diffuse into the circulation, no androgen**",
+"**converts all the androgen into estrogen**"
+]
+},
+"phys_rs_d2_28": {
+"s": [
+15,
+17,
+18
+],
+"p": [
+62,
+63,
+69
+],
+"q": [
+"**in the female there is not only negative feedback but also positive feedback.**",
+"**in old age, senescence, FSH and LH are even higher than in the reproductive years.**",
+"**do not keep increasing; they are kept at a constant level.**"
+]
+},
+"phys_rs_d3_01a": {
+"s": [
+13,
+9
+],
+"p": [
+31,
+32,
+48
+],
+"q": [
+"**The Leydig cell contains the LH receptor, so testosterone synthesis depends on LH stimulation.**",
+"**Without testosterone, the Wolffian duct regresses**",
+"**in response to antimüllerian hormone the Müllerian duct regresses.**"
+]
+},
+"phys_rs_d3_01b": {
+"s": [
+9
+],
+"p": [
+31,
+32
+],
+"q": [
+"**In response to testosterone, the Wolffian duct develops into the epididymis, vas deferens, seminal vesicles**",
+"**Without antimüllerian hormone, the Müllerian duct develops into the oviduct (fallopian tube), the uterus and the vagina.**"
+]
+},
+"phys_rs_d3_02a": {
+"s": [
+11,
+13
+],
+"p": [
+43
+],
+"q": [
+"**this estrogen functions mainly in spermatogenesis; it does not diffuse into the blood circulation.**",
+"**In males, circulating estrogen is formed mainly by extratesticular aromatase.**"
+]
+},
+"phys_rs_d3_02b": {
+"s": [
+11
+],
+"p": [
+43,
+45
+],
+"q": [
+"**In males, circulating estrogen is formed mainly by extratesticular aromatase.**",
+"For **bone formation, both testosterone and estrogen are essential.**",
+"**this estrogen functions mainly in spermatogenesis; it does not diffuse into the blood circulation.**"
+]
+},
+"phys_rs_d3_03a": {
+"s": [
+13,
+17
+],
+"p": [
+49,
+52,
+54
+],
+"q": [
+"**aromatase needs to be activated by FSH.**",
+"**Sperm production needs both estrogen and testosterone**",
+"**inhibin inhibits the pituitary release of FSH, basically only FSH, not LH.**"
+]
+},
+"phys_rs_d3_03b": {
+"s": [
+13,
+17
+],
+"p": [
+48,
+71
+],
+"q": [
+"**Leydig cell testosterone is also essential for sperm production**",
+"**testosterone provides negative feedback on both LH and FSH.**"
+]
+},
+"phys_rs_d3_04a": {
+"s": [
+18,
+20
+],
+"p": [
+76,
+85,
+86
+],
+"q": [
+"**contains the FSH receptor. FSH activates aromatase**",
+"**the LH surge is caused by estrogen-initiated positive feedback**",
+"**the LH surge is essential for ovulation. Without the LH surge, there is no ovulation.**"
+]
+},
+"phys_rs_d3_04b": {
+"s": [
+18
+],
+"p": [
+74,
+75,
+76
+],
+"q": [
+"**both cells can produce progesterone**",
+"**the theca cell produces androgen.**",
+"**converts all the androgen into estrogen**"
+]
+},
+"phys_rs_d3_05a": {
+"s": [
+14
+],
+"p": [
+59
+],
+"q": [
+"**continuous GnRH infusion inhibits it.**",
+"**continuous GnRH desensitizes the intracellular signaling and downregulates the GnRH receptor.**"
+]
+},
+"phys_rs_d3_05b": {
+"s": [
+14,
+13
+],
+"p": [
+48,
+59
+],
+"q": [
+"**depletion of surface receptors.**",
+"**Leydig cell testosterone is also essential for sperm production**"
+]
+},
+"phys_rs_d3_06a": {
+"s": [
+11,
+16
+],
+"p": [
+44,
+46,
+67
+],
+"q": [
+"**In females, all the circulating estrogen is released from the ovary**",
+"**loss of negative feedback control.**",
+"**bone resorption becomes greater than bone formation**"
+]
+},
+"phys_rs_d3_06b": {
+"s": [
+17,
+11
+],
+"p": [
+43,
+73
+],
+"q": [
+"**there is negative feedback regulation of the hypothalamic-pituitary-gonadal axis: testosterone released from Leydig cells inhibits GnRH, LH and FSH release, and inhibin released from Sertoli cells inhibits only FSH.**",
+"**In males, circulating estrogen is formed mainly by extratesticular aromatase.**"
+]
+},
+"phys_rs_d3_07a": {
+"s": [
+20,
+22
+],
+"p": [
+85,
+86,
+97
+],
+"q": [
+"**day 12, two days before ovulation, the further increased estrogen initiates positive feedback.**",
+"**the LH surge is essential for ovulation. Without the LH surge, there is no ovulation.**",
+"**the high progesterone: progesterone elevates the set point of the thermoregulator in the hypothalamus**"
+]
+},
+"phys_rs_d3_07b": {
+"s": [
+20,
+19
+],
+"p": [
+82,
+88
+],
+"q": [
+"**the corpus luteum loses its LH support.**",
+"**follicular phase can be a little longer or shorter, but the luteal phase usually has to be 14 days, because a short luteal phase can cause infertility.**"
+]
+},
+"phys_rs_d3_08a": {
+"s": [
+20,
+23
+],
+"p": [
+87
+],
+"q": [
+"**the granulosa cell releases inhibin during the luteal phase.**",
+"**aromatase activity is reduced and not all the androgen can be converted to estrogen.**"
+]
+},
+"phys_rs_d3_08b": {
+"s": [
+19,
+18
+],
+"p": [
+83
+],
+"q": [
+"**activin is released in the follicular phase. Activin stimulates FSH release, FSH release increases, and the estrogen level increases.**"
+]
+},
+"phys_rs_d3_09a": {
+"s": [
+21,
+22,
+20
+],
+"p": [
+88,
+92,
+97
+],
+"q": [
+"**Progesterone puts the uterus into the secretory phase**",
+"**the high progesterone: progesterone elevates the set point of the thermoregulator in the hypothalamus**",
+"**they provide negative feedback, so LH and FSH are inhibited**"
+]
+},
+"phys_rs_d3_09b": {
+"s": [
+20,
+22
+],
+"p": [
+89,
+97
+],
+"q": [
+"**two important effects.**",
+"**the fall of these two hormones removes their inhibitory effect on the pituitary, allowing the pituitary to release FSH and LH again.**",
+"**after ovulation body temperature starts to increase.**"
+]
+},
+"phys_rs_d3_10a": {
+"s": [
+22,
+21
+],
+"p": [
+91,
+92,
+97
+],
+"q": [
+"**the high progesterone: progesterone elevates the set point of the thermoregulator in the hypothalamus**",
+"**Progesterone puts the uterus into the secretory phase**",
+"**two days (48 hours) after ovulation**",
+"**after ovulation, progesterone prevents more sperm from entering.**"
+]
+},
+"phys_rs_d3_10b": {
+"s": [
+21
+],
+"p": [
+93,
+94,
+95
+],
+"q": [
+"**high estrogen causes the proliferative phase, high progesterone causes the secretory phase, and loss of the two hormones leads to menstruation**",
+"**In the circulation the prostaglandin is a vasodilator, PGI~2~ (prostacyclin).**",
+"**delay several days, until she gets into the proliferative phase**"
+]
+},
+"phys_rs_d3_11a": {
+"s": [
+18,
+11
+],
+"p": [
+36,
+76
+],
+"q": [
+"**Only in the presence of these two enzymes can progesterone be converted into androgen**",
+"**converts all the androgen into estrogen**"
+]
+},
+"phys_rs_d3_11b": {
+"s": [
+11,
+13,
+17
+],
+"p": [
+36,
+48,
+71
+],
+"q": [
+"**Only in the presence of these two enzymes can progesterone be converted into androgen**",
+"**testosterone provides negative feedback on both LH and FSH.**",
+"**Leydig cell testosterone is also essential for sperm production**"
+]
+}
+}

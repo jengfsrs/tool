@@ -1,0 +1,349 @@
+{
+"lecture": "Proximal Tubule, Countercurrent Mechanism, Distal Tubule and Collecting Duct",
+"paras": [
+{
+"h": "Lecture 5: where we are and Mr. Krank (slides 1-3)",
+"t": "We're changing gears a little in kidney physiology. The first time I met with you we talked about fluid regulation, got into equations and talked about filtration. Last time we talked about renal hemodynamics, renal plasma flow, how hydrostatic pressure, the driving force for filtration, is modulated, the control valves (the afferent and efferent arterioles) and tubuloglomerular feedback. Now we're going to focus on the nephron itself, go through it methodically and cover the transporters in each segment."
+},
+{
+"h": "Lecture 5: where we are and Mr. Krank (slides 1-3)",
+"t": "Our kidneys filter a ton of stuff, **180 liters of fluid per day**, and all the solutes that come with it. No, they don't filter proteins. But once something is filtered, a lot of it has to be reabsorbed. There are tons of transporters; we're not going to talk about every single one, only **the ones you need to know**. This first lecture is short, on proximal tubule reabsorption and secretion: transporters for **sodium, water, bicarbonate, glucose**, and potassium is in there too, with extended time on **glucose reabsorption and excretion, particularly in diabetes mellitus**. The second lecture covers the rest of the nephron, the distal tubule and collecting duct, the regulatory factors (**ADH regulates water, aldosterone regulates sodium**) and the hyperosmotic gradient."
+},
+{
+"h": "Lecture 5: where we are and Mr. Krank (slides 1-3)",
+"t": "Remember Mr. Krank, the older gentleman with severe diarrhea for five days who lost 20 pounds [about 9 kg]. He had a significant drop in blood pressure. He was volume contracted: isosmotic volume contraction, volume depletion, which is different from dehydration (hyperosmotic volume contraction). In the next hour or two, think about what his body was doing to fix his volume problem: **what signaling hormones are involved in regulating fluid volume, what renal tubular transporters are involved in regulating volume, and which are involved in regulating other solute and electrolyte concentrations.**"
+},
+{
+"h": "Proximal tubule structure (slides 4-5)",
+"t": "The proximal tubule is the early segment of the nephron. **This is where the bulk of reabsorption occurs: two-thirds, 65 to 66% of what is filtered gets reabsorbed in the proximal tubule. If we filter 180 liters of water, approximately 117 liters get reabsorbed there.** It does the heavy lifting of reabsorption. Later on, in the collecting duct, is where the fine-tuning occurs."
+},
+{
+"h": "Proximal tubule structure (slides 4-5)",
+"t": "Blood comes into the glomerulus via the afferent arteriole, leaves via the efferent, and then branches into the second capillary network in series, which is unique to the kidneys: the glomerulus and the peritubular capillaries. The peritubular capillaries surround the nephron and allow reabsorption from the nephron back into the circulation. In the electron micrograph the capillary lumen is hugging the nephron; then you have the basement membrane and the proximal tubule cells. **Notice the really well-defined brush border, the microvilli. That increases the surface area of the proximal tubule by 30 to 40-fold.** All of these microvilli have transporters in them, so the brush border increases the number of transporters in contact with the filtrate and allows for massive bulk reabsorption."
+},
+{
+"h": "Proximal tubule structure (slides 4-5)",
+"t": "In the H&E image the proximal tubule cells are cuboidal, and the dark pink is the brush border. The peritubular capillaries hug right around the tubule, so for something to be reabsorbed it has to go through these cells or around them. **The proximal tubule cells have lots of mitochondria; you need a lot of mitochondria to help power reabsorption, particularly sodium-potassium ATPase.**"
+},
+{
+"h": "TF/P along the proximal tubule (slide 6)",
+"t": "This graph shows the change in concentration of various substances as we go along the proximal tubule, from the glomerulus to the end of the proximal tubule where it becomes the loop of Henle. **TF over P is tubular fluid concentration over plasma concentration. It's basically the concentration of a solute in the tubular fluid; we put it over the plasma concentration just to normalize it.** As you move along the proximal tubule, water is constantly being reabsorbed."
+},
+{
+"h": "TF/P along the proximal tubule (slide 6)",
+"t": "The reference line is inulin. **Inulin concentration goes up as we move along the proximal tubule.** What do we use inulin for? Its clearance represents GFR, kidney function. We use inulin because it's freely filtered, with a small reflection coefficient, and **it does not undergo secretion or reabsorption in the nephron. Its amount stays the same, but as water gets absorbed, inulin gets more concentrated.** So if a molecule's slope goes above this line, it had to have been secreted: its amount increased in the nephron because it was secreted directly from the circulation, from the peritubular capillaries, into the nephron. If its slope is below this line, it had to have been reabsorbed."
+},
+{
+"h": "TF/P along the proximal tubule (slide 6)",
+"t": "**Sodium is right along the water line, which makes sense because water and sodium go together. Wherever sodium goes, water follows; osmotic pressure is the driving force for water reabsorption.** Proteins don't get filtered, for the most part, though small ones will. Amino acids are small, so they get filtered. **Glucose and amino acids get filtered, but they get reabsorbed even before you get halfway through the proximal tubule.**"
+},
+{
+"h": "TF/P along the proximal tubule (slide 6)",
+"t": "Bicarbonate is a big one. Tomorrow we talk about acid-base regulation, and you'll find that **bicarbonate is our first line of defense against acidosis**. It has a low reflection coefficient, so it's easily filtered, but we don't want to lose it in the urine. **80% of the bicarbonate that is filtered gets reabsorbed in the proximal tubule**: avid reabsorption early on, maintained all through the proximal tubule. Urea gets reabsorbed, but not as quickly as sodium and these other molecules."
+},
+{
+"h": "TF/P along the proximal tubule (slide 6)",
+"t": "PAH: **the clearance of PAH is used to assess renal plasma flow.** PAH, para-aminohippuric acid, isn't naturally in the body, and with one pass through the kidneys all the PAH is removed from the circulation. **20% gets filtered, but the rest gets secreted. That's why it's above inulin: it's getting secreted.** Why are some solutes reabsorbed more avidly than others? **Because of the abundant presence or absence of transporters specific to that solute in the nephron.**"
+},
+{
+"h": "Transcellular and paracellular reabsorption (slides 7-9)",
+"t": "In the cartoon you have the tubular lumen, the tubular cells, the peritubular capillary hugging on, and interstitial space between them, with tight junctions between the cells; in the proximal tubule the tight junctions aren't too tight. For filtered solutes to be reabsorbed they have to cross this barrier, and there are two ways."
+},
+{
+"h": "Transcellular and paracellular reabsorption (slides 7-9)",
+"t": "They can go straight through the cells, **transcellular reabsorption**, by these pathways. **Primary active transport is transport directly requiring ATP: ATPases, the primary one being sodium-potassium ATPase. Secondary active transport uses energy, but not ATP directly; it uses the gradient established by an ATPase to move molecules.** The biggest one is sodium-potassium ATPase, which is in all the cells of our body; a lot of the energy our body uses powers it. It keeps the sodium concentration low inside cells [and potassium high inside]. **By establishing that gradient for sodium, a lot of secondary active transport occurs, because now sodium has a driving force to move down its concentration gradient into the cells, and it can pull other molecules with it.** Then there's **passive transport, which includes diffusion and facilitated diffusion (that's how glucose moves around a lot of the time)**, osmosis, and filtration, which is what occurs at the glomerular filtration barrier."
+},
+{
+"h": "Transcellular and paracellular reabsorption (slides 7-9)",
+"t": "Things can also be reabsorbed **paracellularly, through the tight junctions**. Once they're in the interstitium, assume they're automatically reabsorbed into the capillaries. **Paracellular reabsorption occurs early on in the nephron, in the proximal tubule. But later in the nephron, the distal tubule and especially the collecting duct, the tight junctions are truly tight. You don't get this leakage, because you want to tightly regulate water, sodium and other electrolyte reabsorption later on.** Some solutes are also secreted into the tubules by similar transporter mechanisms, going the other way, from the circulation into the filtrate; that happens with a lot of drugs and a few other substances."
+},
+{
+"h": "Sodium transport in the proximal tubule (slide 10)",
+"t": "Here's a proximal tubule cell: the filtrate is on one side, the blood on the other. **This is the apical membrane, on the lumen side, and this is the basolateral membrane, on the blood side.** I remember basolateral starts with a B for blood, and apical ends with an L, which goes along with lumen."
+},
+{
+"h": "Sodium transport in the proximal tubule (slide 10)",
+"t": "**Sodium is freely filtered, with a really small reflection coefficient. It gets reabsorbed across the apical membrane by multiple co-transporters that move other things along with it, including phosphate, glucose and amino acids. Sodium is moving down its concentration gradient, so this is secondary active transport, relying on the sodium gradient established by sodium-potassium ATPase.** You also have an exchanger: **sodium comes in in exchange for a proton, the sodium-hydrogen exchanger.**"
+},
+{
+"h": "Sodium transport in the proximal tubule (slide 10)",
+"t": "**Once in the cell, sodium has to get out, so it's pumped out by sodium-potassium ATPase. This sodium exits against its concentration gradient, so you need ATP. The pump moves three sodiums out in exchange for two potassiums.** And the potassium? There are leakage channels all over the place. **Potassium is much higher in concentration inside the cell, around 140 milliequivalents per liter, versus around 4 outside.** There are about 15 different isoforms of these leakage channels; you don't have to know the specific ones. **Just know that potassium is always leaking out.**"
+},
+{
+"h": "Water transport in the proximal tubule (slide 11)",
+"t": "Water is freely filtered, but the membrane is impermeable to it, so it needs a pore: **aquaporin 1. This is unregulated; it's always open.** **The driving force for pulling water in is sodium coming in by the transporters we just described. As sodium crosses the membrane it creates little pockets of high osmotic pressure and pulls water through.** Once inside the cell, water exits across the basolateral membrane through aquaporin 1 again, and what's driving all this is sodium-potassium ATPase. **While 75% of the water is reabsorbed transcellularly, 25% leaks through the tight junctions.** Massive water reabsorption in the proximal tubule: **about two-thirds of the filtered water is reabsorbed there.**"
+},
+{
+"h": "Bicarbonate transport in the proximal tubule (slide 12)",
+"t": "Bicarbonate is freely filtered and we've got to reclaim it. Inside the cell a proton is generated, and it gets pumped out across the apical membrane by the **sodium-hydrogen exchanger** (sodium goes in down its concentration gradient in exchange for the proton) and also by **hydrogen ATPase**. In the lumen this proton binds bicarbonate to form carbonic acid. Carbonic acid could dissociate back into bicarbonate and a proton, unless carbonic anhydrase is present, and it is, in the brush border: **isoforms 4 and 14 of carbonic anhydrase catalyze the conversion of carbonic acid into water and CO₂.**"
+},
+{
+"h": "Bicarbonate transport in the proximal tubule (slide 12)",
+"t": "Then water and CO₂ are reabsorbed into the proximal tubule cell: **water by aquaporin 1, and CO₂, a gas, by simple diffusion across the lipid bilayer.** Inside the cell **a different isoform of carbonic anhydrase [carbonic anhydrase 2] pushes water and CO₂ together to form carbonic acid, which quickly dissociates into bicarbonate and a proton.** So that proton is looped around to aid bicarbonate reabsorption, and the bicarbonate formed inside the cell is **reabsorbed across the basolateral membrane by the sodium-bicarbonate co-transporter, and also in exchange for chloride.**"
+},
+{
+"h": "Bicarbonate transport in the proximal tubule (slide 12)",
+"t": "**Again, 80% of bicarbonate is reabsorbed in the proximal tubule. The key to it is the presence of carbonic anhydrase. If you don't have that, this is not going to occur.** It's a peculiar pathway: there's no direct transporter for bicarbonate, and it's **coupled to sodium reabsorption, which is the driving force.** It's not the exact same molecule, but overall **one molecule of bicarbonate gets filtered and one molecule of bicarbonate gets reabsorbed back into the circulation.** You'll see this exact same slide tomorrow in acid-base, because it is so critically important for maintaining bicarbonate levels."
+},
+{
+"h": "Amino acids and drugs (slide 13)",
+"t": "This is a very generic slide. There are a lot of transporters for amino acids, specific ones for each amino acid: co-transporters and counter-transporters moving with sodium, protons, chloride, a whole slew of them. **You don't need to know each one; just understand that there are specific ones and that amino acids are reabsorbed early on in the proximal tubule.** Large proteins don't get filtered, but **really small ones, such as angiotensin II, only about eight amino acids, get broken down by proteases in the proximal tubule brush border, or endocytosed and hydrolyzed inside the cell by peptidases, into individual amino acids that are reabsorbed back into the circulation.**"
+},
+{
+"h": "Amino acids and drugs (slide 13)",
+"t": "**Drugs, rather than being reabsorbed, get secreted in the proximal tubule by various organic acid transporters**: penicillin, drugs like morphine, losartan, NSAIDs, and diuretics, with different transporters for different molecules. **This is critical: someone with chronic kidney disease, impaired tubular function, is not going to be able to get rid of drugs as quickly as someone with normal kidney function.** Give them a sedative or a painkiller and it stays in their body longer, so **they're much more sensitive to drugs.**"
+},
+{
+"h": "Glucose transport (slide 14)",
+"t": "Glucose has a really low reflection coefficient, so it's easily filtered, and **it's reabsorbed across the apical membrane into the cells via SGLT type 1 and 2 transporters, sodium-glucose linked transporters.** The two isoforms have slightly different kinetics. **They are carrier proteins that undergo a conformational change, which means they have a transport maximum: they can get saturated. When they're saturated, glucose starts spilling over into the urine.**"
+},
+{
+"h": "Glucose transport (slide 14)",
+"t": "**Glucose moves in with sodium, so it's another molecule coupled to the sodium gradient established by sodium-potassium ATPase. This is secondary active transport: glucose depends on an ATPase, not directly but indirectly.** Inside the cell glucose is high in concentration, and **it moves across the basolateral membrane via GLUT 1 and 2, glucose transporters type 1 and 2. This is passive transport, facilitated transport, so it does not require energy.**"
+},
+{
+"h": "Glucose titration curve: threshold, Tm, splay (slide 15)",
+"t": "These SGLT transporters become saturated at some point, which matters in diabetes mellitus: someone who lacks insulin, or is insulin resistant, can't move glucose into cells, so plasma glucose is elevated. **Normal glucose is around 120 milligrams per deciliter** [the lecturer's figure], but with diabetes it can shoot right up. On this graph, plasma glucose is on the x-axis in milligrams per deciliter, and glucose movement, a rate in milligrams per minute, is on the y-axis: how much is filtered, how much is reabsorbed and how much is excreted."
+},
+{
+"h": "Glucose titration curve: threshold, Tm, splay (slide 15)",
+"t": "**Filtered glucose: as plasma glucose goes up, we filter more glucose, because it has a low reflection coefficient. The filtered load equation: GFR, which we get from the clearance of creatinine or inulin, multiplied by the plasma concentration of the solute.** Say GFR is 120, a normal value; raising plasma glucose raises the filtered load. **Reabsorption: all the glucose that is filtered gets reabsorbed until you get to about 200 milligrams per deciliter; then we start seeing it spill over into the urine. At the second point all the SGLT type 1 and 2 transporters are completely saturated and cannot reabsorb any more glucose.** Excretion: no glucose appears in the urine until about 200 milligrams per deciliter; then it appears as the transporters saturate, and **after the second point, where they're all saturated, all the extra glucose ends up in the urine.**"
+},
+{
+"h": "Glucose titration curve: threshold, Tm, splay (slide 15)",
+"t": "**Some points to know, absolutely know these. You're going to see them on the exam**, and board-style questions love glucose. **The threshold is when glucose begins to appear in the urine: 200 milligrams per deciliter.** Normal individuals shouldn't have a glucose that high, but in diabetes mellitus it occurs. **The threshold refers to a plasma glucose concentration. The transport maximum refers to a rate, the rate at which glucose is being moved. The transport maximum, when the glucose carriers are completely saturated, is 375 milligrams per minute.** [He adds the history of the name: an increase in urine production that tasted sweet; \"diabetes\" for increased siphoning and \"mellitus\" for sweet like honey.]"
+},
+{
+"h": "Glucose titration curve: threshold, Tm, splay (slide 15)",
+"t": "**The splay is the little curve between the threshold and the transport maximum. Glucose starts spilling into the urine, but the transporters haven't all become completely saturated; some have, but not all.** It reflects anatomical and kinetic differences in nephrons. **We've got a million nephrons in each kidney, and each nephron has a slightly different number of SGLT type 1 and type 2 transporters; plus the two types have slightly different kinetics.** So don't get confused by the splay: glucose is starting to appear in the urine, but we're not completely saturated yet."
+},
+{
+"h": "Glucose titration curve: threshold, Tm, splay (slide 15)",
+"t": "**Glucose also has an osmotic diuretic effect.** Sodium drives water reabsorption, and glucose has the same colligative effect. **If glucose stays in the filtrate all the way through the nephron and ends up in the urine, it hangs on to water too, so there's a battle for the water: sodium is being reabsorbed while glucose stays in the filtrate. Some water gets reabsorbed, but some stays in the filtrate and increases urine production.** That's the osmotic diuretic effect, and osmotic diuretics are one class of diuretics we'll cover in the second lecture."
+},
+{
+"h": "Lecture 5 questions (slides 17-20)",
+"t": "A dentist may prescribe drugs like antibiotics or high-strength NSAIDs, or give general anesthesia. **A patient with kidney disease, especially one that impairs proximal tubule function, will have a decrease in renal clearance of those drugs**, since the proximal tubule secretes them. Keep that in mind."
+},
+{
+"h": "Lecture 5 questions (slides 17-20)",
+"t": "In the proximal tubule, which depends on the energy of the sodium gradient established by sodium-potassium ATPase: sodium reabsorption across the apical membrane, glucose reabsorption across the apical membrane, or bicarbonate reabsorption, which depends on sodium-hydrogen exchanger activity in the apical membrane? **All of these, maybe not directly, but absolutely indirectly.**"
+},
+{
+"h": "Lecture 6: outline and the countercurrent mechanism (slides 22-24)",
+"t": "We'll continue walking through the nephron and the transporters you need to know, then the two main regulatory factors I've hyped up along the way, aldosterone and ADH, antidiuretic hormone. First, the countercurrent mechanism and the hyperosmotic gradient, **which you absolutely should be familiar with.** The control valves, the afferent and efferent arterioles, are a cornerstone for understanding how GFR is regulated; **the countercurrent mechanism is another cornerstone, for understanding how we concentrate or dilute the urine.** Then the thick ascending limb, distal convoluted tubule and collecting duct, briefly diuretics, then aldosterone and ADH, a summary and questions."
+},
+{
+"h": "Lecture 6: outline and the countercurrent mechanism (slides 22-24)",
+"t": "How does the kidney concentrate urine? Depending on hydration status we can produce a really concentrated or a really dilute urine, through the countercurrent mechanism. **The kidneys can concentrate urine fourfold with respect to plasma** [about 1200 mOsm/L]; plasma osmolality is about 290. **Or they can dilute the urine sevenfold** [about 40 mOsm/L]. **The key to concentrating or diluting the urine is the degree of water reabsorption.**"
+},
+{
+"h": "The two components: hyperosmotic gradient and segment permeability (slide 25)",
+"t": "Here's the nephron: glomerulus, proximal tubule, thin loop of Henle, thick ascending limb, distal tubule and collecting duct. By the way, we have a million nephrons but only about 250 collecting ducts, so each collecting duct gets input from about 4,000 nephrons. The cortex is the outer, superficial region of the kidney, and the medulla is the central part."
+},
+{
+"h": "The two components: hyperosmotic gradient and segment permeability (slide 25)",
+"t": "**There are two critical components to the countercurrent mechanism. The first is the hyperosmotic gradient: as you go deeper into the kidney, the interstitium has a greater concentration of solutes.** Let me repeat that. **In the cortex the osmolality stays the same, but as you go deeper into the medulla the concentration of solutes increases, potentially all the way up to 1,200 milliosmoles.** That's specific to humans; it differs between species."
+},
+{
+"h": "The two components: hyperosmotic gradient and segment permeability (slide 25)",
+"t": "**The second critical component is that different parts of the nephron have different permeabilities to water or solutes. In the proximal tubule both solutes and water get reabsorbed. In the thin descending limb the nephron is only permeable to water; it's impermeable to solutes, so only water is reabsorbed. When you turn the corner it switches: the nephron is impermeable to water, and only solutes are reabsorbed.** This is fairly unregulated. Then, after the nephron comes back up and touches its glomerulus at the macula densa, **in the second half of the nephron, the distal tubule and collecting duct, solutes and water can both be reabsorbed, but it's tightly regulated by aldosterone and ADH. This is where the fine-tuning occurs.**"
+},
+{
+"h": "The two components: hyperosmotic gradient and segment permeability (slide 25)",
+"t": "Follow the filtrate. **At the glomerulus the filtrate is iso-osmolar, about the same osmolarity as plasma.** Say 100 nanoliters are filtered. In the proximal tubule solutes and water are reabsorbed, and in the thin descending limb only water. **Pulling out that water concentrates the filtrate significantly: at the bottom of the loop it's hyper-osmolar and the volume has gone way down.** Two-thirds of the water was absorbed in the proximal tubule and more in the thin descending limb. **You need to know this; you're probably going to see it on the exam.**"
+},
+{
+"h": "The two components: hyperosmotic gradient and segment permeability (slide 25)",
+"t": "**Turning the corner, water isn't reabsorbed but solutes are, so by the time the filtrate reaches the macula densa it has become hypo-osmolar, dilute. This is the diluting segment of the nephron, not because water is added but because solutes are removed.** The filtrate goes from really concentrated to really dilute, and that sets up the last part of the nephron, which doesn't want to deal with bulk volume; it just fine-tunes a smaller amount. **It doesn't matter what our hydration status is: overhydrated or underhydrated, the filtrate is still going to be super concentrated at the bottom of the loop and dilute at the top.** Depending on hydration status, things change only later, in the distal tubule and collecting duct."
+},
+{
+"h": "The two components: hyperosmotic gradient and segment permeability (slide 25)",
+"t": "**The osmolality of the final urine is a function of the degree to which the fluid in the collecting duct is allowed to equilibrate with the interstitium**, through the regulatory factors. The fine-tuning happens there; elsewhere it's business as usual. **The driving force is the hyperosmotic gradient: as filtrate comes down, water is pulled out by the increasing osmotic pressure in the interstitium. It just needs a pore.** Even in the collecting duct, where regulatory factors open pores and let water be reabsorbed, **it still depends on the hyperosmotic gradient as the driving force** to pull water back into the interstitium."
+},
+{
+"h": "The two components: hyperosmotic gradient and segment permeability (slide 25)",
+"t": "Doesn't that water dilute the gradient? **The vasculature is shaped like a U; it picks up that water and carries it away before it can really dilute the hyperosmotic gradient. Some of the solutes that make up the gradient do get washed away, but they're quickly replaced by other solutes coming down the nephron.** A desert mouse can live without really drinking because its gradient goes way up, so it extracts nearly all its water and makes a very low volume of urine. Why we can't drink seawater is in the supplemental notes if you're interested; **you're not going to be asked this on the exam.**"
+},
+{
+"h": "What makes the hyperosmotic gradient (slide 26)",
+"t": "Who's this guy? Urea, a byproduct of protein metabolism. **50% of this gradient is due to urea.** Urea has a small reflection coefficient, so it's easily filtered, and a lot of it is reabsorbed into the interstitium. **It has low permeability in the middle of the nephron** [from the thick ascending limb through the outer medulla], **but early on and later on it goes into the interstitium. About 50% gets reabsorbed and 50% gets excreted**, so it's a continuous cycle, but **urea makes up 50% of the interstitial gradient. The rest is other solutes, primarily sodium chloride, and a lot of that sodium chloride comes from the transporters in the thick ascending limb.**"
+},
+{
+"h": "Thin limbs and the thick ascending limb (slides 28-29)",
+"t": "**The thin descending limb is only permeable to water. Water undergoes transcellular reabsorption via aquaporin 1, and some paracellular reabsorption through the tight junctions.** **The thin ascending limb is impermeable to water; sodium chloride is reabsorbed paracellularly there**, but we don't know much about the transporters there, so we glance over it. We definitely know the critical transporters in the thick ascending limb, **also called the straight distal tubule.** The EM shows a lot of mitochondria, so a lot of reabsorption occurs, though not to the same degree as the proximal tubule, and **there's not as well-defined a brush border as in the proximal tubule.** The tight junctions are getting tighter: still some leakage, but the bulk goes through the cells."
+},
+{
+"h": "Thin limbs and the thick ascending limb (slides 28-29)",
+"t": "**This is the main transporter you need to know, a really important transporter in the nephron: the sodium-two-chloride-potassium co-transporter. It moves one sodium, two chlorides and one potassium from the filtrate across the apical membrane into the cell.** Across the basolateral membrane sodium leaves by sodium-potassium ATPase, chloride with potassium or through chloride pores, and potassium leaks across the basolateral membrane. **Potassium also leaks back out across the apical membrane, and this is important because that leakage keeps the Na-2Cl-K transporter working.**"
+},
+{
+"h": "Thin limbs and the thick ascending limb (slides 28-29)",
+"t": "**You also get paracellular reabsorption of sodium, potassium and other positively charged electrolytes like calcium and magnesium.** How? You move sodium in, you move two chlorides in, losing negative charge, and potassium comes back out into the filtrate. **So now there's a charge gradient: the filtrate is positively charged because potassium is leaking out, and that pushes other positively charged molecules through the tight junctions.**"
+},
+{
+"h": "Thin limbs and the thick ascending limb (slides 28-29)",
+"t": "What else do you need to know? **ADH increases the activity of the Na-2Cl-K transporter. This transporter reabsorbs 20 to 30% of the filtered sodium. The proximal tubule reabsorbs about two-thirds, so after that this is the most abundant reabsorbing transporter in the nephron. And it is responsible for generating up to about 50% of the hyperosmotic gradient.** That's why ADH increases it: **by increasing the activity of this transporter, the hyperosmotic gradient is maintained and even enhanced, increasing the osmotic pressure so that ADH can help water reabsorption.** It goes hand in hand. **The Na-2Cl-K transporter is also how the macula densa detects sodium chloride levels** for TGF, sensing how much sodium chloride gets into the macula densa cells."
+},
+{
+"h": "Thin limbs and the thick ascending limb (slides 28-29)",
+"t": "**Diuretics that target this transporter are called loop diuretics, after the loop of Henle. They're very powerful, the most powerful diuretics. Furosemide is an example; the commercial name is Lasix**, because its effect lasts about six hours."
+},
+{
+"h": "Distal convoluted tubule: type 1 and type 2 cells (slides 30-31)",
+"t": "The convoluted distal tubule cells also have mitochondria and not much of a brush border. **There are two cell types in the distal tubule. Type 1 is early in the distal tubule; type 2 is more prominent later on.** **Type 1 cells contain NCC, the sodium chloride co-transporter, moving sodium along with chloride.** Sodium leaves by sodium-potassium ATPase, chloride leaks out through chloride pore channels, and the potassium pumped in leaks out in both directions. **NCC activity is increased by angiotensin II, aldosterone and ADH.** ADH, trying to increase water reabsorption, also increases NCC activity; **aldosterone is the main sodium regulator**, so it makes sense that it upregulates NCC."
+},
+{
+"h": "Distal convoluted tubule: type 1 and type 2 cells (slides 30-31)",
+"t": "**The class of diuretics that targets NCC is the thiazide derivatives**: hydrochlorothiazide, chlorothiazide, a whole class. **They're moderate in strength, not as strong as furosemide and the loop diuretics, but they still work.**"
+},
+{
+"h": "Distal convoluted tubule: type 1 and type 2 cells (slides 30-31)",
+"t": "**Type 2 cells, later in the distal tubule, contain NCC as well, but also another critically important transporter: ENaC, the epithelial sodium channel.** Chloride exits through the pore channels as in type 1 cells, and sodium, including the sodium reabsorbed through ENaC, leaves by sodium-potassium ATPase. **ENaC activity increases with aldosterone and with increased tubular flow. If you increase the amount of filtrate in the nephron, by increasing filtration, ENaC activity goes up** to help reclaim some of it later in the tubule. But ENaC is still tightly regulated; we're fine-tuning in this part of the nephron. **ANP, atrial natriuretic peptide, decreases ENaC activity.**"
+},
+{
+"h": "Distal convoluted tubule: type 1 and type 2 cells (slides 30-31)",
+"t": "Remember ANP from renal hemodynamics: **it's released from the atrial myocytes of the heart when there's volume expansion and an increase in blood pressure. It's a dilator, so it dilates the systemic vasculature and helps lower blood pressure.** If the problem is volume expansion, ANP helps correct it: **it increases filtration and reduces sodium reabsorption, water follows, and volume expansion is reduced.** **Aldosterone does the opposite, because aldosterone is triggered by angiotensin II, and angiotensin II is triggered by volume depletion, volume contraction and a reduction in blood pressure.** A lot of this makes sense physiologically if you just think about it."
+},
+{
+"h": "Distal convoluted tubule: type 1 and type 2 cells (slides 30-31)",
+"t": "**Diuretics that target ENaC: spironolactone and amiloride are the prime examples. We call these potassium-sparing diuretics**, more on that with the collecting duct."
+},
+{
+"h": "Collecting duct: principal cells (slides 32-33)",
+"t": "**There are two types of cells in the collecting duct, principal cells and intercalated cells. Principal cells outnumber intercalated cells anywhere from 2 to 3 to 1.** In the EM, the little white line on a cell is a projection that extends into the filtrate like a flagpole. **These cells have ENaC too, upregulated by aldosterone and by an increase in tubular flow. As tubular flow increases, this ribbon beats more and causes an intracellular change in signaling that increases ENaC in the collecting duct cells.** Principal cells don't have a lot of mitochondria, but intercalated cells do; they're the darker cells [formerly called light versus dark cells]. Not much of a brush border in the collecting duct."
+},
+{
+"h": "Collecting duct: principal cells (slides 32-33)",
+"t": "**Principal cells contain ENaC, so they reabsorb sodium, and sodium-potassium ATPase. A big thing about principal cells is their potassium channels: BK, big potassium channels, and the more important one, ROMK, renal outer medullary potassium channels.** **When you upregulate ENaC, through aldosterone or an increase in tubular flow, you get more sodium reabsorption, increased sodium-potassium ATPase activity and more potassium moved into the cell, and with that increased activity of ROMK and BK, so more potassium is excreted.** **Aldosterone increases sodium absorption and it increases potassium excretion.** **Two things activate aldosterone release: angiotensin II, but also hyperkalemia, high levels of potassium, which trigger aldosterone release from the adrenal gland.** That makes sense, because upregulating ENaC also increases ROMK activity, which increases potassium excretion."
+},
+{
+"h": "Collecting duct: principal cells (slides 32-33)",
+"t": "**Diuretics that target ENaC, spironolactone and amiloride, are called potassium-sparing diuretics because if you block ENaC you reduce potassium secretion and excretion by ROMK.** So someone who is hypokalemic and needs a diuretic would probably get one that targets ENaC. It isn't as potent as furosemide, the loop diuretic. **Think about giving someone furosemide: they stop reabsorbing sodium, so sodium excretion increases and water follows. That increases tubular flow, and since tubular flow increases ENaC activity, you get more potassium excretion. So one of the side effects of loop diuretics is too much potassium excretion.** That's why someone on a loop diuretic who develops hypokalemia may have to be put on a diuretic that targets ENaC to reduce potassium wasting. **Principal cells contain aquaporin; intercalated cells do not.**"
+},
+{
+"h": "Collecting duct: intercalated cells (slide 33)",
+"t": "**There are alpha and beta intercalated cells, but by far, 99% of intercalated cells are alpha.** Inside alpha-intercalated cells, normal metabolism generates carbon dioxide and water, which form carbonic acid, which dissociates into a proton and bicarbonate. **The bicarbonate is reabsorbed in exchange for chloride across the basolateral membrane, and the proton is excreted either by hydrogen ATPase or in exchange for potassium.** You'll hear about these cells again tomorrow: **they play a big role in acid-base regulation, because they reabsorb our critical plasma buffer, bicarbonate, while kicking off protons; they help adjust the pH of the plasma and the urine.**"
+},
+{
+"h": "Collecting duct: intercalated cells (slide 33)",
+"t": "**Remember the principal cells are kicking off all this extra potassium. The alpha-intercalated cells surrounding them try to compensate by grabbing that potassium and pulling it back in, so we don't have all this potassium wasting.** Normally they do a good job, but in some pathological conditions, or with a drug or disease that affects ENaC, they can only compensate so much. **Beta cells, only 1%, are basically the same thing flipped around: they secrete and excrete bicarbonate while hanging on to protons.**"
+},
+{
+"h": "Transporter review (slides 34-35)",
+"t": "To summarize the nephron transporters: in the proximal tubule, sodium, water through aquaporin, bicarbonate, amino acids and drugs, and glucose. **In the thin descending limb water is reabsorbed by transcellular and paracellular mechanisms, and in the thin ascending limb a little sodium is reabsorbed paracellularly. In the thick ascending limb the big one is Na-2Cl-K, with its big role in maintaining the hyperosmotic gradient. In the distal tubule, type 1 cells have NCC and type 2 cells have NCC and ENaC. In the collecting duct, principal cells have ENaC, ROMK and BK, and alpha-intercalated cells reabsorb bicarbonate, kick off protons and reabsorb potassium**, compensating for the principal cells' potassium excretion."
+},
+{
+"h": "Diuretics (slides 36-37)",
+"t": "There are a lot of words here; you should be somewhat familiar with these, and I'll highlight the main things. **Loop diuretics block Na-2Cl-K. This is the strongest diuretic; furosemide is the example. It keeps water in the nephron by reducing the hyperosmotic gradient.** The gradient provides the osmotic pressure that pulls water from the nephron back into the circulation, so **if you reduce one of the players that establish it, you won't reabsorb as much water.**"
+},
+{
+"h": "Diuretics (slides 36-37)",
+"t": "**Thiazides block NCC in the distal tubule. They're moderate in strength. They don't affect the hyperosmotic gradient; instead they keep sodium in the tubule and create an osmotic pressure in the tubule, so water stays along with it.** That's why they're moderate and not the strongest. **Diuretics that target ENaC are potassium sparing. They don't affect the hyperosmotic gradient either; they work like the thiazides, keeping sodium in the tubule and increasing tubular osmotic pressure, which keeps water in.** [The slide calls the ENaC blockers weak, since ENaC reabsorbs only 2-5% of filtered Na⁺, versus 5-10% for NCC and 25-30% for Na⁺/2Cl⁻/K⁺.]"
+},
+{
+"h": "Diuretics (slides 36-37)",
+"t": "**Osmotic diuretics: glucose in the proximal tubule exerts an osmotic diuretic effect. We don't give people glucose for that; we give something like mannitol. It doesn't affect transporters; it's freely filtered, ends up in the filtrate and increases the osmolarity within the nephron, competing with sodium for water, and is excreted. These are weak diuretics.**"
+},
+{
+"h": "Diuretics (slides 36-37)",
+"t": "**Carbonic anhydrase inhibitors: carbonic anhydrase breaks apart carbonic acid during bicarbonate reabsorption, so inhibiting it leaves bicarbonate in the filtrate. Bicarbonate has a negative charge and sodium a positive charge, so they interact; you get more sodium excretion, and water follows sodium. This is a weak diuretic.** Acetazolamide is the example [the slide spells it \"azelazolimide\"]."
+},
+{
+"h": "Diuretics (slides 36-37)",
+"t": "As dentists, do you need to know about diuretics? **Potentially, yes: diuretics can interact with other drugs. Someone on diuretics for a while may be somewhat volume contracted, and if you give them ibuprofen it can really cut down renal perfusion and cause kidney injury.** If you sedate a patient on a diuretic for a long procedure you have to watch what you're doing, and **diuretics can dry out the mouth and change the oral microflora.** You won't prescribe diuretics, but be aware of patients on them."
+},
+{
+"h": "Summary of reabsorption along the nephron (slide 39)",
+"t": "**The proximal tubule does the heavy lifting: two-thirds of solutes and fluid are reabsorbed there, and this reabsorption is unregulated. In the thin descending limb about 20% of the fluid is reabsorbed; it's impermeable to solutes, which concentrates the filtrate. Turning the corner it's impermeable to water, but Na-2Cl-K reabsorbs 20 to 30% of solutes, adding to the hyperosmotic gradient. In the distal tubule about 5 to 15% of solutes and fluid are reabsorbed, and in the collecting duct 0 to 10%** [the slide says 0-10%; he said \"0%\"]. **This last segment is where we fine-tune to our body's needs, and it's impermeable to salt and water unless the regulatory factors, aldosterone and ADH, are present.**"
+},
+{
+"h": "Summary of reabsorption along the nephron (slide 39)",
+"t": "**Please pay attention to this. The filtrate is iso-osmolar at the start, it gets concentrated at the bottom of the loop regardless of our hydration status, and then we pull solutes back out so it gets dilute. Whether we produce a dilute or concentrated urine depends on what's going on in the collecting duct.** If I ask where the filtrate has its lowest concentration, it could potentially be the top of the ascending limb or the collecting duct; **to decide whether the filtrate in the collecting duct is concentrated, you have to know the hydration status, whether ADH is up or down.** Conversely, if I ask where the filtrate is most concentrated, it's obviously really concentrated at the bottom of the loop, but you don't know about the collecting duct unless I give you another clue: is ADH on or off? **You're probably going to see a practice question like that, and you might see something like it on the exam: always iso-osmolar, always concentrated, always dilute, and then the collecting duct filtrate depends on whether we have ADH or not.**"
+},
+{
+"h": "Aldosterone (slide 40)",
+"t": "The basics: **aldosterone increases sodium reabsorption and increases potassium excretion, in the distal tubule and principal cells. It increases the activity of NCC, ENaC and sodium-potassium ATPase. It's released not from the kidney but from the adrenal gland, the cortex.** You have two adrenal glands, sitting on top of the kidneys like little hats; they release aldosterone, cortisol, sex hormone precursors, and from the medulla norepinephrine and epinephrine."
+},
+{
+"h": "Aldosterone (slide 40)",
+"t": "**Angiotensin II, formed by the kidneys, goes into the circulation to the adrenal gland and tells it to release aldosterone, which circles back to the kidneys. Potassium also upregulates it: it depolarizes the adrenal gland and causes aldosterone release.** That matters because upregulating ENaC and ROMK increases potassium excretion, so **it makes sense that increased serum potassium increases aldosterone release, which increases potassium secretion by the kidneys to combat hyperkalemia.**"
+},
+{
+"h": "Aldosterone (slide 40)",
+"t": "The mechanism, in the distal tubule and principal cells: **aldosterone has a cholesterol backbone, so it diffuses across the membrane. Its receptor is intracellular, not on the membrane: it activates the mineralocorticoid receptor, which sets off a cascade.** **It activates serum glucocorticoid kinase 1, SGK1, which phosphorylates things; it increases the expression of sodium-potassium ATPase in the basolateral membrane; and it increases ROMK activity, increasing potassium excretion.** **ENaC isn't always just sitting on the membrane: it gets ubiquitinated, targeted for destruction, by a molecule called NEDD4. SGK1 phosphorylates NEDD4, and once phosphorylated it no longer ubiquitinates ENaC. Now ENaC stays on the apical membrane, and that allows sodium reabsorption.** So **aldosterone increases ENaC activity, sodium-potassium ATPase activity and ROMK activity: more sodium reabsorption and more potassium excretion.**"
+},
+{
+"h": "Aldosterone (slide 40)",
+"t": "Pathologies. **Primary hyperaldosteronism is also called Conn's syndrome. 33% of the time it's caused by an adrenal adenoma, a benign tumor; the other 66% by hyperplasia of the adrenal gland.** **There's no regulatory factor stimulating aldosterone, not angiotensin II, not potassium; it's just pathologically increased, and you get increased sodium reabsorption, water follows, and blood pressure goes up.** **The opposite is hypoaldosteronism, Addison's, where the adrenal gland isn't producing enough mineralocorticoid, aldosterone; diabetic nephropathy can also lead to hypoaldosteronism.** **Definitely know these mechanisms of how aldosterone works, the main regulator of sodium reabsorption and potassium excretion.**"
+},
+{
+"h": "Sodium intake and aldosterone (slide 41)",
+"t": "Remember this graph from the fluid regulation lecture: someone who goes from a low to a high sodium diet retains sodium at first, then over time sodium excretion equilibrates at a higher level. **How would an increase in sodium intake affect aldosterone levels? On the high sodium diet, aldosterone is down. Sometimes I give this on the exam, sometimes I don't; if I do, that's the answer. Don't say increase, say decrease.** With high sodium we don't need as much, so aldosterone is downregulated. **If our sodium is down and we get volume contraction, aldosterone levels go up.**"
+},
+{
+"h": "ADH (slide 42)",
+"t": "**Antidiuretic hormone is also called vasopressin**; vasopressin has vasoactive effects through other receptors, but here we're talking about its effect on water reabsorption. The basics: **ADH increases water reabsorption in the kidneys by activating aquaporin 2. In the proximal tubule we had aquaporin 1, which is unregulated, and ADH doesn't affect that. ADH does not affect water reabsorption in the proximal tubule; it affects water reabsorption in the collecting duct, through aquaporin 2.** **It also increases the activity of Na-2Cl-K, NCC and urea reabsorption. Why is that significant? Because it increases the hyperosmotic gradient. So ADH does two things: it makes the collecting duct more permeable so water can flow through the membranes, and it increases the hyperosmotic gradient so there's a driving force to pull water through.**"
+},
+{
+"h": "ADH (slide 42)",
+"t": "**ADH is released not by the kidneys but by the pituitary gland** [posterior pituitary]. **What stimulates its release? Volume contraction, volume depletion: baroreceptors in the carotid sinus, the aortic arch and the kidneys detect it and relay the information to the hypothalamus and pituitary. And osmoreceptors in the hypothalamus detect plasma osmolality: normal is about 290, and if it goes up they tell the pituitary to release more ADH, so we retain more water and dilute the plasma.** So ADH responds to plasma osmolality and plasma volume."
+},
+{
+"h": "ADH (slide 42)",
+"t": "The mechanism, in the distal tubule and principal cells: **aquaporin 2 is not normally on the apical membrane; it's housed in intracellular vesicles. ADH travels from the pituitary to the kidney and activates V2 receptors, which activate adenylyl cyclase. ATP is converted to cyclic AMP, which activates protein kinase A. PKA phosphorylates the intracellular vesicle housing aquaporin 2, and aquaporin 2 is shuttled to the membrane.** **Now the membrane is permeable to water. In principal cells, without it, the membrane is not permeable to water, and there's no leakage through tight junctions like in the proximal tubule. Unless there's aquaporin 2, water's not going to move.** **Once inside the cell, water crosses the basolateral membrane through aquaporins 3 and 4. These are unregulated; they're always sitting on the basolateral membrane waiting for aquaporin 2 to be inserted.** **But it still depends on the hyperosmotic gradient; you still need that driving force.**"
+},
+{
+"h": "Diabetes insipidus (slide 42)",
+"t": "**This is not diabetes mellitus and has nothing to do with glucose. Diabetes just means increased water siphoning, so you have increased water excretion; insipidus means not sweet.** **In central diabetes insipidus ADH is not being released by the pituitary gland, from an unknown cause or a head injury. With no ADH the kidneys cannot reabsorb water, water stays in the filtrate, and you produce a really dilute, hypo-osmotic urine.** **In nephrogenic diabetes insipidus ADH is still released by the pituitary, but the kidneys cannot respond to it. Causes: genetic, kidney disease, and a big one is lithium, which blocks adenylyl cyclase. ADH can't work, aquaporin 2 isn't inserted, water can't be reabsorbed, and you get a really dilute, hypo-osmotic urine.** **Be familiar with these two pathologies; definitely know central and nephrogenic diabetes insipidus.**"
+},
+{
+"h": "ADH release and extracellular fluid volume (slide 43)",
+"t": "**The degree of ADH release is affected by extracellular fluid volume.** This graph is plasma osmolality against plasma ADH. **The two driving forces for ADH release are plasma osmolality and plasma volume, and they work together. As plasma osmolality goes up, there's more ADH release.** Normal plasma osmolality is about 290, a range of about 275 to 295 or 300. **If you drink a lot of plain water you dilute your plasma, and ADH gets turned off: you don't want to keep diluting your plasma, you want to get rid of that water and produce a more dilute urine.**"
+},
+{
+"h": "ADH release and extracellular fluid volume (slide 43)",
+"t": "**It also senses volume. With volume contraction, as plasma osmolality increases and plasma volume is down, the rate of ADH release goes up more, to combat both the rise in osmolality and the volume contraction, conserving water. With volume expansion, ADH still turns on as plasma osmolality goes up, but not as abundantly, because the person is already volume expanded.** **The body prioritizes correcting plasma volume over plasma osmolality.** Our body can withstand changes in plasma osmolality to a certain extent, **but our cardiovascular system is really sensitive to volume overload or volume depletion, so it prioritizes correcting volume first.** **Some things affect ADH: morphine and nicotine increase it; alcohol decreases it.** When you drink alcohol you increase your urine output: you're taking in more fluid and diluting your plasma, **but alcohol also turns off ADH release from the pituitary**, and that's why you're voiding more."
+},
+{
+"h": "Putting it together: response to a fall in blood volume and pressure (slide 46)",
+"t": "If you slept through all my lectures and wanted to look at just one slide, this one summarizes a lot and pulls the concepts together. **Say blood pressure drops because extracellular volume has decreased.** The key component of extracellular volume is the effective arterial blood volume, about 15% of our blood volume in the arterial blood, which perfuses the tissues."
+},
+{
+"h": "Putting it together: response to a fall in blood volume and pressure (slide 46)",
+"t": "**The myogenic response: a decrease in pressure decreases the stretch of the smooth muscle cells in the afferent arteriole, and by our spin on Laplace's principle the radius has to go up to maintain wall tension, so the afferent arteriole dilates. That increases renal plasma flow and GFR.** We're not saying GFR goes from a normal 120 up to 140; **as blood pressure goes down GFR goes down, and these mechanisms try to keep it from going lower.**"
+},
+{
+"h": "Putting it together: response to a fall in blood volume and pressure (slide 46)",
+"t": "**TGF: with the drop in pressure, filtration initially decreases, less sodium chloride is delivered to the macula densa, and the macula densa signals that GFR is too low. It targets the afferent arteriole, increasing nitric oxide and prostaglandin release, which dilates the afferent arteriole and increases renal blood flow.** **It also tells the juxtaglomerular cells to increase renin release, which increases angiotensin II, and you get efferent arteriole constriction, which helps maintain GFR.** **Angiotensin II also escapes into the circulation, goes to the adrenal gland and triggers aldosterone release; aldosterone increases sodium reabsorption in the kidney, water follows, and that helps maintain or increase blood volume and blood pressure.** **Angiotensin II also causes systemic vasoconstriction, which raises blood pressure by increasing vascular resistance.**"
+},
+{
+"h": "Putting it together: response to a fall in blood volume and pressure (slide 46)",
+"t": "**With a decrease in effective arterial blood volume, the baroreceptors in the carotid sinus and aortic arch, the atrial volume receptors, and baroreceptors in the kidneys turn on the sympathetic nervous system, which increases systemic vascular resistance through norepinephrine and epinephrine** [it takes a considerable drop in plasma volume], **and activates beta-1 adrenergic receptors on the juxtaglomerular cells, so the sympathetic system also upregulates angiotensin II and aldosterone.**"
+},
+{
+"h": "Putting it together: response to a fall in blood volume and pressure (slide 46)",
+"t": "**If plasma osmolality also increases, say to 315 or 320, the osmoreceptors in the hypothalamus trigger the posterior pituitary to increase ADH release. ADH increases water reabsorption in the kidneys, which increases blood volume and helps maintain blood pressure.** But you still need to bring in more fluid to really replenish what was lost. **There's cross talk: the baroreceptors can also directly stimulate the hypothalamus and pituitary to release ADH, and angiotensin II can also stimulate the pituitary to release ADH.** **And the heart: with lower blood pressure and volume contraction there's less ANP release, because there's less atrial stretch, and since ANP is a dilator, less ANP means more vasoconstriction.**"
+},
+{
+"h": "Putting it together: response to a fall in blood volume and pressure (slide 46)",
+"t": "**Here's the big thing: these mechanisms can conserve sodium and water, but angiotensin II, the baroreceptors and the osmoreceptors all converge on the thirst center in the hypothalamus to tell us we're thirsty. We need to drink more water to really correct the problem. All these other things are just trying to maintain our status.** **If blood volume decreases too much, the sympathetic nervous system dramatically decreases renal plasma flow** (remember Sebastian, who lost 50% of his blood): **with really severe volume contraction, significant bleeding, the sympathetic nervous system overrides everything, constricts everything down and shunts blood away from the kidneys to the brain and lungs to keep us alive.**"
+},
+{
+"h": "Mr. Krank case questions (slides 48-57)",
+"t": "Mr. Krank: significant volume contraction, volume depleted, isosmotic, with increased pulse and respiration rate, significantly decreased blood pressure and low urinary output. **You would expect his plasma aldosterone and ADH to be increased.** But aldosterone increases sodium, and he doesn't have a sodium deficit: 140 is normal, and the normal serum sodium range is 135 to 145. So why increase aldosterone; won't he become hypernatremic? **It's increased because it aids water reabsorption: as sodium goes across the cells it helps pull water. And if you were just reabsorbing water with ADH turned on, you'd dilute the plasma and become hyponatremic. So whenever you reabsorb water, you want to reabsorb sodium as well.**"
+},
+{
+"h": "Mr. Krank case questions (slides 48-57)",
+"t": "**Which renal tubular transporters are affected by aldosterone and ADH? Aldosterone upregulates NCC, sodium-potassium ATPase and, the big one, ENaC. ADH upregulates aquaporin 2, and also Na-2Cl-K, NCC and urea reabsorption. A lot of the time students forget that urea reabsorption.** So ADH makes the nephron permeable to water and also increases the hyperosmotic gradient that drives water reabsorption through the aquaporin channels. [The slide adds that angiotensin II, besides stimulating aldosterone release, also upregulates certain Na⁺ transporters to some degree.]"
+},
+{
+"h": "Mr. Krank case questions (slides 48-57)",
+"t": "**To help Mr. Krank reabsorb water he's given desmopressin, a synthetic analog of ADH. The increase in ADH would decrease the clearance of which substance the most: creatinine, glucose, PAH or urea?** The clearance of creatinine tells us GFR and the clearance of PAH tells us renal plasma flow. Decreasing clearance means increasing reabsorption. **ADH increases the reabsorption of urea, to maintain the hyperosmotic gradient, moving it from the tubule into the interstitium, where much of it stays. Creatinine filtration isn't affected by ADH, and glucose and PAH aren't affected either.**"
+},
+{
+"h": "Mr. Krank case questions (slides 48-57)",
+"t": "That wraps it up. Tomorrow we finish the renal material with acid-base regulation: the first hour sets the stage, with a little kidney and a little lung, and the second hour is case studies on how to diagnose an acid-base disorder, which I will ask about on the exam."
+}
+]
+}

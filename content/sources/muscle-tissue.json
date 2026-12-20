@@ -1,0 +1,895 @@
+{
+"lecture": "Muscle Tissue",
+"paras": [
+{
+"h": "Introduction and objectives (slides 1 and 2)",
+"t": "I will be covering the histology of muscle, a subject you are all experts on already from physiology, right? The three types of muscle. I should say from the start that this is actually an hour-and-a-half lecture. Sorry about that, but it's scheduled that way. Some of it will reinforce things you've heard, so you should be comfortable following everything, but we'll focus on some important concepts from a slightly different point of view."
+},
+{
+"h": "Introduction and objectives (slides 1 and 2)",
+"t": "The objectives:"
+},
+{
+"h": "Introduction and objectives (slides 1 and 2)",
+"t": "**Understand the cellular and histological structure of skeletal, cardiac and smooth muscle.** One of the challenges is bookkeeping: what are the **common features** of structure and mechanism, and what are the **special differences** that matter for each muscle type's physiological function and location.",
+"li": true
+},
+{
+"h": "Introduction and objectives (slides 1 and 2)",
+"t": "**Explain the structure of the contractile apparatus in each muscle type and how force generation occurs.** That's important, because a lot of new drugs in the last few years affect different steps in force generation. One of your goals as a dental or medical student is to understand all the commercials on TV: they have a drug for this or that, and at the end they list 30 side effects really fast. If you understand what the drugs are doing, and the side effects, that's a very good accomplishment by the end of your education.",
+"li": true
+},
+{
+"h": "Introduction and objectives (slides 1 and 2)",
+"t": "**Understand excitation-contraction coupling**, including important conditions that result from defects in it.",
+"li": true
+},
+{
+"h": "Introduction and objectives (slides 1 and 2)",
+"t": "**Compare and contrast the capacity of different muscles for plasticity and regeneration.** Plasticity literally means deformable, able to change shape. Here it means muscles have a striking ability to **adapt to physiological demands**. In pathology they undergo major changes in structure and function, and the other side of that coin is the processes that, at least in some cases, support **regeneration**.",
+"li": true
+},
+{
+"h": "Introduction and objectives (slides 1 and 2) › The three muscle types (slide 2)",
+"t": "| Type | Key points from the lecture | | --- | --- | | **Skeletal** | Shortens over relatively short, linear distances. Attaches to bone through **tendons**. **Striated**, because the contractile apparatus is highly ordered and you see striations in light and electron microscopy. Mostly under **voluntary** control by the CNS. | | **Cardiac** | Also **striated**. **Beats spontaneously.** The heart's a pump. | | **Smooth** | Smooth because it **lacks the rigid organization** of the contractile apparatus. Usually under **involuntary** control. Important in hollow organs: GI tract (stomach, intestines), uterus, blood vessels. **Very slow contractions over long length excursions.** |",
+"tbl": [
+[
+"Type",
+"Key points from the lecture"
+],
+[
+"**Skeletal**",
+"Shortens over relatively short, linear distances. Attaches to bone through **tendons**. **Striated**, because the contractile apparatus is highly ordered and you see striations in light and electron microscopy. Mostly under **voluntary** control by the CNS."
+],
+[
+"**Cardiac**",
+"Also **striated**. **Beats spontaneously.** The heart's a pump."
+],
+[
+"**Smooth**",
+"Smooth because it **lacks the rigid organization** of the contractile apparatus. Usually under **involuntary** control. Important in hollow organs: GI tract (stomach, intestines), uterus, blood vessels. **Very slow contractions over long length excursions.**"
+]
+]
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The connective tissue hierarchy (slide 3)",
+"t": "This schematic is in every textbook. It shows skeletal muscle organized as a hierarchy of bundles, and you want to be really comfortable with that hierarchy."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The connective tissue hierarchy (slide 3)",
+"t": "The basic unit is the **muscle fiber**: a **large, multinucleated cell** that can often stretch the macroscopic length of the muscle itself. The fiber's plasma membrane is the **sarcolemma**, and the little black dots under it are mostly **peripherally located nuclei**, a very important defining feature of healthy skeletal muscle."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The connective tissue hierarchy (slide 3)",
+"t": "The sarcolemma is surrounded by a **basement membrane (basal lamina)** that touches it and merges with the connective tissue layers:"
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The connective tissue hierarchy (slide 3)",
+"t": "| Layer | Surrounds | | --- | --- | | **Endomysium** | Each individual **fiber**; the first level of connective tissue | | **Perimysium** | A bundle of fibers, called a **fascicle**; a little thicker | | **Epimysium** | The **whole muscle**, holding the fascicles together; the **thickest** layer |",
+"tbl": [
+[
+"Layer",
+"Surrounds"
+],
+[
+"**Endomysium**",
+"Each individual **fiber**; the first level of connective tissue"
+],
+[
+"**Perimysium**",
+"A bundle of fibers, called a **fascicle**; a little thicker"
+],
+[
+"**Epimysium**",
+"The **whole muscle**, holding the fascicles together; the **thickest** layer"
+]
+]
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The connective tissue hierarchy (slide 3)",
+"t": "The connective tissue layers matter because that's where the **blood vessels** (oxygen and nutrients) and the **nerve endings** that stimulate contraction run. If you're eating a piece of chicken, the tiny threads you can tease out are **fascicles**, so you can actually see them."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The connective tissue hierarchy (slide 3)",
+"t": "Dr. Newman probably talked about the different collagen subtypes and extracellular matrix proteins. We're not going into that again. Just be aware of the organization of these bundles."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The fiber in longitudinal section (slide 4)",
+"t": "**Sarcolemma** with its basement membrane, merging with the endomysium.",
+"li": true
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The fiber in longitudinal section (slide 4)",
+"t": "**T-tubules.** Indentations of the sarcolemma at **regular positions**. Very important: by bringing the sarcolemma inside, changes in membrane potential are delivered quickly to the interior of the fiber.",
+"li": true
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The fiber in longitudinal section (slide 4)",
+"t": "**Peripheral nuclei.** A typical fiber can have **thousands** along its length.",
+"li": true
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The fiber in longitudinal section (slide 4)",
+"t": "**Neuromuscular junction.** The terminal of the nerve that excites the fiber, usually **one per fiber** (occasionally more). The nerve's coating comes off here and it interacts closely with junctional clefts. More on that later.",
+"li": true
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The fiber in longitudinal section (slide 4)",
+"t": "**Myofibrils.** The **contractile organelle** of muscle, relatively cylindrical in most skeletal muscle. They shorten and create tension. Each is made of smaller **myofilaments**.",
+"li": true
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › The fiber in longitudinal section (slide 4)",
+"t": "All the other organelles: **mitochondria** for ATP, ribosomes, the basic cell machinery.",
+"li": true
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › Motor units",
+"t": "A **motor unit** is one neuron and the branches that innervate a set of fibers. **Tension is graded in skeletal muscle by motor unit recruitment.** Lifting something light needs only a few motor units; lifting something heavy may activate a large proportion of them."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › Development of the fiber",
+"t": "Fibers are a **multinucleated syncytium**, meaning joined together. In embryonic development, precursor cells called **myoblasts**, just a little larger than a nucleus, **fuse together like soap bubbles** to form a tube, the **myotube**. The myotube matures into a muscle fiber by making all the myofibrils so it can contract."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › Light microscopy, H&E (slides 5 and 6)",
+"t": "**Cross section (slide 5).** Each **M** is one myofiber, one cell, with its sarcolemma and **peripheral nuclei (N)**. At higher magnification you clearly see the **perimysium** around one fascicle and **endomysium** around fibers (the epimysium isn't in this micrograph). Material outside the fibers is blood vessels and connective tissue, so you occasionally see blood cells, fibroblasts, capillaries. The **speckling inside the fibers is myofibrils in cross section**; each speckle is a myofibril."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › Light microscopy, H&E (slides 5 and 6)",
+"t": "**Longitudinal section (slide 6).** Each **M** is one fiber; they look different in diameter because they're caught at different levels of the section. Many nuclei are **within the fiber, beneath the sarcolemma**. In sections kept from contracting during fixation, you can see **banding across the whole fiber** even in light microscopy, reflecting the myofibril substructure."
+},
+{
+"h": "1. Skeletal muscle organization (slides 3 to 7) › Myotendinous junction (slide 7)",
+"t": "The terminal regions of the fibers connect to the dense regular connective tissue of the **tendon**, which inserts into bone. The muscle stains darker and the tendon lighter, and they **interdigitate**, creating a large area of overlap. Athletic injuries often cause tears at the myotendinous junction."
+},
+{
+"h": "2. Myofibrils and the sarcomere under EM (slides 8 to 10)",
+"t": "**Slide 8** is an EM at almost the same magnification as the light micrographs, but the section is thinner, so the resolution is higher. This muscle was extracted to dissolve some internal membranes, which gives a clear image of **myofibrils packed into a fiber**. Keep track of the hierarchy: this is part of **one fiber**, one multinucleated cell, with peripheral nuclei and hundreds or thousands of myofibrils. You can see the banding pattern **aligned across the fiber**."
+},
+{
+"h": "2. Myofibrils and the sarcomere under EM (slides 8 to 10)",
+"t": "[Editor's note: the lecturer briefly checked whether Zoom participants could hear.]"
+},
+{
+"h": "2. Myofibrils and the sarcomere under EM (slides 8 to 10)",
+"t": "**Slide 9** is thinner and at higher magnification, so you see individual myofibrils and the bands clearly:"
+},
+{
+"h": "2. Myofibrils and the sarcomere under EM (slides 8 to 10)",
+"t": "| Band | What it is | | --- | --- | | **Z line** | Very dense line in the center of the I band; thin filaments insert here | | **I band** | Light band, mostly **thin, actin-containing filaments** | | **A band** | Wide dark band, defined by the **thick filaments** (mainly **myosin**) from one end to the other | | **M line** | Small thin band in the **center of the A band** |",
+"tbl": [
+[
+"Band",
+"What it is"
+],
+[
+"**Z line**",
+"Very dense line in the center of the I band; thin filaments insert here"
+],
+[
+"**I band**",
+"Light band, mostly **thin, actin-containing filaments**"
+],
+[
+"**A band**",
+"Wide dark band, defined by the **thick filaments** (mainly **myosin**) from one end to the other"
+],
+[
+"**M line**",
+"Small thin band in the **center of the A band**"
+]
+]
+},
+{
+"h": "2. Myofibrils and the sarcomere under EM (slides 8 to 10)",
+"t": "The important concept: the **sarcomere is the repeating unit of the myofibril**. **Z line to the next Z line is one sarcomere**, or edge of one A band to the corresponding edge of the next. The key takeaway is that when muscle shortens, **the sarcomere shortens because the thin filaments overlap more into the thick filament array.**"
+},
+{
+"h": "2. Myofibrils and the sarcomere under EM (slides 8 to 10)",
+"t": "**Slide 10** is very high magnification and extremely thin. You can see the **thick filaments** running the full width of the A band, **tethered in the middle by M-line proteins**. Thin filaments go in and out of the section; they're in the I band but overlap to some degree into the thick filament array. At the highest magnification you see **cross-bridges**, extensions of the **myosin** thick filaments that reach out and grab the thin filaments. They're critical for tension and shortening."
+},
+{
+"h": "3. The sliding filament model (slides 11 and 12)",
+"t": "Muscle was one of the first structures to take advantage of electron microscopy, going back to the late 1940s and 1950s. Comparing muscles fixed at different lengths revealed the **sliding filament model**:"
+},
+{
+"h": "3. The sliding filament model (slides 11 and 12)",
+"t": "Under normal ranges of contraction, **the filaments themselves do not shorten. The overlap changes.** Going from relaxed to contracted, there's more overlap of the thin filament array into the thick filament array.",
+"li": true
+},
+{
+"h": "3. The sliding filament model (slides 11 and 12)",
+"t": "Sometimes you get **supercontracted** states, where filaments cross over in the center of the A band and the ends of the thick filaments can even crunch down. That's why H&E sections, even the digital slides or what a pathologist looks at, often don't show the classic I band, A band and Z line pattern, and the light-dark patterns can be confusing.",
+"li": true
+},
+{
+"h": "3. The sliding filament model (slides 11 and 12)",
+"t": "The basic concept to know: with normal contraction and relaxation, **filament length is constant and overlap changes.**"
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14)",
+"t": "The **Z line** is adapted for holding things together. Thin filaments, in muscle and elsewhere in cells, insert into dense bodies, here the Z lines. **Alpha-actinin** is a very important component: an intracellular glue that keeps thin filaments from pulling away from their anchors when muscle develops tension. You'll see alpha-actinin in a lot of structures."
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Titin and nebulin (slide 13)",
+"t": "**Titin** and **nebulin** were never detected in the early EM studies. They're **scaffolding proteins**, very large and thin, and they were only visualized once antibodies were made against them."
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Titin and nebulin (slide 13)",
+"t": "**Titin** is supposedly the **largest protein in the body**, several million daltons, and very linear rather than globular."
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Titin and nebulin (slide 13)",
+"t": "It's drawn like a **spring** and works like one: it creates **passive tension** when muscle is extended, in addition to the **active tension** from myosin-actin interaction.",
+"li": true
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Titin and nebulin (slide 13)",
+"t": "In the last several years titin has been found to **sense tension** and feed back signals telling the muscle to **grow or atrophy**. This is plasticity: lift weights and muscles get bigger, because the demand for capacity signals more transcription of contractile protein genes and can lower the rate of protein degradation. Even contractile proteins with average half-lives of a couple of days can have that rate turned up or down. Some of the **ubiquitin-proteasome** machinery binds titin **differently depending on how stretched it is**, which is a way to sense workload and tell the muscle to make more or destroy more protein.",
+"li": true
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Titin and nebulin (slide 13)",
+"t": "**Mutations** in titin and nebulin can cause skeletal muscle weakness, and in the heart (which has different isoforms but very similar myofibrils) titin mutations have been linked to cardiac malfunction and even heart failure.",
+"li": true
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Titin and nebulin (slide 13)",
+"t": "[Editor's note: slide 13 lists titin as the biggest known protein and elastic, and nebulin as an inelastic giant protein. The Lecture 14 outline adds that nebulin aligns actin filaments and regulates their length; the lecturer said \"we'll talk about it\" but didn't come back to nebulin's function.]"
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Holding the myofibrils in register (slide 14)",
+"t": "This drawing is a cross section at the level of the **Z line**. Myofibrils are lined up across the fiber, A bands with A bands, Z lines with Z lines. How?"
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Holding the myofibrils in register (slide 14)",
+"t": "**Intermediate filament proteins** (**desmin and vimentin** on the slide) circle the Z lines and **tether neighboring myofibrils** together.",
+"li": true
+},
+{
+"h": "4. Z line, titin and nebulin (slides 12 to 14) › Holding the myofibrils in register (slide 14)",
+"t": "The **sarcoplasmic reticulum (SR)**, the smooth ER of muscle, surrounds each myofibril and also helps tether them. Everything in muscle gets \"sarco\": sarcolemma, sarcoplasm, sarcoplasmic reticulum.",
+"li": true
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "The hierarchy again: muscle, fascicles, fibers, fibrils, then **filaments**."
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "The thick filaments across the A band are mostly **myosin** (there are a couple of minor proteins I won't talk about). The myosin molecule:"
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "**Globular heads.** These are the **cross-bridges** that reach out and grab the actin filaments. Each head has an **ATP-binding site** and can **cleave ATP to ADP and phosphate** (ATPase activity).",
+"li": true
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "**Myosin light chains.** Small proteins bound non-covalently to the heads. They're important because they **change the rate at which the heads split ATP**, and they can underlie **fiber type differences**.",
+"li": true
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "**Helical tail.** Each myosin has **two subunits**, and the tails **wrap around each other**.",
+"li": true
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "[Editor's note: slide 15 labels the molecule as myosin II with a heavy chain, an 18-kDa and a 22-kDa light chain, and actin-binding and ATP-binding sites on the head. The Lecture 14 outline says two heavy chains and four light chains.]"
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "You can see single myosin molecules in the EM (**slide 16**) by keeping them in **high salt** so they can't aggregate, then coating them with metal. In most of these you can see the **two heads** on each molecule."
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "Then you can make them **self-assemble in a test tube** just by lowering the salt to something more like the inside of a cell, from about **0.5 M potassium chloride down to about 0.1 M**. They form a **synthetic thick filament** that looks pretty much like a native one (**slide 17**: native on the right, synthetic on the left)."
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "[Editor's note: the lecturer briefly checked that Zoom participants could hear.]"
+},
+{
+"h": "5. Thick filaments: myosin (slides 15 to 17)",
+"t": "The important thing in the middle drawing is that myosin molecules assemble in a **bipolar** structure. The center of the thick filament (the center of the A band in a sarcomere) is where molecules point in **opposite directions** on either side. That contrasts with thin filaments, which assemble in a **unipolar** way."
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21)",
+"t": "Thin filaments are always made of **actin**: globular **G-actin** subunits assembled into a **double helical filament**. Muscle has particular accessory proteins that may differ from microfilaments elsewhere in the cell. What's always true in skeletal muscle:"
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21)",
+"t": "**Tropomyosin.** A rod-shaped protein lying in the **groove of the helix**.",
+"li": true
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21)",
+"t": "**Troponin.** Sits **piggyback on tropomyosin**. Its **C subunit** binds **calcium**, and calcium is the **switch** that turns tension, contraction and shortening on and off.",
+"li": true
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21)",
+"t": "There are two other subunits, **I and T**, that we don't talk about in detail.",
+"li": true
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21)",
+"t": "[Editor's note: slide 18 shows the troponin complex (I, C, T) on tropomyosin (TM) spaced about **40 nm** apart, with Ca++ binding.]"
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21) › Clinical side point: troponin as a marker",
+"t": "When muscle cells are damaged and die (necrosis), their contents get into the blood, and **troponin T and I** are useful markers of muscle cell death. In cardiac muscle the sarcomeres and filaments look the same, but the **genes are different**, so cardiac troponin T and I have different sequences from skeletal. **Specific antibodies recognize only the cardiac forms**, which makes them very good markers for **myocardial infarction**. If someone has a heart attack, the first test may be the antibody test for cardiac troponin T and I."
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21) › Clinical side point: troponin as a marker",
+"t": "For skeletal muscle damage or pathology like **muscular dystrophy**, proteins leak out too, but **creatine kinase** is the marker you usually hear about. The troponin antibodies are useful specifically for **heart** damage."
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21) › Seeing thin filaments in the EM (slides 19 to 21)",
+"t": "In the EM you can see the **double helix** of actin; the arrows mark where the helix crosses over. You can also add myosin, or a fragment with the myosin head, to actin filaments in a test tube. That's called **decoration**, and it gives the **arrowhead pattern**. Years ago this was how you proved a filament was actually actin in a double helix, not just something the right size."
+},
+{
+"h": "6. Thin filaments: actin, tropomyosin, troponin (slides 18 to 21) › Seeing thin filaments in the EM (slides 19 to 21)",
+"t": "Decoration also shows **unipolarity**: on the left the filaments are decorated, on the right they're naked, and along any one decorated filament **the arrowheads always point the same direction.**"
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23)",
+"t": "Cross-bridges reach out from the thick filament and grab the thin filament. With a little shortening, the angle between the myosin head and the hinge into the tail goes from slightly **obtuse to more acute**. That moves the thin filament a tiny bit, but not enough for much shortening. **Significant sarcomere and muscle shortening requires cycling.**"
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23)",
+"t": "The slide is a simple drawing; many sub-steps have been studied, but it shows the important concepts. It's a cycle, so you can start anywhere, and as long as the muscle is activated it can go around hundreds or thousands of times per second. Cells normally have about **1 mM ATP**."
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23)",
+"t": "**ATP binds myosin and dissociates it from actin.** That sounds counterintuitive, since ATP is the energy source. But on the molecular level, ATP binding **separates** myosin from actin.",
+"li": true
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23)",
+"t": "**The head \"cocks\".** The angle of the head relative to the tail changes while it isn't touching actin, like cocking the trigger on a gun. **ATP hydrolysis** happens here; its energy is converted into an **activated state** of myosin.",
+"li": true
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23)",
+"t": "**Myosin binds actin** spontaneously.",
+"li": true
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23)",
+"t": "**Force transduction (power stroke).** Two things happen: **ADP and inorganic phosphate are released**, and myosin goes from the **high-energy to the low-energy state**, **pulling the actin filament**. This is the sliding.",
+"li": true
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23)",
+"t": "Then you're back where you started, and it keeps going as long as the nerve keeps the muscle activated and cytosolic calcium stays up."
+},
+{
+"h": "7. The cross-bridge cycle and rigor mortis (slides 22 and 23) › Rigor mortis",
+"t": "With severe exhaustion or death, after a certain time (depending on temperature) **all the ATP is broken down**. The cross-bridges **freeze in the state where myosin is bound to actin**, because there's no ATP to dissociate them. That's the molecular basis of **rigor mortis**: the fibers are stiff, the body is stiff, and that's where the expression \"stiff\" for a dead body comes from. After a long time, **proteases** start chopping everything up and the muscle softens. A forensic pathologist can estimate the **time of death** from the temperature and how stiff the muscle is."
+},
+{
+"h": "8. Calcium turns it on (slides 24 and 25)",
+"t": "Normally free calcium in any cell is very low, down to **nanomolar** levels. When muscle is activated, free calcium rises and binds **troponin C**."
+},
+{
+"h": "8. Calcium turns it on (slides 24 and 25)",
+"t": "Slide 24 is a cross-sectional view of the myosin heads and the actin filament with the tropomyosin-troponin complex:"
+},
+{
+"h": "8. Calcium turns it on (slides 24 and 25)",
+"t": "**Resting (low calcium):** tropomyosin-troponin **blocks the myosin head from binding actin**, so there's no cross-bridge cycling.",
+"li": true
+},
+{
+"h": "8. Calcium turns it on (slides 24 and 25)",
+"t": "**Active:** free calcium goes up (to maybe tens to hundreds of nanomolar, even micromolar), binds troponin C, and **rotates the troponin-tropomyosin complex into the groove of the helix**. Now the myosin head can bind actin.",
+"li": true
+},
+{
+"h": "8. Calcium turns it on (slides 24 and 25)",
+"t": "The animation on slide 25 puts it together: myosin heads coming on and off, the **blue rods are tropomyosin**, the **red-purple balls are troponin** sitting on them. Each cycle, tropomyosin moves in and out of the groove, calcium pops on and off, ATP binds the head, and ADP and phosphate come off."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30)",
+"t": "So what turns on the calcium? A change in membrane potential: the nerve depolarizes, which triggers **sodium entry** and **depolarization** of the muscle fiber."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30)",
+"t": "**Slides 26 and 27** look down on the surface of a fiber. The pits are the **T-tubule** openings, indentations of the sarcolemma. When the fiber is depolarized, the T-tubule membrane is depolarized too. In the fractured part you can see the T-tubules going down **between the myofibrils**."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › The neuromuscular junction (slides 28 and 29)",
+"t": "The whole process starts at the **neuromuscular junction** when the nerve fires. The key is the **vesicles containing acetylcholine**. When the nerve depolarizes, the vesicles **fuse with the presynaptic (nerve) membrane** and release acetylcholine into the space with all the clefts. On the muscle side, the **postsynaptic membrane** has **acetylcholine receptors** specific for acetylcholine. Binding opens channels, **sodium comes in**, and the fiber depolarizes."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › The neuromuscular junction (slides 28 and 29)",
+"t": "[Editor's note: the lecturer said acetylcholine binding triggers \"special calcium channels and then sodium channels\". The outline says ACh binds **nicotinic receptors**, causing **Na+ influx** and depolarization.]"
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › The neuromuscular junction (slides 28 and 29)",
+"t": "In the EM (slide 29) you can tell the **nerve side** because of all the **acetylcholine vesicles**, and the **muscle side** because you see **sarcomeres**."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › Myasthenia gravis",
+"t": "In some people **autoantibodies** develop against the **acetylcholine receptors**. Antibodies aren't supposed to recognize self proteins, but with changes in the immune system they sometimes do. The result is **muscle weakness**. One of the first signs is **droopy eyelids**, but it can spread to other skeletal muscles and become very serious."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › Botox",
+"t": "**Botox** is short for **botulinum toxin**. The toxin comes from soil bacteria that can contaminate vegetables; you hear about canned foods with toxins that can kill you. Eat too much and you **paralyze your skeletal muscles**, including the **diaphragm**, and stop breathing. Botox is one or two of the toxin molecules turned into a therapeutic:"
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › Botox",
+"t": "**Wrinkles**, by preventing the muscles under the skin from contracting.",
+"li": true
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › Botox",
+"t": "**Strabismus** (cross-eyed), by treating the imbalance of the muscles that move the eye.",
+"li": true
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › Botox",
+"t": "**Migraines**, maybe by acting on muscles, and also because some nerves use acetylcholine as a neurotransmitter.",
+"li": true
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › Botox",
+"t": "**TMJ (temporomandibular joint) disorder**, which future dentists should know about. It's basically a lockjaw.",
+"li": true
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › Botox",
+"t": "So when you see the Botox commercial and the side effects at the end, it says **don't use Botox if you have myasthenia gravis**. Now you understand why that would be bad."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › T-tubules and the SR (slide 30)",
+"t": "Excitation-contraction coupling, how the depolarizing signal from the nerve leads to calcium elevation and contraction, is really focused on the **T-tubules**. They sit at the **same position in every sarcomere**, depending on the muscle; here, around the **Z-line** area. The key is that T-tubules come in **close contact with (some would say touch) the sacs of the sarcoplasmic reticulum**, which in muscle is very specialized to **sequester and release calcium**."
+},
+{
+"h": "9. Neuromuscular junction and T-tubules (slides 26 to 30) › T-tubules and the SR (slide 30)",
+"t": "[Editor's note: the outline calls one T-tubule flanked by two SR terminal cisternae a **triad**. The lecturer didn't use the word.]"
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31)",
+"t": "At rest, calcium is **sequestered inside the SR sacs**, with binding proteins and a lot of machinery I won't go into."
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31)",
+"t": "The change in membrane potential travels down the T-tubule.",
+"li": true
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31)",
+"t": "A **voltage sensor in the T-tubule**, the **dihydropyridine receptor (DHPR)**, named for the drug it binds, changes conformation.",
+"li": true
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31)",
+"t": "That change is transmitted to the **ryanodine receptor (RyR)** on the SR, named for the drug ryanodine. It's a **gate** that opens.",
+"li": true
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31)",
+"t": "Calcium is freed from its binding sites, exits through the channel, and the **free cytosolic calcium rises**.",
+"li": true
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31)",
+"t": "By mass action, calcium binds **troponin C**, tropomyosin-troponin moves, the myosin binding sites on actin are exposed, and you get **cross-bridge cycling**.",
+"li": true
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31)",
+"t": "[Editor's note: the outline adds that the **SERCA** pump returns calcium to the SR during relaxation. The lecturer didn't mention it.]"
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31) › Malignant hyperthermia",
+"t": "An interesting disease involving the **ryanodine receptor** is **malignant hyperthermia**, which any anesthesiologist, and any future dentist involved with patients getting certain anesthetics, must be aware of. People can carry **mutations in the ryanodine receptor** (and maybe sometimes in the T-tubule voltage sensor). Most of the time you'd never know. But certain **volatile anesthetics**, for reasons not completely understood, make the defect show: **the channel stays open**, releases all the calcium, and the muscles **heat up and go into contracture**, which can be deadly. A drug called **dantrolene** should be given quickly to block the channel from staying open."
+},
+{
+"h": "10. Excitation-contraction coupling (slide 31) › Malignant hyperthermia",
+"t": "[Editor's note: the recording says \"malignant hypothermia\" and \"dantraline\"; corrected to malignant hyperthermia and dantrolene. The lecturer also said \"the functional defect in myasthenia gravis is that this channel stays open\"; from context he meant malignant hyperthermia.]"
+},
+{
+"h": "11. The muscle spindle (slides 32 and 33)",
+"t": "Very quickly, a structure you should be aware of in the **perimysium**, the connective tissue layer that defines the fascicles: the **muscle spindle**, an **encapsulated** structure. I'm not going into all the details. It contains very specialized nerve cells and muscle cells with funny names, like **bag fibers**."
+},
+{
+"h": "11. The muscle spindle (slides 32 and 33)",
+"t": "The important point is that these fibers are **activated by passive stretch**: stretching them signals them to depolarize. They **feed back the state of passive tension** on a muscle to the **spinal cord** and help regulate compensatory contraction."
+},
+{
+"h": "11. The muscle spindle (slides 32 and 33)",
+"t": "Why does that matter? It supports **proprioception**. Close your eyes and touch your nose. How can you do that without watching your arm move? You're sensing the position of your limb in space through this feedback from special nerves, the spindle fibers."
+},
+{
+"h": "11. The muscle spindle (slides 32 and 33)",
+"t": "[Editor's note: slides 32 and 33 came through blank in the PDF, so the spindle images aren't in the file.]"
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "You've probably heard about fiber type differences in physiology. Muscles aren't all the same, and they can be classified two basic ways (very oversimplified):"
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "**Speed of shortening.** Stimulate an isolated muscle once and it may have a **rapid rise and fall in tension, or a slow one**. That reflects different properties, including **myosins from different genes** with **higher or lower ATPase** activity.",
+"li": true
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "**Oxidative vs glycolytic.** More **mitochondrial oxidative phosphorylation** for ATP, or more **glycolysis**. That shows up as **red vs white**: red reflects more perfusion, red blood cells, mitochondria and **heme proteins**.",
+"li": true
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "Some muscles are fairly **homogeneous**, like dark meat and light meat in a chicken. But **most muscles are a mosaic**: stain for myosin ATPase or mitochondria and you see light, dark and intermediate fibers, even within one fascicle."
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "The basic categories you'll hear about:"
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "| Type | Profile | Example from the lecture | | --- | --- | --- | | **Type I** | **Slow oxidative** | Rich in **marathon runners** | | **Type IIa** | Fast oxidative | (between the two) | | **Type IIb** | **Fast glycolytic** | Rich in **weightlifters**, maybe sprinters |",
+"tbl": [
+[
+"Type",
+"Profile",
+"Example from the lecture"
+],
+[
+"**Type I**",
+"**Slow oxidative**",
+"Rich in **marathon runners**"
+],
+[
+"**Type IIa**",
+"Fast oxidative",
+"(between the two)"
+],
+[
+"**Type IIb**",
+"**Fast glycolytic**",
+"Rich in **weightlifters**, maybe sprinters"
+]
+]
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "That's simple-minded, but the concept is important."
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35)",
+"t": "[Editor's note: slide 35 labels the third type **IIx (IIb)**, fast glycolytic. The Lecture 14 outline uses different examples (Type I postural, IIa leg, IIb extraocular) and adds pink/intermediate for IIa; the lecturer didn't give those.]"
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35) › Activity pattern determines fiber type",
+"t": "In terms of plasticity, many of these properties **shift with the muscle's activity pattern**. Train for strength or for endurance and you change the composition of your muscles."
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35) › Activity pattern determines fiber type",
+"t": "A **fast glycolytic** muscle may be stimulated in **bursts of about 50 per second** when needed, and hardly at all otherwise.",
+"li": true
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35) › Activity pattern determines fiber type",
+"t": "**Postural muscles** may be stimulated **constantly at a lower rate, about 5 per second**, as long as you're standing, and stop when you lie down.",
+"li": true
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35) › Activity pattern determines fiber type",
+"t": "**Cross-innervation:** surgically swap the nerves, and after a month or so **the muscles' properties switch**.",
+"li": true
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35) › Activity pattern determines fiber type",
+"t": "You can mimic that by **cutting the nerve and electrically stimulating** with the other pattern, and the properties switch too.",
+"li": true
+},
+{
+"h": "12. Fiber types and plasticity (slides 34 and 35) › Activity pattern determines fiber type",
+"t": "It's not the complete story, but as a first approximation it's a powerful demonstration that **the activity pattern is a major determinant of fiber type**. (Champion marathon runners, who often come from Kenya, also have certain gene duplications and enzymes that give them an advantage.) It works by **turning gene expression on and off**: fast or slow myosin forms, other contractile proteins with fast and slow variants, and **more mitochondria** with an oxidative stimulation pattern."
+},
+{
+"h": "13. Hypertrophy, atrophy and satellite cells (slides 36 and 37)",
+"t": "The last aspect of plasticity is how skeletal muscle grows (**hypertrophy**) and shrinks (**atrophy**). Lift weights and the muscle grows in girth. **It's the fibers that get bigger; in general you're not making more fibers.** Break your arm and wear a cast for two or three weeks, and when it comes off you've **lost about half your muscle mass**. It comes back with activity. It's all **sensing activity**."
+},
+{
+"h": "13. Hypertrophy, atrophy and satellite cells (slides 36 and 37) › Satellite cells",
+"t": "The **satellite cell** is just a little bigger than a nucleus. It's pretty much like the **myoblast**, the embryonic precursor of the fiber, and these cells persist in adult muscle. They sit **outside the sarcolemma** but **wedged under the basement membrane (basal lamina, BL)**."
+},
+{
+"h": "13. Hypertrophy, atrophy and satellite cells (slides 36 and 37) › Satellite cells",
+"t": "**Role in hypertrophy.** When there's a stimulus for growth, satellite cells may **proliferate**, but the important thing is they **fuse with the underlying fiber and add myonuclei**. So when a fiber grows in diameter with weightlifting, the **ratio of nuclei to cytoplasm stays the same**."
+},
+{
+"h": "13. Hypertrophy, atrophy and satellite cells (slides 36 and 37) › Satellite cells",
+"t": "**Role in regeneration (slide 37).** Say a knife wound cuts through fibers. The cut fibers die by **necrosis**, leaking everything out. But the small satellite cells are unlikely to be cut, so they **survive**. Signals in the environment trigger them to undergo **mitosis**, redifferentiate into **myoblasts**, and form new **myotubes** that mature into fibers. This **recapitulates embryonic development**. It happens in injuries and, very importantly, in some **muscular dystrophies**."
+},
+{
+"h": "13. Hypertrophy, atrophy and satellite cells (slides 36 and 37) › Satellite cells",
+"t": "[Editor's note: the outline adds that satellite cell repair is limited and **severe damage leads to fibrosis** rather than true regeneration. The lecturer didn't say this.]"
+},
+{
+"h": "14. Muscular dystrophy (slide 38)",
+"t": "You've heard about **Duchenne muscular dystrophy**. It's a family of dystrophies, and **Duchenne and Becker** are the major forms that cause muscle weakness. They're caused by **missing or defective dystrophin**."
+},
+{
+"h": "14. Muscular dystrophy (slide 38)",
+"t": "**Dystrophin** sits **inside the sarcolemma**. Without going into all the details, it has a role in signaling and **stabilizing the sarcolemma, especially during activity**. It complexes with a family of **transmembrane glycoproteins** in the sarcolemma, which link to proteins in the **endomysium**, the collagens and linker proteins. You don't have to memorize all these proteins."
+},
+{
+"h": "14. Muscular dystrophy (slide 38)",
+"t": "[Editor's note: slide 38 shows the complex: dystrophin bound to F-actin, the dystroglycans and sarcoglycans in the sarcolemma, syntrophins, and merosin linking to the extracellular matrix.]"
+},
+{
+"h": "14. Muscular dystrophy (slide 38)",
+"t": "The important concept: in Duchenne, with **no functional dystrophin**, the other proteins **disassemble**, so you **lose the continuous structural link from dystrophin, through the membrane proteins, to the extracellular matrix**. During contraction and relaxation the fibers are thought to be **prone to sarcolemmal rupture**. Things leak out, serum components leak in and kill the cells, the **fibers die**, and the muscle goes through the **regeneration cycle**."
+},
+{
+"h": "14. Muscular dystrophy (slide 38)",
+"t": "The problem is the new fibers **also lack dystrophin**, so they work for a while and then **degenerate too**."
+},
+{
+"h": "14. Muscular dystrophy (slide 38)",
+"t": "There's a lot of work on **gene therapy** to express **mini-dystrophins** or proteins that substitute for dystrophin, with some success. But it's not free of problems: a person whose immune system has **never been exposed to dystrophin** often mounts an **immune reaction** to the new protein. So it's a challenging disease to treat."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51)",
+"t": "You've heard a lot about the heart, and we'll cover cardiovascular histology later in the course, so I'll go quickly. The major layer of the heart chambers is the **myocardium**, mostly cardiac muscle."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Conducting system (slides 39 and 41)",
+"t": "The heart **beats spontaneously**; it doesn't need the CNS. But it beats at a **very slow rate** unless the **conducting system** works. The conducting system is **specialized cardiac muscle cells** in nodes that **pace** the heart: from the **sinoatrial (SA) node** to the **atrioventricular (AV) node** to the **bundle fibers** running down to the bottom of the ventricles. Instead of about 20 beats per minute, the heart beats at 60, 70, 80, whatever it should be."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Conducting system (slides 39 and 41)",
+"t": "[Editor's note: the recording says \"20 beats per second\"; from context this is per minute.]"
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Conducting system (slides 39 and 41)",
+"t": "People often forget: **the conducting system is not nerves. It's specialized cardiac muscle cells.** The nodal cells have different, branched configurations. The terminal **bundle (Purkinje) fibers** look a bit like working cells but are **larger** and have **a lot of glycogen around the nucleus**. We'll come back to this with the cardiovascular system."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Functional syncytium (slide 40)",
+"t": "Compared with skeletal muscle, cardiac muscle is a **functional syncytium**, not a true anatomical syncytium. The individual cells are connected by **intercalated discs**, the dark structures, which contain **adherens junctions** and, importantly, **gap junctions**. Gap junctions give **electrical conductivity** between cells. That's why it's a *functional* syncytium."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Functional syncytium (slide 40)",
+"t": "Cardiac muscle is also **striated**. Nerves near these cells aren't required for spontaneous contraction, but they can **influence the rate and strength** of contraction."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Light microscopy and isolated cells (slides 42 and 43)",
+"t": "In H&E you see **striations** (a lot of these are supercontracted sarcomeres) and, at the ends of the cells, **very darkly staining intercalated discs**."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Light microscopy and isolated cells (slides 42 and 43)",
+"t": "You can dissociate living cardiac cells by gently treating the heart with proteases that don't kill them. One isolated cell on a plate **contracts spontaneously** as long as there's **calcium in the medium**. We don't usually picture a cell with this **jagged** shape, but that's what they look like."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EM of cardiac muscle (slides 44 and 45)",
+"t": "The classic myofibril structure is the same: sarcomeres with **Z, I, A and M** bands. Myofibrils tend to be a bit **more branched** than in skeletal muscle. Where you'd expect another Z line, you see the **intercalated disc**: it sits **just where a Z line would be**, and the **terminal thin filaments insert into the intercalated disc instead of a Z line**."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EM of cardiac muscle (slides 44 and 45)",
+"t": "Try to be comfortable telling a fibril from a cell. Here there are two cells; you can follow their contours."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EM of cardiac muscle (slides 44 and 45)",
+"t": "|  | Cardiac | Skeletal | | --- | --- | --- | | Nuclei | **Centrally located**, usually **one**, some **binucleated** | Hundreds or thousands per cell, peripheral | | Mitochondria | **Many**; the heart is very **oxidative** | Varies by fiber type |",
+"tbl": [
+[
+"",
+"Cardiac",
+"Skeletal"
+],
+[
+"Nuclei",
+"**Centrally located**, usually **one**, some **binucleated**",
+"Hundreds or thousands per cell, peripheral"
+],
+[
+"Mitochondria",
+"**Many**; the heart is very **oxidative**",
+"Varies by fiber type"
+]
+]
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EM of cardiac muscle (slides 44 and 45)",
+"t": "You can almost think of the heart as a very red, slow skeletal muscle. Not really, but it has similarities."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › The intercalated disc (slides 45 to 48)",
+"t": "In a thinner section you see more substructure in the intercalated disc:"
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › The intercalated disc (slides 45 to 48)",
+"t": "**Fascia adherens.** Sheet-like **adherens junctions**, the dense plaques. Structurally very important because **the thin filaments insert into them**, so the cells don't pull apart with each beat.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › The intercalated disc (slides 45 to 48)",
+"t": "**Macula adherens.** Plaque-like adherens junctions (desmosomes) that are **not** where the terminal thin filaments insert; they're on other surfaces between the cells.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › The intercalated disc (slides 45 to 48)",
+"t": "**Gap junctions.** Very thin components, sometimes labeled **N for nexus**; nexus junction and gap junction are the same thing. They're usually on the **lateral surfaces** between cells and **don't resist pulling** the way adherens junctions do.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › The intercalated disc (slides 45 to 48)",
+"t": "The adherens junctions have special proteins that resist pulling apart, which you've probably heard about in other classes (**slide 47**: cadherins, catenins, actin)."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › The intercalated disc (slides 45 to 48)",
+"t": "Gap junctions (**slide 48**) are made mainly of **connexins**. Each of the two cells contributes **half** of the junction; they form **hexagons** with very small channels. Material goes from one cell through one half-channel into the other cell. That can be **signaling molecules like cyclic AMP, cyclic GMP or calcium**, small molecules. It's even been shown that some proteins may unwind and be fed through. But mainly it's signaling molecules."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Same sarcomere, different isoforms (slide 49)",
+"t": "For all intents and purposes the cardiac sarcomere **looks the same** as skeletal, in the EM and everywhere. But the proteins are **different isoforms made by different genes**, with subtle differences:"
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Same sarcomere, different isoforms (slide 49)",
+"t": "**Troponins** have **more phosphorylation sites**, which can change **troponin C's sensitivity to calcium**.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Same sarcomere, different isoforms (slide 49)",
+"t": "**Myosin light chains** can be **phosphorylated differently**, changing the **rate of ATP hydrolysis**, in response to kinases turned on by circulating factors like **epinephrine (adrenaline)**. A fight-or-flight response can trigger phosphorylation changes that make the heart beat **faster or stronger**.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Same sarcomere, different isoforms (slide 49)",
+"t": "I'm deliberately not giving you all the details, but here's the concept. The heart has **no motor units**; you can't recruit a subset of fibers the way you do in skeletal muscle. **When the heart beats, all the cells beat and relax.** So strength and rate are modulated by these **post-translational modifications** instead."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EC coupling in the heart (slide 50)",
+"t": "Similar, but a little different."
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EC coupling in the heart (slide 50)",
+"t": "**T-tubules are large**; the **SR sacs tend to be smaller** than in skeletal muscle.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EC coupling in the heart (slide 50)",
+"t": "**Calcium-induced calcium release.** Depolarization of the T-tubule signals through a **calcium channel**, and that calcium (different from the calcium that turns the fibrils on and off) **triggers calcium release from the SR**.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EC coupling in the heart (slide 50)",
+"t": "So SR calcium is still important, but **calcium also comes in directly through sarcolemmal calcium channels**, and even **mitochondria** store some calcium in the heart.",
+"li": true
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › EC coupling in the heart (slide 50)",
+"t": "[Editor's note: the outline names the channel as the **L-type calcium channel (DHPR)**, the SR release channel as **RyR2**, and calls the T-tubule plus one SR cisterna a **diad**. The lecturer didn't use these terms.]"
+},
+{
+"h": "15. Cardiac muscle (slides 39 to 51) › Atrial granules (slide 51)",
+"t": "There are regional differences in the heart's histology. One that matters: the **atria** have **atrial granules** containing factors that regulate things in other organs. The most studied is **atrial natriuretic factor**. With certain insults to the heart, or **pressure** on it, the granules fuse with the membrane and release their contents. Atrial natriuretic factor travels in the blood to the **kidneys** and regulates things that control **blood pressure**. **You don't see these granules in the ventricles.**"
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Organization and light microscopy (slides 52 and 53)",
+"t": "Smooth muscle often forms **big bands**, longitudinal or circular. In the intestine there's an **inner circular and outer longitudinal** layer, and you see that throughout the GI tract. Elsewhere there can be just a few smooth muscle cells."
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Organization and light microscopy (slides 52 and 53)",
+"t": "**Single cells**, so in a way a bit like cardiac muscle, but **no striations**.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Organization and light microscopy (slides 52 and 53)",
+"t": "Mostly **involuntary** control.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Organization and light microscopy (slides 52 and 53)",
+"t": "**Spindle-shaped** cells with a **single nucleus**.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Organization and light microscopy (slides 52 and 53)",
+"t": "Can be **electrically coupled by gap junctions**, depending on location. Not intercalated discs with adherens junctions like cardiac, just gap junctions.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › EM (slides 54 to 58)",
+"t": "In the EM, one cell runs from end to end with its nucleus. In the cytoplasm you can see **filaments** going in and out of the section, and **dense bodies**, both **in the cytosol** and **attached to the inner surface of the sarcolemma**. There are often **a lot of vesicles**, involved in metabolic functions. When we cover the cardiovascular system we'll talk about how many smooth muscle cells **make connective tissue proteins like a fibroblast**, and the vesicles may be involved."
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › EM (slides 54 to 58)",
+"t": "A high-voltage EM of a thicker section keeps the filaments in the section and shows **three classes of filaments**:"
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › EM (slides 54 to 58)",
+"t": "| Filament | Composition | | --- | --- | | **Thick** | **Myosin** | | **Thin** | **Actin** | | **Intermediate** (about **10 nm**, intermediate in diameter, hence the name) | **Desmin and vimentin**, primarily |",
+"tbl": [
+[
+"Filament",
+"Composition"
+],
+[
+"**Thick**",
+"**Myosin**"
+],
+[
+"**Thin**",
+"**Actin**"
+],
+[
+"**Intermediate** (about **10 nm**, intermediate in diameter, hence the name)",
+"**Desmin and vimentin**, primarily"
+]
+]
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › EM (slides 54 to 58)",
+"t": "[Editor's note: the lecturer said \"100-angstrom filaments\"; 100 Å = 10 nm.]"
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › EM (slides 54 to 58)",
+"t": "For years, investigators often **didn't see thick filaments** in smooth muscle, only thin and intermediate filaments, and it wasn't clear if that was the tissue source or how it was handled. It confused the literature. It turns out **the thick filaments disassemble during relaxation**. In this image they happened to capture both, and you can see **thin filaments inserting into dense bodies**. **Dense bodies are thought to be analogous to Z lines** in striated muscle."
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Contraction changes cell shape (slides 59 to 61)",
+"t": "A living smooth muscle cell in a dish can be triggered to contract many ways: hormones, lipids, stimulation, depending on where it's from, all of which **elevate cytosolic free calcium**. These cells undergo **very large length excursions**, and looking down on a contracting cell, the surface **bulges out**. That led to the model of a **network of dense bodies connected by intermediate filaments**: going from relaxed to contracted pulls on the dense bodies and makes the **sarcolemma bulge**."
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "Smooth muscle contraction is **calcium dependent**, but **very different** from striated muscle."
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "**Striated (skeletal and cardiac): actin-linked.** Calcium works through **troponin on the thin filaments**.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "**Smooth: myosin-linked. There is no troponin in smooth muscle.** That's the bottom line, and **a common exam question: no troponin in smooth muscle.** That's a giveaway.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "How it works:"
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "In the **relaxed** state, myosin is **not in thick filaments**. Myosin molecules sit in the cytoplasm with the **tail folded around the heads**, which **prevents the heads from binding actin**.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "Calcium comes in and binds the cytosolic protein **calmodulin**.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "Calcium-calmodulin activates **myosin light chain kinase (MLCK)**, which **adds a phosphate to the myosin light chains** on the heads.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "Phosphorylation does two things: the **tail swings out**, so the head can bind actin, and the **tails aggregate to form a thick filament**. That's why you **do see thick filaments in contracted** smooth muscle.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "With actin binding sites exposed on the heads, **cross-bridge cycling** proceeds pretty much as in striated muscle.",
+"li": true
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "So it's turned on and off by a calcium-dependent mechanism, but **without troponin**. You have actin filaments and tropomyosin, but no troponin. Okay, so that's basically it."
+},
+{
+"h": "16. Smooth muscle (slides 52 to 62) › Myosin-linked regulation (slide 62)",
+"t": "[Editor's note: the recording ends here. The Lecture 14 outline also covers MLC phosphatase, the **latch state**, **caveolae** instead of T-tubules, smooth muscle **hyperplasia/regeneration**, and cardiac **no regeneration and scarring after MI**; none of these came up in the recorded lecture.]"
+}
+]
+}

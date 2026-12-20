@@ -1,0 +1,1995 @@
+{
+"phys_ip_d1_01": {
+"s": [
+3,
+4
+],
+"p": [
+3
+],
+"q": [
+"**bicarbonate level is much higher than plasma and the chloride level is lower than plasma**",
+"sodium and potassium levels are very similar"
+]
+},
+"phys_ip_d1_02": {
+"s": [
+3,
+4
+],
+"p": [
+3,
+6
+],
+"q": [
+"The final product is **isotonic and alkaline**",
+"The final product is alkaline because of its high level of HCO₃⁻",
+"Those 1.5 liters include the acinar secretion",
+"share the same outlet, controlled by the **sphincter of Oddi**"
+]
+},
+"phys_ip_d1_03": {
+"s": [
+4
+],
+"p": [
+4
+],
+"q": [
+"**organic components plus an ionic composition the same as plasma**"
+]
+},
+"phys_ip_d1_04": {
+"s": [
+4
+],
+"p": [
+5
+],
+"q": [
+"**dilution and alkalinization of the acinar fluid by secretion of bicarbonate and water in exchange for absorption of chloride**"
+]
+},
+"phys_ip_d1_05": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"the **only enzyme released from the pancreas to digest carbohydrate**"
+]
+},
+"phys_ip_d1_06": {
+"s": [
+5
+],
+"p": [
+9
+],
+"q": [
+"Its major function is to digest **triglyceride**",
+"which digests **phospholipid**",
+"which digests **cholesterol ester**"
+]
+},
+"phys_ip_d1_07": {
+"s": [
+5
+],
+"p": [
+8
+],
+"q": [
+"they cleave the internal bonds of the peptide chain",
+"they cleave a single amino acid from the end of the chain"
+]
+},
+"phys_ip_d1_08": {
+"s": [
+5,
+15
+],
+"p": [
+8
+],
+"q": [
+"if the proteases were active when released, they would digest the pancreas itself"
+]
+},
+"phys_ip_d1_09": {
+"s": [
+5,
+45
+],
+"p": [
+11
+],
+"q": [
+"**colipase, the cofactor of triacylglycerol hydrolase**"
+]
+},
+"phys_ip_d1_10": {
+"s": [
+5,
+9
+],
+"p": [
+11
+],
+"q": [
+"it is released in the pancreatic secretion and is a **CCK stimulus**"
+]
+},
+"phys_ip_d1_11": {
+"s": [
+6,
+15
+],
+"p": [
+13
+],
+"q": [
+"**enterokinase, located on the epithelial cells of the small intestine**",
+"Enterokinase activates **trypsinogen to trypsin**"
+]
+},
+"phys_ip_d1_12": {
+"s": [
+6,
+15
+],
+"p": [
+14
+],
+"q": [
+"**only a trypsin inhibitor, not inhibitors of the other zymogens**",
+"keeping trypsinogen inactive is enough"
+]
+},
+"phys_ip_d1_13": {
+"s": [
+7
+],
+"p": [
+15
+],
+"q": [
+"**synthesize zymogens without needing any stimulation**",
+"**store them in zymogen granules**"
+]
+},
+"phys_ip_d1_14": {
+"s": [
+7
+],
+"p": [
+16,
+17
+],
+"q": [
+"**these stimuli stimulate only secretion, not synthesis**",
+"promote fusion of the zymogen granule membrane with the luminal membrane"
+]
+},
+"phys_ip_d1_15": {
+"s": [
+7,
+16
+],
+"p": [
+17
+],
+"q": [
+"**most important controllers of pancreatic acinar secretion are CCK and acetylcholine**"
+]
+},
+"phys_ip_d1_16": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"**VIP and secretin increase cAMP**"
+]
+},
+"phys_ip_d1_17": {
+"s": [
+8,
+16
+],
+"p": [
+18
+],
+"q": [
+"**sodium to move paracellularly**",
+"The final result is **isotonic sodium chloride**"
+]
+},
+"phys_ip_d1_18": {
+"s": [
+8
+],
+"p": [
+19
+],
+"q": [
+"which brings chloride into the cell",
+"**CCK and acetylcholine open the chloride channel**"
+]
+},
+"phys_ip_d1_19": {
+"s": [
+11
+],
+"p": [
+27
+],
+"q": [
+"combines water and carbon dioxide into carbonic acid"
+]
+},
+"phys_ip_d1_20": {
+"s": [
+11,
+16
+],
+"p": [
+28
+],
+"q": [
+"**the Cl⁻-HCO₃⁻ exchanger is the key player in pancreatic bicarbonate secretion**"
+]
+},
+"phys_ip_d1_21": {
+"s": [
+11
+],
+"p": [
+27
+],
+"q": [
+"The absorbed chloride is **secreted again through CFTR**"
+]
+},
+"phys_ip_d1_22": {
+"s": [
+11
+],
+"p": [
+27
+],
+"q": [
+"**sodium and water move through the paracellular junctions**"
+]
+},
+"phys_ip_d1_23": {
+"s": [
+11,
+13
+],
+"p": [
+30
+],
+"q": [
+"Secretin activates these channels, all through **increased cAMP**"
+]
+},
+"phys_ip_d1_24": {
+"s": [
+9,
+16
+],
+"p": [
+20
+],
+"q": [
+"**protein and fat**",
+"Both the nutrients and the releasing peptides stimulate I cells to release CCK"
+]
+},
+"phys_ip_d1_25": {
+"s": [
+9
+],
+"p": [
+20
+],
+"q": [
+"it is released from cells within the intestinal epithelium"
+]
+},
+"phys_ip_d1_26": {
+"s": [
+9
+],
+"p": [
+21
+],
+"q": [
+"CCK acts **through the vago-vagal reflex**",
+"vagal efferents that release **acetylcholine**"
+]
+},
+"phys_ip_d1_27": {
+"s": [
+12,
+16
+],
+"p": [
+31
+],
+"q": [
+"Only one factor stimulates secretin release",
+"**pH below 4.5**"
+]
+},
+"phys_ip_d1_28": {
+"s": [
+12,
+16
+],
+"p": [
+32,
+37
+],
+"q": [
+"Its first function is to **inhibit the gastric parietal cells**",
+"**increases the activity of the Cl⁻-HCO₃⁻ exchanger and the chloride channel**",
+"once the acid is neutralized and the pH is above 4.5, stimulation of the S cells stops",
+"**Secretin is released from S cells only in response to an acidic duodenum.**"
+]
+},
+"phys_ip_d1_29": {
+"s": [
+10
+],
+"p": [
+25
+],
+"q": [
+"**CCK and acetylcholine both increase calcium mobilization**",
+"If two stimuli have the same mechanism, their effect is additive"
+]
+},
+"phys_ip_d1_30": {
+"s": [
+10
+],
+"p": [
+25
+],
+"q": [
+"If they have different mechanisms, one increasing cAMP and the other calcium, their effect is synergistic"
+]
+},
+"phys_ip_d1_31": {
+"s": [
+14
+],
+"p": [
+34
+],
+"q": [
+"**mediated only by neural pathways**"
+]
+},
+"phys_ip_d1_32": {
+"s": [
+14
+],
+"p": [
+34
+],
+"q": [
+"**neurocrine, paracrine and endocrine**"
+]
+},
+"phys_ip_d1_33": {
+"s": [
+52,
+56
+],
+"p": [
+38
+],
+"q": [
+"the **major motility pattern in the small intestine**"
+]
+},
+"phys_ip_d1_34": {
+"s": [
+52
+],
+"p": [
+40
+],
+"q": [
+"**acetylcholine released from ENS excitatory motor neurons**"
+]
+},
+"phys_ip_d1_35": {
+"s": [
+52
+],
+"p": [
+40
+],
+"q": [
+"**spreading chyme over a wider surface area**",
+"**mixing chyme with the digestive enzymes**"
+]
+},
+"phys_ip_d1_36": {
+"s": [
+53
+],
+"p": [
+41
+],
+"q": [
+"**contraction of the proximal portion followed by relaxation of the distal portion**"
+]
+},
+"phys_ip_d1_37": {
+"s": [
+54,
+56
+],
+"p": [
+42
+],
+"q": [
+"**The MMC is initiated by a hormone, motilin; peristalsis is caused by acetylcholine**"
+]
+},
+"phys_ip_d1_38": {
+"s": [
+54
+],
+"p": [
+43
+],
+"q": [
+"the **ileocecal valve opens fully**"
+]
+},
+"phys_ip_d1_39": {
+"s": [
+56
+],
+"p": [
+44
+],
+"q": [
+"more contractions at the proximal (duodenal) end and fewer at the ileal end"
+]
+},
+"phys_ip_d1_40": {
+"s": [
+28
+],
+"p": [
+39
+],
+"q": [
+"**circular folds of Kerckring**",
+"villi and crypts",
+"**microvilli**"
+]
+},
+"phys_ip_d1_41": {
+"s": [
+29,
+48
+],
+"p": [
+48,
+104
+],
+"q": [
+"Some protein products, short peptides, also need brush border hydrolysis",
+"**There is no brush border hydrolysis in lipid digestion.**"
+]
+},
+"phys_ip_d1_42": {
+"s": [
+29,
+40
+],
+"p": [
+49
+],
+"q": [
+"which **happens only in protein digestion**"
+]
+},
+"phys_ip_d1_43": {
+"s": [
+30,
+31
+],
+"p": [
+51
+],
+"q": [
+"it is **amylose**",
+"it is **amylopectin**",
+"**Glycogen** is similar to amylopectin but **more branched**"
+]
+},
+"phys_ip_d1_44": {
+"s": [
+32
+],
+"p": [
+53
+],
+"q": [
+"**pancreatic α-amylase alone is sufficient**",
+"**may be assumed not to be necessary**"
+]
+},
+"phys_ip_d1_45": {
+"s": [
+33
+],
+"p": [
+55
+],
+"q": [
+"**Pancreatic α-amylase can break only internal α-1,4 bonds, not external α-1,4 bonds and not α-1,6 bonds.**"
+]
+},
+"phys_ip_d1_46": {
+"s": [
+33
+],
+"p": [
+55
+],
+"q": [
+"starch becomes **maltose**",
+"**α-limit dextrin**, which holds the α-1,6 bond"
+]
+},
+"phys_ip_d1_47": {
+"s": [
+34,
+29
+],
+"p": [
+56
+],
+"q": [
+"**synthesized by the small intestinal epithelial cells, not present in pancreatic secretion**"
+]
+},
+"phys_ip_d1_48": {
+"s": [
+34
+],
+"p": [
+57
+],
+"q": [
+"**the only enzyme that breaks α-1,6 bonds**"
+]
+},
+"phys_ip_d1_49": {
+"s": [
+34
+],
+"p": [
+57
+],
+"q": [
+"**α-1,2 bond of sucrose**",
+"giving glucose and fructose"
+]
+},
+"phys_ip_d1_50": {
+"s": [
+34,
+33
+],
+"p": [
+58,
+55
+],
+"q": [
+"**Glucose, fructose and galactose are the three monosaccharides.**",
+"**No, only monosaccharides can be absorbed.**"
+]
+},
+"phys_ip_d1_51": {
+"s": [
+35,
+37
+],
+"p": [
+59
+],
+"q": [
+"**glucose and galactose together with sodium**"
+]
+},
+"phys_ip_d1_52": {
+"s": [
+35,
+37
+],
+"p": [
+59
+],
+"q": [
+"**GLUT-5**, specific for **fructose**"
+]
+},
+"phys_ip_d1_53": {
+"s": [
+35,
+37
+],
+"p": [
+59
+],
+"q": [
+"**exported through GLUT-2 on the basolateral membrane**"
+]
+},
+"phys_ip_d1_54": {
+"s": [
+35
+],
+"p": [
+60
+],
+"q": [
+"that pump **moves plasma potassium into the cell**",
+"**temporary hypokalemia**"
+]
+},
+"phys_ip_d1_55": {
+"s": [
+36
+],
+"p": [
+62
+],
+"q": [
+"**age-dependent downregulation of lactase**",
+"**lactose accumulates in the small intestine**"
+]
+},
+"phys_ip_d1_56": {
+"s": [
+36
+],
+"p": [
+63
+],
+"q": [
+"glucose and galactose cannot be absorbed"
+]
+},
+"phys_ip_d1_57": {
+"s": [
+36
+],
+"p": [
+64
+],
+"q": [
+"these patients have **flattened villi**",
+"the brush border **disaccharidases are lost**"
+]
+},
+"phys_ip_d1_58": {
+"s": [
+40,
+43
+],
+"p": [
+67
+],
+"q": [
+"**if pancreatic secretion is normal, even without pepsinogen or pepsin, protein digestion can still be completed.**",
+"mostly **large peptides**"
+]
+},
+"phys_ip_d1_59": {
+"s": [
+40,
+43
+],
+"p": [
+68
+],
+"q": [
+"**short peptides**, about 3 to 8 amino acid residues",
+"**more than three amino acids cannot be absorbed**"
+]
+},
+"phys_ip_d1_60": {
+"s": [
+40
+],
+"p": [
+68
+],
+"q": [
+"**amino-oligopeptidases and aminopeptidases**"
+]
+},
+"phys_ip_d1_61": {
+"s": [
+41,
+43
+],
+"p": [
+71
+],
+"q": [
+"**PepT1 transports di- and tripeptides together with hydrogen.**"
+]
+},
+"phys_ip_d1_62": {
+"s": [
+41,
+40
+],
+"p": [
+68,
+71
+],
+"q": [
+"into **single amino acids or di- and tripeptides**",
+"The di- and tripeptides are digested further by intracellular hydrolysis into amino acids"
+]
+},
+"phys_ip_d1_63": {
+"s": [
+42,
+43
+],
+"p": [
+73
+],
+"q": [
+"**carried by another amino acid carrier**",
+"**transported through PepT1**"
+]
+},
+"phys_ip_d1_64": {
+"s": [
+42
+],
+"p": [
+74
+],
+"q": [
+"**psychiatric disorders or intellectual disability**"
+]
+},
+"phys_ip_d1_65": {
+"s": [
+18,
+25
+],
+"p": [
+78
+],
+"q": [
+"hepatocyte secretion is the **canalicular secretion**"
+]
+},
+"phys_ip_d1_66": {
+"s": [
+19,
+25
+],
+"p": [
+80,
+81,
+82,
+79
+],
+"q": [
+"This portion is **constant**; it is not affected by bile acids",
+"This portion is **not constant**: its secretion depends on how much bile acid is secreted",
+"Its major product, from the cholangiocytes, is **isotonic sodium bicarbonate**",
+"it is **concentrated, but it stays isotonic**"
+]
+},
+"phys_ip_d1_67": {
+"s": [
+18,
+25
+],
+"p": [
+79
+],
+"q": [
+"**Between meals, without food stimulation, the sphincter of Oddi is closed**"
+]
+},
+"phys_ip_d1_68": {
+"s": [
+20
+],
+"p": [
+84
+],
+"q": [
+"**Secretin is the main stimulus**",
+"**by increasing cAMP**"
+]
+},
+"phys_ip_d1_69": {
+"s": [
+23
+],
+"p": [
+94
+],
+"q": [
+"**directly contracts the gallbladder**",
+"which **also contracts the gallbladder**"
+]
+},
+"phys_ip_d1_70": {
+"s": [
+23
+],
+"p": [
+94
+],
+"q": [
+"**nitric oxide and VIP, which relax the sphincter of Oddi**"
+]
+},
+"phys_ip_d1_71": {
+"s": [
+21
+],
+"p": [
+87
+],
+"q": [
+"**converted by bacteria from primary bile acids**"
+]
+},
+"phys_ip_d1_72": {
+"s": [
+21
+],
+"p": [
+86
+],
+"q": [
+"**More hydroxyl groups means more water-soluble**"
+]
+},
+"phys_ip_d1_73": {
+"s": [
+21
+],
+"p": [
+88
+],
+"q": [
+"**pass easily through the epithelial cells and are passively absorbed**"
+]
+},
+"phys_ip_d1_74": {
+"s": [
+21
+],
+"p": [
+88
+],
+"q": [
+"**Conjugation happens in the liver**",
+"**prevents their passage across the epithelium**"
+]
+},
+"phys_ip_d1_75": {
+"s": [
+22
+],
+"p": [
+89
+],
+"q": [
+"Bile salts are **amphipathic**"
+]
+},
+"phys_ip_d1_76": {
+"s": [
+24,
+25
+],
+"p": [
+97,
+99
+],
+"q": [
+"**apical sodium-dependent bile acid transporter (ASBT)**",
+"**Active uptake of bile salts by ASBT, located in the terminal ileum, is the major route for reuptake of bile salts**"
+]
+},
+"phys_ip_d1_77": {
+"s": [
+24,
+25
+],
+"p": [
+97
+],
+"q": [
+"bile salts are **reused**",
+"the body doesn't have to synthesize 40 grams every day"
+]
+},
+"phys_ip_d1_78": {
+"s": [
+45
+],
+"p": [
+101
+],
+"q": [
+"The most important is **gastric lipase**",
+"The other is the **bile secretion**"
+]
+},
+"phys_ip_d1_79": {
+"s": [
+22,
+45
+],
+"p": [
+91
+],
+"q": [
+"**Only lipolytic products within micelles can be absorbed.**"
+]
+},
+"phys_ip_d1_80": {
+"s": [
+45
+],
+"p": [
+103
+],
+"q": [
+"**micelle formation is pH-dependent; it needs a neutral pH**"
+]
+},
+"phys_ip_d1_81": {
+"s": [
+46,
+49
+],
+"p": [
+107
+],
+"q": [
+"**long-chain fatty acids need a specific transporter**"
+]
+},
+"phys_ip_d1_82": {
+"s": [
+46
+],
+"p": [
+107
+],
+"q": [
+"Clinically, doctors use **ezetimibe (Zetia)** to block it"
+]
+},
+"phys_ip_d1_83": {
+"s": [
+47
+],
+"p": [
+109
+],
+"q": [
+"**smooth endoplasmic reticulum (SER)**"
+]
+},
+"phys_ip_d1_84": {
+"s": [
+47,
+50
+],
+"p": [
+111
+],
+"q": [
+"**Chylomicrons are too big to enter the capillaries**"
+]
+},
+"phys_ip_d1_85": {
+"s": [
+47,
+50
+],
+"p": [
+112,
+98
+],
+"q": [
+"**diffuse into the capillaries**",
+"enter the **portal circulation**"
+]
+},
+"phys_ip_d1_86": {
+"s": [
+49,
+50
+],
+"p": [
+116
+],
+"q": [
+"**bile salts take part in forming emulsion droplets and micelles, but are not involved in chylomicron formation**"
+]
+},
+"phys_ip_d1_87": {
+"s": [
+48
+],
+"p": [
+113
+],
+"q": [
+"**inadequate luminal digestion**",
+"**duodenal acidification**",
+"**defective lymphatic transport**"
+]
+},
+"phys_ip_d2_01a": {
+"s": [
+10
+],
+"p": [
+25
+],
+"q": [
+"**CCK and acetylcholine both increase calcium mobilization**",
+"If two stimuli have the same mechanism, their effect is additive"
+]
+},
+"phys_ip_d2_01b": {
+"s": [
+10
+],
+"p": [
+25
+],
+"q": [
+"If they have different mechanisms, one increasing cAMP and the other calcium, their effect is synergistic"
+]
+},
+"phys_ip_d2_02a": {
+"s": [
+13
+],
+"p": [
+33
+],
+"q": [
+"**amino acids plus secretin together reached a maximum**",
+"**CCK increases calcium mobilization and secretin increases cAMP**"
+]
+},
+"phys_ip_d2_02b": {
+"s": [
+11,
+13
+],
+"p": [
+30,
+33
+],
+"q": [
+"**potentiated by acetylcholine and CCK**",
+"**CCK increases calcium mobilization and secretin increases cAMP**"
+]
+},
+"phys_ip_d2_03a": {
+"s": [
+11,
+4
+],
+"p": [
+28,
+27
+],
+"q": [
+"**the Cl⁻-HCO₃⁻ exchanger is the key player in pancreatic bicarbonate secretion**",
+"**bicarbonate into the lumen in exchange for chloride absorption**"
+]
+},
+"phys_ip_d2_03b": {
+"s": [
+11
+],
+"p": [
+27
+],
+"q": [
+"The absorbed chloride is **secreted again through CFTR**",
+"so there is always enough luminal chloride to exchange for bicarbonate"
+]
+},
+"phys_ip_d2_04": {
+"s": [
+7,
+8,
+11,
+4
+],
+"p": [
+17,
+26,
+4,
+27
+],
+"q": [
+"**most important controllers of pancreatic acinar secretion are CCK and acetylcholine**",
+"**not involved in the organic portion**",
+"**organic components plus an ionic composition the same as plasma**",
+"**sodium and water move through the paracellular junctions**"
+]
+},
+"phys_ip_d2_05a": {
+"s": [
+6,
+15
+],
+"p": [
+13,
+14
+],
+"q": [
+"Enterokinase activates **trypsinogen to trypsin**",
+"**active trypsin activates the other zymogens**"
+]
+},
+"phys_ip_d2_05b": {
+"s": [
+6,
+5,
+15
+],
+"p": [
+35,
+8
+],
+"q": [
+"**Premature trypsinogen activation is prevented by the trypsin inhibitor**",
+"they would digest the pancreas itself"
+]
+},
+"phys_ip_d2_06a": {
+"s": [
+12
+],
+"p": [
+32
+],
+"q": [
+"Its first function is to **inhibit the gastric parietal cells**",
+"so bicarbonate secretion rises significantly"
+]
+},
+"phys_ip_d2_06b": {
+"s": [
+12
+],
+"p": [
+32
+],
+"q": [
+"once the acid is neutralized and the pH is above 4.5, stimulation of the S cells stops"
+]
+},
+"phys_ip_d2_07": {
+"s": [
+14
+],
+"p": [
+34
+],
+"q": [
+"**mediated only by neural pathways**",
+"**neurocrine, paracrine and endocrine**"
+]
+},
+"phys_ip_d2_08a": {
+"s": [
+9,
+23
+],
+"p": [
+20,
+94
+],
+"q": [
+"**protein and fat**",
+"**directly contracts the gallbladder**"
+]
+},
+"phys_ip_d2_08b": {
+"s": [
+9,
+23
+],
+"p": [
+21,
+95
+],
+"q": [
+"**GI hormone, binding directly to its receptor on the acinar cells**",
+"**all mediated by CCK**"
+]
+},
+"phys_ip_d2_09": {
+"s": [
+7
+],
+"p": [
+15,
+16
+],
+"q": [
+"**synthesize zymogens without needing any stimulation**",
+"**these stimuli stimulate only secretion, not synthesis**"
+]
+},
+"phys_ip_d2_10a": {
+"s": [
+54,
+52
+],
+"p": [
+43,
+40
+],
+"q": [
+"The response is initiated by **motilin**",
+"**acetylcholine released from ENS excitatory motor neurons**"
+]
+},
+"phys_ip_d2_10b": {
+"s": [
+52,
+42
+],
+"p": [
+40,
+42
+],
+"q": [
+"**acetylcholine released from ENS excitatory motor neurons**",
+"**The MMC is initiated by a hormone, motilin; peristalsis is caused by acetylcholine**"
+]
+},
+"phys_ip_d2_11": {
+"s": [
+52,
+53,
+54,
+56
+],
+"p": [
+40,
+41,
+43,
+44
+],
+"q": [
+"the intestinal contents move **in both directions, not straight forward**",
+"**clears undigested contents between meals**",
+"the **ileocecal valve opens fully**",
+"more contractions at the proximal (duodenal) end and fewer at the ileal end"
+]
+},
+"phys_ip_d2_12": {
+"s": [
+34,
+33,
+41
+],
+"p": [
+55,
+58,
+69,
+57
+],
+"q": [
+"**No, only monosaccharides can be absorbed.**",
+"**Glucose, fructose and galactose are the three monosaccharides.**",
+"**Di- and tripeptides can also be absorbed**",
+"**the only enzyme that breaks α-1,6 bonds**"
+]
+},
+"phys_ip_d2_13a": {
+"s": [
+36,
+34
+],
+"p": [
+61,
+57
+],
+"q": [
+"because starch cannot become disaccharides",
+"giving glucose and fructose"
+]
+},
+"phys_ip_d2_13b": {
+"s": [
+36,
+34
+],
+"p": [
+62,
+57
+],
+"q": [
+"With isomaltase deficiency, the α-limit dextrins cannot be absorbed",
+"**the only enzyme that breaks α-1,6 bonds**"
+]
+},
+"phys_ip_d2_14a": {
+"s": [
+35,
+36
+],
+"p": [
+59,
+63
+],
+"q": [
+"**glucose and galactose together with sodium**",
+"glucose and galactose cannot be absorbed"
+]
+},
+"phys_ip_d2_14b": {
+"s": [
+35,
+34
+],
+"p": [
+59,
+57
+],
+"q": [
+"**GLUT-5**, specific for **fructose**",
+"giving glucose and fructose"
+]
+},
+"phys_ip_d2_15": {
+"s": [
+32
+],
+"p": [
+53,
+54
+],
+"q": [
+"**pancreatic α-amylase alone is sufficient**",
+"**don't get carbohydrate maldigestion or malabsorption**"
+]
+},
+"phys_ip_d2_16a": {
+"s": [
+40
+],
+"p": [
+67
+],
+"q": [
+"**if pancreatic secretion is normal, even without pepsinogen or pepsin, protein digestion can still be completed.**"
+]
+},
+"phys_ip_d2_16b": {
+"s": [
+42,
+40
+],
+"p": [
+61,
+68
+],
+"q": [
+"**pancreatic insufficiency**",
+"by the five **pancreatic proteases**"
+]
+},
+"phys_ip_d2_17": {
+"s": [
+42,
+43
+],
+"p": [
+73,
+74
+],
+"q": [
+"**transported through PepT1**",
+"it accumulates in the urine"
+]
+},
+"phys_ip_d2_18": {
+"s": [
+29,
+40,
+47
+],
+"p": [
+47,
+104,
+49,
+50
+],
+"q": [
+"converts **polymers into monomers**",
+"**There is no brush border hydrolysis in lipid digestion.**",
+"which **happens only in protein digestion**",
+"which is **only for lipid digestion**"
+]
+},
+"phys_ip_d2_19a": {
+"s": [
+21
+],
+"p": [
+88
+],
+"q": [
+"**prevents their passage across the epithelium**",
+"**pass easily through the epithelial cells and are passively absorbed**"
+]
+},
+"phys_ip_d2_19b": {
+"s": [
+21
+],
+"p": [
+86
+],
+"q": [
+"**More hydroxyl groups means more water-soluble**"
+]
+},
+"phys_ip_d2_20": {
+"s": [
+24,
+21
+],
+"p": [
+98
+],
+"q": [
+"colonic bacteria **deconjugate** them into secondary bile acids",
+"where they are **reconjugated**"
+]
+},
+"phys_ip_d2_21a": {
+"s": [
+24,
+25
+],
+"p": [
+99,
+97
+],
+"q": [
+"**Active uptake of bile salts by ASBT, located in the terminal ileum, is the major route for reuptake of bile salts**",
+"**bile salts have to be absorbed at the terminal ileum**"
+]
+},
+"phys_ip_d2_21b": {
+"s": [
+24,
+25
+],
+"p": [
+97,
+99
+],
+"q": [
+"This cycle can happen several times a day",
+"if we eat a lot of fat, the cycle may increase"
+]
+},
+"phys_ip_d2_22": {
+"s": [
+20,
+11
+],
+"p": [
+83,
+84
+],
+"q": [
+"**very similar to the pancreatic ducts**",
+"**Secretin is the main stimulus**",
+"**by increasing cAMP**",
+"The luminal side has the **Cl⁻-HCO₃⁻ exchanger and the chloride channel**"
+]
+},
+"phys_ip_d2_23a": {
+"s": [
+45,
+48
+],
+"p": [
+103
+],
+"q": [
+"**even if the pancreas and liver release enough lipases and bile salts, the bile salts and lipolytic products still cannot form micelles**"
+]
+},
+"phys_ip_d2_23b": {
+"s": [
+48,
+45
+],
+"p": [
+113
+],
+"q": [
+"without enough bile salts micelles cannot form"
+]
+},
+"phys_ip_d2_24a": {
+"s": [
+47,
+48
+],
+"p": [
+112,
+111
+],
+"q": [
+"**short- and medium-chain fatty acids are quite water-soluble**",
+"**Chylomicrons are too big to enter the capillaries**"
+]
+},
+"phys_ip_d2_24b": {
+"s": [
+46
+],
+"p": [
+107
+],
+"q": [
+"Cholesterol also needs a specific transporter, **NPC1L1**",
+"**long-chain fatty acids need a specific transporter**"
+]
+},
+"phys_ip_d2_25": {
+"s": [
+49,
+50,
+47
+],
+"p": [
+115,
+116,
+108,
+110
+],
+"q": [
+"**emulsion droplets in the stomach and duodenum**",
+"**bile salts take part in forming emulsion droplets and micelles, but are not involved in chylomicron formation**",
+"**the micelle contents change as they travel**",
+"the mature chylomicron is finished in the **Golgi**"
+]
+},
+"phys_ip_d2_26": {
+"s": [
+36,
+42,
+48
+],
+"p": [
+64,
+62
+],
+"q": [
+"not only carbohydrate digestion and absorption but also protein and lipid",
+"**age-dependent downregulation of lactase**"
+]
+},
+"phys_ip_d2_27": {
+"s": [
+35,
+41
+],
+"p": [
+60,
+71
+],
+"q": [
+"**temporary hypokalemia**",
+"that sodium is pumped out in exchange for plasma potassium"
+]
+},
+"phys_ip_d3_01a": {
+"s": [
+4,
+23
+],
+"p": [
+6,
+95
+],
+"q": [
+"share the same outlet, controlled by the **sphincter of Oddi**",
+"the pancreatic secretion, containing the enzymes for carbohydrate, protein and lipid, and the bile salts both pass through the open sphincter"
+]
+},
+"phys_ip_d3_01b": {
+"s": [
+45,
+5
+],
+"p": [
+102,
+101
+],
+"q": [
+"**Step 1b is lipolytic product formation by the three pancreatic lipases**",
+"it is responsible for emulsion droplet formation"
+]
+},
+"phys_ip_d3_02a": {
+"s": [
+11,
+12,
+45
+],
+"p": [
+27,
+32,
+103
+],
+"q": [
+"The absorbed chloride is **secreted again through CFTR**",
+"once the acid is neutralized and the pH is above 4.5, stimulation of the S cells stops",
+"**micelle formation is pH-dependent; it needs a neutral pH**"
+]
+},
+"phys_ip_d3_02b": {
+"s": [
+12,
+45
+],
+"p": [
+32,
+103
+],
+"q": [
+"Its first function is to **inhibit the gastric parietal cells**",
+"**even if the pancreas and liver release enough lipases and bile salts, the bile salts and lipolytic products still cannot form micelles**"
+]
+},
+"phys_ip_d3_03a": {
+"s": [
+9,
+23
+],
+"p": [
+95,
+21
+],
+"q": [
+"**all mediated by CCK**",
+"CCK acts **through the vago-vagal reflex**"
+]
+},
+"phys_ip_d3_03b": {
+"s": [
+23
+],
+"p": [
+94
+],
+"q": [
+"**directly contracts the gallbladder**",
+"**nitric oxide and VIP, which relax the sphincter of Oddi**"
+]
+},
+"phys_ip_d3_04a": {
+"s": [
+7,
+10,
+13
+],
+"p": [
+17,
+25
+],
+"q": [
+"**VIP and secretin increase cAMP**",
+"If two stimuli have the same mechanism, their effect is additive"
+]
+},
+"phys_ip_d3_04b": {
+"s": [
+13,
+11,
+9
+],
+"p": [
+30,
+33
+],
+"q": [
+"**potentiated by acetylcholine and CCK**",
+"CCK is not a major stimulus for the duct cells"
+]
+},
+"phys_ip_d3_05a": {
+"s": [
+40,
+41
+],
+"p": [
+69
+],
+"q": [
+"aminopeptidases can also turn them into single amino acids",
+"Either way, single amino acids and di- and tripeptides are ready to be absorbed"
+]
+},
+"phys_ip_d3_05b": {
+"s": [
+40,
+42
+],
+"p": [
+68,
+74
+],
+"q": [
+"A peptide of **more than three amino acids cannot be absorbed**",
+"loss and damage of the aminopeptidases or amino-oligopeptidases"
+]
+},
+"phys_ip_d3_06a": {
+"s": [
+34,
+36
+],
+"p": [
+57,
+62
+],
+"q": [
+"**the only enzyme that breaks α-1,6 bonds**",
+"With isomaltase deficiency, the α-limit dextrins cannot be absorbed",
+"with sucrase deficiency, sucrose cannot be absorbed"
+]
+},
+"phys_ip_d3_06b": {
+"s": [
+36,
+35
+],
+"p": [
+62,
+59
+],
+"q": [
+"**lactose accumulates in the small intestine**",
+"**glucose and galactose together with sodium**"
+]
+},
+"phys_ip_d3_07a": {
+"s": [
+47,
+50
+],
+"p": [
+112
+],
+"q": [
+"Some medium-chain fatty acids go through the **paracellular junctions**",
+"they **enter the portal circulation**"
+]
+},
+"phys_ip_d3_07b": {
+"s": [
+46,
+47
+],
+"p": [
+112,
+111
+],
+"q": [
+"**the chylomicron-mediated pathway is responsible for long-chain fatty acids**",
+"the **thoracic duct**, which opens into the **left subclavian vein**"
+]
+},
+"phys_ip_d3_08a": {
+"s": [
+21,
+48
+],
+"p": [
+88
+],
+"q": [
+"**cannot take part in lipid digestion**",
+"Conjugation **prevents their passage across the epithelium**"
+]
+},
+"phys_ip_d3_08b": {
+"s": [
+21,
+24
+],
+"p": [
+88,
+98
+],
+"q": [
+"Conjugation **prevents their passage across the epithelium**",
+"colonic bacteria **deconjugate** them into secondary bile acids"
+]
+},
+"phys_ip_d3_09a": {
+"s": [
+36,
+42,
+48
+],
+"p": [
+64,
+74
+],
+"q": [
+"The glucose transporters are impaired",
+"the transporter for long-chain fatty acids",
+"loss and damage of the aminopeptidases or amino-oligopeptidases"
+]
+},
+"phys_ip_d3_09b": {
+"s": [
+42,
+43
+],
+"p": [
+74,
+76
+],
+"q": [
+"The malnutrition symptoms are very light",
+"the same amino acid carriers are missing not only in the enterocytes but also in other systems"
+]
+},
+"phys_ip_d3_10a": {
+"s": [
+14
+],
+"p": [
+34
+],
+"q": [
+"**mediated only by neural pathways**"
+]
+},
+"phys_ip_d3_10b": {
+"s": [
+14,
+9,
+12
+],
+"p": [
+34,
+21,
+31
+],
+"q": [
+"**neurocrine, paracrine and endocrine**",
+"**GI hormone, binding directly to its receptor on the acinar cells**",
+"the low pH activates the **S cells** to release secretin"
+]
+},
+"phys_ip_d3_11a": {
+"s": [
+42,
+54
+],
+"p": [
+42
+],
+"q": [
+"**The MMC is initiated by a hormone, motilin; peristalsis is caused by acetylcholine**"
+]
+},
+"phys_ip_d3_11b": {
+"s": [
+52,
+54
+],
+"p": [
+40
+],
+"q": [
+"**acetylcholine released from ENS excitatory motor neurons**",
+"**mixing chyme with the digestive enzymes**"
+]
+},
+"phys_ip_d3_12a": {
+"s": [
+47,
+50,
+48
+],
+"p": [
+110,
+116
+],
+"q": [
+"the resynthesized lipids mix with **apolipoprotein B** to form **chylomicrons**",
+"**bile salts are not absorbed with the lipid; they stay in the intestinal lumen**"
+]
+},
+"phys_ip_d3_12b": {
+"s": [
+47,
+46
+],
+"p": [
+112,
+107
+],
+"q": [
+"short- and medium-chain fatty acids **bypass the chylomicron route**",
+"**long-chain fatty acids need a specific transporter**"
+]
+},
+"phys_ip_d3_13a": {
+"s": [
+24,
+46
+],
+"p": [
+97,
+108
+],
+"q": [
+"**only the bile salts are left behind**",
+"At that point the micelles **disassemble**"
+]
+},
+"phys_ip_d3_13b": {
+"s": [
+46,
+50
+],
+"p": [
+108,
+117
+],
+"q": [
+"**the micelle contents change as they travel**",
+"short- and medium-chain fatty acids are absorbed earlier"
+]
+}
+}

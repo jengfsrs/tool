@@ -1,0 +1,774 @@
+{
+"lecture": "EKG and Cardiac Electrical Properties",
+"paras": [
+{
+"h": "Introduction (slides 1 to 6)",
+"t": "Please pay attention to the fact that some of the slides are there because you'll want to know what the electrocardiogram is, but **you will not be tested on that material**. You can review those slides keeping that in mind. [Editor's note: slide 1 says students will not be tested on arrhythmias, the 12-lead ECG, or the mean electrical axis, which are slides 77 to 109.] You can stop me at any time with questions, and people on Zoom can interrupt or use the chat."
+},
+{
+"h": "Introduction (slides 1 to 6)",
+"t": "Here are the learning objectives. Read them once you've reviewed the material; those are the points you need to learn. For example, **discuss the diversity of the action potential in the heart**. That's important to know."
+},
+{
+"h": "Introduction (slides 1 to 6)",
+"t": "This is a new section, the cardiovascular system. Dr. Sun will come in the next few days and tell you more about the mechanical properties of the muscle, the function of the heart, and the circulation. [Editor's note: the recording says \"Dr. Sanna\" and later \"Dr. Son\"; this is Dr. Sun.] It's a fascinating topic, and I hope you enjoy it."
+},
+{
+"h": "Introduction (slides 1 to 6) › Function of the heart (slides 3 and 4)",
+"t": "The function of the heart is to **pump blood to the body**. The body has metabolic requirements, and the heart pushes blood around to meet them. If the heart can't maintain pumping to meet the metabolic demand of the body, that person has **heart failure**."
+},
+{
+"h": "Introduction (slides 1 to 6) › Function of the heart (slides 3 and 4)",
+"t": "Blood is oxygenated in the lungs. From the lungs it goes to the left atrium, then the left ventricle. The ventricle creates a pressure that moves blood everywhere else in the body, into the arteries and then the capillaries of different organs. Oxygen and nutrients are delivered and CO2 is taken up. Deoxygenated blood returns to the right side of the heart, the right atrium and right ventricle, and the cycle restarts through the lungs."
+},
+{
+"h": "Introduction (slides 1 to 6) › Function of the heart (slides 3 and 4)",
+"t": "This works because the heart pumps. **Diastole** is the phase when the heart relaxes and blood comes into the chamber. During **systole** the heart squeezes and pushes blood out into the circulation."
+},
+{
+"h": "Introduction (slides 1 to 6) › Excitation-contraction coupling (slide 5)",
+"t": "This is possible because of **cardiomyocytes**, the muscle cells of the heart. Let's see if this short movie plays. This is a single cell from the left ventricle of a mouse, and we're stimulating it at **1 Hz**. Every time the cell is electrically stimulated, it fires an **action potential**, and today we'll review how that action potential originates. The action potential leads to an increase in calcium in the cytoplasm. The movie isn't playing anymore, but you can see the increase in fluorescence: that reflects calcium rising in the cell. Calcium binds the myofilaments and the cell contracts. Contraction of many cells leads to contraction of the heart and pumping of blood. This process is called **excitation-contraction coupling**."
+},
+{
+"h": "Introduction (slides 1 to 6) › Properties of cardiac cells (slide 6)",
+"t": "Today we'll review the typical properties of cardiac cells: **excitability, automaticity, and conductivity**. The fourth, the ability to contract, will be discussed by Dr. Sun."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Definitions (slide 7)",
+"t": "**Electrical excitability** is the property of cells in which depolarization of the membrane above a certain **threshold** triggers an action potential. An **action potential** is a rapid, **all-or-none** change in membrane potential, followed by a return to the resting membrane potential. You've already seen the action potential in the course with Dr. Fisher."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Definitions (slide 7)",
+"t": "The action potential is characteristic of **excitable cells**. A skin cell isn't excitable; its membrane potential stays relatively constant. Excitable cells like neurons and cardiac cells are more interesting because they can change their membrane potential, and that change is a signal used to do something. A neuron sends an impulse to a muscle, the muscle's membrane potential changes, and that triggers events in the cytoplasm, a rise in calcium, which leads to contraction. The same applies to cardiomyocytes."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Membrane potential (slides 8 to 10)",
+"t": "The **membrane potential**, or transmembrane potential, is written **Vm**. It's the difference in potential between the inside and outside of the cell. Charges are distributed differently inside and outside, and that creates a gradient. We measure it by placing one electrode inside the cell and one outside."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Membrane potential (slides 8 to 10)",
+"t": "V_m = V_{in} - V_{out}",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -0.357ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"15.488ex\" height=\"1.902ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -683 6845.7 840.8\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"msub\"><g data-mml-node=\"mi\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(616,-150) scale(0.707)\"><path data-c=\"1D45A\" d=\"M21 287Q22 293 24 303T36 341T56 388T88 425T132 442T175 435T205 417T221 395T229 376L231 369Q231 367 232 367L243 378Q303 442 384 442Q401 442 415 440T441 433T460 423T475 411T485 398T493 385T497 373T500 364T502 357L510 367Q573 442 659 442Q713 442 746 415T780 336Q780 285 742 178T704 50Q705 36 709 31T724 26Q752 26 776 56T815 138Q818 149 821 151T837 153Q857 153 857 145Q857 144 853 130Q845 101 831 73T785 17T716 -10Q669 -10 648 17T627 73Q627 92 663 193T700 345Q700 404 656 404H651Q565 404 506 303L499 291L466 157Q433 26 428 16Q415 -11 385 -11Q372 -11 364 -4T353 8T350 18Q350 29 384 161L420 307Q423 322 423 345Q423 404 379 404H374Q288 404 229 303L222 291L189 157Q156 26 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 112 181Q151 335 151 342Q154 357 154 369Q154 405 129 405Q107 405 92 377T69 316T57 280Q55 278 41 278H27Q21 284 21 287Z\"></path></g></g><g data-mml-node=\"mo\" transform=\"translate(1564.6,0)\"><path data-c=\"3D\" d=\"M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z\"></path></g><g data-mml-node=\"msub\" transform=\"translate(2620.4,0)\"><g data-mml-node=\"mi\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"TeXAtom\" transform=\"translate(616,-150) scale(0.707)\" data-mjx-texclass=\"ORD\"><g data-mml-node=\"mi\"><path data-c=\"1D456\" d=\"M184 600Q184 624 203 642T247 661Q265 661 277 649T290 619Q290 596 270 577T226 557Q211 557 198 567T184 600ZM21 287Q21 295 30 318T54 369T98 420T158 442Q197 442 223 419T250 357Q250 340 236 301T196 196T154 83Q149 61 149 51Q149 26 166 26Q175 26 185 29T208 43T235 78T260 137Q263 149 265 151T282 153Q302 153 302 143Q302 135 293 112T268 61T223 11T161 -11Q129 -11 102 10T74 74Q74 91 79 106T122 220Q160 321 166 341T173 380Q173 404 156 404H154Q124 404 99 371T61 287Q60 286 59 284T58 281T56 279T53 278T49 278T41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(345,0)\"><path data-c=\"1D45B\" d=\"M21 287Q22 293 24 303T36 341T56 388T89 425T135 442Q171 442 195 424T225 390T231 369Q231 367 232 367L243 378Q304 442 382 442Q436 442 469 415T503 336T465 179T427 52Q427 26 444 26Q450 26 453 27Q482 32 505 65T540 145Q542 153 560 153Q580 153 580 145Q580 144 576 130Q568 101 554 73T508 17T439 -10Q392 -10 371 17T350 73Q350 92 386 193T423 345Q423 404 379 404H374Q288 404 229 303L222 291L189 157Q156 26 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 112 180T152 343Q153 348 153 366Q153 405 129 405Q91 405 66 305Q60 285 60 284Q58 278 41 278H27Q21 284 21 287Z\"></path></g></g></g><g data-mml-node=\"mo\" transform=\"translate(4176.8,0)\"><path data-c=\"2212\" d=\"M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z\"></path></g><g data-mml-node=\"msub\" transform=\"translate(5177.1,0)\"><g data-mml-node=\"mi\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"TeXAtom\" transform=\"translate(616,-150) scale(0.707)\" data-mjx-texclass=\"ORD\"><g data-mml-node=\"mi\"><path data-c=\"1D45C\" d=\"M201 -11Q126 -11 80 38T34 156Q34 221 64 279T146 380Q222 441 301 441Q333 441 341 440Q354 437 367 433T402 417T438 387T464 338T476 268Q476 161 390 75T201 -11ZM121 120Q121 70 147 48T206 26Q250 26 289 58T351 142Q360 163 374 216T388 308Q388 352 370 375Q346 405 306 405Q243 405 195 347Q158 303 140 230T121 120Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(485,0)\"><path data-c=\"1D462\" d=\"M21 287Q21 295 30 318T55 370T99 420T158 442Q204 442 227 417T250 358Q250 340 216 246T182 105Q182 62 196 45T238 27T291 44T328 78L339 95Q341 99 377 247Q407 367 413 387T427 416Q444 431 463 431Q480 431 488 421T496 402L420 84Q419 79 419 68Q419 43 426 35T447 26Q469 29 482 57T512 145Q514 153 532 153Q551 153 551 144Q550 139 549 130T540 98T523 55T498 17T462 -8Q454 -10 438 -10Q372 -10 347 46Q345 45 336 36T318 21T296 6T267 -6T233 -11Q189 -11 155 7Q103 38 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(1057,0)\"><path data-c=\"1D461\" d=\"M26 385Q19 392 19 395Q19 399 22 411T27 425Q29 430 36 430T87 431H140L159 511Q162 522 166 540T173 566T179 586T187 603T197 615T211 624T229 626Q247 625 254 615T261 596Q261 589 252 549T232 470L222 433Q222 431 272 431H323Q330 424 330 420Q330 398 317 385H210L174 240Q135 80 135 68Q135 26 162 26Q197 26 230 60T283 144Q285 150 288 151T303 153H307Q322 153 322 145Q322 142 319 133Q314 117 301 95T267 48T216 6T155 -11Q125 -11 98 4T59 56Q57 64 57 83V101L92 241Q127 382 128 383Q128 385 77 385H26Z\"></path></g></g></g></g></g></svg>"
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Membrane potential (slides 8 to 10)",
+"t": "If we measure a cardiomyocyte at rest, stable and not contracting, we get about **-88 mV**. That means many negative charges inside and positive charges outside. Clear so far? At rest, the cell is quiet and nothing happens. You want heart cells to be stable; if they got excited randomly, that would be bad."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Membrane potential (slides 8 to 10)",
+"t": "We can stimulate the cell with an external stimulator, or in the heart, with the pacemaker, the **sinoatrial node**, whose activation spreads to the rest of the heart. Once the cell is excited it responds with an action potential. With a small stimulus, if the cell reaches threshold, we get the **upstroke**: depolarization from -88 mV to a positive potential. Then, with time, the cell repolarizes."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Membrane potential (slides 8 to 10)",
+"t": "The action potential in cardiomyocytes is **very long**. In nerve and skeletal muscle cells it's a few milliseconds, like 3 to 5 ms. Look at the timescale here: about **300 ms**."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › The five phases of the ventricular action potential (slides 11 and 12)",
+"t": "We distinguish five phases."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › The five phases of the ventricular action potential (slides 11 and 12)",
+"t": "**Phase 4: resting (diastolic) potential.** If you remove the pacemaker, the ventricle stays stable with no activation. That's what you want, because you need coordinated activity. When we isolate cardiomyocytes from small rodents, they stay stable at rest. They activate together, so the heart contracts in a coordinated way.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › The five phases of the ventricular action potential (slides 11 and 12)",
+"t": "**Phase 0: rapid depolarization (upstroke).** If you stimulate the cells to threshold, the membrane potential goes rapidly to positive values.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › The five phases of the ventricular action potential (slides 11 and 12)",
+"t": "**Phase 1: partial (early) repolarization.**",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › The five phases of the ventricular action potential (slides 11 and 12)",
+"t": "**Phase 2: plateau.** Remember this is a very long action potential; the membrane potential stays up here.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › The five phases of the ventricular action potential (slides 11 and 12)",
+"t": "**Phase 3: repolarization**, back to the resting membrane potential.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Recording the action potential (slides 13 and 14)",
+"t": "Here's a recording from an experiment with cardiomyocytes from a human donor heart that wasn't used for transplantation. A pipette places an electrode effectively inside the cell; another electrode is outside. The plateau isn't as flat as in the textbook drawing, but you see the depolarization and then the return. We do nothing except give a stimulus (the black mark) to reach threshold. The cell itself responds with depolarization and repolarization."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › What changes the membrane potential? (slide 15)",
+"t": "Any ideas? **Ion channels.** What matters is that charges come into or go out of the cell. The flow of positive or negative charges changes the transmembrane potential."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › What changes the membrane potential? (slide 15)",
+"t": "At -88 mV you have positive charges outside and negative charges inside. In the cartoon you can count nine negative charges inside and nine positive outside, so Vin minus Vout is -9 minus +9, which is -18: a negative value. If we open channels and let positive ions in, we reverse that. That's **depolarization**: now there are more positive charges inside, and Vm is positive, say +20 mV. After the plateau, we open other channels that let positive charges go out of the cell. Simple. The action potential is the movement of ions that changes the balance of charges and therefore the membrane potential. Nature came up with this nice way of changing the membrane potential, and the cell uses it for excitation-contraction coupling."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ions, gradients, and channels (slides 16 to 19)",
+"t": "In cardiac cells, three ions drive depolarization and repolarization: **sodium, calcium, and potassium**, each through different channels. There are three types of voltage-gated channels: Na+ channels (one type), Ca2+ channels (one type), and K+ channels (three subtypes)."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ions, gradients, and channels (slides 16 to 19)",
+"t": "| Ion | Inside (mM) | Outside (mM) | Equilibrium potential (mV) | | --- | --- | --- | --- | | Na+ | 10 | 145 | +72 | | Ca2+ | 0.0001 | 1 | +123 | | K+ | 120 | 4.5 | -88 |",
+"tbl": [
+[
+"Ion",
+"Inside (mM)",
+"Outside (mM)",
+"Equilibrium potential (mV)"
+],
+[
+"Na+",
+"10",
+"145",
+"+72"
+],
+[
+"Ca2+",
+"0.0001",
+"1",
+"+123"
+],
+[
+"K+",
+"120",
+"4.5",
+"-88"
+]
+]
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ions, gradients, and channels (slides 16 to 19)",
+"t": "Sodium outside is very high, **145 mM**, and inside is **10 mM**. Open a sodium channel and sodium goes in because the chemical gradient favors it. At a negative potential there's also an electrical gradient: sodium is positive and is attracted to the negative charges inside."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ions, gradients, and channels (slides 16 to 19)",
+"t": "I don't want you to learn all the mechanisms underlying ion flow. You've probably seen this already: **Ohm's law**, where the current equals the membrane potential minus the equilibrium potential, divided by the resistance. The equilibrium potential is calculated with the **Nernst equation**. For sodium and calcium, which are more concentrated outside, the equilibrium potential is very positive."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ions, gradients, and channels (slides 16 to 19)",
+"t": "I_X = \\frac{V_m - E_X}{R}",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -1.6ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"15.456ex\" height=\"4.674ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -1359 6831.7 2066\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"msub\"><g data-mml-node=\"mi\"><path data-c=\"1D43C\" d=\"M43 1Q26 1 26 10Q26 12 29 24Q34 43 39 45Q42 46 54 46H60Q120 46 136 53Q137 53 138 54Q143 56 149 77T198 273Q210 318 216 344Q286 624 286 626Q284 630 284 631Q274 637 213 637H193Q184 643 189 662Q193 677 195 680T209 683H213Q285 681 359 681Q481 681 487 683H497Q504 676 504 672T501 655T494 639Q491 637 471 637Q440 637 407 634Q393 631 388 623Q381 609 337 432Q326 385 315 341Q245 65 245 59Q245 52 255 50T307 46H339Q345 38 345 37T342 19Q338 6 332 0H316Q279 2 179 2Q143 2 113 2T65 2T43 1Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(473,-150) scale(0.707)\"><path data-c=\"1D44B\" d=\"M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z\"></path></g></g><g data-mml-node=\"mo\" transform=\"translate(1403.2,0)\"><path data-c=\"3D\" d=\"M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z\"></path></g><g data-mml-node=\"mfrac\" transform=\"translate(2459,0)\"><g data-mml-node=\"mrow\" transform=\"translate(220,676)\"><g data-mml-node=\"msub\"><g data-mml-node=\"mi\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(616,-150) scale(0.707)\"><path data-c=\"1D45A\" d=\"M21 287Q22 293 24 303T36 341T56 388T88 425T132 442T175 435T205 417T221 395T229 376L231 369Q231 367 232 367L243 378Q303 442 384 442Q401 442 415 440T441 433T460 423T475 411T485 398T493 385T497 373T500 364T502 357L510 367Q573 442 659 442Q713 442 746 415T780 336Q780 285 742 178T704 50Q705 36 709 31T724 26Q752 26 776 56T815 138Q818 149 821 151T837 153Q857 153 857 145Q857 144 853 130Q845 101 831 73T785 17T716 -10Q669 -10 648 17T627 73Q627 92 663 193T700 345Q700 404 656 404H651Q565 404 506 303L499 291L466 157Q433 26 428 16Q415 -11 385 -11Q372 -11 364 -4T353 8T350 18Q350 29 384 161L420 307Q423 322 423 345Q423 404 379 404H374Q288 404 229 303L222 291L189 157Q156 26 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 112 181Q151 335 151 342Q154 357 154 369Q154 405 129 405Q107 405 92 377T69 316T57 280Q55 278 41 278H27Q21 284 21 287Z\"></path></g></g><g data-mml-node=\"mo\" transform=\"translate(1509.1,0)\"><path data-c=\"2212\" d=\"M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z\"></path></g><g data-mml-node=\"msub\" transform=\"translate(2509.3,0)\"><g data-mml-node=\"mi\"><path data-c=\"1D438\" d=\"M492 213Q472 213 472 226Q472 230 477 250T482 285Q482 316 461 323T364 330H312Q311 328 277 192T243 52Q243 48 254 48T334 46Q428 46 458 48T518 61Q567 77 599 117T670 248Q680 270 683 272Q690 274 698 274Q718 274 718 261Q613 7 608 2Q605 0 322 0H133Q31 0 31 11Q31 13 34 25Q38 41 42 43T65 46Q92 46 125 49Q139 52 144 61Q146 66 215 342T285 622Q285 629 281 629Q273 632 228 634H197Q191 640 191 642T193 659Q197 676 203 680H757Q764 676 764 669Q764 664 751 557T737 447Q735 440 717 440H705Q698 445 698 453L701 476Q704 500 704 528Q704 558 697 578T678 609T643 625T596 632T532 634H485Q397 633 392 631Q388 629 386 622Q385 619 355 499T324 377Q347 376 372 376H398Q464 376 489 391T534 472Q538 488 540 490T557 493Q562 493 565 493T570 492T572 491T574 487T577 483L544 351Q511 218 508 216Q505 213 492 213Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(771,-150) scale(0.707)\"><path data-c=\"1D44B\" d=\"M42 0H40Q26 0 26 11Q26 15 29 27Q33 41 36 43T55 46Q141 49 190 98Q200 108 306 224T411 342Q302 620 297 625Q288 636 234 637H206Q200 643 200 645T202 664Q206 677 212 683H226Q260 681 347 681Q380 681 408 681T453 682T473 682Q490 682 490 671Q490 670 488 658Q484 643 481 640T465 637Q434 634 411 620L488 426L541 485Q646 598 646 610Q646 628 622 635Q617 635 609 637Q594 637 594 648Q594 650 596 664Q600 677 606 683H618Q619 683 643 683T697 681T738 680Q828 680 837 683H845Q852 676 852 672Q850 647 840 637H824Q790 636 763 628T722 611T698 593L687 584Q687 585 592 480L505 384Q505 383 536 304T601 142T638 56Q648 47 699 46Q734 46 734 37Q734 35 732 23Q728 7 725 4T711 1Q708 1 678 1T589 2Q528 2 496 2T461 1Q444 1 444 10Q444 11 446 25Q448 35 450 39T455 44T464 46T480 47T506 54Q523 62 523 64Q522 64 476 181L429 299Q241 95 236 84Q232 76 232 72Q232 53 261 47Q262 47 267 47T273 46Q276 46 277 46T280 45T283 42T284 35Q284 26 282 19Q279 6 276 4T261 1Q258 1 243 1T201 2T142 2Q64 2 42 0Z\"></path></g></g></g><g data-mml-node=\"mi\" transform=\"translate(1806.9,-686)\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><rect width=\"4132.7\" height=\"60\" x=\"120\" y=\"220\"></rect></g></g></g></svg>"
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ions, gradients, and channels (slides 16 to 19)",
+"t": "For example, at -80 mV, Vm minus ENa (+72) gives a negative numerator. Forget the resistance for a second; a **negative current means positive ions going into the cell**, so sodium enters. **Again, you don't need to learn this for the exam.** It's just so you understand why sodium and calcium go in: the electrochemical gradient favors their entry."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ions, gradients, and channels (slides 16 to 19)",
+"t": "So: sodium and calcium channels always mediate an **inward current**, positive charges going in, which **depolarizes** the cell. Potassium is the opposite. Its concentration is much higher inside, so following mainly the chemical gradient, potassium **leaves** the cell. Potassium currents are **outward**, and positive charges leaving the cell **repolarize** it."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "Now the phases 0, 1, 2, 3, and 4. **This is what you need to know.**"
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "Remember, the action potential doesn't exist by itself. To create it you need ion fluxes, and for fluxes you need channels that open. Evolution produced families of channels with different **kinetics** of opening and closing. Think of automatic doors: some open and close slowly, others open and close very fast. Their combined ion flow produces the action potential."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "Are cardiac ion channels the same as in neurons? Not exactly; otherwise they'd have the same action potential. The subunits are slightly different, with different kinetics, so they produce a different action potential. Also, if you remove one channel, say you depolarize the cell and then block the potassium channels with a drug or toxin, the cell stays depolarized. You need that channel to let potassium out. So don't think of it as \"the membrane potential opens the channels.\" **It's the ion channels and the currents that generate the action potential.**"
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "**Phase 0, rapid depolarization: fast Na+ current (INa).** First you need to depolarize the cell a little. An external stimulator can do that, like a defibrillator shock. Naturally, the pacemaker activates neighboring cells. Once threshold is reached, **sodium channels open**, sodium enters, and positive charges depolarize the membrane. This phase is very rapid. Have you heard of **tetrodotoxin**? It blocks sodium channels. A high dose on cardiomyocytes means no action potential, and the heart won't pump. The cardiac sodium channel subunits differ slightly from the neuronal ones and are **less sensitive to tetrodotoxin**, but they can still be blocked. [Editor's note: the recording says \"autonomic nervous system\"; the comparison is with nerve sodium channels in general.]"
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "**Phase 1, early repolarization: transient outward K+ current (Ito).** At about +20 mV, other voltage-gated channels open: the **transient outward potassium channels**. Potassium is much more concentrated inside, so it goes out, positive charges leave, and the membrane repolarizes a little. This is the phase of rapid partial repolarization."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "**Phase 2, plateau: L-type Ca2+ current (ICaL) and delayed rectifier K+ current (IK).** Two sets of channels open. **L-type calcium channels** mediate calcium entry; **delayed rectifier potassium channels** let potassium out. The charge brought in by calcium and the charge taken out by potassium are **nearly equal**, so the membrane potential doesn't change much. That's the plateau."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "**Phase 3, repolarization: IK and the inward rectifier K+ current (IK1).** Calcium channels close faster than the potassium channels, and the potassium channels stay open, so the cell repolarizes. On top of that, another set of potassium channels, the **inward rectifier**, opens and stays open into the next phase."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "**Phase 4, resting potential: IK1.** The cell is back at rest, and the **IK1 channels stay open**. They're very important: with them open, the membrane potential sits near the **equilibrium potential for potassium**. Any depolarization causes potassium efflux and restores the resting potential, because this is an equilibrium point. The cell acts like a magnet held at that potential."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Ionic currents in each phase (slides 20 to 26)",
+"t": "But wait: sodium got in and potassium got out. Sooner or later you'd lose everything. During diastole, two proteins restore the ion concentrations: the **Na+/K+-ATPase** and the **Na+/Ca2+ exchanger**. Sodium doesn't want to go out, so extruding it takes **ATP**, energy. The Na+/K+-ATPase exchanges sodium for potassium, and the Na+/Ca2+ exchanger exchanges sodium and calcium. That restores the concentrations inside and outside the cell."
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Key points (slide 27)",
+"t": "The cardiac action potential results from ionic currents through **voltage- and time-dependent** ion channels. Voltage-dependent means they open at a given membrane potential: sodium channels open at threshold; the Ito channels are closed at rest but their voltage sensor activates at +20 mV. Time-dependent is the door again: some open slowly, some, like sodium channels, open and close fast.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Key points (slide 27)",
+"t": "The **upstroke** is due to the fast inward Na+ current.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Key points (slide 27)",
+"t": "The **plateau** is due to nearly equal Ca2+ influx and K+ efflux.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Key points (slide 27)",
+"t": "The **resting membrane potential** of ventricular myocytes is dictated by membrane **permeability to K+** through inward rectifier channels.",
+"li": true
+},
+{
+"h": "1. Excitability (slides 7 to 27) › Key points (slide 27)",
+"t": "A student asked whether the IK1 channels are always open. They open at about **-20 mV**, so they're open during repolarization and stay open. They **are not time-dependent**; that's the exception. As long as the cell stays at rest they remain open, keeping the membrane potential close to EK, the reversal potential for potassium."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34)",
+"t": "We discussed the four chambers. Not only do the ventricles behave slightly differently from the atria in their action potential, there's also a **conduction system**, a kind of highway where the electrical impulse travels express. The **sinoatrial (SA) node** is the pacemaker of the heart, where the beat originates. The impulse moves to the **atrioventricular (AV) node**, then the **Purkinje system**, and then to the entire ventricular myocardium."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34)",
+"t": "In the SA node and AV node, the action potentials are called **slow response** action potentials, because they have a **slow upstroke**, low in both amplitude and steepness. The **fast response** action potentials are the ones in the ventricle we just discussed: a fast depolarization phase and good amplitude. Atrial muscle, Purkinje fibers, and ventricular fibers all have fast responses."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34)",
+"t": "What makes the two types different? **Ion channels.** Different action potentials mean a different ion channel signature. It's like an orchestra. Depending on its composition, the music is different: only trumpets, or trumpets plus piano, make a different sound. Same here. Change the set of ion channels and you get a different action potential."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Properties compared (slide 33)",
+"t": "| Property | SA node cells | Mechanism | Ventricular myocytes | Mechanism | | --- | --- | --- | --- | --- | | Maximum diastolic potential | about -65 mV | Lack of IK1 | about -90 mV | IK1 (inward rectifier K+ current) | | Diastolic potential | Diastolic depolarization | Pacemaker currents | Stable resting potential | No pacemaker currents | | Phase 0 | Low amplitude, slow depolarization | ICa (lack of INa) | Large amplitude, fast depolarization | INa |",
+"tbl": [
+[
+"Property",
+"SA node cells",
+"Mechanism",
+"Ventricular myocytes",
+"Mechanism"
+],
+[
+"Maximum diastolic potential",
+"about -65 mV",
+"Lack of IK1",
+"about -90 mV",
+"IK1 (inward rectifier K+ current)"
+],
+[
+"Diastolic potential",
+"Diastolic depolarization",
+"Pacemaker currents",
+"Stable resting potential",
+"No pacemaker currents"
+],
+[
+"Phase 0",
+"Low amplitude, slow depolarization",
+"ICa (lack of INa)",
+"Large amplitude, fast depolarization",
+"INa"
+]
+]
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Properties compared (slide 33)",
+"t": "**Maximum diastolic potential** is the most negative potential the cell reaches. In ventricular myocytes it's about **-88 to -90 mV** because the **IK1** inward rectifier channels stay open and hold the membrane near the potassium equilibrium potential. SA nodal cells **don't have IK1**, so they can't reach that potential."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Properties compared (slide 33)",
+"t": "Second, the ventricular resting potential is **stable**. Slow-response cells have a slow **diastolic depolarization**, the typical feature of SA nodal cells, due to **pacemaker currents**. Ventricular myocytes have no pacemaker currents; they have IK1, which prevents any change in membrane potential."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Properties compared (slide 33)",
+"t": "Third, **phase 0**. In ventricular myocytes it's the fast sodium current. Slow-response cells like SA nodal cells have a low-amplitude, slow depolarization because they **don't have fast sodium channels**. Their upstroke is due to **calcium channels**."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Properties compared (slide 33)",
+"t": "So the lack of IK1 and the lack of the sodium current make the big differences between these two cell types. A student asked whether these nodal cells are nerve cells. No, they're cardiac cells, more like cardiomyocytes than nerves."
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Key points (slide 34)",
+"t": "There are two main types of cardiac action potentials: **fast and slow responses**.",
+"li": true
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Key points (slide 34)",
+"t": "**Lack of IK1** in SA and AV nodal cells makes the maximum diastolic potential of slow responses **less negative**.",
+"li": true
+},
+{
+"h": "2. Fast and slow action potentials (slides 28 to 34) › Key points (slide 34)",
+"t": "**Lack of fast Na+ channels** in SA and AV nodal cells makes the upstroke **slow and small**.",
+"li": true
+},
+{
+"h": "3. Refractory period (slides 35 to 38)",
+"t": "The **refractory period** is the interval during the action potential in which a second action potential cannot be induced. After the onset of the action potential, the depolarized cell can't initiate another one until it has **partly repolarized**."
+},
+{
+"h": "3. Refractory period (slides 35 to 38)",
+"t": "If the cell completely repolarizes, you can have another action potential, and it'll be normal, all-or-none. But if you stimulate again while the cell is still depolarized, there's **no response**. That's the refractory period. If it repolarizes a bit more, you can get a **smaller response**. To restore the full action potential, the cell has to repolarize."
+},
+{
+"h": "3. Refractory period (slides 35 to 38)",
+"t": "What's the mechanism? **Sodium channels.** At threshold they change from closed to open and allow depolarization. At around +20 to +30 mV they close and become **inactivated**. It's like closing the channel, putting a lock on it, and throwing the key down to the resting membrane potential. If the channel stayed open, the membrane would go to the sodium equilibrium potential, but we're at +20 and the channels are inactivated. To open them again you have to go back down, get the key, and unlock them: **recovery from inactivation**. If the cell hasn't fully repolarized and you stimulate again, you might get a response, but that depolarization is due to **calcium**, not sodium. You don't need too much detail. The point is that cardiac cells have a refractory period."
+},
+{
+"h": "3. Refractory period (slides 35 to 38)",
+"t": "Nerve cells also have a refractory period. How does the cardiac one compare? **Much longer.** The cardiac action potential is about 300 ms; a nerve action potential is about 5 ms."
+},
+{
+"h": "3. Refractory period (slides 35 to 38)",
+"t": "Why do you want a long refractory period? The action potential triggers contraction. The heart squeezes and pushes out blood. You don't want it to squeeze again right away; it would throw out nothing. It needs to relax, fill, and then squeeze again. The long refractory period lets the muscle contract and then relax. Many action potentials in a row would cause **tetanization**, the heart fully contracted, and that's very dangerous. That's not how the heart works. The refractory period also helps **prevent arrhythmias**, where beats arrive randomly. You want coordinated beating: contraction, ejection, relaxation. You'll learn about the cardiac cycle in the next sessions."
+},
+{
+"h": "3. Refractory period (slides 35 to 38)",
+"t": "&#91;Editor's note: slide 37 also says the long refractory period of AV node cells lets them act as a \"frequency filter\" during atrial fibrillation, flutter, or tachycardia. This wasn't discussed aloud.]"
+},
+{
+"h": "3. Refractory period (slides 35 to 38) › Key points (slide 38)",
+"t": "The refractory period is the interval during the action potential in which another action potential **cannot be induced**.",
+"li": true
+},
+{
+"h": "3. Refractory period (slides 35 to 38) › Key points (slide 38)",
+"t": "The long refractory period **prevents premature re-excitation** of cardiac cells and **prevents tetanization** of cardiac muscle.",
+"li": true
+},
+{
+"h": "3. Refractory period (slides 35 to 38) › Key points (slide 38)",
+"t": "Interesting stuff, right? Do you have a favorite ion channel? I like **sodium**, because sodium is the master. I studied sodium channels. They're very fast, a few milliseconds, and you need dedicated equipment to measure the current. If you have one you want to discuss, let me know. I can convince you sodium is the best. But there's another good one coming up."
+},
+{
+"h": "4. Automaticity (slides 39 to 52)",
+"t": "**Automaticity** is the ability to undergo a **spontaneous, time-dependent depolarization** of the cell membrane that leads to an action potential: the ability for **self-excitation**. Our heart beats because some cells automatically depolarize and repolarize, over and over. They have this **diastolic depolarization** (phase 4, the pacemaker potential) that reaches threshold and leads to an action potential, and it's rhythmic."
+},
+{
+"h": "4. Automaticity (slides 39 to 52)",
+"t": "The **dominant pacemaker** is the **SA node**. If something goes wrong with it, other parts, like the **AV node** or **Purkinje fibers**, can take over as pacemakers, but only when something goes wrong."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › The classical model: If, ICa, and IK (slides 41 to 45)",
+"t": "The mechanism is a bit complex, but we'll explain it with the classical model involving three currents:"
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › The classical model: If, ICa, and IK (slides 41 to 45)",
+"t": "**If, the \"funny\" current.** Carried mostly by sodium, but don't call these sodium channels, because they also conduct some potassium. They're called funny because they **activate at negative potentials, on hyperpolarization**. Sodium, Ito, and calcium channels all open on depolarization. If was first identified in neurons, the channels are **HCN channels**, and it's an **inward current**. When the cell repolarizes, If channels open, bring in mainly sodium, and depolarize the membrane.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › The classical model: If, ICa, and IK (slides 41 to 45)",
+"t": "**ICa, the calcium current.** Calcium channels open, positive calcium comes in, and depolarization continues. Once more calcium enters, you get the upstroke, phase 0.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › The classical model: If, ICa, and IK (slides 41 to 45)",
+"t": "**IK, the potassium current.** Potassium channels open and mediate repolarization.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › The classical model: If, ICa, and IK (slides 41 to 45)",
+"t": "On this graph, negative currents are inward and positive currents are outward. What matters is the **interplay of the three currents**. Remove one and you lose the diastolic depolarization."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Modulating firing rate (slide 46)",
+"t": "Heart rate varies: it goes up when you run or get scared and down when you sleep. That works by changing the diastolic depolarization. Three mechanisms:"
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Modulating firing rate (slide 46)",
+"t": "**Diastolic depolarization slope.** Going from A to B with a shallower slope means it takes longer to reach threshold for calcium to come in and depolarize the cell. In the same time window, A fires three action potentials and B only two. Heart rate slows.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Modulating firing rate (slide 46)",
+"t": "**Maximum diastolic potential.** If the cell starts more negative, even with the same slope, diastolic depolarization takes longer, so heart rate is lower.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Modulating firing rate (slide 46)",
+"t": "**Threshold for the upstroke.** If the threshold changes (less negative), it takes longer to reach and fire.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Modulating firing rate (slide 46)",
+"t": "The SA node uses these three mechanisms to modulate rhythm."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "SA node rhythm is controlled by the **autonomic nervous system**, which has two branches, **sympathetic and parasympathetic**, and both reach the SA node. A person with a **transplanted heart** has no nerves reaching it, so their heart rate changes minimally."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "**Parasympathetic** activity slows heart rate, for example when you sleep. Normally you have a lot of parasympathetic tone keeping heart rate down. **Acetylcholine** does this by:"
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "reducing **If** and reducing **ICa**, which gives a less steep diastolic depolarization;",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "activating **acetylcholine-activated potassium channels (IKACh)**, which makes the maximum diastolic potential more negative;",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "shifting the threshold to a less negative value (via reduced ICa).",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "The **sympathetic** system releases **norepinephrine**, in the fight-or-flight response, and heart rate goes up. It **increases If and ICa**, which increases the rate of discharge (steeper slope, and the threshold shifts to more negative potentials)."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "Here's an experiment where a group of people were given **atropine**, which blocks the acetylcholine (muscarinic) receptors that mediate those ion channel changes. Heart rate went way up. That means that normally there's a lot of **parasympathetic** tone active. Block it and heart rate rises. [Editor's note: the recording says \"sympathetic\" here; from context and the slide, it's parasympathetic.]"
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "**Propranolol** is a **beta blocker**. It blocks the effects of norepinephrine, the sympathetic tone, so heart rate is **slower**, because you prevent the increases in If and ICa. [Editor's note: the recording says \"faster heart rate, the slower heart rate\"; slower is correct.]"
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Autonomic control (slides 47 to 50)",
+"t": "Give both atropine and propranolol, blocking the autonomic nervous system, and heart rate is about **100 to 110 bpm**. That's the **intrinsic heart rate**, the intrinsic rate of the SA node. But we have a lot of parasympathetic tone, so your measured heart rate is about **60 to 80 bpm**. Withdraw parasympathetic tone and heart rate goes up. Give atropine and you unmask the high rate."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Intrinsic pacemaker rates (slide 51)",
+"t": "The SA node fires at about **100 to 120 bpm**. Subsidiary pacemakers have lower rates. [Editor's note: the slide gives the AV node at 70 to 90 bpm and Purkinje fibers at 30 to 40 bpm, and an FYI on overdrive suppression via the Na+/K+-ATPase.]"
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Key points (slide 52)",
+"t": "Automaticity is the ability of dominant and subsidiary pacemakers to undergo **spontaneous, time-dependent depolarization** leading to an action potential: self-excitation.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Key points (slide 52)",
+"t": "The rhythmicity of SA nodal cells comes from the interaction of **If, ICa, and IK**.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Key points (slide 52)",
+"t": "**Sympathetic** nerves increase and **parasympathetic** nerves decrease the SA node rate.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › Key points (slide 52)",
+"t": "The **SA node** is the normal dominant pacemaker, but **AV node** and **Purkinje** cells can act as subsidiary pacemakers.",
+"li": true
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › After the break: course logistics",
+"t": "We're resuming. On Canvas (also on the app), under the modules for today's session, there's an indication of which slides you don't need for the exam: **slides 77 to 109 are not included in the exam**. Office hours are next **Tuesday, October 6, 12:15 to 12:45**, and if you need more time we can accommodate. For questions about the material, email me; my address is on Canvas."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › After the break: course logistics",
+"t": "The lecture slides are posted, and there are **practice questions**; make sure you review them. There's also a document called **discussion topics** with things you need to be familiar with. For example: how does the ventricular action potential maintain a plateau? Calcium in and potassium out, bringing similar amounts of charge in and out. What current underlies the upstroke in ventricular cells? My favorite: the **sodium current**. There are about **15 points you need to know**. If you can't find a topic in the material, check carefully, and contact me with questions. I think I'll have **five or six questions** on this material."
+},
+{
+"h": "4. Automaticity (slides 39 to 52) › After the break: course logistics",
+"t": "Always try to have a comprehensive view of today's material and what comes later, because it all makes sense together. The heart pumps blood into the circulation, and the basis of everything is the sodium current. No sodium current, and this whole section is lost."
+},
+{
+"h": "5. Conductivity (slides 53 to 59)",
+"t": "Cardiac cells also have **conductivity**, the ability to propagate the electrical impulse from one cell to the next. The pacemaker is in the right atrium, but the excitation is transmitted to the rest of the heart, using the specialized **conduction system**, the highway of the heart. There are places where conduction slows down, but in the ventricle conduction is very fast, so the excitation reaches all the cells at approximately the same time. Not exactly the same time, but you get a nearly **synchronous** squeeze of the heart, which is very efficient. You want all the cells contracting to pump out the blood."
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Properties of the heart (slide 54)",
+"t": "Cells are **electrically coupled**, forming a **functional syncytium**.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Properties of the heart (slide 54)",
+"t": "The **plane of the valves is electrically inert**, like an insulator; excitation can't pass through it. The **AV node** is the only part that conducts from the upper heart down to the ventricles.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Properties of the heart (slide 54)",
+"t": "The **normal conduction path is the same for each beat**: SA node, then through the AV node to the ventricles.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Properties of the heart (slide 54)",
+"t": "**Conduction velocity varies significantly along the route.**",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Heterogeneous conduction velocity (slide 55)",
+"t": "Conduction is **remarkably slow in the AV node**, **strikingly rapid in Purkinje fibers**, and rapid in the ventricular myocardium. In the SA and AV nodes conduction is very slow. Purkinje fibers are the fastest, **4 m/s**. Atrial and ventricular myocytes aren't slow, but not as fast as Purkinje fibers."
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Heterogeneous conduction velocity (slide 55)",
+"t": "|  | SA and AV node | Purkinje fibers | Atrial and ventricular myocytes | | --- | --- | --- | --- | | Conduction velocity (m/s) | 0.05 | 4 | 1 |",
+"tbl": [
+[
+"",
+"SA and AV node",
+"Purkinje fibers",
+"Atrial and ventricular myocytes"
+],
+[
+"Conduction velocity (m/s)",
+"0.05",
+"4",
+"1"
+]
+]
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Heterogeneous conduction velocity (slide 55)",
+"t": "&#91;Editor's note: the slide adds that conduction through the ventricles takes about 60 ms.]"
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Functional syncytium (slide 56)",
+"t": "Here's a cardiomyocyte with its nucleus, an **intercalated disk**, and the next cell. In the intercalated disks are **gap junctions**, which let small ions pass between cells. [Editor's note: the lecturer said \"calcium and sodium, I think\"; the slide says gap junctions are made of proteins called **connexins**.] This is a peculiar property of cardiac cells. **Skeletal muscle cells don't have gap junctions**, so the two tissues differ in how they're recruited to contract. In the heart, when one cell is excited, all the others get excited and all contract. In skeletal muscle, you need additional motor neurons activated. In the heart, **every cell is activated with every beat**."
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Propagation from cell to cell (slide 57)",
+"t": "You don't need to know this slide for the exam, but you need to understand there's a basis for conduction: the cells are in communication. [Editor's note: slide 57 is marked \"for reference only (not included in the exam).\"]"
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Propagation from cell to cell (slide 57)",
+"t": "Picture a line of cells. Cell A has an action potential while cell B is still at rest. Cell A is bringing in positive charges, so they're denser in A than in B. Through the gap junctions, positive ions flow from A to B, depolarizing B until it reaches the threshold for sodium. Then sodium channels open, B fires its upstroke, and so on to the next cell. Not exactly simultaneous, but very fast."
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Why conduction velocity differs (slide 58)",
+"t": "Three factors:"
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Why conduction velocity differs (slide 58)",
+"t": "**Cell diameter.** Purkinje fibers are large cells. A bigger cell offers less resistance, so ions flow easily between cells and within the cell. It's like water in a pipe: a small pipe limits flow, a large pipe lets a lot through.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Why conduction velocity differs (slide 58)",
+"t": "**Gap junctions.** Purkinje fibers have many gap junctions with properties that favor ion movement. In the SA and AV nodes, gap junctions are **small and sparse**, and their subunits don't allow easy passage of charge.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Why conduction velocity differs (slide 58)",
+"t": "**Amplitude and slope of the upstroke.** A large upstroke creates a big gradient between the active cell (+20 mV) and the resting cell (-88 mV), which favors ion movement.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Why conduction velocity differs (slide 58)",
+"t": "|  | SA and AV node | Purkinje fibers | Atrial and ventricular myocytes | | --- | --- | --- | --- | | Cell diameter | Small | Largest | Large | | Gap junctions | Small and sparse (mainly Cx45) | Highest permeability (mainly Cx40) | Mainly Cx43 and Cx40 | | Phase 0 | Low amplitude, slow | Largest amplitude, fastest | Large amplitude, fast |",
+"tbl": [
+[
+"",
+"SA and AV node",
+"Purkinje fibers",
+"Atrial and ventricular myocytes"
+],
+[
+"Cell diameter",
+"Small",
+"Largest",
+"Large"
+],
+[
+"Gap junctions",
+"Small and sparse (mainly Cx45)",
+"Highest permeability (mainly Cx40)",
+"Mainly Cx43 and Cx40"
+],
+[
+"Phase 0",
+"Low amplitude, slow",
+"Largest amplitude, fastest",
+"Large amplitude, fast"
+]
+]
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Why conduction velocity differs (slide 58)",
+"t": "The mechanism that ties it all together, which **you don't need to know**, is that the intercellular current between cells A and B equals delta V (the potential difference between the cells) divided by the resistance. A bigger upstroke means a bigger numerator. Resistance depends on cell diameter and gap junctions; large diameter and good gap junctions mean low resistance. A larger intercellular current gives faster conduction."
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Why conduction velocity differs (slide 58)",
+"t": "I_{intercellular} = \\frac{\\Delta V}{R}",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -1.6ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.728ex\" height=\"4.749ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -1392 7835.7 2099\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"msub\"><g data-mml-node=\"mi\"><path data-c=\"1D43C\" d=\"M43 1Q26 1 26 10Q26 12 29 24Q34 43 39 45Q42 46 54 46H60Q120 46 136 53Q137 53 138 54Q143 56 149 77T198 273Q210 318 216 344Q286 624 286 626Q284 630 284 631Q274 637 213 637H193Q184 643 189 662Q193 677 195 680T209 683H213Q285 681 359 681Q481 681 487 683H497Q504 676 504 672T501 655T494 639Q491 637 471 637Q440 637 407 634Q393 631 388 623Q381 609 337 432Q326 385 315 341Q245 65 245 59Q245 52 255 50T307 46H339Q345 38 345 37T342 19Q338 6 332 0H316Q279 2 179 2Q143 2 113 2T65 2T43 1Z\"></path></g><g data-mml-node=\"TeXAtom\" transform=\"translate(473,-150) scale(0.707)\" data-mjx-texclass=\"ORD\"><g data-mml-node=\"mi\"><path data-c=\"1D456\" d=\"M184 600Q184 624 203 642T247 661Q265 661 277 649T290 619Q290 596 270 577T226 557Q211 557 198 567T184 600ZM21 287Q21 295 30 318T54 369T98 420T158 442Q197 442 223 419T250 357Q250 340 236 301T196 196T154 83Q149 61 149 51Q149 26 166 26Q175 26 185 29T208 43T235 78T260 137Q263 149 265 151T282 153Q302 153 302 143Q302 135 293 112T268 61T223 11T161 -11Q129 -11 102 10T74 74Q74 91 79 106T122 220Q160 321 166 341T173 380Q173 404 156 404H154Q124 404 99 371T61 287Q60 286 59 284T58 281T56 279T53 278T49 278T41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(345,0)\"><path data-c=\"1D45B\" d=\"M21 287Q22 293 24 303T36 341T56 388T89 425T135 442Q171 442 195 424T225 390T231 369Q231 367 232 367L243 378Q304 442 382 442Q436 442 469 415T503 336T465 179T427 52Q427 26 444 26Q450 26 453 27Q482 32 505 65T540 145Q542 153 560 153Q580 153 580 145Q580 144 576 130Q568 101 554 73T508 17T439 -10Q392 -10 371 17T350 73Q350 92 386 193T423 345Q423 404 379 404H374Q288 404 229 303L222 291L189 157Q156 26 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 112 180T152 343Q153 348 153 366Q153 405 129 405Q91 405 66 305Q60 285 60 284Q58 278 41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(945,0)\"><path data-c=\"1D461\" d=\"M26 385Q19 392 19 395Q19 399 22 411T27 425Q29 430 36 430T87 431H140L159 511Q162 522 166 540T173 566T179 586T187 603T197 615T211 624T229 626Q247 625 254 615T261 596Q261 589 252 549T232 470L222 433Q222 431 272 431H323Q330 424 330 420Q330 398 317 385H210L174 240Q135 80 135 68Q135 26 162 26Q197 26 230 60T283 144Q285 150 288 151T303 153H307Q322 153 322 145Q322 142 319 133Q314 117 301 95T267 48T216 6T155 -11Q125 -11 98 4T59 56Q57 64 57 83V101L92 241Q127 382 128 383Q128 385 77 385H26Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(1306,0)\"><path data-c=\"1D452\" d=\"M39 168Q39 225 58 272T107 350T174 402T244 433T307 442H310Q355 442 388 420T421 355Q421 265 310 237Q261 224 176 223Q139 223 138 221Q138 219 132 186T125 128Q125 81 146 54T209 26T302 45T394 111Q403 121 406 121Q410 121 419 112T429 98T420 82T390 55T344 24T281 -1T205 -11Q126 -11 83 42T39 168ZM373 353Q367 405 305 405Q272 405 244 391T199 357T170 316T154 280T149 261Q149 260 169 260Q282 260 327 284T373 353Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(1772,0)\"><path data-c=\"1D45F\" d=\"M21 287Q22 290 23 295T28 317T38 348T53 381T73 411T99 433T132 442Q161 442 183 430T214 408T225 388Q227 382 228 382T236 389Q284 441 347 441H350Q398 441 422 400Q430 381 430 363Q430 333 417 315T391 292T366 288Q346 288 334 299T322 328Q322 376 378 392Q356 405 342 405Q286 405 239 331Q229 315 224 298T190 165Q156 25 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 114 189T154 366Q154 405 128 405Q107 405 92 377T68 316T57 280Q55 278 41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(2223,0)\"><path data-c=\"1D450\" d=\"M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(2656,0)\"><path data-c=\"1D452\" d=\"M39 168Q39 225 58 272T107 350T174 402T244 433T307 442H310Q355 442 388 420T421 355Q421 265 310 237Q261 224 176 223Q139 223 138 221Q138 219 132 186T125 128Q125 81 146 54T209 26T302 45T394 111Q403 121 406 121Q410 121 419 112T429 98T420 82T390 55T344 24T281 -1T205 -11Q126 -11 83 42T39 168ZM373 353Q367 405 305 405Q272 405 244 391T199 357T170 316T154 280T149 261Q149 260 169 260Q282 260 327 284T373 353Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(3122,0)\"><path data-c=\"1D459\" d=\"M117 59Q117 26 142 26Q179 26 205 131Q211 151 215 152Q217 153 225 153H229Q238 153 241 153T246 151T248 144Q247 138 245 128T234 90T214 43T183 6T137 -11Q101 -11 70 11T38 85Q38 97 39 102L104 360Q167 615 167 623Q167 626 166 628T162 632T157 634T149 635T141 636T132 637T122 637Q112 637 109 637T101 638T95 641T94 647Q94 649 96 661Q101 680 107 682T179 688Q194 689 213 690T243 693T254 694Q266 694 266 686Q266 675 193 386T118 83Q118 81 118 75T117 65V59Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(3420,0)\"><path data-c=\"1D459\" d=\"M117 59Q117 26 142 26Q179 26 205 131Q211 151 215 152Q217 153 225 153H229Q238 153 241 153T246 151T248 144Q247 138 245 128T234 90T214 43T183 6T137 -11Q101 -11 70 11T38 85Q38 97 39 102L104 360Q167 615 167 623Q167 626 166 628T162 632T157 634T149 635T141 636T132 637T122 637Q112 637 109 637T101 638T95 641T94 647Q94 649 96 661Q101 680 107 682T179 688Q194 689 213 690T243 693T254 694Q266 694 266 686Q266 675 193 386T118 83Q118 81 118 75T117 65V59Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(3718,0)\"><path data-c=\"1D462\" d=\"M21 287Q21 295 30 318T55 370T99 420T158 442Q204 442 227 417T250 358Q250 340 216 246T182 105Q182 62 196 45T238 27T291 44T328 78L339 95Q341 99 377 247Q407 367 413 387T427 416Q444 431 463 431Q480 431 488 421T496 402L420 84Q419 79 419 68Q419 43 426 35T447 26Q469 29 482 57T512 145Q514 153 532 153Q551 153 551 144Q550 139 549 130T540 98T523 55T498 17T462 -8Q454 -10 438 -10Q372 -10 347 46Q345 45 336 36T318 21T296 6T267 -6T233 -11Q189 -11 155 7Q103 38 103 113Q103 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(4290,0)\"><path data-c=\"1D459\" d=\"M117 59Q117 26 142 26Q179 26 205 131Q211 151 215 152Q217 153 225 153H229Q238 153 241 153T246 151T248 144Q247 138 245 128T234 90T214 43T183 6T137 -11Q101 -11 70 11T38 85Q38 97 39 102L104 360Q167 615 167 623Q167 626 166 628T162 632T157 634T149 635T141 636T132 637T122 637Q112 637 109 637T101 638T95 641T94 647Q94 649 96 661Q101 680 107 682T179 688Q194 689 213 690T243 693T254 694Q266 694 266 686Q266 675 193 386T118 83Q118 81 118 75T117 65V59Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(4588,0)\"><path data-c=\"1D44E\" d=\"M33 157Q33 258 109 349T280 441Q331 441 370 392Q386 422 416 422Q429 422 439 414T449 394Q449 381 412 234T374 68Q374 43 381 35T402 26Q411 27 422 35Q443 55 463 131Q469 151 473 152Q475 153 483 153H487Q506 153 506 144Q506 138 501 117T481 63T449 13Q436 0 417 -8Q409 -10 393 -10Q359 -10 336 5T306 36L300 51Q299 52 296 50Q294 48 292 46Q233 -10 172 -10Q117 -10 75 30T33 157ZM351 328Q351 334 346 350T323 385T277 405Q242 405 210 374T160 293Q131 214 119 129Q119 126 119 118T118 106Q118 61 136 44T179 26Q217 26 254 59T298 110Q300 114 325 217T351 328Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(5117,0)\"><path data-c=\"1D45F\" d=\"M21 287Q22 290 23 295T28 317T38 348T53 381T73 411T99 433T132 442Q161 442 183 430T214 408T225 388Q227 382 228 382T236 389Q284 441 347 441H350Q398 441 422 400Q430 381 430 363Q430 333 417 315T391 292T366 288Q346 288 334 299T322 328Q322 376 378 392Q356 405 342 405Q286 405 239 331Q229 315 224 298T190 165Q156 25 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 114 189T154 366Q154 405 128 405Q107 405 92 377T68 316T57 280Q55 278 41 278H27Q21 284 21 287Z\"></path></g></g></g><g data-mml-node=\"mo\" transform=\"translate(4737.9,0)\"><path data-c=\"3D\" d=\"M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z\"></path></g><g data-mml-node=\"mfrac\" transform=\"translate(5793.7,0)\"><g data-mml-node=\"mrow\" transform=\"translate(220,676)\"><g data-mml-node=\"mi\"><path data-c=\"394\" d=\"M51 0Q46 4 46 7Q46 9 215 357T388 709Q391 716 416 716Q439 716 444 709Q447 705 616 357T786 7Q786 4 781 0H51ZM507 344L384 596L137 92L383 91H630Q630 93 507 344Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(833,0)\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g></g><g data-mml-node=\"mi\" transform=\"translate(641.5,-686)\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><rect width=\"1802\" height=\"60\" x=\"120\" y=\"220\"></rect></g></g></g></svg>"
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Key points (slide 59)",
+"t": "Most important: **conduction in the heart is heterogeneous**. Some parts conduct fast and some very slowly."
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Key points (slide 59)",
+"t": "Impulses follow a relatively invariant pathway, with **slow conduction through the AV node** and **very rapid conduction through Purkinje fibers** and ventricular myocardium.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Key points (slide 59)",
+"t": "Propagation involves **intracellular currents through gap junctions** activating neighboring tissue.",
+"li": true
+},
+{
+"h": "5. Conductivity (slides 53 to 59) › Key points (slide 59)",
+"t": "Conduction velocity depends on **cell size**, **gap junction density and properties**, and the **amplitude and slope of phase 0**.",
+"li": true
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Definition and leads (slides 60 and 61)",
+"t": "You all know what an electrocardiogram is, right? Let's define it. It's the **recording of changes in potential at the skin surface resulting from depolarization and repolarization of the heart**. The body is conductive, so you can put electrodes anywhere and measure the change. But it's a small signal, millivolts, so the subject shouldn't move during the recording; otherwise electrical activity from other parts of the body adds noise."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Definition and leads (slides 60 and 61)",
+"t": "A **lead** is made of **two electrodes**. There are many electrode positions, but take one lead, for example one electrode on the right arm and one on the left foot, connected to a machine that measures the difference of potential between those two sites. What the ECG measures is the **cardiac dipole**."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › The dipole (slides 61 to 64)",
+"t": "Do you know what a dipole is? I don't assume you do, so I'll go over it quickly so you understand. **I'm not going to ask you about the dipole on the exam.**"
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › The dipole (slides 61 to 64)",
+"t": "A lead has two electrodes; you designate one positive and one negative. Put a 1.5 V battery between them and the machine measures the dipole. A **dipole** is a **separation of charge**: positive on one side, negative on the other, as in the battery. You'd measure 1.5 V over time, stable, unless the battery is old and run down."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › The dipole (slides 61 to 64)",
+"t": "The same applies to conduction. Take a strip of tissue with depolarization moving left to right. At rest there's no separation of charge, so two electrodes measure no difference. Once the tissue is activated (point A), there's a separation of charge and you see a **positive deflection**, which grows as activation continues and stays positive in that configuration. In a battery the dipole is constant; in the heart it **changes over time**, and that gives you the waveform."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "Extend that to the whole heart, with a lead negative here and positive there. The waveform reflects how the dipole moves over time."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "**P wave: depolarization of the atria.** First the SA node and the atria activate. Once all the atrial cells are depolarized, the ventricular cells aren't yet.",
+"li": true
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "The excitation then has to pass through the **AV node**, with a little delay.",
+"li": true
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "**QRS complex: depolarization of the ventricles.** Activation spreads little by little, and when it's complete, the QRS complex is formed.",
+"li": true
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "**ST segment.** All ventricular cells are now in the **plateau phase** (remember, about 300 ms), so you get an **isoelectric line**.",
+"li": true
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "**T wave: repolarization of the ventricles.** As cells repolarize they create an opposite dipole and a new waveform.",
+"li": true
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "We **don't see atrial repolarization** because the atrial signal is too small and is **hidden by the QRS complex**."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "The point of knowing what a dipole is, is to understand how this electrical activity is recorded. It's like a battery that moves over time, and the lead measures how that dipole moves."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "The **QRS interval reflects conduction of excitation throughout the ventricles**. Makes sense? The start of the Q wave is the first ventricular cell to fire an action potential; the end of the QRS is the last. In between, all the other cells activate. Then all cells are in the plateau, the isoelectric **ST segment**. When cells start repolarizing the T wave begins, and when all have repolarized, the T wave ends. Clear? More or less. Remember: P wave, atrial depolarization; QRS, ventricular activation; T wave, ventricular repolarization; ST segment, the plateau phase of the action potential."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "&#91;Editor's note: slide 65 also defines the QT interval as running from depolarization of the first ventricular action potential to repolarization of the last, and explains that QRS and T have similar polarity because repolarization runs opposite to depolarization (the first cells depolarized have longer action potentials).]"
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "When do the chambers contract? The atria contract a bit earlier, after the P wave: excitation, then excitation-contraction coupling, then atrial squeeze. Ventricular contraction comes a bit later, after the start of the QRS complex."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › Waves and the action potential (slide 65)",
+"t": "But remember: **the ECG does not give direct information about the pumping or mechanical events of the heart**. We assume ventricular activation leads to contraction, but we don't measure it."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "The ECG lets you determine **heart rate**, **conduction in the heart**, the **direction of depolarization (electrical axis)**, **damage to the heart**, and **arrhythmias**."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "**Heart rate.** ECGs used to be on paper; now they're digital, but there's still a scale for timing. Take two beats: P, QRS, T, then the next beat. If there are 4.5 boxes between them and each box is 0.2 s, that's **0.9 s**. Divide 60 by the RR interval (R to R) and you get heart rate. [Editor's note: 60 / 0.9 is about 67 bpm.]"
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "HR = \\frac{60}{RR\\ interval\\ (s)}",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -2.172ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"23.123ex\" height=\"5.208ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -1342 10220.6 2302\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"mi\"><path data-c=\"1D43B\" d=\"M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(888,0)\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(1924.8,0)\"><path data-c=\"3D\" d=\"M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z\"></path></g><g data-mml-node=\"mfrac\" transform=\"translate(2980.6,0)\"><g data-mml-node=\"mn\" transform=\"translate(3120,676)\"><path data-c=\"36\" d=\"M42 313Q42 476 123 571T303 666Q372 666 402 630T432 550Q432 525 418 510T379 495Q356 495 341 509T326 548Q326 592 373 601Q351 623 311 626Q240 626 194 566Q147 500 147 364L148 360Q153 366 156 373Q197 433 263 433H267Q313 433 348 414Q372 400 396 374T435 317Q456 268 456 210V192Q456 169 451 149Q440 90 387 34T253 -22Q225 -22 199 -14T143 16T92 75T56 172T42 313ZM257 397Q227 397 205 380T171 335T154 278T148 216Q148 133 160 97T198 39Q222 21 251 21Q302 21 329 59Q342 77 347 104T352 209Q352 289 347 316T329 361Q302 397 257 397Z\"></path><path data-c=\"30\" d=\"M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z\" transform=\"translate(500,0)\"></path></g><g data-mml-node=\"mrow\" transform=\"translate(220,-710)\"><g data-mml-node=\"mi\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(759,0)\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><g data-mml-node=\"mtext\" transform=\"translate(1518,0)\"><path data-c=\"A0\" d=\"\"></path></g><g data-mml-node=\"mi\" transform=\"translate(1768,0)\"><path data-c=\"1D456\" d=\"M184 600Q184 624 203 642T247 661Q265 661 277 649T290 619Q290 596 270 577T226 557Q211 557 198 567T184 600ZM21 287Q21 295 30 318T54 369T98 420T158 442Q197 442 223 419T250 357Q250 340 236 301T196 196T154 83Q149 61 149 51Q149 26 166 26Q175 26 185 29T208 43T235 78T260 137Q263 149 265 151T282 153Q302 153 302 143Q302 135 293 112T268 61T223 11T161 -11Q129 -11 102 10T74 74Q74 91 79 106T122 220Q160 321 166 341T173 380Q173 404 156 404H154Q124 404 99 371T61 287Q60 286 59 284T58 281T56 279T53 278T49 278T41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(2113,0)\"><path data-c=\"1D45B\" d=\"M21 287Q22 293 24 303T36 341T56 388T89 425T135 442Q171 442 195 424T225 390T231 369Q231 367 232 367L243 378Q304 442 382 442Q436 442 469 415T503 336T465 179T427 52Q427 26 444 26Q450 26 453 27Q482 32 505 65T540 145Q542 153 560 153Q580 153 580 145Q580 144 576 130Q568 101 554 73T508 17T439 -10Q392 -10 371 17T350 73Q350 92 386 193T423 345Q423 404 379 404H374Q288 404 229 303L222 291L189 157Q156 26 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 112 180T152 343Q153 348 153 366Q153 405 129 405Q91 405 66 305Q60 285 60 284Q58 278 41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(2713,0)\"><path data-c=\"1D461\" d=\"M26 385Q19 392 19 395Q19 399 22 411T27 425Q29 430 36 430T87 431H140L159 511Q162 522 166 540T173 566T179 586T187 603T197 615T211 624T229 626Q247 625 254 615T261 596Q261 589 252 549T232 470L222 433Q222 431 272 431H323Q330 424 330 420Q330 398 317 385H210L174 240Q135 80 135 68Q135 26 162 26Q197 26 230 60T283 144Q285 150 288 151T303 153H307Q322 153 322 145Q322 142 319 133Q314 117 301 95T267 48T216 6T155 -11Q125 -11 98 4T59 56Q57 64 57 83V101L92 241Q127 382 128 383Q128 385 77 385H26Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(3074,0)\"><path data-c=\"1D452\" d=\"M39 168Q39 225 58 272T107 350T174 402T244 433T307 442H310Q355 442 388 420T421 355Q421 265 310 237Q261 224 176 223Q139 223 138 221Q138 219 132 186T125 128Q125 81 146 54T209 26T302 45T394 111Q403 121 406 121Q410 121 419 112T429 98T420 82T390 55T344 24T281 -1T205 -11Q126 -11 83 42T39 168ZM373 353Q367 405 305 405Q272 405 244 391T199 357T170 316T154 280T149 261Q149 260 169 260Q282 260 327 284T373 353Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(3540,0)\"><path data-c=\"1D45F\" d=\"M21 287Q22 290 23 295T28 317T38 348T53 381T73 411T99 433T132 442Q161 442 183 430T214 408T225 388Q227 382 228 382T236 389Q284 441 347 441H350Q398 441 422 400Q430 381 430 363Q430 333 417 315T391 292T366 288Q346 288 334 299T322 328Q322 376 378 392Q356 405 342 405Q286 405 239 331Q229 315 224 298T190 165Q156 25 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 114 189T154 366Q154 405 128 405Q107 405 92 377T68 316T57 280Q55 278 41 278H27Q21 284 21 287Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(3991,0)\"><path data-c=\"1D463\" d=\"M173 380Q173 405 154 405Q130 405 104 376T61 287Q60 286 59 284T58 281T56 279T53 278T49 278T41 278H27Q21 284 21 287Q21 294 29 316T53 368T97 419T160 441Q202 441 225 417T249 361Q249 344 246 335Q246 329 231 291T200 202T182 113Q182 86 187 69Q200 26 250 26Q287 26 319 60T369 139T398 222T409 277Q409 300 401 317T383 343T365 361T357 383Q357 405 376 424T417 443Q436 443 451 425T467 367Q467 340 455 284T418 159T347 40T241 -11Q177 -11 139 22Q102 54 102 117Q102 148 110 181T151 298Q173 362 173 380Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(4476,0)\"><path data-c=\"1D44E\" d=\"M33 157Q33 258 109 349T280 441Q331 441 370 392Q386 422 416 422Q429 422 439 414T449 394Q449 381 412 234T374 68Q374 43 381 35T402 26Q411 27 422 35Q443 55 463 131Q469 151 473 152Q475 153 483 153H487Q506 153 506 144Q506 138 501 117T481 63T449 13Q436 0 417 -8Q409 -10 393 -10Q359 -10 336 5T306 36L300 51Q299 52 296 50Q294 48 292 46Q233 -10 172 -10Q117 -10 75 30T33 157ZM351 328Q351 334 346 350T323 385T277 405Q242 405 210 374T160 293Q131 214 119 129Q119 126 119 118T118 106Q118 61 136 44T179 26Q217 26 254 59T298 110Q300 114 325 217T351 328Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(5005,0)\"><path data-c=\"1D459\" d=\"M117 59Q117 26 142 26Q179 26 205 131Q211 151 215 152Q217 153 225 153H229Q238 153 241 153T246 151T248 144Q247 138 245 128T234 90T214 43T183 6T137 -11Q101 -11 70 11T38 85Q38 97 39 102L104 360Q167 615 167 623Q167 626 166 628T162 632T157 634T149 635T141 636T132 637T122 637Q112 637 109 637T101 638T95 641T94 647Q94 649 96 661Q101 680 107 682T179 688Q194 689 213 690T243 693T254 694Q266 694 266 686Q266 675 193 386T118 83Q118 81 118 75T117 65V59Z\"></path></g><g data-mml-node=\"mtext\" transform=\"translate(5303,0)\"><path data-c=\"A0\" d=\"\"></path></g><g data-mml-node=\"mo\" transform=\"translate(5553,0)\"><path data-c=\"28\" d=\"M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(5942,0)\"><path data-c=\"1D460\" d=\"M131 289Q131 321 147 354T203 415T300 442Q362 442 390 415T419 355Q419 323 402 308T364 292Q351 292 340 300T328 326Q328 342 337 354T354 372T367 378Q368 378 368 379Q368 382 361 388T336 399T297 405Q249 405 227 379T204 326Q204 301 223 291T278 274T330 259Q396 230 396 163Q396 135 385 107T352 51T289 7T195 -10Q118 -10 86 19T53 87Q53 126 74 143T118 160Q133 160 146 151T160 120Q160 94 142 76T111 58Q109 57 108 57T107 55Q108 52 115 47T146 34T201 27Q237 27 263 38T301 66T318 97T323 122Q323 150 302 164T254 181T195 196T148 231Q131 256 131 289Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(6411,0)\"><path data-c=\"29\" d=\"M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z\"></path></g></g><rect width=\"7000\" height=\"60\" x=\"120\" y=\"220\"></rect></g></g></g></svg>"
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "There are tables, and modern machines calculate it for you. **I will not ask you to calculate a heart rate this way, so don't study all of this.** Just understand that knowing how many RR intervals fit in a minute gives beats per minute. It matters because you can see whether a person's heart rate is normal. A person with a transplanted heart? About **100 to 110 bpm**, because there's no autonomic modulation of the SA node's intrinsic rate. A normal person is about **60 to 80 bpm**."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "**Conduction pattern.** The P wave is conduction through the atria; the QRS is conduction through the ventricles. The **PR interval**, from the start of P to the start of QRS, tells you how long the impulse takes to go from atria to ventricles. It reflects the slow conduction and the delay in the **AV node**. The **QT interval** is how long the excitation remains in the heart. Certain conditions affect these, and clinicians know the normal numbers by heart, so they can spot abnormal values right away."
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "**Direction of the cardiac vector (mean electrical axis).** Again, **you don't need to know this for the exam**, but understand that excitation doesn't move in one direction. It's like going from Valhalla to Brooklyn. You'd say north to south, roughly, but you take all the turns and your direction changes with each street. Overall, north to south, give or take. Same in the heart: activation moves left and right, up and down, and front and back. The **mean electrical axis** is the average of all the electrical vectors, an overall view of how activation moves, typically **from the top down and from right to left**. The normal range is about **-30° to +90°**. If the axis shifts to the right, maybe there's **right ventricular hypertrophy**. [Editor's note: slides 71 to 73 are marked \"for reference only (not included in the exam).\" Slides 70 and 74 aren't marked, but the lecturer said this topic isn't needed for the exam.]"
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "**Damage to the heart.** Again, just for your information: the ECG shows damage like **ST depression or ST elevation** in **myocardial infarction**. If someone arrives at the emergency room with a suspected myocardial infarction, the first thing they'll do is probably an ECG. It tells them immediately. [Editor's note: the recording says \"mitochondrial infection\"; this is myocardial infarction. Slide 75 is marked \"for reference only.\"]"
+},
+{
+"h": "6. The electrocardiogram (slides 60 to 76) › What the ECG tells us (slides 66 to 76)",
+"t": "**Arrhythmias.** The ECG detects abnormalities in cardiac rhythm."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested)",
+"t": "You are **not going to be tested** on these slides. Let's go over them in the next seven minutes so you appreciate how important the ECG information is."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse initiation (slides 77 to 88)",
+"t": "Arrhythmias can be disturbances in **impulse initiation** or in **impulse propagation**."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse initiation (slides 77 to 88)",
+"t": "In impulse initiation, the sinus rate can be too fast or too slow. Too fast is **sinus tachycardia**. You don't want that; a fast heart rate fatigues the heart and contraction may not be efficient. In this example the interval between QRS complexes is 0.5 s, which is about **120 bpm**. That's sinus tachycardia. [Editor's note: the lecturer said anything above 90 bpm is tachycardia; slide 79 says above 100 bpm.] Tachycardia isn't normal, but in a heart transplant patient that rate is normal for them."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse initiation (slides 77 to 88)",
+"t": "**Sinus bradycardia** is a normal rhythm that's very slow. Sometimes that's not good, because the heart may not beat often enough to maintain function. [Editor's note: slide 80 defines it as below 50 bpm.]"
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse initiation (slides 77 to 88)",
+"t": "Then there are beats that originate somewhere other than the SA node. A **skipped beat**, which you may have felt, is a **premature ventricular complex**: a beat that starts somewhere in the ventricle. A single one is nothing to worry about. Many can be a problem, because you want sinus rhythm (atria, then ventricles), and these **ectopic beats** aren't coordinated. Too many can impair pumping."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse initiation (slides 77 to 88)",
+"t": "**Ectopic tachycardia**, like **ventricular tachycardia (VT)**, originates in the ventricle. If it's too fast, the heart doesn't work efficiently. In **fibrillation** there's no coordinated contraction; activation occurs randomly in the ventricle, and pumping is ineffective. A person in fibrillation faints, and if a normal beat isn't restored, they won't survive."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse initiation (slides 77 to 88)",
+"t": "Mechanisms behind arrhythmias include **triggered activity and afterdepolarizations**, and **reentry**."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse propagation: AV block (slides 89 to 93)",
+"t": "We discussed atrial activation moving down to the ventricle. Sometimes the AV node doesn't work properly:"
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse propagation: AV block (slides 89 to 93)",
+"t": "**First degree:** the delay is too prolonged.",
+"li": true
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse propagation: AV block (slides 89 to 93)",
+"t": "**Second degree:** some activations pass from atria to ventricles, but some don't. A matter of concern.",
+"li": true
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › Disturbances of impulse propagation: AV block (slides 89 to 93)",
+"t": "**Third degree:** no conduction. The atria contract on their own and the ventricles contract very slowly and independently, because the Purkinje fibers take over as pacemakers. These patients sometimes need an **external pacemaker**.",
+"li": true
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › The 12-lead ECG and mean electrical axis (slides 95 to 109)",
+"t": "I wanted to give you the resources to understand how the ECG produces all these waveforms. When you record an ECG you get many leads. It's like watching a soccer game with many cameras: from different angles you understand the action better. If I'm here, I see the wave of activation coming toward me; from the side, I see it actually moving in a different direction, maybe up. The waveforms look different, but they all belong to the **same heartbeat**. The leads form a series of axes that are important for determining the mean electrical axis. There are ways to calculate the electrical axis here, if you want to get more familiar with the ECG later."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › The 12-lead ECG and mean electrical axis (slides 95 to 109)",
+"t": "But again, **you will not be tested on these aspects of the ECG**. Some aspects of the ECG, yes, but not these. It's also indicated on Canvas: these slides are extra. [Editor's note: here the lecturer says \"slides 78 to 109\"; slide 1 and the earlier announcement say 77 to 109.] This is part of the curriculum for understanding the ECG, but it's too complex to learn at this point. For this course you just need an idea of what the ECG is, and access to resources if you want to learn more."
+},
+{
+"h": "7. Arrhythmias and the 12-lead ECG (slides 77 to 109, not tested) › The 12-lead ECG and mean electrical axis (slides 95 to 109)",
+"t": "Thank you very much for your attention. See you."
+}
+]
+}

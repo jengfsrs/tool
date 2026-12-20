@@ -1,0 +1,481 @@
+{
+"lecture": "Intestinal Phases of Digestion and Absorption",
+"paras": [
+{
+"h": "Outline (slides 1-2, 27)",
+"t": "Good morning. Today we have the small intestinal phase. In this phase, besides secretion and motility, the most important processes are digestion and absorption. On Canvas I posted two files: one is pancreatic and bile secretion, the other is the digestion and absorption of the three nutrients. I couldn't finish it all in one class, so the teaching order changes a little. Today I talk about pancreatic secretion, and carbohydrate and protein digestion and absorption, because carbohydrate and protein assimilation are similar: both receive enzymes released in the pancreatic secretion. Bile secretion and lipid digestion and absorption I moved to Thursday, because lipid digestion and absorption has its own specificity, and it is a bile-secretion-dependent response."
+},
+{
+"h": "Outline (slides 1-2, 27)",
+"t": "So today has four parts. Part one is pancreatic secretion, part two is small intestinal motility, and parts three and four are carbohydrate and protein assimilation, which includes digestion and absorption."
+},
+{
+"h": "Components and characteristics of pancreatic secretion (slide 3)",
+"t": "Pancreatic secretion is like gastric secretion and salivary secretion: we talk about two parts, the **acinar secretion and the ductal secretion**, and their regulatory mechanisms."
+},
+{
+"h": "Components and characteristics of pancreatic secretion (slide 3)",
+"t": "First, the general profile of pancreatic juice, with its electrolytes compared with plasma. Pancreatic secretion reaches about **1.5 liters per day**, a similar amount to salivary secretion. Those 1.5 liters include the acinar secretion, with its organic and inorganic portions, and the ductal secretion. The final product is **isotonic and alkaline**. Compared with plasma, sodium and potassium levels are very similar, but the **bicarbonate level is much higher than plasma and the chloride level is lower than plasma**, because of an exchange between them. The final product is alkaline because of its high level of HCO₃⁻."
+},
+{
+"h": "Acinar and ductal secretions (slide 4)",
+"t": "The acinar secretion includes the intralobular duct system, which transfers electrolytes from the plasma. Together with the organic portion released by the acinar cells, this forms the acinar secretion: **organic components plus an ionic composition the same as plasma** from the intralobular ducts. You can call this the primary secretion."
+},
+{
+"h": "Acinar and ductal secretions (slide 4)",
+"t": "Then the primary secretion passes through the extralobular duct system, which is the ductal secretion, and something changes. **Bicarbonate is secreted into the lumen and chloride is absorbed**, with water following into the secretion. That is why the bicarbonate concentration is high and the chloride concentration low. So the ductal secretion is the **dilution and alkalinization of the acinar fluid by secretion of bicarbonate and water in exchange for absorption of chloride**."
+},
+{
+"h": "Acinar and ductal secretions (slide 4)",
+"t": "This is the structure: the different levels of the duct system lead to the main pancreatic duct. The common bile duct connects to the gallbladder and the liver. In most people, the common bile duct and the main pancreatic duct merge in the duodenum and share the same outlet, controlled by the **sphincter of Oddi**. When the sphincter of Oddi relaxes, bile from the gallbladder and the pancreatic secretion can both enter the small intestine."
+},
+{
+"h": "Pancreatic acinar cell peptide secretions (slide 5)",
+"t": "Acinar cell secretion includes an organic portion and an inorganic portion. The organic portion is the peptides, the enzymes. The enzymes responsible for digesting all three nutrients are released in the pancreatic secretion."
+},
+{
+"h": "Pancreatic acinar cell peptide secretions (slide 5)",
+"t": "First, the **proteases**, responsible for protein digestion. There are five of them. You don't have to remember which enzyme digests which protein or amino acid. Just know that three of them (trypsinogen, chymotrypsinogen and proelastase) are **endopeptidases**: they cleave the internal bonds of the peptide chain. Carboxypeptidases A and B are **exopeptidases**: they cleave a single amino acid from the end of the chain. Notice that all these proteases are released from the pancreas in **inactive forms**; the \"-ogen\" or \"pro-\" means they are not activated yet. That is very important: if the proteases were active when released, they would digest the pancreas itself. So they have to stay inactive until they reach the small intestine."
+},
+{
+"h": "Pancreatic acinar cell peptide secretions (slide 5)",
+"t": "Second, the **lipases**. I don't ask you to memorize all of these, but I hope you remember the three pancreatic lipases and their functions, which you can tell from their names. First is **triacylglycerol hydrolase**; some textbooks call it pancreatic lipase, but I prefer this term because all three are pancreatic lipases. Its major function is to digest **triglyceride**. Second is **phospholipase A2**, which digests **phospholipid**. Third is **cholesterol ester hydrolase**, which digests **cholesterol ester**. The three important lipids are digested by these three enzymes."
+},
+{
+"h": "Pancreatic acinar cell peptide secretions (slide 5)",
+"t": "Third is **amylase**, the **only enzyme released from the pancreas to digest carbohydrate**. It is the same in nature as salivary amylase. So we have enzymes for protein, lipid and carbohydrate digestion. The nucleases digest DNA and RNA."
+},
+{
+"h": "Pancreatic acinar cell peptide secretions (slide 5)",
+"t": "The rest are other peptides. They are not enzymes and have no enzymatic activity; they serve as cofactors or supportive factors. First is **colipase, the cofactor of triacylglycerol hydrolase**. Second is the **trypsin inhibitor**, which keeps trypsin in an inactive state. Why is trypsinogen released as trypsinogen? Because the acinar secretion contains a trypsin inhibitor that keeps it inactive. Third is **monitor peptide**. CCK release can be stimulated by two kinds of stimuli: food (fat and protein), and pancreatic releasing peptides. Monitor peptide is one of the pancreatic releasing peptides; it is released in the pancreatic secretion and is a **CCK stimulus**."
+},
+{
+"h": "Activation of GI proteases (slide 6)",
+"t": "In the stomach, chief cells release pepsinogen [she first said gastric lipase, then corrected herself], which is responsible for protein digestion. Pepsinogen is released inactive, but the stomach has a very low pH, and in the presence of low pH **pepsinogen becomes the active form, pepsin**. So in the stomach, pepsin is activated already."
+},
+{
+"h": "Activation of GI proteases (slide 6)",
+"t": "In the small intestine, all the proteases come from the pancreatic secretion. When the pancreatic secretion enters the small intestine, especially the duodenum, it meets **enterokinase, located on the epithelial cells of the small intestine**. Enterokinase activates **trypsinogen to trypsin**."
+},
+{
+"h": "Activation of GI proteases (slide 6)",
+"t": "Once trypsin is activated, **active trypsin activates the other zymogens**; zymogen means an inactive enzyme. Trypsin activates more trypsinogen to trypsin and chymotrypsinogen to chymotrypsin; all of them become active in response to trypsin. This also explains why the pancreatic secretion contains **only a trypsin inhibitor, not inhibitors of the other zymogens**: keeping trypsinogen inactive is enough, because when trypsinogen is activated, the rest of the zymogens become activated."
+},
+{
+"h": "Mechanism of acinar cell enzyme secretion (slide 7)",
+"t": "Now how the acinar cell secretes its organic component. First, acinar cells **synthesize zymogens without needing any stimulation**; this is the intrinsic function of the acinar cell. They pre-synthesize the zymogens and **store them in zymogen granules**, still inside the cell, not released."
+},
+{
+"h": "Mechanism of acinar cell enzyme secretion (slide 7)",
+"t": "Only the **secretion** of zymogens into the duct system needs specific stimulation. The basolateral membrane of the acinar cell has neurotransmitter receptors and GI hormone receptors: VIP and acetylcholine are neurotransmitters, CCK and secretin are GI hormones. When they bind their receptors on the acinar cell, they start secretion. This is a concept: **these stimuli stimulate only secretion, not synthesis**."
+},
+{
+"h": "Mechanism of acinar cell enzyme secretion (slide 7)",
+"t": "These stimuli work through two pathways: **VIP and secretin increase cAMP** in the cell, and the others work through **calcium mobilization**. Both activate, meaning phosphorylate, structural and regulatory proteins, which promote fusion of the zymogen granule membrane with the luminal membrane, so the zymogens are discharged into the duct system. Several stimuli can stimulate secretion, but the **most important controllers of pancreatic acinar secretion are CCK and acetylcholine**."
+},
+{
+"h": "Acinar cell electrolyte secretion: isotonic NaCl (slide 8)",
+"t": "For the inorganic portion, the acinar cell electrolyte secretion, the figure looks complicated, but it is very simple. The luminal side has a **chloride channel**. Chloride in the cell goes through this channel into the lumen. Because the chloride enters the lumen, it sets up an electrochemical gradient, which provides the driving force for **sodium to move paracellularly** into the lumen, and water follows by osmolarity. The final result is **isotonic sodium chloride**. This is very similar to salivary acinar cell secretion: anions enter the lumen, set up an electrochemical gradient, and that drives sodium and water through. Same mechanism."
+},
+{
+"h": "Acinar cell electrolyte secretion: isotonic NaCl (slide 8)",
+"t": "Where does the chloride come from? On the basolateral side is the **Na⁺-K⁺-2Cl⁻ cotransporter (NKCC1)**, which brings chloride into the cell. The sodium is pumped out by the Na⁺-K⁺-ATPase so intracellular sodium doesn't get too high, and potassium leaves through potassium channels. What is left in the cell is chloride. **CCK and acetylcholine open the chloride channel**, and chloride is secreted into the lumen with sodium and water. The basolateral transporters provide the electrolytes that are secreted from the luminal side."
+},
+{
+"h": "Control of CCK secretion (slide 9)",
+"t": "CCK is the major stimulus for acinar secretion. What stimulates CCK release from the **I cells**? Two things. One is nutrients: **protein and fat**. The other is **pancreatic releasing peptides**: monitor peptide, released in the pancreatic secretion, and **CCK-releasing peptide**. CCK-releasing peptide is not made in the pancreas; it is released from cells within the intestinal epithelium. Both the nutrients and the releasing peptides stimulate I cells to release CCK."
+},
+{
+"h": "Control of CCK secretion (slide 9)",
+"t": "CCK enters the blood. First, it acts as a **GI hormone, binding directly to its receptor on the acinar cells** to stimulate pancreatic secretion. That is the first mechanism. Second, CCK acts **through the vago-vagal reflex**. This is the second time we talk about CCK starting a vago-vagal reflex; the first time was fundic relaxation [gastric phase]. CCK provides vagal afferent input to the dorsal vagal complex, which sends vagal efferents that release **acetylcholine**, another important stimulus of pancreatic secretion, along with other neurotransmitters that stimulate the acinar cell."
+},
+{
+"h": "Control of CCK secretion (slide 9)",
+"t": "Between meals, when we haven't eaten, pancreatic secretion doesn't happen. Food entering the small intestine causes pancreatic secretion, which provides the enzymes to digest protein, lipid and so on."
+},
+{
+"h": "Synergistic control of acinar cell secretion (slide 10)",
+"t": "Both acetylcholine and CCK are major stimuli of acinar secretion. Giving CCK increased pancreatic enzyme secretion by about 25%. Giving acetylcholine alone also increased it by 25%. Giving both together increased it to 50%. This is an **additive effect**: 25 plus 25 is 50, one plus one equals two."
+},
+{
+"h": "Synergistic control of acinar cell secretion (slide 10)",
+"t": "Secretin is not the major stimulus for the acinar cell; **secretin is the major stimulus for the ductal cells**. Secretin by itself increased enzyme secretion only a little, maybe 10%. But giving **secretin and CCK together** reached about 90%. This is a **synergistic effect**: the CCK-induced increase is **potentiated** by secretin. Synergistic means one plus one is more than two, even three."
+},
+{
+"h": "Synergistic control of acinar cell secretion (slide 10)",
+"t": "Why? Because they work by **different mechanisms**. **CCK and acetylcholine both increase calcium mobilization** in the cell; **secretin increases cAMP**. If two stimuli have the same mechanism, their effect is additive. If they have different mechanisms, one increasing cAMP and the other calcium, their effect is synergistic."
+},
+{
+"h": "Ductal cell electrolyte secretion: isotonic NaHCO₃ (slide 11)",
+"t": "The acinar electrolyte secretion is isotonic sodium chloride. The ductal cells convert the **sodium chloride into sodium bicarbonate**, so the final product is sodium bicarbonate. The duct cell is **not involved in the organic portion**, only in electrolyte secretion and modification."
+},
+{
+"h": "Ductal cell electrolyte secretion: isotonic NaHCO₃ (slide 11)",
+"t": "First, the cell produces bicarbonate and hydrogen: **carbonic anhydrase** combines water and carbon dioxide into carbonic acid, which dissociates into bicarbonate and hydrogen. On the luminal side, the two most important transporters are the **Cl⁻-HCO₃⁻ exchanger** and the chloride channel, **CFTR** (cystic fibrosis transmembrane conductance regulator). Just know that CFTR is a chloride channel that secretes chloride into the lumen. The Cl⁻-HCO₃⁻ exchanger moves **bicarbonate into the lumen in exchange for chloride absorption**. The absorbed chloride is **secreted again through CFTR**, so there is always enough luminal chloride to exchange for bicarbonate. As bicarbonate is exchanged for chloride, **sodium and water move through the paracellular junctions** into the lumen. So the final product is sodium bicarbonate: the sodium comes paracellularly and the bicarbonate is exchanged for chloride. The result is an **isotonic sodium bicarbonate secretion** in the extralobular duct system."
+},
+{
+"h": "Ductal cell electrolyte secretion: isotonic NaHCO₃ (slide 11)",
+"t": "The conclusion: **the Cl⁻-HCO₃⁻ exchanger is the key player in pancreatic bicarbonate secretion**. It is the major transporter providing bicarbonate in the pancreatic secretion, and it is important for providing bicarbonate in the entire GI tract."
+},
+{
+"h": "Ductal cell electrolyte secretion: isotonic NaHCO₃ (slide 11)",
+"t": "On the basolateral side, hydrogen is pumped out (NHE-1) to maintain intracellular pH, and the cycle repeats to provide enough bicarbonate; NBC-1 brings in additional bicarbonate for exchange with chloride. Sodium is pumped out by the Na⁺-K⁺-ATPase, and potassium leaves through potassium channels. These keep the electrochemical gradients across the two membranes balanced for the luminal secretion and absorption."
+},
+{
+"h": "Ductal cell electrolyte secretion: isotonic NaHCO₃ (slide 11)",
+"t": "What controls duct cell secretion? **Secretin**. Secretin activates these channels, all through **increased cAMP**. So secretin is the major stimulus for duct cell secretion, but it is **potentiated by acetylcholine and CCK**. That is the mirror image of the acinar cell: there the major stimuli are CCK and acetylcholine, potentiated by secretin; in the duct system secretin is the major stimulus, potentiated by acetylcholine and CCK."
+},
+{
+"h": "Control of secretin release by negative feedback (slide 12)",
+"t": "Because secretin is the major stimulus of the ducts, what controls secretin release? **Negative feedback**. Only one factor stimulates secretin release: **acid**. Gastric secretion contains a lot of acid. When too much acid enters the duodenum and lowers the duodenal or jejunal **pH below 4.5**, the low pH activates the **S cells** to release secretin."
+},
+{
+"h": "Control of secretin release by negative feedback (slide 12)",
+"t": "Secretin is a GI hormone. Its first function is to **inhibit the gastric parietal cells**. Remember, the parietal cell is stimulated by gastrin, acetylcholine and histamine, but inhibited by CCK and secretin. Second, and most important, secretin **increases the activity of the Cl⁻-HCO₃⁻ exchanger and the chloride channel**, so bicarbonate secretion rises significantly. That bicarbonate reaches the small intestine and **neutralizes the acid**. This is negative feedback: once the acid is neutralized and the pH is above 4.5, stimulation of the S cells stops. So whether secretin release goes up or down depends only on the acid in the small intestine."
+},
+{
+"h": "Synergistic control of ductal cell secretion (slide 13)",
+"t": "Ductal secretion has the same synergistic effect. Secretin is the major stimulus for pancreatic bicarbonate output; giving secretin increased it by about 30%, for example. Giving amino acids, which serve as a **CCK stimulus**, increased it only a little, because CCK is not a major stimulus for the duct cells. But **amino acids plus secretin together reached a maximum**. It is synergistic because **CCK increases calcium mobilization and secretin increases cAMP**."
+},
+{
+"h": "Contribution and control of pancreatic secretion (slide 14)",
+"t": "Finally, the contribution of each phase. In the **cephalic phase**, sensory inputs activate the vagus nerve, which causes pancreatic secretion. The cephalic phase contributes **20%** of pancreatic secretion, and it is **mediated only by neural pathways**, because the cephalic phase is controlled only by neural mechanisms, nothing to do with GI hormones or paracrine mediators. In the **gastric phase**, mainly through the vagal nerves and gastrin, the contribution is only **5%**, even less than the cephalic phase. Finally the **intestinal phase**: when food enters the small intestine, it contributes most of the pancreatic secretion, **75%**. In the intestinal phase, pancreatic secretion involves all three pathways: **neurocrine, paracrine and endocrine**."
+},
+{
+"h": "Summary of part 1 (slides 15-16)",
+"t": "Pancreatic exocrine secretion has acinar and ductal components. The acinar secretion includes a variety of digestive enzymes, **mostly in inactive forms**, and other regulatory peptides, such as the cofactor for triacylglycerol hydrolase and monitor peptide. Pancreatic zymogens are activated by trypsin, and trypsin itself is activated from trypsinogen by **enterokinase** in the small intestine. Once trypsin is activated, the rest of the zymogens are activated. **Premature trypsinogen activation is prevented by the trypsin inhibitor** in the pancreatic secretion."
+},
+{
+"h": "Summary of part 1 (slides 15-16)",
+"t": "Pancreatic acinar cells secrete an isotonic sodium chloride fluid. The key ionic mechanisms are the **apical chloride channel and paracellular sodium flux** (numbers 4 and 5 on the figure), along with the basolateral Na⁺-K⁺-2Cl⁻ cotransporter. This is similar to salivary acinar cells."
+},
+{
+"h": "Summary of part 1 (slides 15-16)",
+"t": "Pancreatic duct cells secrete an **isotonic fluid rich in sodium bicarbonate**, turning sodium chloride into sodium bicarbonate; the **Cl⁻-HCO₃⁻ exchanger plus the chloride channel** are the key mechanisms. Acinar secretion is primarily controlled by **CCK and acetylcholine**, and ductal secretion primarily by **secretin**. But there is a synergistic interaction between CCK and secretin, or acetylcholine and secretin, because they use different pathways. CCK is released from I cells in response to two things: nutrients in the intestinal lumen (protein and lipid) and pancreatic releasing peptides (monitor peptide and CCK-releasing peptide). **Secretin is released from S cells only in response to an acidic duodenum.**"
+},
+{
+"h": "Small intestinal motility patterns and dimensions (slides 51, 28)",
+"t": "Part two is a brief introduction to small intestinal motility. There are three important motility patterns in the small intestine: **segmentation, peristalsis and the MMC**. We mentioned the last two already with gastric motility: the MMC happens in the fasted state, and peristalsis's major function is propulsion. So we focus on segmentation, the **major motility pattern in the small intestine**."
+},
+{
+"h": "Small intestinal motility patterns and dimensions (slides 51, 28)",
+"t": "First, a characteristic of the small intestine: its **substantial surface area**. The duodenum is about 20 centimeters and the jejunum and ileum together reach about 6 meters. If we calculate the surface area of a simple tube from its length, diameter and π, it is about 0.75 square meters, like a small desk. But the small intestine is not a straight tube. It has the **circular folds of Kerckring**, which increase the surface area about **3 times**. The mucosa is arranged in villi and crypts, finger-like projections that increase the surface area another **10 times**. Each epithelial cell has **microvilli**, which increase it another 20 times [she said \"20%\"; the slide says 20-fold]. All together, the surface area reaches about **450 square meters**, like one or two tennis courts. That is essential for digestion and absorption."
+},
+{
+"h": "Segmentation (slide 52)",
+"t": "The definition of segmentation: **rhythmic segmenting contractions**, each contraction happening **between two relaxed sections**. It is the major motility pattern in the small intestine, and the mediator is **acetylcholine released from ENS excitatory motor neurons**. In the figure, a relaxed section becomes a contraction in the next cycle. Because of this pattern, the intestinal contents move **in both directions, not straight forward**, so they stay in the intestinal lumen for a certain period of time. That results in **spreading chyme over a wider surface area** and **mixing chyme with the digestive enzymes**, and both benefit digestion and absorption."
+},
+{
+"h": "Peristalsis (slide 53)",
+"t": "The contents can't stay forever, so the second pattern is **peristalsis**: alternating contraction and relaxation, usually **contraction of the proximal portion followed by relaxation of the distal portion**, which moves the contents. It is the **major forward-moving force** and results in **propulsion**, during digestion, during a meal. Peristalsis can also happen in the fasted state, where it **clears undigested contents between meals**."
+},
+{
+"h": "Peristalsis (slide 53)",
+"t": "In the fasted state there is another motility pattern, the **MMC** [she said \"CCK\", then went on to describe the MMC]. Even though peristalsis also happens in the fasted state, it differs from the MMC. **The MMC is initiated by a hormone, motilin; peristalsis is caused by acetylcholine** [the slide adds substance P]. Their function can be the same, but their mechanisms are different."
+},
+{
+"h": "Migrating myoelectric complex (slide 54)",
+"t": "The MMC happens in the **fasted state**. There are three phases; the most important is **phase III**, the predominant contractions, which **propagate along the length of the small intestine** to its end, the ileum. The response is initiated by **motilin**, a GI hormone; we covered it in more detail in the gastric phase. As a result, the MMC **clears the remaining intestinal contents into the colon**: when the MMC happens, the **ileocecal valve opens fully**, so undigested material enters the colon, preparing for the next meal."
+},
+{
+"h": "Summary of part 2 (slide 56)",
+"t": "**Segmentation is the major motility pattern in the small intestine**, accomplishing mixing and spreading of chyme over the huge epithelial surface area. **Peristalsis accounts for the net forward movement of chyme.** We didn't talk much about the **frequency gradient of segmentation from duodenum to ileum**: there are more contractions at the proximal (duodenal) end and fewer at the ileal end, so segmentation has a little forward-moving activity too, but the important forward force is peristalsis. The **MMC occurs in the fasted condition as a function of cyclic motilin release**. [Slide 55, other motility reflexes, was not discussed.]"
+},
+{
+"h": "Overview of nutrient digestion and absorption (slides 27, 29)",
+"t": "After a five-minute break: parts three and four, carbohydrate and protein assimilation. First an overview of what digestion is and what absorption is; together we call them assimilation. For carbohydrate and protein I will give the different steps so you understand them. You don't have to memorize them, just understand them. And we will cover the important clinical problems of carbohydrate and protein maldigestion and malabsorption."
+},
+{
+"h": "Overview of nutrient digestion and absorption (slides 27, 29)",
+"t": "**Digestion** uses enzymes from secretions: pancreatic, salivary or gastric. **Absorption** is uptake from the intestinal lumen into the cells, then export into the circulation, either the blood or the lymphatic circulation."
+},
+{
+"h": "Overview of nutrient digestion and absorption (slides 27, 29)",
+"t": "Digestion in the lumen, most importantly the intestinal lumen but for some nutrients the gastric lumen or the mouth, is **luminal hydrolysis**, which converts **polymers into monomers**. For example, protein digested by proteases gives some single amino acids, which can be absorbed and transported into the blood."
+},
+{
+"h": "Overview of nutrient digestion and absorption (slides 27, 29)",
+"t": "Some products of luminal hydrolysis are **disaccharides**. Starch, after luminal hydrolysis, becomes disaccharides, not single sugars. Glucose is a monosaccharide; it needs no digestion and is absorbed directly. But two glucoses bound together cannot be absorbed. They need the next step, **brush border hydrolysis**, by brush border enzymes. These enzymes are **not in the pancreatic secretion; they are synthesized by the epithelial cells**. For example, **sucrose** is a disaccharide, so it has to be digested by **sucrase**, made by the epithelial cell, into two monosaccharides, glucose and fructose, which can be absorbed. Some protein products, short peptides, also need brush border hydrolysis."
+},
+{
+"h": "Overview of nutrient digestion and absorption (slides 27, 29)",
+"t": "Third is **intracellular hydrolysis**, inside the cell, which **happens only in protein digestion**. After luminal hydrolysis some single amino acids can be absorbed, but some peptides contain two or three amino acids, **dipeptides and tripeptides**. Both can be absorbed by a specific transporter, so they don't need to become single amino acids first. But once absorbed into the epithelial cell, they cannot be exported, so inside the cell they undergo intracellular hydrolysis: a dipeptide becomes two amino acids, a tripeptide three, which are exported into the blood."
+},
+{
+"h": "Overview of nutrient digestion and absorption (slides 27, 29)",
+"t": "Finally, **luminal hydrolysis followed by intracellular resynthesis**, which is **only for lipid digestion**; that is the specificity of lipids. Luminal hydrolysis by triacylglycerol hydrolase turns triglyceride into monoglyceride and free fatty acid, both absorbed into the cell. Inside the cell, monoglyceride and free fatty acid bind together again and are **resynthesized into triglyceride**, which is exported into the circulation, the **lymphatic circulation**."
+},
+{
+"h": "Dietary carbohydrates (slides 30-31)",
+"t": "Dietary carbohydrate is made of different molecular groups based on structure. The most important in our diet is **starch**: single glucoses connected in straight and branched chains. You learned this in biochemistry: the **straight chain has α-1,4 bonds and the branched chain α-1,6 bonds**. So starch is a mix of straight- and branched-chain polymers of glucose, also called glucose polysaccharides. If it contains only straight chains, α-1,4 bonds, it is **amylose**. If it contains both straight and branched chains, it is **amylopectin**. **Glycogen** is similar to amylopectin but **more branched**."
+},
+{
+"h": "Dietary carbohydrates (slides 30-31)",
+"t": "Second, the **disaccharides**, two monosaccharides: **sucrose** (glucose and fructose, α-1,2), **lactose** (glucose and galactose, β-1,4) and **maltose** (glucose-glucose, α-1,4). You don't have to remember their specific bonds; just know that if I say sucrose, it is a disaccharide. The rest is very little: monosaccharides such as glucose, fructose and galactose."
+},
+{
+"h": "Carbohydrate digestion step 1: oral phase (slide 32)",
+"t": "Step 1 is the oral phase: **salivary α-amylase** digests carbohydrate, contributing **20 to 30%** of starch digestion, quite a lot. However, although the salivary glands provide α-amylase, it **may be assumed not to be necessary** for starch digestion. What does that mean? If for any reason a patient cannot provide enough salivary amylase but has normal pancreatic secretion, they can still complete all carbohydrate digestion. Pancreatic secretion contains α-amylase, and **pancreatic α-amylase alone is sufficient** to complete carbohydrate digestion."
+},
+{
+"h": "Carbohydrate digestion step 1: oral phase (slide 32)",
+"t": "An example is **Sjögren's disease**, also called dry mouth. In these patients the salivary glands are impaired and salivary secretion is reduced. But if they have normal pancreatic secretion, they **don't get carbohydrate maldigestion or malabsorption**."
+},
+{
+"h": "Carbohydrate digestion step 2: luminal hydrolysis (slide 33)",
+"t": "Step 2 is luminal hydrolysis. In the figure of amylopectin, the single glucoses are linked by α-1,4 bonds and the branches by α-1,6 bonds. **Pancreatic α-amylase can break only internal α-1,4 bonds, not external α-1,4 bonds and not α-1,6 bonds.** So after luminal hydrolysis, starch becomes **maltose** (two glucoses joined by an external α-1,4 bond), **maltotriose** (also external α-1,4 bonds), and **α-limit dextrin**, which holds the α-1,6 bond. The final products are di- and trimers and α-limit dextrins. Can maltose, maltotriose or α-limit dextrins be absorbed? **No, only monosaccharides can be absorbed.** So luminal hydrolysis of carbohydrate by pancreatic amylase turns polysaccharides into di- or trisaccharides, or the simplest branched dextrins, which have to undergo brush border hydrolysis to become monosaccharides."
+},
+{
+"h": "Carbohydrate digestion step 3: brush border hydrolysis (slide 34)",
+"t": "The brush border enzymes are the **disaccharidases**, **synthesized by the small intestinal epithelial cells, not present in pancreatic secretion**."
+},
+{
+"h": "Carbohydrate digestion step 3: brush border hydrolysis (slide 34)",
+"t": "First, **maltase** (glucoamylase) digests the **α-1,4 bonds** of maltose and maltotriose, but it **cannot break α-1,6 bonds**. Those have to be broken by **isomaltase** (α-limit dextrinase). Isomaltase has the same activity as maltase on α-1,4 bonds, but it is **the only enzyme that breaks α-1,6 bonds**. [On her figure, shared activities are black and enzyme-specific activities blue.] Third, **sucrase** has the same α-1,4 activity on maltose and maltotriose, but most importantly it breaks the **α-1,2 bond of sucrose**, giving glucose and fructose. Fourth, **lactase** breaks only lactose, giving **glucose and galactose**. Finally, **trehalase** breaks trehalose, which is mostly in mushrooms."
+},
+{
+"h": "Carbohydrate digestion step 3: brush border hydrolysis (slide 34)",
+"t": "So the final products are monosaccharides. You need to know which sugars are monosaccharides. I won't just ask \"monosaccharides can be absorbed\"; I'll ask, for example, \"can lactose be absorbed?\" First you need to know lactose is a disaccharide, so the answer is no. **Glucose, fructose and galactose are the three monosaccharides.** After brush border hydrolysis, all the monomers are ready to be absorbed."
+},
+{
+"h": "Carbohydrate absorption: step 4 (slide 35)",
+"t": "Step 4 is uptake, absorption. Carbohydrate uptake is quite simple compared with amino acids. There are two important luminal transporters. One is the **sodium-dependent glucose transporter 1 (SGLT-1)**, which takes up **glucose and galactose together with sodium** from the lumen into the cell. The other is **GLUT-5**, specific for **fructose**. Once the three monosaccharides are inside the epithelial cell, they are **exported through GLUT-2 on the basolateral membrane** into the blood."
+},
+{
+"h": "Carbohydrate absorption: step 4 (slide 35)",
+"t": "Another point: SGLT-1, which some textbooks call the sodium cotransporter, absorbs glucose and galactose, and certain amino acids are also absorbed, **together with sodium**. Sodium entering the cell has to be pumped out by the basolateral **Na⁺-K⁺-ATPase** to keep intracellular sodium balanced, and that pump **moves plasma potassium into the cell**. So absorption of glucose and amino acids is associated with moving plasma potassium into cells. That can explain how we feel after a very heavy meal, like Thanksgiving, high in carbohydrate and protein: fatigue, sleepiness. One reason is that absorbing the glucose and amino acids moves plasma potassium into cells and causes a **temporary hypokalemia**. The figure doesn't show it, but another channel exports potassium back into the plasma, so the body corrects the hypokalemia."
+},
+{
+"h": "Problems with carbohydrate digestion and absorption (slide 36)",
+"t": "Problems can occur at the different steps. The oral phase won't significantly affect carbohydrate digestion and absorption. First, **pancreatic insufficiency**, insufficient pancreatic amylase, causes carbohydrate maldigestion and malabsorption because starch cannot become disaccharides. That is **step 2**."
+},
+{
+"h": "Problems with carbohydrate digestion and absorption (slide 36)",
+"t": "Second, **brush border disaccharidase deficiency**, **step 3**. If the epithelial cells cannot provide enough disaccharidases, disaccharides cannot become monosaccharides and cannot be absorbed. For example, with sucrase deficiency, sucrose cannot be absorbed. With isomaltase deficiency, the α-limit dextrins cannot be absorbed, because isomaltase digests the α-1,6 branches. My example is **lactose intolerance**: there is an **age-dependent downregulation of lactase**. Lactase is expressed most in infancy and childhood, when we need more milk, then starts to decrease in adults. So in some adults who drink a lot of milk or eat a lot of milk products, the intestine cannot provide enough lactase, **lactose accumulates in the small intestine**, and it causes diarrhea, cramping, gas and so on. It is not serious, because if you stop eating milk products the symptoms subside."
+},
+{
+"h": "Problems with carbohydrate digestion and absorption (slide 36)",
+"t": "Third, **brush border absorption defects**, **step 4**. If SGLT-1 is deficient [she said \"glucose transporter 1\"], glucose and galactose cannot be absorbed: **glucose-galactose malabsorption**. If **GLUT-5** is deficient, fructose absorption is impaired: **fructose malabsorption**."
+},
+{
+"h": "Problems with carbohydrate digestion and absorption (slide 36)",
+"t": "Finally, **celiac disease**, which affects not only carbohydrate digestion and absorption but also protein and lipid. Celiac disease is a small intestinal allergy to **gluten**; that's why grocery stores sell gluten-free food. Chronic celiac disease **damages the intestinal membrane**: these patients have **flattened villi**. When the villi flatten, all the enzymes and transporters on the brush border are impaired: the brush border **disaccharidases are lost**, so carbohydrate digestion and absorption are impaired, and the peptidases are also on the brush border, so protein digestion suffers too. The glucose transporters are impaired, so even monosaccharides that form cannot be absorbed. And the transporter for long-chain fatty acids, part of lipid digestion, which we cover Thursday, is impaired as well."
+},
+{
+"h": "Summary of part 3 (slide 37)",
+"t": "Carbohydrate digestion involves **four steps**: the oral phase by salivary amylase (step 1), the intestinal phase of luminal hydrolysis by pancreatic α-amylase (step 2), then brush border, or membrane, hydrolysis by the disaccharidases on the intestinal brush border (step 3). The final products are glucose, galactose and fructose, which are ready to be absorbed (step 4). The conclusion: carbohydrate digestion includes **luminal and brush border hydrolysis**, in addition to oral digestion, followed by step 4, absorption. **Glucose and galactose are transported across the apical border by the sodium cotransporter SGLT-1, while fructose enters by GLUT-5.** These sugars are **exported across the basolateral membrane by GLUT-2**, and maybe another carrier. The problems: pancreatic insufficiency (step 2), brush border disaccharidase deficiency (lactase deficiency causing lactose intolerance, sucrase or isomaltase deficiency), brush border absorption defects (the transporter deficiencies), and celiac disease."
+},
+{
+"h": "Dietary proteins (slides 38-39)",
+"t": "Part four is dietary protein. Protein digestion is similar to carbohydrate but has its own specificity. An adult needs about 35 to 50 grams of protein per day; kids need more because they are growing. Besides what we eat, the **digestive secretions contain protein**, since all the enzymes are proteins, about 10 to 30 grams a day, and desquamated cells provide a little more [she said \"carbohydrate\"; she means protein]. So about 100 grams a day enters the GI tract, the stool contains about 10% of it, and **90% is absorbed**. Amino acids are more varied than glucose and fructose, basic and acidic; the blue squares mark **essential amino acids**, which the body cannot synthesize and has to get from what we eat."
+},
+{
+"h": "Protein assimilation: five steps (slide 40)",
+"t": "Protein assimilation has five steps, on one slide so you get the general profile. Step 1 is luminal hydrolysis in the stomach, **gastric luminal hydrolysis**. The stomach has one protease, **pepsin**, released from chief cells as pepsinogen, which becomes pepsin in the acidic environment. Pepsin digests protein in the stomach, but **not completely**. And the same as with carbohydrate: **if pancreatic secretion is normal, even without pepsinogen or pepsin, protein digestion can still be completed.** After pepsin, the protein is a mixture of some intact protein, mostly **large peptides**, and very few single amino acids. Single amino acids that reach the small intestine can be absorbed by their specific transporters, but most is still intact protein and large peptides."
+},
+{
+"h": "Protein assimilation: five steps (slide 40)",
+"t": "So they undergo step 2, **intestinal luminal hydrolysis**, by the five **pancreatic proteases**. The large peptides become **short peptides**, about 3 to 8 amino acid residues. A peptide of **more than three amino acids cannot be absorbed**, so these short peptides undergo step 3, **brush border hydrolysis**. For carbohydrate digestion the brush border enzymes are disaccharidases; for protein they are **amino-oligopeptidases and aminopeptidases**, all located on the brush border. They digest the 3-to-8-residue peptides into **single amino acids or di- and tripeptides**."
+},
+{
+"h": "Protein assimilation: five steps (slide 40)",
+"t": "Single amino acids can be absorbed, no problem. **Di- and tripeptides can also be absorbed**, because the membrane has a specific transporter for them, **PepT1**. They don't have to be absorbed immediately, though; aminopeptidases can also turn them into single amino acids. Either way, single amino acids and di- and tripeptides are ready to be absorbed. So step 4 is **uptake, absorption**. Amino acid uptake is more specific than monosaccharide uptake: **some amino acids can only be carried by their specific transporters**; no one transporter carries all amino acids. PepT1 is specifically for di- and tripeptides. Amino acids absorbed through their transporters enter the blood and are finished. But di- and tripeptides carried in by PepT1 have to undergo the final step, step 5, **intracellular hydrolysis**, inside the cell, into single amino acids. **This step is specific to protein digestion.**"
+},
+{
+"h": "Protein assimilation: five steps (slide 40)",
+"t": "So, compared with carbohydrate: step 1 is gastric luminal hydrolysis (for carbohydrate it was oral), then luminal hydrolysis, then brush border hydrolysis, then absorption, and if di- or tripeptides are absorbed, step 5, intracellular hydrolysis."
+},
+{
+"h": "PepT1 and intracellular hydrolysis (slide 41)",
+"t": "**PepT1 transports di- and tripeptides together with hydrogen.** The hydrogen that enters the cell is pumped out in exchange for sodium [she said \"hydrogen-sodium ATPase\"]. So absorption of amino acids or di- and tripeptides is also associated with sodium absorption, and that sodium is pumped out in exchange for plasma potassium, the same as in carbohydrate absorption. The di- and tripeptides are digested further by intracellular hydrolysis into amino acids, which are exported into the blood."
+},
+{
+"h": "Problems with protein digestion and absorption (slide 42)",
+"t": "First, the same as for carbohydrate: **pancreatic insufficiency**, in the intestinal luminal phase, **step 2**."
+},
+{
+"h": "Problems with protein digestion and absorption (slide 42)",
+"t": "Specific to protein are **brush border absorption defects**. Certain amino acids need their specific transporters on the brush border membrane, so a defect from **deficiency of a specific amino acid transporter** happens at **step 4**. In these patients the **malnutrition symptoms are not severe, very light**, because the GI tract has **compensatory mechanisms**. First, the affected amino acid can be **carried by another amino acid carrier**. Second, the affected amino acid can be **transported through PepT1**; normally PepT1 carries di- and tripeptides, but with a specific transporter deficiency the affected amino acid can go through PepT1. Third, there is **redundancy** in the GI tract: each amino acid may be carried by multiple transporters, and each transporter may carry multiple amino acids. So a specific amino acid transporter defect doesn't cause severe malnutrition in the GI tract."
+},
+{
+"h": "Problems with protein digestion and absorption (slide 42)",
+"t": "What matters most is **other systems**. If the neural system or the renal system lacks the same specific amino acid transporter, it causes problems. An example is **Hartnup disease**, in children, a defect of the transporter for neutral amino acids. The malnutrition symptoms are very light, but these patients have **psychiatric disorders or intellectual disability**, very low IQ, and may have headaches and an unstable gait; these come from impairment of the **neural system**. These patients are also very short. Another example is **cystinuria**, a deficiency of the transporter for cystine. Cystine cannot be reabsorbed, so it accumulates in the urine, and because it is not water-soluble it can cause **kidney stones**. So the GI tract itself compensates and malnutrition is not severe, but other systems may be more severely affected. Last is **celiac disease**: loss and damage of the aminopeptidases or amino-oligopeptidases and the specific amino acid transporters, with flattened villi."
+},
+{
+"h": "Summary of part 4 (slide 43)",
+"t": "Protein digestion undergoes five steps, or four: step 5 is needed only if intracellular hydrolysis is needed. Gastric pepsin forms a mixture of intact protein, large peptides and very few single amino acids (step 1, gastric luminal hydrolysis). Intestinal luminal hydrolysis by a variety of pancreatic proteases gives a mixture of short peptides and some amino acids (step 2). Then brush border hydrolysis by aminopeptidases and oligopeptidases gives a mixture of single amino acids and di- and tripeptides (step 3), both ready to be absorbed by amino acid transporters and PepT1 (step 4). The final step 5, intracellular hydrolysis, produces single amino acids from the di- and tripeptides. The conclusion: **protein assimilation needs gastric and intestinal luminal hydrolysis, brush border hydrolysis and absorption, followed in some cases by intracellular hydrolysis.** PepT1 takes up di- and tripeptides **along with H⁺**, and another set of specific transporters on the basolateral side export amino acids into the blood."
+},
+{
+"h": "Summary of part 4 (slide 43)",
+"t": "Clinically significant problems with protein digestion include pancreatic insufficiency, deficiencies of brush border transporters and celiac disease. The nutritional symptoms of brush border absorption defects are mild because of other amino acid carriers that can carry the affected amino acid, uptake of the affected amino acid by PepT1, and redundancy, but the defects affect other organs or systems, because the same amino acid carriers are missing not only in the enterocytes but also in other systems, such as the renal tubules or the neural system. [End of the Dec 8 lecture; bile secretion and lipid assimilation follow from the Dec 11 recording.]"
+},
+{
+"h": "Bile secretion: sources and pathway (slides 17-18)",
+"t": "[Dec 11.] First, bile secretion. Same as before, we cover the canalicular secretion, the ductal secretion and the regulatory mechanisms, and we focus on another important point: the **enterohepatic circulation of bile salts**."
+},
+{
+"h": "Bile secretion: sources and pathway (slides 17-18)",
+"t": "Bile is synthesized and released from the liver by two types of cells. One is the **hepatocyte**, the liver cell. The bile salts, cholesterol and phospholipid are all synthesized and released from hepatocytes; hepatocyte secretion is the **canalicular secretion**. The other is the **cholangiocyte**, located in the terminal, perilobular and interlobular bile ducts. Cholangiocytes give the **ductal secretion**; they regulate the electrolytes."
+},
+{
+"h": "Bile secretion: sources and pathway (slides 17-18)",
+"t": "Bile released from the hepatocytes passes through the levels of intrahepatic bile duct into the right and left hepatic ducts, which merge into the common hepatic duct and leave the liver. Outside the liver it merges with the cystic duct to form the common bile duct. The common bile duct and the main pancreatic duct are both controlled by the sphincter of Oddi and open into the duodenum. **Between meals, without food stimulation, the sphincter of Oddi is closed**, so hepatic bile has to go into the **gallbladder** and stay there. In the gallbladder it is **concentrated, but it stays isotonic**."
+},
+{
+"h": "Bile components (slide 19)",
+"t": "The canalicular secretion has two parts. One is the **bile-acid-independent flow**. This portion is **constant**; it is not affected by bile acids. Its major products are **phospholipid, also called lecithin, and cholesterol**, the two most important, synthesized by the liver, plus supporting materials such as bile pigments and detoxified agents."
+},
+{
+"h": "Bile components (slide 19)",
+"t": "The other part is the **bile-acid-dependent flow**. This portion is **not constant**: its secretion depends on how much bile acid is secreted. Its major product is **bile salts**, plus an isotonic electrolyte solution. Why does bile acid secretion change? Because of the **enterohepatic circulation**, which we will talk about later; don't just memorize the terms."
+},
+{
+"h": "Bile components (slide 19)",
+"t": "Second is the **ductal secretion**, which is also **constant**. Its major product, from the cholangiocytes, is **isotonic sodium bicarbonate**."
+},
+{
+"h": "Cholangiocyte secretion of isotonic NaHCO₃ (slide 20)",
+"t": "I hope you remember where else isotonic sodium bicarbonate is released: the **pancreatic duct system**. The pancreatic acinar secretion is isotonic sodium chloride; in the ducts chloride is absorbed and bicarbonate secreted into the lumen, so it becomes isotonic sodium bicarbonate. The **same thing happens in bile secretion**, in the cholangiocytes. The luminal side has the **Cl⁻-HCO₃⁻ exchanger and the chloride channel**: bicarbonate is secreted into the lumen in exchange for chloride, the chloride is secreted again through the chloride channel to keep supplying chloride for the exchange, and sodium moves paracellularly into the lumen with water. The final product is isotonic sodium bicarbonate, **very similar to the pancreatic ducts**."
+},
+{
+"h": "Cholangiocyte secretion of isotonic NaHCO₃ (slide 20)",
+"t": "Because the mechanisms are basically the same, the regulatory factors are the same too. **Secretin is the main stimulus** for sodium bicarbonate release from the bile ducts, the same as in the pancreatic duct system. Secretin activates the channels, including a water channel, **by increasing cAMP**. The basolateral transporters support the materials that have to be secreted or absorbed."
+},
+{
+"h": "Canalicular secretion of bile acids (slide 21)",
+"t": "Now the canalicular secretion from the hepatocytes. Its most important components are bile salts, or bile acids, cholesterol and phospholipid. I won't talk about cholesterol and phospholipid synthesis, which biochemistry may cover. We focus on bile acid secretion from the hepatocyte."
+},
+{
+"h": "Canalicular secretion of bile acids (slide 21)",
+"t": "First, some specific terms: primary bile acid, secondary bile acid and conjugated bile acid. **Primary bile acids are originally synthesized in the liver**, by hepatocytes. The two most important are **cholic acid (CA)**, with **three hydroxyl groups**, and **chenodeoxycholic acid (CDCA)**, with **two**. **More hydroxyl groups means more water-soluble**, so CA is more water-soluble than CDCA."
+},
+{
+"h": "Canalicular secretion of bile acids (slide 21)",
+"t": "When primary bile acids enter the small intestine, and especially the colon, which contains **bacteria**, the bacteria convert them into **secondary bile acids**. If I ask where secondary bile acids come from, the answer is that they are **converted by bacteria from primary bile acids**."
+},
+{
+"h": "Canalicular secretion of bile acids (slide 21)",
+"t": "The important thing is that **both primary and secondary bile acids are unconjugated**, or simply called **free bile acids**. In the small intestine, free bile acids **pass easily through the epithelial cells and are passively absorbed**, so they cannot stay in the intestinal lumen, and they **cannot take part in lipid digestion**. So both have to undergo a very important biochemical modification, **conjugation, with glycine or taurine**, to form **conjugated bile acids**. Conjugation **prevents their passage across the epithelium**, so they **stay in the intestinal lumen**. Conjugated bile acids have another name, **bile salts**. So what actually takes part in lipid assimilation is the bile salts, because only they can stay in the intestinal lumen. **Conjugation happens in the liver**: primary bile acids from hepatocytes are conjugated in the liver, then released into the small intestine to be functional."
+},
+{
+"h": "Amphipathic bile salts form micelles (slide 22)",
+"t": "Now why bile salts are essential for lipid assimilation, which is why I put bile secretion and lipid assimilation together. Bile salts are **amphipathic**: they have two faces. One is a **hydrophobic face, exposed to the lipid environment**; the other is a **hydrophilic face, exposed to the watery environment**. This is the prerequisite for bile salts to take part in lipid digestion."
+},
+{
+"h": "Amphipathic bile salts form micelles (slide 22)",
+"t": "Most dietary fat entering the small intestine is first digested by the **pancreatic lipases**. The three pancreatic lipases I ask you to remember: first, **triacylglycerol hydrolase**, which digests triglyceride into **monoglyceride and free fatty acid**; before digestion the fatty acid is bound, afterward it is free. Second, **cholesterol ester hydrolase**, which digests cholesterol ester into **cholesterol and free fatty acid**. Fat-soluble vitamins, vitamins A, E and D, are also bound to fatty acids in the small intestine by weak ester bonds, and cholesterol ester hydrolase breaks those too, separating the **fat-soluble vitamins** from free fatty acid. Third, **phospholipase A2**, which digests phospholipid, or lecithin, into **lysolecithin and a free fatty acid**. These products, no longer bound to fatty acids, are the **lipolytic products**."
+},
+{
+"h": "Amphipathic bile salts form micelles (slide 22)",
+"t": "Once formed, the lipolytic products **still cannot be absorbed**. They have to **mix with bile salts to form micelles**; this is the most important part. The lipolytic products, cholesterol, fat-soluble vitamins, lysolecithin, free fatty acids and monoglycerides, are all lipid, so they are **shielded by the bile salts' hydrophobic face**, while the **hydrophilic face is exposed to the watery environment** of the small intestine. In cross-section, the lipid core of lipolytic products is inside and the hydrophilic surface outside, so bile salts form the interface between the lipid core and the aqueous outside. **Only lipolytic products within micelles can be absorbed.**"
+},
+{
+"h": "Amphipathic bile salts form micelles (slide 22)",
+"t": "Forming lipolytic products is luminal hydrolysis by the pancreatic lipases in the small intestine. In carbohydrate and protein digestion, a monosaccharide or a single amino acid can be absorbed as soon as it forms, but **lipolytic products cannot be absorbed directly**; they have to form micelles with bile salts. So **micelle formation is part of the first step** of lipid digestion and absorption."
+},
+{
+"h": "Control of gallbladder contraction and sphincter relaxation by CCK (slide 23)",
+"t": "Between meals the sphincter of Oddi is closed. But during a meal, fat entering the small intestine needs two things: digestion by the pancreatic secretion, and bile salts. How do bile salts get from the gallbladder into the small intestine when the sphincter of Oddi is closed? Two things are needed: **the gallbladder has to contract and the sphincter of Oddi has to relax**. Then bile flows from the gallbladder into the small intestine. This is a **function of CCK**: humoral-neural control of gallbladder contraction and sphincter relaxation, by CCK."
+},
+{
+"h": "Control of gallbladder contraction and sphincter relaxation by CCK (slide 23)",
+"t": "Review: what stimulates CCK? **Fat and protein.** CCK enters the blood. First, as its name, cholecystokinin, says, CCK **directly contracts the gallbladder** through the endocrine route. Second, CCK provides vagal afferent input to the dorsal vagal complex, the **vago-vagal reflex**, which sends vagal efferents that release **acetylcholine**, which **also contracts the gallbladder**. So CCK contracts the gallbladder both directly and indirectly. On the other hand, other vagal fibers, the inhibitory fibers [she said \"epidurgic\"], release **nitric oxide and VIP, which relax the sphincter of Oddi**; that is also driven by CCK."
+},
+{
+"h": "Control of gallbladder contraction and sphincter relaxation by CCK (slide 23)",
+"t": "So when CCK is released in response to fat, the gallbladder contracts and the sphincter of Oddi relaxes. At the same time, CCK binds the pancreatic acinar cells to stimulate pancreatic secretion, and the vago-vagal reflex provides neurotransmitters that stimulate pancreatic secretion too. So almost at the same time, the sphincter relaxes, the gallbladder contracts, and the pancreatic secretion, containing the enzymes for carbohydrate, protein and lipid, and the bile salts both pass through the open sphincter into the small intestine. That is the whole story: food enters the small intestine, the pancreas secretes, and bile is released from the gallbladder through the open sphincter, **all mediated by CCK**."
+},
+{
+"h": "Enterohepatic circulation of bile acids (slide 24)",
+"t": "Now the enterohepatic circulation. First, a puzzle. The **total bile acid pool is about 2 to 4 grams**. Every day the body **synthesizes about 0.5 grams, the same as the bile acid lost** each day. But **bile acid secretion reaches 10 to 40 grams a day**. Why? Because of the **enterohepatic circulation of bile salts**."
+},
+{
+"h": "Enterohepatic circulation of bile acids (slide 24)",
+"t": "The liver produces bile, which goes directly into the small intestine or is stored in the gallbladder and released with food. The bile salts form micelles, and the lipolytic products in the micelles are absorbed along the whole small intestine, from the duodenum to the ileum. By the time the micelles travel to the **terminal ileum**, most of the lipolytic products have been absorbed, and **only the bile salts are left behind** in the lumen. In the terminal ileum is a specific transporter, the **apical sodium-dependent bile acid transporter (ASBT)**, which takes up the remaining bile salts and returns them to the liver. That is the **enterohepatic circulation of bile salts**. In the liver they are released again, so bile salts are **reused**. This cycle can happen several times a day, even a couple of times in one meal. That explains why **secretion is much higher than synthesis**: the bile salts are used again and again, so the body doesn't have to synthesize 40 grams every day. Most important, **bile salts have to be absorbed at the terminal ileum**, because that is where the specific transporter is located."
+},
+{
+"h": "Enterohepatic circulation of bile acids (slide 24)",
+"t": "If some primary bile acids are released into the small intestine unconjugated, they are **absorbed passively** instead of staying in the lumen. Absorbed by the epithelial cells, they still enter the **portal circulation** to the liver, where they are **conjugated again**. The same happens if some bile salts leak into the colon: colonic bacteria **deconjugate** them into secondary bile acids, which are free bile acids, so they cross the epithelium, enter the portal vein and go to the liver, where they are **reconjugated**. So whether bile salts or bile acids, they can all be reused, but only in the bile salt form, the conjugated form. Even free bile acids that leak can get back to the liver to be reconjugated. That is the enterohepatic circulation of bile salts, or bile acids, either way."
+},
+{
+"h": "Summary of bile secretion (slide 25)",
+"t": "Bile arises from **hepatocytes**, whose main products are bile salts, lecithin, cholesterol and other liver cell excreta, and from **cholangiocytes**, whose ductal secretion is mainly sodium bicarbonate. The ionic mechanisms of cholangiocyte secretion and its physiological regulation are very similar to pancreatic ductal secretion. When the sphincter of Oddi is closed, hepatic bile is stored in the gallbladder, where it is concentrated but stays isotonic. When CCK is released in response to dietary fat, it causes gallbladder contraction and sphincter of Oddi relaxation, letting bile into the small intestine. The enterohepatic circulation of bile acids lets a **limited pool of bile acids be reused multiple times** during a day, or even during a meal, for lipid assimilation; if we eat a lot of fat, the cycle may increase. **Active uptake of bile salts by ASBT, located in the terminal ileum, is the major route for reuptake of bile salts** from the intestinal lumen."
+},
+{
+"h": "Lipid digestion step 1: luminal hydrolysis (slide 45)",
+"t": "Now lipid assimilation, in steps again, so we can see what is specific to lipid digestion compared with carbohydrate and protein. Step 1 is luminal hydrolysis, which we divide into three sub-steps."
+},
+{
+"h": "Lipid digestion step 1: luminal hydrolysis (slide 45)",
+"t": "**Step 1a is emulsion droplet formation.** Before the pancreatic lipases start digesting, dietary fat in the stomach and small intestine has to mix with specific **emulsifying agents** to form **emulsion droplets**. The most important is **gastric lipase**, which, like pepsinogen, is released from the chief cells. I didn't talk much about its function, but most important, it is responsible for emulsion droplet formation, which may happen in the stomach. The other is the **bile secretion**, which mixes with the food. Once fat has formed emulsion droplets with these emulsifying agents, it can be digested by the pancreatic lipases."
+},
+{
+"h": "Lipid digestion step 1: luminal hydrolysis (slide 45)",
+"t": "**Step 1b is lipolytic product formation by the three pancreatic lipases**: triglyceride to monoglyceride and free fatty acid, cholesterol ester to cholesterol, and phospholipid to lysolecithin, all lipolytic products. Can they be absorbed yet? No."
+},
+{
+"h": "Lipid digestion step 1: luminal hydrolysis (slide 45)",
+"t": "**Step 1c is micelle formation with intestinal bile salts.** The lipolytic products, free fatty acids, monoglycerides, cholesterol, lysolecithin and fat-soluble vitamins, are shielded by bile salts to form micelles. Another important point: **micelle formation is pH-dependent; it needs a neutral pH**. If something lowers the pH in the duodenum or small intestine, for example too much gastric acid secretion, or a gastrinoma, then **even if the pancreas and liver release enough lipases and bile salts, the bile salts and lipolytic products still cannot form micelles**."
+},
+{
+"h": "Lipid digestion step 1: luminal hydrolysis (slide 45)",
+"t": "So step 1, luminal hydrolysis, is digestion by the pancreatic lipases, preceded by emulsion droplet formation and followed by micelle formation; **micelle formation is the final part of luminal hydrolysis**. Once micelles form, they go straight to step 2, uptake. **There is no brush border hydrolysis in lipid digestion.** Remember that."
+},
+{
+"h": "Lipid digestion step 1: luminal hydrolysis (slide 45)",
+"t": "This is why micelles and bile salts matter. With bile salts facing the lipid core inside and the aqueous environment outside, micelles can **approach the membrane**, which sits in a water-soluble environment. Otherwise the lipolytic products would have a hard time getting close to the epithelial cells. **Only lipid within micelles can get close to the membrane.**"
+},
+{
+"h": "Lipid uptake from micelles: step 2 (slide 46)",
+"t": "Step 2: the lipolytic products are absorbed into the epithelial cell by two pathways. First is **passive diffusion or incorporation with the membrane**. Most of the lipolytic products, **short-chain fatty acids, medium-chain fatty acids, monoglycerides and lysolecithin**, are absorbed just by passive diffusion or incorporation with the membrane; this is not a specific, energy-dependent response."
+},
+{
+"h": "Lipid uptake from micelles: step 2 (slide 46)",
+"t": "Some have to be carried by specific transporters, so the second pathway is **carrier-mediated transport**, mainly for **long-chain fatty acids and cholesterol**. Long-chain fatty acids use a specific carrier, **CD36**, the microvillus membrane fatty acid binding protein (MVM-FABP) [she said \"CD-33\"]. Remember: short- and medium-chain fatty acids are absorbed by passive diffusion, but **long-chain fatty acids need a specific transporter**. Cholesterol also needs a specific transporter, **NPC1L1**. Because cholesterol absorption needs this specific transporter, it can serve as a **therapeutic target**: blocking it prevents cholesterol transport. Clinically, doctors use **ezetimibe (Zetia)** to block it in patients with **hypercholesterolemia**, to prevent cholesterol absorption and lower blood cholesterol."
+},
+{
+"h": "Lipid uptake from micelles: step 2 (slide 46)",
+"t": "Also, because the lipolytic products in the micelles move along the whole small intestine, **the micelle contents change as they travel**. For example, short- and medium-chain fatty acids, absorbed by passive diffusion, may be absorbed earlier than cholesterol, which needs a specific transporter. By the terminal ileum, all the lipolytic products have been absorbed, and the bile salts are actively transported to the liver in the enterohepatic circulation. At that point the micelles **disassemble**."
+},
+{
+"h": "Resynthesis, chylomicron formation and export: steps 3-5 (slide 47)",
+"t": "Step 3 is another specific feature of lipid digestion: luminal hydrolysis followed by **intracellular resynthesis**. Once the lipolytic products are absorbed into the cell, they **bind with free fatty acids again to form intact lipids**, in the **smooth endoplasmic reticulum (SER)**: cholesterol binds a fatty acid to become **cholesterol ester**, monoglyceride becomes **triglyceride**, lysolecithin becomes phospholipid, and fat-soluble vitamins are re-esterified."
+},
+{
+"h": "Resynthesis, chylomicron formation and export: steps 3-5 (slide 47)",
+"t": "Step 4: the resynthesized lipids mix with **apolipoprotein B** to form **chylomicrons**. Pay attention: **chylomicron formation happens within the epithelial cell**. The chylomicron has a **lipid core** of cholesterol ester, triglyceride and fat-soluble vitamins, **covered on the outside with apolipoprotein B and phospholipid**. It forms in two stages, and the mature chylomicron is finished in the **Golgi**."
+},
+{
+"h": "Resynthesis, chylomicron formation and export: steps 3-5 (slide 47)",
+"t": "Step 5 is transport into the circulation. The lamina propria has capillaries and lymphatics. **Chylomicrons are too big to enter the capillaries**, so they are taken up by the **lymphatics** and enter the lymphatic circulation. So lipid assimilation has to enter the lymphatics first. For the GI tract, the final step of the lymphatic circulation is the **thoracic duct**, which opens into the **left subclavian vein**, then into the bloodstream. Because they enter the lymphatic circulation, not the blood directly, do these lipids go to the liver first? **No.** Only things that diffuse from the basolateral side into the capillaries enter the portal circulation to the liver. **Chylomicrons bypass the portal circulation.**"
+},
+{
+"h": "Resynthesis, chylomicron formation and export: steps 3-5 (slide 47)",
+"t": "A specific key point: **the chylomicron-mediated pathway is responsible for long-chain fatty acids**. Long-chain fatty acids are carried by their specific transporter, CD36, directly to the SER, so the fatty acids in chylomicrons are mostly long-chain, not short- or medium-chain. Because long-chain fatty acids travel through the lymphatics, they **bypass the portal circulation**; they don't go directly to the liver. Why only long-chain? Because **short- and medium-chain fatty acids are quite water-soluble**. They are absorbed freely, cross the epithelial cells and **diffuse into the capillaries**, so they **enter the portal circulation** and are **not involved in chylomicron formation**. Some medium-chain fatty acids go through the **paracellular junctions** to diffuse into the capillaries. So short- and medium-chain fatty acids **bypass the chylomicron route**. That is the difference."
+},
+{
+"h": "Problems with lipid assimilation (slide 48)",
+"t": "There is a specific term, **steatorrhea**: fat in the stool **more than 7 grams a day**, because the lipid could not be fully digested and absorbed and ended up in the stool, with diarrhea. Causes: **inadequate luminal digestion**, a deficiency of pancreatic lipases, so lipid cannot become lipolytic products and cannot be absorbed. **Bile salt deficiency**, for example in liver disease, when the liver cannot produce enough bile salts; without enough bile salts micelles cannot form, so the lipolytic products cannot be absorbed. **Failure to form micelles**, for example from **duodenal acidification**: even with both bile salts and lipolytic products present, micelles still fail to form. **Loss or damage of the small intestinal mucosal surface** in chronic celiac disease: carriers such as the cholesterol transporter sit on the membrane, so chronic celiac disease damages them. And **defective lymphatic transport**, when the lymphatics cannot carry the lipid into the bloodstream."
+},
+{
+"h": "Summary of lipid assimilation (slides 49-50)",
+"t": "Lipid digestion consists of step 1, three formations: **emulsion droplets, lipolytic products and micelles**; this is luminal hydrolysis. Once the lipolytic components are absorbed into the enterocyte (step 2), triglyceride, phospholipid and esterified cholesterol are **resynthesized**, and the ester-bound fat-soluble vitamins re-formed (step 3), within the cell, by binding the lipolytic products again with fatty acids, mostly long-chain, to form intact lipid. The resynthesized lipids mix with apolipoprotein B to form **chylomicrons** (step 4), and finally they are transported into the **lymphatic circulation** (step 5). Those are the five basic steps of lipid assimilation."
+},
+{
+"h": "Summary of lipid assimilation (slides 49-50)",
+"t": "Lipids are carried in various aggregations that interface between a lipid core and the water-soluble environment of the intestine. How can lipid face both the lipid and the water environment? It has to be in micelles, with bile salts outside, water-soluble, so the micelle can approach the epithelial cell. In the epithelial cytoplasm the chylomicron is the same: lipid core inside, and outside the apolipoprotein B, which is quite water-soluble. These aggregations are the **emulsion droplets in the stomach and duodenum**, the **bile salt micelles in the intestine** and the **chylomicrons in the enterocyte**; each has an aqueous surface and a lipid core."
+},
+{
+"h": "Summary of lipid assimilation (slides 49-50)",
+"t": "And **bile salts take part in forming emulsion droplets and micelles, but are not involved in chylomicron formation**. Why? On the luminal side, in the gastric and intestinal lumen, bile salts mix to form emulsion droplets and mix with the lipolytic products to form micelles, so bile salts are essential there. But **bile salts are not absorbed with the lipid; they stay in the intestinal lumen**, while **chylomicron formation happens inside the cells**. So bile salts don't take part in chylomicron formation; the outside of a chylomicron is apolipoprotein B. This is also a concept. Medical school exams ask it: bile salts involved in emulsion droplets, yes; micelles, yes; chylomicrons, no. Just remember this."
+},
+{
+"h": "Summary of lipid assimilation (slides 49-50)",
+"t": "More specifically for step 2: lipolytic products enter the enterocyte by passive diffusion and incorporation with the luminal membrane, mostly short- and medium-chain fatty acids, lysolecithin and monoglycerides, and by specific carriers for long-chain fatty acids and cholesterol. The **micelle composition changes as the micelles travel along the small intestine**, because various lipids are absorbed more or less quickly: short- and medium-chain fatty acids are absorbed earlier, and cholesterol and long-chain fatty acids, which need specific transporters, later. At the terminal ileum, absorption of all the lipolytic products is complete, the bile salts themselves are taken up by ASBT and enter the enterohepatic circulation, and the micelles disassemble so the bile salts can be reused."
+},
+{
+"h": "Summary of lipid assimilation (slides 49-50)",
+"t": "The **chylomicron pathway mainly involves long-chain fatty acid transport**; this is the key point. Chylomicrons are exported into the lymphatic system, which carries them to the thoracic duct, **bypassing the portal circulation**, and then into the bloodstream. **Short- and medium-chain fatty acids bypass the chylomicron route**: they cross the enterocyte directly, and some medium-chain fatty acids permeate the enterocyte junctions, and both diffuse into the capillaries, then the portal vein and the liver, so they **enter the portal circulation**. The review questions always have this kind of concept, so you need to know it. Clinical problems with lipid assimilation include inadequate luminal digestion, failure to form intestinal bile salt micelles, celiac disease, failure to release chylomicrons from the enterocyte, and defective lymphatic transport."
+}
+]
+}

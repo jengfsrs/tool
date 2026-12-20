@@ -1,0 +1,1441 @@
+{
+"hist_bcf_d1_01": {
+"s": [
+4
+],
+"p": [
+8
+],
+"q": [
+"**little islands around the yolk sac**"
+]
+},
+"hist_bcf_d1_02": {
+"s": [
+4
+],
+"p": [
+9
+],
+"q": [
+"**blood cell formation starts occurring in the liver and spleen. That's called the hepatic phase**"
+]
+},
+"hist_bcf_d1_03": {
+"s": [
+4
+],
+"p": [
+10
+],
+"q": [
+"About the **middle of the second trimester**"
+]
+},
+"hist_bcf_d1_04": {
+"s": [
+4
+],
+"p": [
+11
+],
+"q": [
+"**the long bones have stopped. Their marrow has turned pretty much to adipose, or fat**"
+]
+},
+"hist_bcf_d1_05": {
+"s": [
+4
+],
+"p": [
+11
+],
+"q": [
+"**almost all of the blood formation is occurring in your flat bones**"
+]
+},
+"hist_bcf_d1_06": {
+"s": [
+3
+],
+"p": [
+5,
+3
+],
+"q": [
+"you have to make about **10^10 red blood cells every hour**"
+]
+},
+"hist_bcf_d1_07": {
+"s": [
+3
+],
+"p": [
+6
+],
+"q": [
+"**lifetime in the blood is about 8 hours**"
+]
+},
+"hist_bcf_d1_08": {
+"s": [
+5,
+6
+],
+"p": [
+13,
+14
+],
+"q": [
+"**all the blood cells can arise from one common type of stem cell, the hematopoietic stem cell**"
+]
+},
+"hist_bcf_d1_09": {
+"s": [
+5
+],
+"p": [
+13
+],
+"q": [
+"**Pluripotent means it can give rise to all of the cells that ever appear in the blood.**"
+]
+},
+"hist_bcf_d1_10": {
+"s": [
+7
+],
+"p": [
+15
+],
+"q": [
+"**A stem cell is a cell that, on division at mitosis, always gives rise to a daughter cell that is the same as itself and a daughter cell that can be different.**"
+]
+},
+"hist_bcf_d1_11": {
+"s": [
+7
+],
+"p": [
+16
+],
+"q": [
+"**every time a cell undergoes mitosis and replicates its DNA, there's a good chance it will make a mistake**",
+"**We want the stem cell to be quiescent, to not divide very often.**"
+]
+},
+"hist_bcf_d1_12": {
+"s": [
+8,
+9
+],
+"p": [
+18,
+20
+],
+"q": [
+"**The stem cell is not doing that; it's the progenitor cells that are expanding.**"
+]
+},
+"hist_bcf_d1_13": {
+"s": [
+8
+],
+"p": [
+19
+],
+"q": [
+"**expresses the genetic program of a specific lineage**",
+"**continues to undergo rapid but limited numbers of mitotic cycles**",
+"**not self-renewing either. The only one that is, is the stem cell.**"
+]
+},
+"hist_bcf_d1_14": {
+"s": [
+9,
+6
+],
+"p": [
+20
+],
+"q": [
+"**T cells and B cells (the lymphoid lineage)**"
+]
+},
+"hist_bcf_d1_15": {
+"s": [
+10
+],
+"p": [
+22,
+23
+],
+"q": [
+"**they were losing their blood cells. They had no hematocrit, no white cells, they couldn't fight off infections, and they died of what we call radiation sickness.**",
+"**high-energy radiation wasn't affecting all cells, just some sensitive cell that gave rise to the blood cells**"
+]
+},
+"hist_bcf_d1_16": {
+"s": [
+10
+],
+"p": [
+24
+],
+"q": [
+"**took blood, or more efficiently marrow, from a littermate and transfused it into the irradiated mouse**",
+"**The mouse survived.**"
+]
+},
+"hist_bcf_d1_17": {
+"s": [
+10
+],
+"p": [
+26
+],
+"q": [
+"**Those were called colony-forming cells, or CFCs**"
+]
+},
+"hist_bcf_d1_18": {
+"s": [
+10
+],
+"p": [
+25,
+26
+],
+"q": [
+"**common progenitor cell that hadn't made a commitment yet**"
+]
+},
+"hist_bcf_d1_19": {
+"s": [
+11
+],
+"p": [
+29,
+30
+],
+"q": [
+"**If the retrovirus was in exactly the same position in all the different cell types, they all had to come from one cell.**"
+]
+},
+"hist_bcf_d1_20": {
+"s": [
+12
+],
+"p": [
+34
+],
+"q": [
+"**recover stem cells from your own bone marrow in the laboratory, identify which are defective and which are good, grow up the good ones, irradiate to get rid of all the stem cells in your system, and transplant the good ones back. That's called an autologous transplant.**"
+]
+},
+"hist_bcf_d1_21": {
+"s": [
+12
+],
+"p": [
+34,
+33
+],
+"q": [
+"**if a mutation arises in just one of your stem cells and gives rise to leukemia, the other stem cells may be perfectly fine.**",
+"**all my stem cells have it**"
+]
+},
+"hist_bcf_d1_22": {
+"s": [
+12,
+33
+],
+"p": [
+35,
+68
+],
+"q": [
+"**you kill other cells that the stem cells need in order to grow. Then the recovery doesn't work.**",
+"**with too much radiation the transplant doesn't work, so there are other cells that have to be there. Those cells are in the marrow, and they create the niche you need**"
+]
+},
+"hist_bcf_d1_23": {
+"s": [
+15
+],
+"p": [
+37
+],
+"q": [
+"**Mitotic expansion and differentiation require a specific ensemble of receptors**"
+]
+},
+"hist_bcf_d1_24": {
+"s": [
+17
+],
+"p": [
+40
+],
+"q": [
+"**EPO is a mitogenic and differentiation factor produced in the kidney.**"
+]
+},
+"hist_bcf_d1_25": {
+"s": [
+17
+],
+"p": [
+41
+],
+"q": [
+"**If there's high oxygen, we don't make a lot of EPO, and we have fewer red blood cells. If oxygen levels are low, we make lots of EPO, and we make lots of red blood cells.**"
+]
+},
+"hist_bcf_d1_26": {
+"s": [
+18
+],
+"p": [
+42
+],
+"q": [
+"**as long as it has interleukin-3, because it has the IL-3 receptor, it continues to divide**"
+]
+},
+"hist_bcf_d1_27": {
+"s": [
+18
+],
+"p": [
+43
+],
+"q": [
+"**Starting with just one committed progenitor cell, after a total of about 11 divisions, you get about 2,000 cells**"
+]
+},
+"hist_bcf_d1_28": {
+"s": [
+19
+],
+"p": [
+44
+],
+"q": [
+"**As long as EPO is there, the signal phosphorylates the BH3-domain protein Bad and keeps it inactive. If EPO isn't there and the receptor is, Bad doesn't get phosphorylated, and the intrinsic apoptotic pathway is activated.**"
+]
+},
+"hist_bcf_d1_29": {
+"s": [
+19
+],
+"p": [
+44
+],
+"q": [
+"**As long as EPO is there, the signal phosphorylates the BH3-domain protein Bad and keeps it inactive. If EPO isn't there and the receptor is, Bad doesn't get phosphorylated, and the intrinsic apoptotic pathway is activated.**"
+]
+},
+"hist_bcf_d1_30": {
+"s": [
+20,
+27
+],
+"p": [
+47
+],
+"q": [
+"That's **lots of RNA**, so with hematoxylin and eosin **the cytoplasm stains blue: it binds hematoxylin, so it's basophilic. We call it a basophilic erythroblast.**"
+]
+},
+"hist_bcf_d1_31": {
+"s": [
+20,
+21
+],
+"p": [
+48
+],
+"q": [
+"we call it **polychromatophilic: not a uniform color.**"
+]
+},
+"hist_bcf_d1_32": {
+"s": [
+23,
+22
+],
+"p": [
+51
+],
+"q": [
+"**the nucleus gets spit out and processed by macrophages.**"
+]
+},
+"hist_bcf_d1_33": {
+"s": [
+22,
+23
+],
+"p": [
+51
+],
+"q": [
+"**the cell has to get rid of the nucleus. The nucleus gets pinched off, and macrophages in the marrow gobble it up.**"
+]
+},
+"hist_bcf_d1_34": {
+"s": [
+24
+],
+"p": [
+51
+],
+"q": [
+"**still has some organelles left, and those get excluded**"
+]
+},
+"hist_bcf_d1_35": {
+"s": [
+27,
+14
+],
+"p": [
+57
+],
+"q": [
+"**The first time you can see a colored granule that tells you basophil, neutrophil or eosinophil, you can name it: it's a myelocyte**"
+]
+},
+"hist_bcf_d1_36": {
+"s": [
+27,
+28
+],
+"p": [
+55
+],
+"q": [
+"**looks the same histologically because it doesn't have any specific granules, so a histologist can't tell one from another.**"
+]
+},
+"hist_bcf_d1_37": {
+"s": [
+27,
+28
+],
+"p": [
+60
+],
+"q": [
+"We usually call it a metamyelocyte **when the nucleus is indented about halfway.**"
+]
+},
+"hist_bcf_d1_38": {
+"s": [
+28,
+27
+],
+"p": [
+59
+],
+"q": [
+"**the last cell that can divide is somewhere between the myelocyte and the beginning of the metamyelocyte.**"
+]
+},
+"hist_bcf_d1_39": {
+"s": [
+25,
+28
+],
+"p": [
+53,
+58
+],
+"q": [
+"**requires lineage-specific receptors and ligands, and individual lineages have unique histological traits that define their stages**",
+"**each granulocyte is a dead-end cell with a deformed, lobulated nucleus. It won't ever divide again. It doesn't spit out its nucleus the way the erythrocyte does; it pinches it into lobes.**"
+]
+},
+"hist_bcf_d1_40": {
+"s": [
+29,
+31,
+32
+],
+"p": [
+62,
+64
+],
+"q": [
+"**Platelets are fragments of a very large cell called the megakaryocyte.**",
+"**The megakaryocyte sits next to the sinus, where the blood from the marrow is being dumped, and pinches off platelets from its processes.**"
+]
+},
+"hist_bcf_d1_41": {
+"s": [
+30,
+29
+],
+"p": [
+62
+],
+"q": [
+"**instead of dividing when it gets the signal, it gets bigger and bigger. It undergoes endomitosis. You don't get more of them; you get a larger one.**"
+]
+},
+"hist_bcf_d1_42": {
+"s": [
+29
+],
+"p": [
+66
+],
+"q": [
+"**If you lose a lot of platelets, say from clotting, the thrombopoietin level goes up because the platelets that were binding it are gone, and now it drives the megakaryocytes**"
+]
+},
+"hist_bcf_d1_43": {
+"s": [
+29
+],
+"p": [
+63,
+65
+],
+"q": [
+"**Thrombopoietin is a hormone produced in the liver and also in the kidney**",
+"**But thrombopoietin is made all the time. It's constitutively made; it doesn't respond to oxygen or anything like that.**"
+]
+},
+"hist_bcf_d1_44": {
+"s": [
+31
+],
+"p": [
+64
+],
+"q": [
+"**The megakaryocyte sits next to the sinus, where the blood from the marrow is being dumped, and pinches off platelets from its processes.**"
+]
+},
+"hist_bcf_d1_45": {
+"s": [
+34,
+36
+],
+"p": [
+69
+],
+"q": [
+"**special capillaries called sinuses**"
+]
+},
+"hist_bcf_d1_46": {
+"s": [
+36,
+38
+],
+"p": [
+71
+],
+"q": [
+"**the endothelial cells are connected to each other with no spaces between them, but there are spaces in the basement membrane, so it's called a discontinuous capillary, or discontinuous sinus.**"
+]
+},
+"hist_bcf_d1_47": {
+"s": [
+38
+],
+"p": [
+74
+],
+"q": [
+"**But how do they get across the endothelium, with no holes in it? When the cells reach the endothelium they're physically pushed through the endothelial cell itself**",
+"**The new red blood cell or neutrophil is pushed through the endothelial cell and comes out the other side, in the blood. There's never an open channel; it's always sealed.**"
+]
+},
+"hist_bcf_d1_48": {
+"s": [
+37
+],
+"p": [
+72
+],
+"q": [
+"**CAR cells are named chemokine abundant cells. They send out signals that attract the stem cells so they can bind there, and that's where development occurs.**"
+]
+},
+"hist_bcf_d1_49": {
+"s": [
+37,
+40
+],
+"p": [
+72
+],
+"q": [
+"**They form a network between the sinusoids and the bone (the endosteum)**"
+]
+},
+"hist_bcf_d1_50": {
+"s": [
+39
+],
+"p": [
+76
+],
+"q": [
+"**c-Kit, a tyrosine kinase receptor.**",
+"**c-Kit binds a ligand called steel factor, or stem cell factor**"
+]
+},
+"hist_bcf_d1_51": {
+"s": [
+39
+],
+"p": [
+77
+],
+"q": [
+"**The stem cell binds that membrane-bound ligand, and while it's physically associated with the adventitial cell it can't divide, so it stays dormant, or quiescent.**"
+]
+},
+"hist_bcf_d1_52": {
+"s": [
+37,
+39
+],
+"p": [
+78
+],
+"q": [
+"**The stem cells migrate through the blood and get signals from the adventitial cells to enter the marrow space and associate with them. That's how they home in**"
+]
+},
+"hist_bcf_d2_01a": {
+"s": [
+7
+],
+"p": [
+15,
+16
+],
+"q": [
+"Because one daughter becomes itself, the stem cell is **self-renewing**."
+]
+},
+"hist_bcf_d2_01b": {
+"s": [
+8
+],
+"p": [
+17
+],
+"q": [
+"**expresses genetic programs leading to committed lineages**"
+]
+},
+"hist_bcf_d2_01c": {
+"s": [
+8,
+13
+],
+"p": [
+19,
+36
+],
+"q": [
+"**expresses the genetic program of a specific lineage**",
+"**each lineage has its own committed progenitor cell. They all look the same histologically**"
+]
+},
+"hist_bcf_d2_02": {
+"s": [
+7
+],
+"p": [
+16
+],
+"q": [
+"**if something goes wrong in it, it's done and dealt with, because that cell won't last forever.**"
+]
+},
+"hist_bcf_d2_03": {
+"s": [
+10,
+11
+],
+"p": [
+23,
+24,
+25,
+30
+],
+"q": [
+"**high-energy radiation wasn't affecting all cells, just some sensitive cell that gave rise to the blood cells**",
+"**The mouse survived.**",
+"**they grew to a limited number; they didn't grow indefinitely**",
+"**the same marker in the same position was found in the lymphocytes, neutrophils, basophils, in all the cells that ever came out of the bone marrow. They could all have come from just one common stem cell.**"
+]
+},
+"hist_bcf_d2_04a": {
+"s": [
+12
+],
+"p": [
+33
+],
+"q": [
+"**all my stem cells have it**",
+"**I can't replace them with anything but a donor's stem cells.**"
+]
+},
+"hist_bcf_d2_04b": {
+"s": [
+12
+],
+"p": [
+34
+],
+"q": [
+"**if a mutation arises in just one of your stem cells and gives rise to leukemia, the other stem cells may be perfectly fine.**",
+"**recover stem cells from your own bone marrow in the laboratory, identify which are defective and which are good, grow up the good ones, irradiate to get rid of all the stem cells in your system, and transplant the good ones back. That's called an autologous transplant.**"
+]
+},
+"hist_bcf_d2_05": {
+"s": [
+11
+],
+"p": [
+29
+],
+"q": [
+"if the marker sits in one position in one lineage and a different position in a different lineage, those lineages came from different stem cells"
+]
+},
+"hist_bcf_d2_06": {
+"s": [
+3
+],
+"p": [
+3,
+5
+],
+"q": [
+"which gives you about **3 × 10^13 red blood cells**",
+"you end up with about **2.5 × 10^11 cells that die every day**"
+]
+},
+"hist_bcf_d2_07a": {
+"s": [
+18
+],
+"p": [
+42
+],
+"q": [
+"**as long as it has interleukin-3, because it has the IL-3 receptor, it continues to divide**"
+]
+},
+"hist_bcf_d2_07b": {
+"s": [
+18,
+19
+],
+"p": [
+42,
+44
+],
+"q": [
+"**all of the cells contain the EPO receptor, and the only way they can go on and divide is if they see EPO. If they don't, they die.**"
+]
+},
+"hist_bcf_d2_08": {
+"s": [
+17,
+19
+],
+"p": [
+40,
+41,
+45
+],
+"q": [
+"**The kidney makes this hormone and releases it into the blood, so it's in constant circulation. Everybody sees EPO, but only a cell with the receptor can respond to it**",
+"**If there's high oxygen, we don't make a lot of EPO, and we have fewer red blood cells. If oxygen levels are low, we make lots of EPO, and we make lots of red blood cells.**",
+"**Red blood cells, once they're made, still live 120 days**"
+]
+},
+"hist_bcf_d2_09": {
+"s": [
+41,
+19
+],
+"p": [
+80
+],
+"q": [
+"**So we get both the number of cells, regulated by receptor-ligand interaction, and the specificity of what kind of cell we get, depending on the receptor and ligand.**"
+]
+},
+"hist_bcf_d2_10": {
+"s": [
+15,
+16
+],
+"p": [
+38
+],
+"q": [
+"**If a cell has those receptors, it can respond to those signals. If it doesn't have them, it can't.**"
+]
+},
+"hist_bcf_d2_11a": {
+"s": [
+20,
+21
+],
+"p": [
+47
+],
+"q": [
+"**the cytoplasm stains blue: it binds hematoxylin, so it's basophilic. We call it a basophilic erythroblast.**"
+]
+},
+"hist_bcf_d2_11b": {
+"s": [
+20,
+21
+],
+"p": [
+48
+],
+"q": [
+"we call it **polychromatophilic: not a uniform color.**"
+]
+},
+"hist_bcf_d2_12": {
+"s": [
+21,
+20
+],
+"p": [
+50
+],
+"q": [
+"**at the beginning, in the basophilic stage, you're making lots of RNA. Then you start making hemoglobin, so there's a lot more protein and less message needed, which is why the cell becomes pinker and loses the blue.**"
+]
+},
+"hist_bcf_d2_13": {
+"s": [
+17,
+21,
+22,
+24
+],
+"p": [
+47,
+51,
+39
+],
+"q": [
+"**Before you make hemoglobin, you have to make the machinery to make hemoglobin: ribosomes, tRNA, mRNA.**",
+"**the cell has to get rid of the nucleus. The nucleus gets pinched off, and macrophages in the marrow gobble it up.**",
+"**The key regulator for forming red blood cells is the cytokine erythropoietin (EPO).**"
+]
+},
+"hist_bcf_d2_14a": {
+"s": [
+27,
+28
+],
+"p": [
+57,
+60
+],
+"q": [
+"Then it **makes specific granules and we call it a myelocyte, which divides several times.**"
+]
+},
+"hist_bcf_d2_14b": {
+"s": [
+27,
+28
+],
+"p": [
+60
+],
+"q": [
+"**the nucleus elongates, and we call that a band cell**"
+]
+},
+"hist_bcf_d2_15": {
+"s": [
+28
+],
+"p": [
+59,
+60
+],
+"q": [
+"**The expansion of the population happens while the cells are dividing through the myelocyte stage**",
+"**the nucleus starts indenting, and it's a metamyelocyte, still making granules, and no more mitosis: the number you have at this point is the number you get.**"
+]
+},
+"hist_bcf_d2_16": {
+"s": [
+27,
+26
+],
+"p": [
+55
+],
+"q": [
+"**Histologists called it by one common name, the promyelocyte, but each lineage actually has its own promyelocyte**",
+"but the cell knows what it's going to be"
+]
+},
+"hist_bcf_d2_17": {
+"s": [
+27,
+28
+],
+"p": [
+58,
+55,
+54,
+59
+],
+"q": [
+"**it's making only azurophilic granules, which are common to all of them. Those are lysosomes.**",
+"**neutrophil came from a committed progenitor cell that can also give rise to the macrophages**",
+"**it has entered the maturing phase and won't divide anymore.**"
+]
+},
+"hist_bcf_d2_18a": {
+"s": [
+29
+],
+"p": [
+66
+],
+"q": [
+"**If you lose a lot of platelets, say from clotting, the thrombopoietin level goes up because the platelets that were binding it are gone, and now it drives the megakaryocytes**"
+]
+},
+"hist_bcf_d2_18b": {
+"s": [
+29
+],
+"p": [
+66
+],
+"q": [
+"**if you have lots of platelets, the thrombopoietin that's made all the time is sucked up by the platelets, and there isn't enough left to stimulate the megakaryocytes.**"
+]
+},
+"hist_bcf_d2_19": {
+"s": [
+29
+],
+"p": [
+66
+],
+"q": [
+"**The platelets, of which there are many, still have the thrombopoietin receptor. They can't respond to thrombopoietin, but they can bind it.**"
+]
+},
+"hist_bcf_d2_20": {
+"s": [
+29,
+17
+],
+"p": [
+81,
+65
+],
+"q": [
+"**Thrombopoietin is made in the same places, but it's constitutively made, and it's regulated by its own product, the platelets, as a negative feedback loop.**"
+]
+},
+"hist_bcf_d2_21": {
+"s": [
+32
+],
+"p": [
+64
+],
+"q": [
+"**the more megakaryocytes you have, the more processes, and the more platelets you get.**"
+]
+},
+"hist_bcf_d2_22": {
+"s": [
+29,
+30,
+31
+],
+"p": [
+62,
+63,
+64
+],
+"q": [
+"**instead of dividing when it gets the signal, it gets bigger and bigger. It undergoes endomitosis. You don't get more of them; you get a larger one.**",
+"**if not, the megakaryocyte dies**",
+"**The megakaryocyte sits next to the sinus, where the blood from the marrow is being dumped, and pinches off platelets from its processes.**"
+]
+},
+"hist_bcf_d2_23a": {
+"s": [
+35,
+36
+],
+"p": [
+70
+],
+"q": [
+"You'll see **lots of fat**, and you'll see **megakaryocytes**"
+]
+},
+"hist_bcf_d2_23b": {
+"s": [
+35
+],
+"p": [
+70
+],
+"q": [
+"**megakaryocytes**, this big cell here, pinching off platelets in response to thrombopoietin"
+]
+},
+"hist_bcf_d2_24": {
+"s": [
+33
+],
+"p": [
+67
+],
+"q": [
+"It's **the most metabolically active organ in your body**: it's making 10^10 cells every hour"
+]
+},
+"hist_bcf_d2_25": {
+"s": [
+34,
+36,
+38
+],
+"p": [
+69,
+71
+],
+"q": [
+"**Between the sinuses and the bone is the marrow: the hematopoietic space, bounded on one side by the vasculature and on the other by the bone.**",
+"**lots of blood comes in to bring food and oxygen through the nutrient artery.**",
+"**the endothelial cells are connected to each other with no spaces between them, but there are spaces in the basement membrane, so it's called a discontinuous capillary, or discontinuous sinus.**"
+]
+},
+"hist_bcf_d2_26a": {
+"s": [
+39
+],
+"p": [
+76
+],
+"q": [
+"**If you bind free stem cell factor to a cell with c-Kit on it, the receptor is activated and the cell divides and differentiates.**"
+]
+},
+"hist_bcf_d2_26b": {
+"s": [
+39,
+37
+],
+"p": [
+77
+],
+"q": [
+"**The stem cell binds that membrane-bound ligand, and while it's physically associated with the adventitial cell it can't divide, so it stays dormant, or quiescent.**"
+]
+},
+"hist_bcf_d2_27": {
+"s": [
+37,
+12
+],
+"p": [
+72,
+35,
+68
+],
+"q": [
+"**A type of reticular cell, sometimes called an adventitial cell, and now called a CAR cell.**",
+"**CAR cells are named chemokine abundant cells. They send out signals that attract the stem cells so they can bind there, and that's where development occurs.**",
+"**how the hematopoietic stem cells divide and how they become common progenitor cells. It's all through paracrine regulation.**",
+"**you kill other cells that the stem cells need in order to grow. Then the recovery doesn't work.**"
+]
+},
+"hist_bcf_d2_28": {
+"s": [
+39
+],
+"p": [
+77
+],
+"q": [
+"**Only when it's released for a moment can it divide; one daughter rebinds and stays the hematopoietic stem cell, and the other daughter, which doesn't bind, becomes a common progenitor cell.**"
+]
+},
+"hist_bcf_d3_01a": {
+"s": [
+17,
+19
+],
+"p": [
+40,
+44
+],
+"q": [
+"**The kidney makes this hormone and releases it into the blood, so it's in constant circulation. Everybody sees EPO, but only a cell with the receptor can respond to it**",
+"**As long as EPO is there, the signal phosphorylates the BH3-domain protein Bad and keeps it inactive. If EPO isn't there and the receptor is, Bad doesn't get phosphorylated, and the intrinsic apoptotic pathway is activated.**"
+]
+},
+"hist_bcf_d3_01b": {
+"s": [
+17,
+19
+],
+"p": [
+41,
+44
+],
+"q": [
+"**If there's high oxygen, we don't make a lot of EPO, and we have fewer red blood cells. If oxygen levels are low, we make lots of EPO, and we make lots of red blood cells.**"
+]
+},
+"hist_bcf_d3_02a": {
+"s": [
+19
+],
+"p": [
+44
+],
+"q": [
+"**As long as EPO is there, the signal phosphorylates the BH3-domain protein Bad and keeps it inactive. If EPO isn't there and the receptor is, Bad doesn't get phosphorylated, and the intrinsic apoptotic pathway is activated.**"
+]
+},
+"hist_bcf_d3_02b": {
+"s": [
+19,
+18
+],
+"p": [
+44,
+42
+],
+"q": [
+"**all of the cells contain the EPO receptor, and the only way they can go on and divide is if they see EPO. If they don't, they die.**"
+]
+},
+"hist_bcf_d3_03a": {
+"s": [
+10,
+8
+],
+"p": [
+26,
+17
+],
+"q": [
+"**common progenitor cell that hadn't made a commitment yet**"
+]
+},
+"hist_bcf_d3_03b": {
+"s": [
+11,
+12
+],
+"p": [
+31
+],
+"q": [
+"**all you need is one stem cell to repopulate everything**"
+]
+},
+"hist_bcf_d3_04a": {
+"s": [
+12,
+33
+],
+"p": [
+35,
+68
+],
+"q": [
+"**you kill other cells that the stem cells need in order to grow. Then the recovery doesn't work.**"
+]
+},
+"hist_bcf_d3_04b": {
+"s": [
+12
+],
+"p": [
+33,
+35
+],
+"q": [
+"**whole-body radiation to get rid of all your stem cells and give you healthy stem cells from a donor.**",
+"So there's only a window."
+]
+},
+"hist_bcf_d3_05a": {
+"s": [
+11
+],
+"p": [
+29,
+30
+],
+"q": [
+"**If the retrovirus was in exactly the same position in all the different cell types, they all had to come from one cell.**"
+]
+},
+"hist_bcf_d3_05b": {
+"s": [
+11
+],
+"p": [
+28
+],
+"q": [
+"**A retrovirus inserts at random into the chromosomes of a cell and then gets replicated along with the DNA**"
+]
+},
+"hist_bcf_d3_06a": {
+"s": [
+4
+],
+"p": [
+9,
+10
+],
+"q": [
+"**blood cell formation starts occurring in the liver and spleen. That's called the hepatic phase**"
+]
+},
+"hist_bcf_d3_06b": {
+"s": [
+4
+],
+"p": [
+11
+],
+"q": [
+"**almost all of the blood formation is occurring in your flat bones**"
+]
+},
+"hist_bcf_d3_07a": {
+"s": [
+20,
+27
+],
+"p": [
+49
+],
+"q": [
+"**At the end, it's uniformly pink: orthochromatophilic, uniformly colored.**"
+]
+},
+"hist_bcf_d3_07b": {
+"s": [
+24,
+22
+],
+"p": [
+51
+],
+"q": [
+"**still has some organelles left, and those get excluded**"
+]
+},
+"hist_bcf_d3_08a": {
+"s": [
+27,
+28
+],
+"p": [
+57,
+60
+],
+"q": [
+"Then it **makes specific granules and we call it a myelocyte, which divides several times.**"
+]
+},
+"hist_bcf_d3_08b": {
+"s": [
+28
+],
+"p": [
+59,
+60
+],
+"q": [
+"**the nucleus starts indenting, and it's a metamyelocyte, still making granules, and no more mitosis: the number you have at this point is the number you get.**"
+]
+},
+"hist_bcf_d3_09a": {
+"s": [
+28
+],
+"p": [
+59
+],
+"q": [
+"**The expansion of the population happens while the cells are dividing through the myelocyte stage**"
+]
+},
+"hist_bcf_d3_09b": {
+"s": [
+27,
+26
+],
+"p": [
+55,
+61
+],
+"q": [
+"**Histologists called it by one common name, the promyelocyte, but each lineage actually has its own promyelocyte**",
+"**The commitments are made essentially at random, genetically, at the common progenitor cell stage.**"
+]
+},
+"hist_bcf_d3_10a": {
+"s": [
+29
+],
+"p": [
+66
+],
+"q": [
+"**if you have lots of platelets, the thrombopoietin that's made all the time is sucked up by the platelets, and there isn't enough left to stimulate the megakaryocytes.**"
+]
+},
+"hist_bcf_d3_10b": {
+"s": [
+29
+],
+"p": [
+66,
+81
+],
+"q": [
+"**Thrombopoietin is made in the same places, but it's constitutively made, and it's regulated by its own product, the platelets, as a negative feedback loop.**"
+]
+},
+"hist_bcf_d3_11a": {
+"s": [
+38,
+36
+],
+"p": [
+73,
+74
+],
+"q": [
+"**which has spaces in it.**",
+"**But how do they get across the endothelium, with no holes in it? When the cells reach the endothelium they're physically pushed through the endothelial cell itself**"
+]
+},
+"hist_bcf_d3_11b": {
+"s": [
+38
+],
+"p": [
+74
+],
+"q": [
+"**The new red blood cell or neutrophil is pushed through the endothelial cell and comes out the other side, in the blood. There's never an open channel; it's always sealed.**"
+]
+},
+"hist_bcf_d3_12a": {
+"s": [
+39
+],
+"p": [
+76,
+77
+],
+"q": [
+"**If you bind free stem cell factor to a cell with c-Kit on it, the receptor is activated and the cell divides and differentiates.**",
+"it's this **paracrine signal between the adventitial cell and the stem cell that maintains the stem cell population.**"
+]
+},
+"hist_bcf_d3_12b": {
+"s": [
+39,
+37
+],
+"p": [
+78
+],
+"q": [
+"**The stem cells migrate through the blood and get signals from the adventitial cells to enter the marrow space and associate with them. That's how they home in**"
+]
+},
+"hist_bcf_d3_13a": {
+"s": [
+7,
+40
+],
+"p": [
+15,
+80
+],
+"q": [
+"**The stem cell divides infrequently and always makes itself. One of its daughters, by genetic fluctuation, becomes a common progenitor cell. Depending on the receptors it has and the ligands available, like EPO and the EPO receptor, it either continues to divide and differentiate or, if it doesn't get the ligand, it dies.**"
+]
+},
+"hist_bcf_d3_13b": {
+"s": [
+39,
+40
+],
+"p": [
+77,
+79
+],
+"q": [
+"**Only when it's released for a moment can it divide; one daughter rebinds and stays the hematopoietic stem cell, and the other daughter, which doesn't bind, becomes a common progenitor cell.**",
+"**The stem cells associated with them stay stem cells. A daughter that comes off can develop into a progenitor cell, either lymphoid or erythroid lineage, continue developing in this space, and then be released**"
+]
+},
+"hist_bcf_d3_14a": {
+"s": [
+25,
+19
+],
+"p": [
+56,
+45
+],
+"q": [
+"**if the ligand is there, it divides; if the ligand isn't there, it dies by apoptosis.**",
+"**The same thing happens in all the other lineages: each has a ligand and a receptor, and if that receptor isn't activated, the apoptotic pathway is triggered.**"
+]
+},
+"hist_bcf_d3_14b": {
+"s": [
+22,
+28
+],
+"p": [
+58,
+51
+],
+"q": [
+"**each granulocyte is a dead-end cell with a deformed, lobulated nucleus. It won't ever divide again. It doesn't spit out its nucleus the way the erythrocyte does; it pinches it into lobes.**"
+]
+}
+}

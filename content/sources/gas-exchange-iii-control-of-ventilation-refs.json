@@ -1,0 +1,1843 @@
+{
+ "phys_gv_d1_01": {
+  "s": [
+   3
+  ],
+  "p": [
+   0
+  ],
+  "q": [
+   "**When you have a hypoxia, how do you figure out what the problem is? The first thing you look at is whether the arterial blood has the oxygen level you would predict in the alveolus.** Under most conditions it equilibrates, so **blood leaving the pulmonary capillary should have the same oxygen level as the alveolus. If it doesn't, we call it a gradient**"
+  ]
+ },
+ "phys_gv_d1_02": {
+  "s": [
+   3
+  ],
+  "p": [
+   1,
+   2
+  ],
+  "q": [
+   "**If that difference is increased, a widened gradient, it can be due to a V/Q mismatch, which is certainly the most likely cause; or a diffusion barrier**, where air and blood both get to the lungs but something is wrong with the transfer from the alveolus; **or a shunt**, where part of the lung isn't undergoing gas exchange, so unchanged blood mixes with normal blood leaving healthy units and the mixture is less than normal.",
+   "**If the alveolar-arterial difference is normal, we're usually talking about hypoventilation. We're still hypoxic, but we predicted we'd be hypoxic.** How do you predict the oxygen level? **With the alveolar gas equation: the inspired PO2 minus something related to the CO2**, because to form CO2 we need oxygen; we have to deal with the R value, since it isn't always one for one (if you burned only glucose you'd just subtract them)."
+  ]
+ },
+ "phys_gv_d1_03": {
+  "s": [
+   3
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "**Shunt does not respond. So if someone has a big gradient, they're hypoxic, and supplemental oxygen doesn't help, it's almost guaranteed to be some type of shunt.**"
+  ]
+ },
+ "phys_gv_d1_04": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   4,
+   5
+  ],
+  "q": [
+   "**For gas exchange to be optimal we need an ideal relationship between ventilation and perfusion, typically about 0.8 at rest.** About **4 liters of air per minute** [he said \"liters of oxygen\"] is brought in as alveolar ventilation, and **cardiac output is typically about 5 liters per minute**."
+  ]
+ },
+ "phys_gv_d1_05": {
+  "s": [
+   4
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "**With a low V/Q you have decreased alveolar oxygen and increased CO2: ventilation is low, so to get rid of the CO2 you're producing you need a higher concentration in the air you expire.** **A high V/Q gives increased alveolar oxygen and decreased CO2.** Does the higher alveolar oxygen do much for oxygen content? **No, because the hemoglobin in blood leaving the alveolus is already saturated.** If you sit here and hyperventilate because you're excited about the lecture, you'll have a high alveolar PO2 and pretty much nothing else, but **a low CO2, because CO2 is affected**."
+  ]
+ },
+ "phys_gv_d1_06": {
+  "s": [
+   4,
+   8
+  ],
+  "p": [
+   7,
+   12
+  ],
+  "q": [
+   "**No, because the hemoglobin in blood leaving the alveolus is already saturated.**"
+  ]
+ },
+ "phys_gv_d1_07": {
+  "s": [
+   6,
+   7
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "the gas just equilibrates with the inspired air"
+  ]
+ },
+ "phys_gv_d1_08": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   15,
+   16
+  ],
+  "q": [
+   "**From apex to base, ventilation changes about three- to fourfold (0.24 to 0.82), but blood flow goes from 0.07 to 1.29: a huge effect on blood flow, and that's why the V/Q ratio changes.**"
+  ]
+ },
+ "phys_gv_d1_09": {
+  "s": [
+   15,
+   16
+  ],
+  "p": [
+   20,
+   21,
+   22
+  ],
+  "q": [
+   "We talk about the gradient as though it's a fixed number, but **a better estimate is to take your age, divide by four, and add four.**"
+  ]
+ },
+ "phys_gv_d1_10": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   24,
+   25
+  ],
+  "q": [
+   "**The key thing here is the oxygen contents. If we had 20 vol% coming from well-oxygenated areas and 15 mL per 100 mL from underventilated areas, in equal volumes, and mixed them, the average would be 17.5. And 17.5 vol% in normal blood is reached at a PO2 of only about 55. That's really different from the 100 you'd expect in normally ventilated lung, a big mismatch.**"
+  ]
+ },
+ "phys_gv_d1_11": {
+  "s": [
+   20,
+   21
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**a high V/Q because its blood flow is low**"
+  ]
+ },
+ "phys_gv_d1_12": {
+  "s": [
+   26
+  ],
+  "p": [
+   36
+  ],
+  "q": [
+   "**Emphysema is a case where the elastic properties of the lung are broken down, and the lung becomes really compliant. It's mostly an obstructive disease because the airways collapse, since they have no structural strength.**"
+  ]
+ },
+ "phys_gv_d1_13": {
+  "s": [
+   28,
+   29
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "**at the end of the day the body is really controlling CO2 more than oxygen. A big part of that is that CO2 gets across the blood-brain barrier and forms hydrogen ion**"
+  ]
+ },
+ "phys_gv_d1_14": {
+  "s": [
+   30,
+   32
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**The lung stretch receptors in the vagus nerve are mostly involved in telling you when to stop an inspiration and allow expiration to begin.** **Receptors in muscles and joints modify it too: on the starting line of the 400 meters, you start hyperventilating right off the bat. As soon as you start moving, ventilation increases, before oxygen or CO2 have had time to change. It's a feed-forward regulation: we increase ventilation before the normal signal arrives.**"
+  ]
+ },
+ "phys_gv_d1_15": {
+  "s": [
+   30
+  ],
+  "p": [
+   43
+  ],
+  "q": [
+   "**Normally we breathe in with the phrenic nerve driving contraction, and then it turns off. But if we cut the vagi, the stretch receptor information never reaches the medulla, so the brain doesn't know you've taken a breath, and it just keeps inspiring. People who lose vagal activity through neural damage take huge breaths.**"
+  ]
+ },
+ "phys_gv_d1_16": {
+  "s": [
+   31,
+   37
+  ],
+  "p": [
+   46
+  ],
+  "q": [
+   "**The respiratory control center is in the medulla. It's bolded in deep red. What part of the CNS is primarily responsible for controlling respiration? There could be exam questions about that.**"
+  ]
+ },
+ "phys_gv_d1_17": {
+  "s": [
+   44,
+   45
+  ],
+  "p": [
+   61
+  ],
+  "q": [
+   "**My favorite, the pre-Bötzinger complex, is in a nice red box: it's the cycle generator that sets how fast you breathe, the rate. This is something you should know.**"
+  ]
+ },
+ "phys_gv_d1_18": {
+  "s": [
+   44
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**Section below the medulla: breathing stops. Spinal cord injuries below the medulla stop breathing, because there's no efferent output to the respiratory muscles. That level is the most serious.**"
+  ]
+ },
+ "phys_gv_d1_19": {
+  "s": [
+   31,
+   47
+  ],
+  "p": [
+   45,
+   71
+  ],
+  "q": [
+   "**Oxygen: they respond to hypoxia. To really engage the peripheral chemoreceptors, things have to have gone pretty wrong. Under normal conditions most control is by the central chemoreceptors, monitoring CO2 and trying to keep it normal.**"
+  ]
+ },
+ "phys_gv_d1_20": {
+  "s": [
+   48
+  ],
+  "p": [
+   45,
+   72
+  ],
+  "q": [
+   "**Anatomy: peripheral chemoreceptors are in the carotid sinus region**"
+  ]
+ },
+ "phys_gv_d1_21": {
+  "s": [
+   49
+  ],
+  "p": [
+   73
+  ],
+  "q": [
+   "**With respiratory changes in arterial pH (respiratory meaning due to CO2; in renal physiology you'll hear about respiratory acidosis, an acidosis due to CO2), the cerebrospinal fluid pH changes in a closely related way. If we change plasma pH with a metabolic acid like lactic acid, there's a very small effect.**"
+  ]
+ },
+ "phys_gv_d1_22": {
+  "s": [
+   36
+  ],
+  "p": [
+   57
+  ],
+  "q": [
+   "**If you decrease oxygen, ventilation increases, and that signal is modified by the level of CO2. For the same PO2, if you are also hypercapnic, high CO2, you get a bigger stimulation.**"
+  ]
+ },
+ "phys_gv_d1_23": {
+  "s": [
+   51
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**As CO2 production rises with exercise, over a tripling or quadrupling, ventilation rises in direct relation, so arterial CO2 is controlled pretty well. At a certain level there's an even stronger ventilatory response**"
+  ]
+ },
+ "phys_gv_d1_24": {
+  "s": [
+   20
+  ],
+  "p": [
+   28,
+   31
+  ],
+  "q": [
+   "**most of the time it's a clot that gets thrown: thromboemboli originating in deep veins.**"
+  ]
+ },
+ "phys_gv_d1_25": {
+  "s": [
+   20,
+   21
+  ],
+  "p": [
+   28,
+   31
+  ],
+  "q": [
+   "**sitting still compresses the vessels, you get low blood flow, and that promotes clotting.**"
+  ]
+ },
+ "phys_gv_d1_26": {
+  "s": [
+   24,
+   25
+  ],
+  "p": [
+   34
+  ],
+  "q": [
+   "**There is also embolization with vascular injury, where the embolus is made of substances that directly damage the vascular endothelium. A classic one is fat emboli.**"
+  ]
+ },
+ "phys_gv_d1_27": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   36,
+   37
+  ],
+  "q": [
+   "**Examples of COPD include chronic bronchitis**, with changes in the airway wall; **it's an obstructive disease**.",
+   "**In bronchitis, airway obstruction is due to excessive mucus, which can often clear up. Because it's an obstructive disease, the amount of air you can expire in one second is reduced and the ratio (FEV1/FVC) is reduced; these are hallmarks of an obstructive disease.**"
+  ]
+ },
+ "phys_gv_d1_28": {
+  "s": [
+   27
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**In bronchitis, airway obstruction is due to excessive mucus, which can often clear up. Because it's an obstructive disease, the amount of air you can expire in one second is reduced and the ratio (FEV1/FVC) is reduced; these are hallmarks of an obstructive disease.** [Slide 87 adds that the V/Q mismatch in chronic bronchitis causes often severe hypoxemia, CO2 retention in later stages and an increased A-a gradient, and that in emphysema the loss of pulmonary capillaries lowers DLO2; these weren't read out.]"
+  ]
+ },
+ "phys_gv_d1_29": {
+  "s": [
+   28,
+   29,
+   33
+  ],
+  "p": [
+   40,
+   52
+  ],
+  "q": [
+   "**if you make someone hypoxic but keep CO2 constant, you still get a response; both have an effect, but under normal conditions CO2 is probably more important. And these variables are controlled through control of alveolar ventilation.**"
+  ]
+ },
+ "phys_gv_d1_30": {
+  "s": [
+   33
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**Why are we so concerned about CO2? Because it's acidic. CO2 building up makes the blood acidic, and CO2 too low makes you alkalotic. Excess oxygen doesn't do much.**"
+  ]
+ },
+ "phys_gv_d1_31": {
+  "s": [
+   33
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**As alveolar ventilation increases, alveolar PO2 goes up and CO2 goes down: they're reciprocal. At some level of ventilation, CO2 is kept from getting too high (acidosis) or too low (alkalosis), and hemoglobin is saturated. That sets the resting levels.**"
+  ]
+ },
+ "phys_gv_d1_32": {
+  "s": [
+   33
+  ],
+  "p": [
+   52,
+   53
+  ],
+  "q": [
+   "**If ventilation is too low to get rid of all the CO2, CO2 builds up, so each breath gets rid of more; but as CO2 builds up the brain senses it and speeds up ventilation to keep levels relatively normal.**"
+  ]
+ },
+ "phys_gv_d1_33": {
+  "s": [
+   30
+  ],
+  "p": [
+   41,
+   43
+  ],
+  "q": [
+   "**So the medulla initiates breathing, a kind of clock that stimulates the diaphragm and intercostals; as the lungs stretch they send information back, and at the set volume the inspiration is stopped. Remove the stretch information and it just keeps breathing in.**"
+  ]
+ },
+ "phys_gv_d1_34": {
+  "s": [
+   30
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "**The lungs work a little differently: we start inspiration by contracting the diaphragm and the inspiratory intercostal muscles, and when we're done we stop contracting them. We don't have to force the air out, because the chest wall is elastic: stretch it and stop pulling, and it recoils passively.**"
+  ]
+ },
+ "phys_gv_d1_35": {
+  "s": [
+   37,
+   38
+  ],
+  "p": [
+   58
+  ],
+  "q": [
+   "**The dorsal medulla is responsible for inhalation; it's the major respiratory center. The ventral medulla controls expiration.** **In the pons, the pneumotaxic center in the upper portion coordinates the speed of breathing, how fast you inspire and expire, the intensity of the response. The apneustic center, also in the pons, coordinates the speed of breathing too, but can be overridden by the pneumotaxic center.**"
+  ]
+ },
+ "phys_gv_d1_36": {
+  "s": [
+   30
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "**The phrenic nerve is the nerve that stimulates the diaphragm, essentially an alpha motor nerve that makes it contract.**"
+  ]
+ },
+ "phys_gv_d1_37": {
+  "s": [
+   44
+  ],
+  "p": [
+   63
+  ],
+  "q": [
+   "**Section above the pons: we still breathe, essentially normally**; we just lose higher control."
+  ]
+ },
+ "phys_gv_d1_38": {
+  "s": [
+   44
+  ],
+  "p": [
+   67
+  ],
+  "q": [
+   "**Section below the medulla: breathing stops. Spinal cord injuries below the medulla stop breathing, because there's no efferent output to the respiratory muscles. That level is the most serious.**"
+  ]
+ },
+ "phys_gv_d1_39": {
+  "s": [
+   31
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**So you can control it voluntarily. But hold your breath and never breathe again? You can't. When your kids threaten to hold their breath until they die, say \"go for it\": as CO2 builds up, it overwhelms the voluntary control.**"
+  ]
+ },
+ "phys_gv_d1_40": {
+  "s": [
+   31,
+   34
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**So you can control it voluntarily. But hold your breath and never breathe again? You can't. When your kids threaten to hold their breath until they die, say \"go for it\": as CO2 builds up, it overwhelms the voluntary control.**"
+  ]
+ },
+ "phys_gv_d1_41": {
+  "s": [
+   32,
+   52
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**Receptors in muscles and joints modify it too: on the starting line of the 400 meters, you start hyperventilating right off the bat. As soon as you start moving, ventilation increases, before oxygen or CO2 have had time to change. It's a feed-forward regulation: we increase ventilation before the normal signal arrives.**"
+  ]
+ },
+ "phys_gv_d1_42": {
+  "s": [
+   52
+  ],
+  "p": [
+   76
+  ],
+  "q": [
+   "**Looking at ventilation over time in exercise: even before you really start, there's an anticipatory response; people on the starting blocks are already breathing a little more (phase I). Then comes an adjustment (phase II), as metabolites begin to increase, and at some point a steady state where ventilation matches metabolite production (phase III). It takes time; we tend to talk as if these things are instantaneous.**"
+  ]
+ },
+ "phys_gv_d1_43": {
+  "s": [
+   53
+  ],
+  "p": [
+   77
+  ],
+  "q": [
+   "**it opens up all the alveoli; over time alveoli begin to collapse, so it resets them.**"
+  ]
+ },
+ "phys_gv_d1_44": {
+  "s": [
+   38
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The sensory inputs are mechanoreceptors, mostly the stretch receptors in the lung, and metaboreceptors for CO2 and oxygen in the periphery, plus hydrogen ion in the central nervous system.**"
+  ]
+ },
+ "phys_gv_d1_45": {
+  "s": [
+   39
+  ],
+  "p": [
+   60
+  ],
+  "q": [
+   "**Information from the neuronal and sensory inputs signals the diaphragm and intercostal muscles. The depth of inspiration depends on the level of activity of the respiratory center in the medulla: we start an inspiration, feedback modifies how fast and how much, and then we stop it.**"
+  ]
+ },
+ "phys_gv_d2_01a": {
+  "s": [
+   3
+  ],
+  "p": [
+   2
+  ],
+  "q": [
+   "**If the alveolar-arterial difference is normal, we're usually talking about hypoventilation. We're still hypoxic, but we predicted we'd be hypoxic.** How do you predict the oxygen level? **With the alveolar gas equation: the inspired PO2 minus something related to the CO2**, because to form CO2 we need oxygen; we have to deal with the R value, since it isn't always one for one (if you burned only glucose you'd just subtract them)."
+  ]
+ },
+ "phys_gv_d2_01b": {
+  "s": [
+   3
+  ],
+  "p": [
+   2
+  ],
+  "q": [
+   "**If you're hypoventilating, or on top of Mount Everest, alveolar oxygen will be low, but we predict it will be low. Nothing is wrong with the lungs; the environment is the problem.**"
+  ]
+ },
+ "phys_gv_d2_02": {
+  "s": [
+   3
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "**Hypoventilation, V/Q mismatch and diffusion limitation can all be helped by supplemental oxygen. So you can distinguish a V/Q mismatch from a shunt, because with a V/Q mismatch putting more oxygen in the air improves oxygen delivery.**"
+  ]
+ },
+ "phys_gv_d2_03": {
+  "s": [
+   3
+  ],
+  "p": [
+   1,
+   3
+  ],
+  "q": [
+   "**or a shunt**, where part of the lung isn't undergoing gas exchange"
+  ]
+ },
+ "phys_gv_d2_04": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   4,
+   5
+  ],
+  "q": [
+   "**For gas exchange to be optimal we need an ideal relationship between ventilation and perfusion, typically about 0.8 at rest.** About **4 liters of air per minute** [he said \"liters of oxygen\"] is brought in as alveolar ventilation, and **cardiac output is typically about 5 liters per minute**."
+  ]
+ },
+ "phys_gv_d2_05": {
+  "s": [
+   4
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "you'll have a high alveolar PO2 and pretty much nothing else, but **a low CO2, because CO2 is affected**"
+  ]
+ },
+ "phys_gv_d2_06": {
+  "s": [
+   8
+  ],
+  "p": [
+   12,
+   13
+  ],
+  "q": [
+   "**All of this happens because of the characteristics of hemoglobin: overventilating gives essentially normal levels, underventilating gives low, and the mix usually ends up less than normal. So a low V/Q essentially always results in some form of hypoxia; how much depends on how low the V/Q is and how much of the lung is involved.**"
+  ]
+ },
+ "phys_gv_d2_07a": {
+  "s": [
+   14
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "**If blood with a high PO2 mixes with blood with a low PO2, the result is less than the arithmetic mean. If you had two simple fluids you could just average them, but you can't do that with blood, because most of the oxygen is on hemoglobin.** You could measure the total contents, add them and average them, and that would give you a number; we'll look at an example."
+  ]
+ },
+ "phys_gv_d2_07b": {
+  "s": [
+   14
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "**If blood with a high PO2 mixes with blood with a low PO2, the result is less than the arithmetic mean. If you had two simple fluids you could just average them, but you can't do that with blood, because most of the oxygen is on hemoglobin.**"
+  ]
+ },
+ "phys_gv_d2_08": {
+  "s": [
+   15,
+   16
+  ],
+  "p": [
+   20,
+   21,
+   22
+  ],
+  "q": [
+   "**The key thing to understand is that as age goes up, even in an otherwise normal lung, you expect a higher gradient. So an increased gradient means increased for that age.**"
+  ]
+ },
+ "phys_gv_d2_09": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   26
+  ],
+  "q": [
+   "**With a V/Q mismatch, metabolism hasn't changed, so we still need to take out about 5 mL of oxygen, but now we start from a lower point.** **Mix the normal units with the low-V/Q units and we end up with 17.5 mL of oxygen per 100 mL, which occurs at a PO2 of about 55. So we're now hypoxic.**"
+  ]
+ },
+ "phys_gv_d2_10a": {
+  "s": [
+   21
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**So it generates V/Q mismatches. With a small clot this is a small amount: the V/Q of the other units shows only a minor decrease, and peripheral arterial PO2 and PCO2 typically remain within normal levels. A small clot doesn't do much; that's why we said on day one that the lungs can serve as a filter that gets rid of these clots.**"
+  ]
+ },
+ "phys_gv_d2_10b": {
+  "s": [
+   21
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**It's rare for a clot to block off all the blood flow to the lung; it's usually partial. Cardiac output is still there, so excess flow is diverted to the non-obstructed vessels.**"
+  ]
+ },
+ "phys_gv_d2_11": {
+  "s": [
+   3,
+   26
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "COPD patients are often put on oxygen."
+  ]
+ },
+ "phys_gv_d2_12": {
+  "s": [
+   28,
+   29
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "**at the end of the day the body is really controlling CO2 more than oxygen. A big part of that is that CO2 gets across the blood-brain barrier and forms hydrogen ion**"
+  ]
+ },
+ "phys_gv_d2_13a": {
+  "s": [
+   30
+  ],
+  "p": [
+   41,
+   43
+  ],
+  "q": [
+   "**So the medulla initiates breathing, a kind of clock that stimulates the diaphragm and intercostals; as the lungs stretch they send information back, and at the set volume the inspiration is stopped. Remove the stretch information and it just keeps breathing in.**"
+  ]
+ },
+ "phys_gv_d2_13b": {
+  "s": [
+   30,
+   44
+  ],
+  "p": [
+   43,
+   64
+  ],
+  "q": [
+   "**Cut the vagi: we still breathe at a rate, but with a very big tidal volume, because the vagus carries the stretch receptor information, so the CNS doesn't know how much air was taken in. Otherwise the pattern looks fairly normal.**"
+  ]
+ },
+ "phys_gv_d2_14": {
+  "s": [
+   38,
+   44
+  ],
+  "p": [
+   60,
+   65,
+   66
+  ],
+  "q": [
+   "**Most of what we're interested in is the dorsal and ventral medulla. The pons signals (pneumotaxic, apneustic) modify the medulla: you can get along without that information. You won't breathe normally, but it's really modifying what goes on in the medulla.**"
+  ]
+ },
+ "phys_gv_d2_15a": {
+  "s": [
+   49
+  ],
+  "p": [
+   49,
+   73
+  ],
+  "q": [
+   "**For the central chemoreceptors, it's plasma CO2 that's effective, because it can diffuse in. If you just make the plasma acidic without raising CO2, you don't see much effect: it's really the CO2 diffusing in that stimulates them.**"
+  ]
+ },
+ "phys_gv_d2_15b": {
+  "s": [
+   49
+  ],
+  "p": [
+   73
+  ],
+  "q": [
+   "**An alkalosis decreases ventilation. So it really seems to be the properties of the cerebrospinal fluid.**"
+  ]
+ },
+ "phys_gv_d2_16": {
+  "s": [
+   47,
+   48
+  ],
+  "p": [
+   49,
+   71,
+   72
+  ],
+  "q": [
+   "**acting in the medulla oblongata, where the respiratory center is. Other inputs modify it, but this seems to be the biggie: about 70% of the control can be explained by CO2 acting in the medulla. The peripheral chemoreceptors account for a little of it, but they're not the big response.**"
+  ]
+ },
+ "phys_gv_d2_17a": {
+  "s": [
+   36
+  ],
+  "p": [
+   57
+  ],
+  "q": [
+   "**Likewise, as CO2 goes up, ventilation goes up at any given oxygen level, but the sensitivity to CO2 is altered by oxygen. Hypoxic and hypercapnic together (low oxygen, high CO2) is a much stronger stimulus for ventilation. CO2 modifies the ventilatory response to oxygen, and vice versa.**"
+  ]
+ },
+ "phys_gv_d2_17b": {
+  "s": [
+   29,
+   36
+  ],
+  "p": [
+   40,
+   57
+  ],
+  "q": [
+   "That said, **if you make someone hypoxic but keep CO2 constant, you still get a response; both have an effect, but under normal conditions CO2 is probably more important. And these variables are controlled through control of alveolar ventilation.**"
+  ]
+ },
+ "phys_gv_d2_18": {
+  "s": [
+   31
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "**You can modify your pattern: hyperventilate sitting here, hyperventilate when excited, overdo it when hysterical. But if you become unconscious, those modifications go away.**"
+  ]
+ },
+ "phys_gv_d2_19": {
+  "s": [
+   51
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "ventilation increases more than CO2 production"
+  ]
+ },
+ "phys_gv_d2_20a": {
+  "s": [
+   33
+  ],
+  "p": [
+   52,
+   53
+  ],
+  "q": [
+   "**As alveolar ventilation increases, alveolar PO2 goes up and CO2 goes down: they're reciprocal. At some level of ventilation, CO2 is kept from getting too high (acidosis) or too low (alkalosis), and hemoglobin is saturated. That sets the resting levels.**"
+  ]
+ },
+ "phys_gv_d2_20b": {
+  "s": [
+   33
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "**As alveolar ventilation increases, alveolar PO2 goes up and CO2 goes down: they're reciprocal. At some level of ventilation, CO2 is kept from getting too high (acidosis) or too low (alkalosis), and hemoglobin is saturated. That sets the resting levels.**"
+  ]
+ },
+ "phys_gv_d2_21": {
+  "s": [
+   35
+  ],
+  "p": [
+   55,
+   56
+  ],
+  "q": [
+   "**This is exactly what's happening. The comparator is not in the lungs; it's in the brain. The sensors are the peripheral chemoreceptors, the stretch receptors in the lung and the central chemoreceptors. They monitor CO2, hydrogen ion and PO2: an increase in CO2 (which is probably why hydrogen ion increases to begin with), an increase in hydrogen ion, or a decrease in PO2 is the stimulus.**"
+  ]
+ },
+ "phys_gv_d2_22a": {
+  "s": [
+   30
+  ],
+  "p": [
+   43
+  ],
+  "q": [
+   "**So the medulla initiates breathing, a kind of clock that stimulates the diaphragm and intercostals; as the lungs stretch they send information back, and at the set volume the inspiration is stopped. Remove the stretch information and it just keeps breathing in.**"
+  ]
+ },
+ "phys_gv_d2_22b": {
+  "s": [
+   30
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "**The lungs work a little differently: we start inspiration by contracting the diaphragm and the inspiratory intercostal muscles, and when we're done we stop contracting them. We don't have to force the air out, because the chest wall is elastic: stretch it and stop pulling, and it recoils passively.**"
+  ]
+ },
+ "phys_gv_d2_23a": {
+  "s": [
+   37,
+   38
+  ],
+  "p": [
+   58,
+   60
+  ],
+  "q": [
+   "**Information from the neuronal and sensory inputs signals the diaphragm and intercostal muscles. The depth of inspiration depends on the level of activity of the respiratory center in the medulla: we start an inspiration, feedback modifies how fast and how much, and then we stop it.**"
+  ]
+ },
+ "phys_gv_d2_23b": {
+  "s": [
+   37,
+   45
+  ],
+  "p": [
+   58,
+   70
+  ],
+  "q": [
+   "**It seems to set the timing. The key is that different groups of neurons are responsible for initiating and modifying inspiration, and different areas control expiration. In heavy exercise you have not only active inspiration but active expiration, controlled by different parts of the CNS.**"
+  ]
+ },
+ "phys_gv_d2_24": {
+  "s": [
+   44
+  ],
+  "p": [
+   63,
+   65,
+   66,
+   67,
+   68
+  ],
+  "q": [
+   "**You can have injuries to the brainstem that modify breathing, and you're still breathing until you get down to that level.**"
+  ]
+ },
+ "phys_gv_d2_25": {
+  "s": [
+   44
+  ],
+  "p": [
+   66
+  ],
+  "q": [
+   "**: we still generate breaths and exhalations, but the pattern and rate are greatly changed, because we lose the input from above.**"
+  ]
+ },
+ "phys_gv_d2_26": {
+  "s": [
+   31,
+   34
+  ],
+  "p": [
+   47,
+   54
+  ],
+  "q": [
+   "**You can modify your pattern: hyperventilate sitting here, hyperventilate when excited, overdo it when hysterical. But if you become unconscious, those modifications go away.**"
+  ]
+ },
+ "phys_gv_d2_27a": {
+  "s": [
+   52
+  ],
+  "p": [
+   76
+  ],
+  "q": [
+   "**Looking at ventilation over time in exercise: even before you really start, there's an anticipatory response; people on the starting blocks are already breathing a little more (phase I). Then comes an adjustment (phase II), as metabolites begin to increase, and at some point a steady state where ventilation matches metabolite production (phase III). It takes time; we tend to talk as if these things are instantaneous.**"
+  ]
+ },
+ "phys_gv_d2_27b": {
+  "s": [
+   32,
+   52
+  ],
+  "p": [
+   50,
+   76
+  ],
+  "q": [
+   "**Receptors in muscles and joints modify it too: on the starting line of the 400 meters, you start hyperventilating right off the bat. As soon as you start moving, ventilation increases, before oxygen or CO2 have had time to change. It's a feed-forward regulation: we increase ventilation before the normal signal arrives.**"
+  ]
+ },
+ "phys_gv_d2_28": {
+  "s": [
+   32
+  ],
+  "p": [
+   50,
+   51
+  ],
+  "q": [
+   "**All of this is integrated into the inspiratory center, in the dorsal respiratory group** (everybody wants an acronym); just know it's the inspiratory center."
+  ]
+ },
+ "phys_gv_d3_01a": {
+  "s": [
+   4,
+   13
+  ],
+  "p": [
+   7,
+   17
+  ],
+  "q": [
+   "**So whenever there's a low V/Q, which is usually the problem, we have low oxygen and elevated CO2, and the CO2 may not be up very much because healthy units can compensate.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     52,
+     51,
+     50
+    ],
+    "p": [
+     99,
+     97
+    ],
+    "q": [
+     "**So the origin of the V/Q mismatch is the oxyhemoglobin curve: it's not linear, and hemoglobin is saturated at rest, so hyperventilating the healthy units won't help much.**"
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_01b": {
+  "s": [
+   4,
+   13
+  ],
+  "p": [
+   7,
+   17
+  ],
+  "q": [
+   "**With a low V/Q, CO2 is elevated compared with normal, but not a lot, because healthy units can make up for it. With a high V/Q we're overventilating, blowing off CO2, and CO2 goes down; with less CO2 we're not taking as much oxygen out of each unit of air, so PO2 goes up.**"
+  ]
+ },
+ "phys_gv_d3_02a": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   4,
+   5
+  ],
+  "q": [
+   "About **4 liters of air per minute**"
+  ]
+ },
+ "phys_gv_d3_02b": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   4,
+   5
+  ],
+  "q": [
+   "**For gas exchange to be optimal we need an ideal relationship between ventilation and perfusion, typically about 0.8 at rest.** About **4 liters of air per minute** [he said \"liters of oxygen\"] is brought in as alveolar ventilation, and **cardiac output is typically about 5 liters per minute**."
+  ]
+ },
+ "phys_gv_d3_03a": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   24,
+   25
+  ],
+  "q": [
+   "**The key thing here is the oxygen contents. If we had 20 vol% coming from well-oxygenated areas and 15 mL per 100 mL from underventilated areas, in equal volumes, and mixed them, the average would be 17.5. And 17.5 vol% in normal blood is reached at a PO2 of only about 55. That's really different from the 100 you'd expect in normally ventilated lung, a big mismatch.**"
+  ]
+ },
+ "phys_gv_d3_03b": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   24,
+   25
+  ],
+  "q": [
+   "**The key thing here is the oxygen contents. If we had 20 vol% coming from well-oxygenated areas and 15 mL per 100 mL from underventilated areas, in equal volumes, and mixed them, the average would be 17.5. And 17.5 vol% in normal blood is reached at a PO2 of only about 55. That's really different from the 100 you'd expect in normally ventilated lung, a big mismatch.**"
+  ]
+ },
+ "phys_gv_d3_04a": {
+  "s": [
+   15,
+   16,
+   17
+  ],
+  "p": [
+   2,
+   22,
+   27
+  ],
+  "q": [
+   "alveolar PO2 predicted from the alveolar gas equation is 100 mmHg, the arterial PO2 is about 55 mmHg, so the A-a gradient is 100 − 55 = 35 mmHg, greater than the normal 10 mmHg.]"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     39,
+     37,
+     35
+    ],
+    "p": [
+     65,
+     68,
+     61
+    ],
+    "q": [
+     "The inspired oxygen is the fraction of the dry air accounted for by oxygen, **0.21 × (TBP − 47)**."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_04b": {
+  "s": [
+   3,
+   15
+  ],
+  "p": [
+   3,
+   22
+  ],
+  "q": [
+   "**Shunt does not respond. So if someone has a big gradient, they're hypoxic, and supplemental oxygen doesn't help, it's almost guaranteed to be some type of shunt.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     39,
+     37,
+     35
+    ],
+    "p": [
+     65,
+     61
+    ],
+    "q": [
+     "The inspired oxygen is the fraction of the dry air accounted for by oxygen, **0.21 × (TBP − 47)**."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_05a": {
+  "s": [
+   3
+  ],
+  "p": [
+   2,
+   3
+  ],
+  "q": [
+   "**Hypoventilation, V/Q mismatch and diffusion limitation can all be helped by supplemental oxygen. So you can distinguish a V/Q mismatch from a shunt, because with a V/Q mismatch putting more oxygen in the air improves oxygen delivery.** COPD patients are often put on oxygen."
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     51,
+     50
+    ],
+    "p": [
+     98
+    ],
+    "q": [
+     "Why would supplemental oxygen help?"
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_05b": {
+  "s": [
+   3
+  ],
+  "p": [
+   1,
+   2
+  ],
+  "q": [
+   "**If the alveolar-arterial difference is normal, we're usually talking about hypoventilation. We're still hypoxic, but we predicted we'd be hypoxic.** How do you predict the oxygen level? **With the alveolar gas equation: the inspired PO2 minus something related to the CO2**, because to form CO2 we need oxygen; we have to deal with the R value, since it isn't always one for one (if you burned only glucose you'd just subtract them)."
+  ]
+ },
+ "phys_gv_d3_06a": {
+  "s": [
+   8,
+   14
+  ],
+  "p": [
+   7,
+   19
+  ],
+  "q": [
+   "Does the higher alveolar oxygen do much for oxygen content? **No, because the hemoglobin in blood leaving the alveolus is already saturated.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     54,
+     43
+    ],
+    "p": [
+     111,
+     77
+    ],
+    "q": [
+     "With **a 50% shunt, the arterial PO2s are really quite limited, because half of the blood is not getting its hemoglobin saturated; mixed with blood leaving healthy units, what reaches the periphery is still not saturated and has a low PO2.**"
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_06b": {
+  "s": [
+   17,
+   18,
+   19
+  ],
+  "p": [
+   24,
+   26
+  ],
+  "q": [
+   "**The key thing here is the oxygen contents. If we had 20 vol% coming from well-oxygenated areas and 15 mL per 100 mL from underventilated areas, in equal volumes, and mixed them, the average would be 17.5. And 17.5 vol% in normal blood is reached at a PO2 of only about 55. That's really different from the 100 you'd expect in normally ventilated lung, a big mismatch.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     43
+    ],
+    "p": [
+     77
+    ],
+    "q": [
+     "**The curve is not linear, it's sigmoidal. Much above 90 mmHg it's 97.5 to 99% saturated, so increasing PO2 from 90 to 100 doesn't do much, and 100 to 130 doesn't do much. It's already saturated.**"
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_07a": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   11,
+   15
+  ],
+  "q": [
+   "**What's really different is the blood flow, which is really limited at the apex.** **The base is the other way around: it gets a lot of blood flow, so both ventilation and perfusion are high, but the effect on blood flow is greater than on ventilation.**"
+  ],
+  "x": [
+   {
+    "k": "respiratory-mechanics-iii-iv",
+    "n": "Respiratory Mechanics III and IV",
+    "s": [
+     19,
+     17
+    ],
+    "p": [
+     50
+    ],
+    "q": [
+     "Both fall toward the apex, but blood flow falls more."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_07b": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   15,
+   16
+  ],
+  "q": [
+   "**Ventilation and blood flow are both higher at the base, but blood flow is even higher than ventilation. Gas exchange depends on the ratio, so the V/Q at the base is relatively low. Moving up toward the apex, blood flow goes down a lot and ventilation goes down, but not as much, so the V/Q increases: the apex is overventilated relative to the rest of the lung.**"
+  ],
+  "x": [
+   {
+    "k": "respiratory-mechanics-iii-iv",
+    "n": "Respiratory Mechanics III and IV",
+    "s": [
+     19,
+     17
+    ],
+    "p": [
+     50
+    ],
+    "q": [
+     "Both fall toward the apex, but blood flow falls more."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_08a": {
+  "s": [
+   3,
+   21
+  ],
+  "p": [
+   3,
+   29,
+   30
+  ],
+  "q": [
+   "**With a major clot, we divert the flow, but now ventilation is inappropriate for the large flow being diverted. Arterial hypoxia is quite common: the blood flow is high and ventilation can't be increased enough to make up for it, so the overall V/Q is significantly reduced even in the unaffected units.**"
+  ]
+ },
+ "phys_gv_d3_08b": {
+  "s": [
+   21,
+   22
+  ],
+  "p": [
+   29,
+   30
+  ],
+  "q": [
+   "**So it generates V/Q mismatches. With a small clot this is a small amount: the V/Q of the other units shows only a minor decrease, and peripheral arterial PO2 and PCO2 typically remain within normal levels. A small clot doesn't do much; that's why we said on day one that the lungs can serve as a filter that gets rid of these clots.**"
+  ]
+ },
+ "phys_gv_d3_08c": {
+  "s": [
+   22,
+   25
+  ],
+  "p": [
+   30,
+   33
+  ],
+  "q": [
+   "**With a major clot, we divert the flow, but now ventilation is inappropriate for the large flow being diverted. Arterial hypoxia is quite common: the blood flow is high and ventilation can't be increased enough to make up for it, so the overall V/Q is significantly reduced even in the unaffected units.**",
+   "**Dyspnea and tachypnea (tachy, fast; pnea, breathing): they hyperventilate, probably trying to overventilate the areas that are perfused, and we get activation of the J receptors in the lung, a sensation of discomfort in the chest.**"
+  ]
+ },
+ "phys_gv_d3_09a": {
+  "s": [
+   8,
+   26
+  ],
+  "p": [
+   13,
+   35
+  ],
+  "q": [
+   "**The fatigue often shows itself when they start to exercise: sitting in a chair they do pretty well, but when they get up and walk they have a problem.**"
+  ]
+ },
+ "phys_gv_d3_09b": {
+  "s": [
+   13,
+   27
+  ],
+  "p": [
+   17,
+   37
+  ],
+  "q": [
+   "**So whenever there's a low V/Q, which is usually the problem, we have low oxygen and elevated CO2, and the CO2 may not be up very much because healthy units can compensate.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     52,
+     51,
+     50
+    ],
+    "p": [
+     99,
+     97
+    ],
+    "q": [
+     "**Mix normal with low and the result is low: not as low as the blocked unit, but still below normal.**"
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_10a": {
+  "s": [
+   28,
+   31,
+   49
+  ],
+  "p": [
+   39,
+   49
+  ],
+  "q": [
+   "We keep saying things like \"the healthy units overventilate and make up for it.\" **But how do they know to increase ventilation? That's all about control.** You could make a whole career studying respiratory control, so **don't get hung up in the details**."
+  ]
+ },
+ "phys_gv_d3_10b": {
+  "s": [
+   33,
+   35
+  ],
+  "p": [
+   52,
+   56
+  ],
+  "q": [
+   "**If ventilation is too low to get rid of all the CO2, CO2 builds up, so each breath gets rid of more; but as CO2 builds up the brain senses it and speeds up ventilation to keep levels relatively normal.**"
+  ]
+ },
+ "phys_gv_d3_11a": {
+  "s": [
+   30
+  ],
+  "p": [
+   41,
+   43
+  ],
+  "q": [
+   "**So the medulla initiates breathing, a kind of clock that stimulates the diaphragm and intercostals; as the lungs stretch they send information back, and at the set volume the inspiration is stopped. Remove the stretch information and it just keeps breathing in.**"
+  ]
+ },
+ "phys_gv_d3_11b": {
+  "s": [
+   30
+  ],
+  "p": [
+   42,
+   50
+  ],
+  "q": [
+   "**The lungs work a little differently: we start inspiration by contracting the diaphragm and the inspiratory intercostal muscles, and when we're done we stop contracting them. We don't have to force the air out, because the chest wall is elastic: stretch it and stop pulling, and it recoils passively.**"
+  ],
+  "x": [
+   {
+    "k": "respiratory-mechanics",
+    "n": "Respiratory Mechanics I and II",
+    "s": [
+     44,
+     45
+    ],
+    "p": [
+     89
+    ],
+    "q": [
+     "**Quiet expiration is passive**: stop contracting the diaphragm (and any intercostals) and the **elastance (recoil) of the chest wall** brings it back, like a stretched rubber band you simply stop stretching."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_12a": {
+  "s": [
+   44
+  ],
+  "p": [
+   63,
+   67
+  ],
+  "q": [
+   "we just lose higher control"
+  ]
+ },
+ "phys_gv_d3_12b": {
+  "s": [
+   31,
+   44
+  ],
+  "p": [
+   46,
+   66
+  ],
+  "q": [
+   "**It's like the sinoatrial node: in the heart sympathetics and parasympathetics modify it, but the SA node has the rhythm. In respiration it's the medulla, at the top of the brainstem; lots of things modify it, but it initiates and controls breathing. It has a clock in it, the pre-Bötzinger complex.**"
+  ]
+ },
+ "phys_gv_d3_13a": {
+  "s": [
+   31,
+   48
+  ],
+  "p": [
+   45,
+   72
+  ],
+  "q": [
+   "**Oxygen: they respond to hypoxia. To really engage the peripheral chemoreceptors, things have to have gone pretty wrong. Under normal conditions most control is by the central chemoreceptors, monitoring CO2 and trying to keep it normal.**"
+  ]
+ },
+ "phys_gv_d3_13b": {
+  "s": [
+   47,
+   48
+  ],
+  "p": [
+   71
+  ],
+  "q": [
+   "**acting in the medulla oblongata, where the respiratory center is. Other inputs modify it, but this seems to be the biggie: about 70% of the control can be explained by CO2 acting in the medulla. The peripheral chemoreceptors account for a little of it, but they're not the big response.**"
+  ]
+ },
+ "phys_gv_d3_14a": {
+  "s": [
+   36
+  ],
+  "p": [
+   57
+  ],
+  "q": [
+   "**Likewise, as CO2 goes up, ventilation goes up at any given oxygen level, but the sensitivity to CO2 is altered by oxygen. Hypoxic and hypercapnic together (low oxygen, high CO2) is a much stronger stimulus for ventilation. CO2 modifies the ventilatory response to oxygen, and vice versa.**"
+  ]
+ },
+ "phys_gv_d3_14b": {
+  "s": [
+   36
+  ],
+  "p": [
+   57
+  ],
+  "q": [
+   "**Likewise, as CO2 goes up, ventilation goes up at any given oxygen level, but the sensitivity to CO2 is altered by oxygen. Hypoxic and hypercapnic together (low oxygen, high CO2) is a much stronger stimulus for ventilation. CO2 modifies the ventilatory response to oxygen, and vice versa.**"
+  ]
+ },
+ "phys_gv_d3_15a": {
+  "s": [
+   31,
+   33
+  ],
+  "p": [
+   48,
+   53
+  ],
+  "q": [
+   "**There's a limit to how long you can hold your breath, which is a problem for free divers: as they hold their breath underwater, CO2 builds up until at some point it overwhelms the voluntary breath-hold, and they take a big gulp of seawater.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     40,
+     39
+    ],
+    "p": [
+     72
+    ],
+    "q": [
+     "**A little oxygen is dissolved, and it's linear, a very small fraction. By far the greatest factor is what's bound to hemoglobin, and it's nearly maximum even under normal conditions; it's already saturated. So hyperventilating or giving extra oxygen doesn't do much.**"
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_15b": {
+  "s": [
+   31
+  ],
+  "p": [
+   47,
+   48
+  ],
+  "q": [
+   "**There's a limit to how long you can hold your breath, which is a problem for free divers: as they hold their breath underwater, CO2 builds up until at some point it overwhelms the voluntary breath-hold, and they take a big gulp of seawater.**"
+  ]
+ },
+ "phys_gv_d3_16a": {
+  "s": [
+   51
+  ],
+  "p": [
+   75
+  ],
+  "q": [
+   "**As CO2 production rises with exercise, over a tripling or quadrupling, ventilation rises in direct relation, so arterial CO2 is controlled pretty well. At a certain level there's an even stronger ventilatory response**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     22,
+     24
+    ],
+    "p": [
+     43
+    ],
+    "q": [
+     "I get rid of it at twice the rate and add twice the amount, so it balances out."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_16b": {
+  "s": [
+   51,
+   52
+  ],
+  "p": [
+   75,
+   76
+  ],
+  "q": [
+   "**As CO2 production rises with exercise, over a tripling or quadrupling, ventilation rises in direct relation, so arterial CO2 is controlled pretty well. At a certain level there's an even stronger ventilatory response**"
+  ]
+ },
+ "phys_gv_d3_17a": {
+  "s": [
+   33,
+   49
+  ],
+  "p": [
+   53,
+   73
+  ],
+  "q": [
+   "**An alkalosis decreases ventilation. So it really seems to be the properties of the cerebrospinal fluid.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     22,
+     24
+    ],
+    "p": [
+     43,
+     44
+    ],
+    "q": [
+     "I get rid of it at twice the rate and add twice the amount, so it balances out."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_17b": {
+  "s": [
+   33,
+   35
+  ],
+  "p": [
+   53,
+   55
+  ],
+  "q": [
+   "**Why are we so concerned about CO2? Because it's acidic. CO2 building up makes the blood acidic, and CO2 too low makes you alkalotic. Excess oxygen doesn't do much.**"
+  ],
+  "x": [
+   {
+    "k": "gas-exchange-i-ii",
+    "n": "Gas Exchange I and II",
+    "s": [
+     40,
+     39
+    ],
+    "p": [
+     72
+    ],
+    "q": [
+     "**A little oxygen is dissolved, and it's linear, a very small fraction. By far the greatest factor is what's bound to hemoglobin, and it's nearly maximum even under normal conditions; it's already saturated. So hyperventilating or giving extra oxygen doesn't do much.**"
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_18a": {
+  "s": [
+   30
+  ],
+  "p": [
+   41,
+   42,
+   43
+  ],
+  "q": [
+   "**Normally we breathe in with the phrenic nerve driving contraction, and then it turns off. But if we cut the vagi, the stretch receptor information never reaches the medulla, so the brain doesn't know you've taken a breath, and it just keeps inspiring. People who lose vagal activity through neural damage take huge breaths.**"
+  ]
+ },
+ "phys_gv_d3_18b": {
+  "s": [
+   30,
+   37,
+   45
+  ],
+  "p": [
+   42,
+   58,
+   70
+  ],
+  "q": [
+   "**It seems to set the timing. The key is that different groups of neurons are responsible for initiating and modifying inspiration, and different areas control expiration. In heavy exercise you have not only active inspiration but active expiration, controlled by different parts of the CNS.**"
+  ],
+  "x": [
+   {
+    "k": "respiratory-mechanics",
+    "n": "Respiratory Mechanics I and II",
+    "s": [
+     44,
+     45
+    ],
+    "p": [
+     89
+    ],
+    "q": [
+     "**Quiet expiration is passive**: stop contracting the diaphragm (and any intercostals) and the **elastance (recoil) of the chest wall** brings it back, like a stretched rubber band you simply stop stretching."
+    ]
+   }
+  ]
+ },
+ "phys_gv_d3_19a": {
+  "s": [
+   32
+  ],
+  "p": [
+   50,
+   51
+  ],
+  "q": [
+   "**The key point: these are the homeostatic variables, the central chemoreceptors are the major controller, everything else modifies it, and at the end the inspiratory center tells the diaphragm to contract. You can override this from the conscious part of the brain, as when you hold your breath.**"
+  ]
+ },
+ "phys_gv_d3_19b": {
+  "s": [
+   37,
+   38,
+   45
+  ],
+  "p": [
+   59,
+   60,
+   69
+  ],
+  "q": [
+   "**Information from the neuronal and sensory inputs signals the diaphragm and intercostal muscles. The depth of inspiration depends on the level of activity of the respiratory center in the medulla: we start an inspiration, feedback modifies how fast and how much, and then we stop it.** **If you cut those nerves you just get a long breath in until it shuts off.** **Most of what we're interested in is the dorsal and ventral medulla. The pons signals (pneumotaxic, apneustic) modify the medulla: you can get along without that information. You won't breathe normally, but it's really modifying what goes on in the medulla.**"
+  ]
+ },
+ "phys_gv_d3_20a": {
+  "s": [
+   44
+  ],
+  "p": [
+   63,
+   64,
+   65,
+   66
+  ],
+  "q": [
+   "**Section in the middle of the pons: still pretty normal, because the pons is modifying the lower levels. But cut the vagi as well, and nothing tells the apneustic center when to stop: these people take a huge breath, hold it, and eventually let it go (apneusis). That's the first real change in pattern.**"
+  ]
+ },
+ "phys_gv_d3_20b": {
+  "s": [
+   44
+  ],
+  "p": [
+   65
+  ],
+  "q": [
+   "**Section in the middle of the pons: still pretty normal, because the pons is modifying the lower levels. But cut the vagi as well, and nothing tells the apneustic center when to stop: these people take a huge breath, hold it, and eventually let it go (apneusis). That's the first real change in pattern.**"
+  ]
+ },
+ "phys_gv_d3_21a": {
+  "s": [
+   29,
+   31
+  ],
+  "p": [
+   40,
+   49
+  ],
+  "q": [
+   "**The peripheral chemoreceptors respond primarily to oxygen, with some modification by carbon dioxide**; CO2 combines with water to form carbonic acid and hydrogen ion, so whenever CO2 goes up you form acid, and the two go together."
+  ]
+ },
+ "phys_gv_d3_21b": {
+  "s": [
+   31,
+   36
+  ],
+  "p": [
+   47,
+   57
+  ],
+  "q": [
+   "**Likewise, as CO2 goes up, ventilation goes up at any given oxygen level, but the sensitivity to CO2 is altered by oxygen. Hypoxic and hypercapnic together (low oxygen, high CO2) is a much stronger stimulus for ventilation. CO2 modifies the ventilatory response to oxygen, and vice versa.**"
+  ]
+ },
+ "phys_gv_d3_22a": {
+  "s": [
+   31
+  ],
+  "p": [
+   46,
+   47
+  ],
+  "q": [
+   "**It's like the sinoatrial node: in the heart sympathetics and parasympathetics modify it, but the SA node has the rhythm. In respiration it's the medulla, at the top of the brainstem; lots of things modify it, but it initiates and controls breathing. It has a clock in it, the pre-Bötzinger complex.**"
+  ]
+ },
+ "phys_gv_d3_22b": {
+  "s": [
+   34,
+   44
+  ],
+  "p": [
+   54,
+   63
+  ],
+  "q": [
+   "**There's central neural control: the cortex lets you stop breathing or take a deeper breath on purpose. In the medulla is where respiratory control really happens. The pons**"
+  ]
+ },
+ "phys_gv_d3_23a": {
+  "s": [
+   48,
+   52
+  ],
+  "p": [
+   50,
+   72,
+   76
+  ],
+  "q": [
+   "**Receptors in muscles and joints modify it too: on the starting line of the 400 meters, you start hyperventilating right off the bat. As soon as you start moving, ventilation increases, before oxygen or CO2 have had time to change. It's a feed-forward regulation: we increase ventilation before the normal signal arrives.**"
+  ]
+ },
+ "phys_gv_d3_23b": {
+  "s": [
+   52
+  ],
+  "p": [
+   76
+  ],
+  "q": [
+   "**Looking at ventilation over time in exercise: even before you really start, there's an anticipatory response; people on the starting blocks are already breathing a little more (phase I). Then comes an adjustment (phase II), as metabolites begin to increase, and at some point a steady state where ventilation matches metabolite production (phase III). It takes time; we tend to talk as if these things are instantaneous.**"
+  ]
+ }
+}

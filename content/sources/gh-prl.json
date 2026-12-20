@@ -1,0 +1,289 @@
+{
+"lecture": "Growth Hormone and Prolactin",
+"paras": [
+{
+"h": "Where we are: the anterior pituitary hormones (slide 1)",
+"t": "Last time we were talking about the hypothalamus and the pituitary, mostly the anterior pituitary. You'll hear a little about the posterior pituitary and oxytocin in reproduction, and antidiuretic hormone (vasopressin) you already had in the renal section of the course. So we're focusing on the classic hormones of the anterior pituitary. For most of them (TSH, LH and FSH, ACTH) **the target tissue is another endocrine tissue**. Thyroid-stimulating hormone acts on the thyroid, and you'll cover the details of those in the lectures on thyroid, adrenal and so forth."
+},
+{
+"h": "Where we are: the anterior pituitary hormones (slide 1)",
+"t": "Today we concentrate on two hormones: growth hormone and prolactin. You can argue that growth hormone sort of has an endocrine gland as a target, because it acts on the liver, and we'll talk about that relationship. **Prolactin acts on the mammary gland and is not part of these long-loop feedback systems.** That makes them different. Both belong to the same group of hormones."
+},
+{
+"h": "Where we are: the anterior pituitary hormones (slide 1)",
+"t": "One interesting point: **growth hormone and prolactin share some sensitivity for each other's receptors, and that is species dependent.** Ben and Jerry's (Cherry Garcia is the way to go) used to advertise that they used hormone-free milk. What hormone do you think they were freeing themselves of? You might think prolactin, since its target is the mammary gland, but it was growth hormone. **In cows, growth hormone and prolactin have almost the same affinity at the prolactin receptor**, so there's a lot of crossover. In humans they are more separate."
+},
+{
+"h": "Growth hormone: overview (slides 2-3)",
+"t": "There are objectives, like in all the others; look at them at the end and come back to them. We'll talk about synthesis, actions and regulation."
+},
+{
+"h": "Growth hormone: overview (slides 2-3)",
+"t": "**The key thing is that growth hormone has two major actions.** It has a growth-promoting action (cleverly named growth hormone), but **in addition it has a metabolic effect.** It turns out that you have about the same levels of growth hormone now as you did in your adolescent years, and you're not growing anymore. That's done. **So it has a big metabolic role.** It's probably not an essential one: people who lack growth hormone have very little limitation in their metabolism and ability to exercise."
+},
+{
+"h": "Growth hormone: overview (slides 2-3)",
+"t": "I should have added one more thing to this list. Growth hormone acts on peripheral tissues to release what used to be called a cytokine, a hormone released locally like a paracrine substance. Now there's good evidence it circulates throughout the body. That is **IGF-1**. It also goes by **somatomedin C**: two different groups discovered it, and when they purified the protein it was the same protein, so both names stuck. We'll spend some time at the end on insulin-like growth factor 1."
+},
+{
+"h": "Synthesis and metabolism (slide 4)",
+"t": "**Growth hormone is synthesized pretty much like any peptide.** There are multiple forms. You don't really have to know these, but **90% is the 22 kDa form.**"
+},
+{
+"h": "Synthesis and metabolism (slide 4)",
+"t": "The distribution is interesting because **there are specific binding proteins.** Normally we see binding proteins for what kind of hormone? Steroids. Steroids are not very water-soluble, so they often need binding proteins for transport in plasma. **Growth hormone is sort of an exception: there are binding proteins for growth hormone.** People have even argued that some of the directed actions of growth hormone, getting it to the right binding site, involve the binding proteins. I don't know how strong that evidence is."
+},
+{
+"h": "Synthesis and metabolism (slide 4)",
+"t": "**Synthesis is stimulated by growth hormone-releasing hormone (GHRH) secreted from the hypothalamus, and it requires the presence of thyroid hormone.** Thyroid hormone kind of primes the genome to allow growth hormone synthesis. With absent or really low thyroid hormone, you get inappropriate growth hormone. Growth hormone is a major hormone determining stature, so if a child has short stature or low growth hormone, one of the first things to ask is: what are the thyroid hormone levels? **If they're also low, it may not be a growth hormone problem so much as a thyroid problem.** Absence of thyroid hormone leads to **cretinism**: short stature, but with many other developmental defects, such as intellectual disability. **So cretinism and the dwarfism you see with growth hormone are not the same thing.**"
+},
+{
+"h": "Synthesis and metabolism (slide 4)",
+"t": "**Growth hormone has a really short half-life, typically less than 10 minutes; 6 to 20 minutes is the range you see.** That's not terribly different from typical peptide hormones, which tend to have short half-lives. It means growth hormone is released, has its effect, and then goes away. **It is metabolized mostly by the liver.** It does get filtered in the kidney, but the half-life is way shorter than filtration alone could account for, so it is taken up and metabolized by the liver. Another consequence: **it releases IGF-1, which has a relatively long half-life, so some actions of growth hormone persist well after the growth hormone itself is gone**, because IGF-1 is still circulating."
+},
+{
+"h": "Regulation of GH secretion: feedback and stimuli (slide 5)",
+"t": "**Growth hormone secretion is regulated by both peripheral and central effects.** The red lines are negative feedback. The hypothalamus produces growth hormone-releasing hormone, which travels through the portal circulation to the pituitary and releases growth hormone. Growth hormone then acts on a number of peripheral sites. **The two biggies are adipose tissue and the liver.**"
+},
+{
+"h": "Regulation of GH secretion: feedback and stimuli (slide 5)",
+"t": "**Growth hormone stimulates lipolysis, the breakdown of stored triglycerides, providing free fatty acids to meet energy demands.** When might you need those extra energy sources? During exercise, when you need sources besides glucose. So it acts on adipose tissue to break down fat."
+},
+{
+"h": "Regulation of GH secretion: feedback and stimuli (slide 5)",
+"t": "**The other big effect is in the liver, to produce IGF-1.** IGF-1 has a big metabolic role, and that role varies between the fasting and the fed state; we'll come to it. **For growth hormone itself, IGF-1 is very much involved in the negative feedback control.** Growth hormone is only around for about 10 minutes and may have some local feedback directly on the pituitary, **but the major effect seems to be IGF-1 feeding back at both the hypothalamus and the pituitary.**"
+},
+{
+"h": "Regulation of GH secretion: feedback and stimuli (slide 5)",
+"t": "**The other novel thing about growth hormone is that it has dual regulation from the hypothalamus.** Growth hormone-releasing hormone stimulates it, and we believe that's the dominant controller: **if you sever the connection between the hypothalamus and the pituitary, growth hormone levels go down, which suggests tonic stimulation under normal conditions.** In addition there is **somatostatin (SST), which is inhibitory.** One proposal is that IGF-1 stimulates somatostatin; there's also evidence that it inhibits GHRH. For our purposes, **IGF-1 feeding back on the hypothalamus and pituitary decreases growth hormone release**, whether through more inhibition or less stimulation; probably both at some level."
+},
+{
+"h": "Regulation of GH secretion: feedback and stimuli (slide 5)",
+"t": "The green lines are stimulatory effects. I mentioned exercise. **Stress and hypoglycemia** also stimulate it. Is stress really different from exercise? Probably not. Stress is any immediate demand on the body, and exercise can use up glucose and cause a transient hypoglycemia, so these aren't surprising. **Amino acids also stimulate growth hormone secretion**: growth hormone has trophic actions, so amino acids are taken up to contribute to protein synthesis as part of its growth-promoting action."
+},
+{
+"h": "Regulation of GH secretion: feedback and stimuli (slide 5)",
+"t": "The one that's not so easy to fit in is **ghrelin**. It was originally identified as a growth hormone-releasing incretin. **Incretins are hormones released from the GI tract that modify other peripheral organs.** The incretin you see advertised on TV for body weight is GLP-1; it's been around for about 20 years but only in the last 5 or 10 years has it been used for weight control, and that's a later lecture. **Ghrelin is made in the stomach, feeds back on the hypothalamus, and also acts on the pituitary to stimulate growth hormone.** It also seems to stimulate appetite: about half an hour before you begin to feel hungry, ghrelin levels in plasma begin to increase, telling the body to start seeking out food."
+},
+{
+"h": "Regulation of GH secretion: feedback and stimuli (slide 5)",
+"t": "Clinically, to check whether children were producing the right amount of growth hormone, they used to have them exercise, running up and down the stairs. **Now they are more likely to do a stimulation test, giving an amino acid (I think usually arginine).** That's needed because **growth hormone release is very pulsatile and has a short half-life, so a single blood sample doesn't tell you where you are** in its control."
+},
+{
+"h": "Growth hormone secretion over a lifetime (slide 7)",
+"t": "There are clear patterns of growth hormone secretion from birth to old age; this figure is pretty stylized. **At birth, growth hormone levels are pretty low.** In fact **growth of the fetus during gestation is not really affected by growth hormone the fetus produces**: growth hormone-deficient children develop normally in utero. There may be some transfer from the mother."
+},
+{
+"h": "Growth hormone secretion over a lifetime (slide 7)",
+"t": "After birth, levels begin to increase, but **all the growth in early childhood is just about growth hormone independent.** How long were you the day you were born? Probably around 56 to 61 cm [the lecturer said 22 to 24 inches, \"close to two feet\"]. I'm about 183 cm [six feet], so the day I was born I was already a third of my adult stature. By six, seven or eight years old you're about 107 cm [42 inches], essentially two-thirds of adult stature. **All of this early growth is independent of growth hormone.**"
+},
+{
+"h": "Growth hormone secretion over a lifetime (slide 7)",
+"t": "That's one reason deficiency was hard to diagnose. They'd look for a child who fell off the growth curve. At six or seven the child looks normal, but by 10 they've dropped well below the curve, and then they'd start testing. **You can give growth hormone back up until puberty and get what's called catch-up growth**, back to the curve they were on. Also keep in mind it's not all or none: you can have a relatively decreased level, so diagnosis is not as trivial as it seems."
+},
+{
+"h": "Growth hormone secretion over a lifetime (slide 7)",
+"t": "Growth hormone was the first hormone whose gene was put into a bacterium to produce it (I think Genentech in California). Overnight it went from hard to come by, purified from cadavers, to as much as you want, and it also became a substance abused by athletes."
+},
+{
+"h": "Growth hormone secretion over a lifetime (slide 7)",
+"t": "**Through the rest of childhood growth hormone levels are elevated, and the adolescent growth spurt is when growth hormone is really directing growth.** With the onset of puberty, **the sex steroids cause a burst of growth hormone**, and the pubertal growth spurt can be amazing: about 10 to 13 cm a year [four or five inches] over a couple of years. Puberty tends to occur earlier in females than males. One argument for why males are on average taller is that males get about two more years of growth, so they end up about 10 to 13 cm [four or five inches] taller on average."
+},
+{
+"h": "Growth hormone secretion over a lifetime (slide 7)",
+"t": "**At the end of the pubertal growth spurt, growth hormone levels come back down, but not to zero. They stay quite elevated even though growth has stopped.** You can tell growth has stopped from the epiphyseal plates: once they close, you stop growing in stature. **Growth hormone in the adult is really involved in its metabolic roles.** It stimulates lipolysis, and **it also decreases sensitivity to insulin and helps spare glucose.**"
+},
+{
+"h": "Growth hormone secretion over a lifetime (slide 7)",
+"t": "**After about age 40 there is a gradual decline in growth hormone.** There's also a fall-off in thyroid hormone with aging, and since thyroid hormone is required for growth hormone synthesis, that's part of the decline. Growth hormone has been tried as a treatment for senility, and it didn't work."
+},
+{
+"h": "Growth hormone actions (slide 8)",
+"t": "**Growth hormone has two big actions: growth, meaning long bone growth and stature development, and metabolic.** The metabolic side probably involves a lot of release of the IGFs; there's a family of them, and we'll only mention IGF-1. **At the end of the day, growth hormone increases lean body mass.**"
+},
+{
+"h": "Growth hormone actions (slide 8)",
+"t": "Young children up to five or six have a rounded appearance, the baby fat, and they begin to lose it; that may well be partly the metabolic action of growth hormone. **It stimulates lipolysis, and it causes uptake of amino acids and an anabolic effect on proteins, so it increases lean body mass.** That's what athletes picked up on, and it became a target for abuse. With a half-life of 10 minutes it was very hard to detect unless the inspectors were right there on site. Now they can somehow tell growth hormone made outside the body from the body's own. [The lecturer recalled the East German women's teams at the Olympics winning far more gold medals four years later, with thickened facial bones and a lot of muscle mass, as an example of growth hormone abuse.] **It does work, which is the good news; the bad news is that a lot of side effects develop later on.**"
+},
+{
+"h": "Target tissue responses to GH (slide 9)",
+"t": "This summarizes the target tissues. **In bone, it increases osteoclast differentiation and activity and increases osteoblast activity, and it affects chondroblasts.** Osteoblasts and chondroblasts build new bone, so it speeds bone turnover, and **the big thing is that it increases bone mass.** **For linear growth, up until closure of the epiphyseal plates, it causes extension of the long bones.** That's the main effect on stature, and it probably involves the local release of IGF-1. So it's a coordination of the two: growth hormone stimulates and recruits these growth-promoting cells, and IGF-1 activates them, and you need both for normal growth."
+},
+{
+"h": "Target tissue responses to GH (slide 9)",
+"t": "**In adipose tissue the big effect is to increase lipolysis.** (We'll say more about this Thursday with insulin and glucagon.) There are two lipases involved in adipose tissue: lipoprotein lipase breaks down plasma triglycerides to get fat into adipose tissue, and the other breaks down the stored triglycerides to release them. **Growth hormone inhibits the uptake, but even more important, it stimulates hormone-sensitive lipase, causing breakdown of stored lipid.**"
+},
+{
+"h": "Target tissue responses to GH (slide 9)",
+"t": "**It also has real effects on glucose: it interferes with insulin.** So it's been called a **diabetogenic hormone**: it decreases insulin sensitivity. Why would you want that? **If you need to increase metabolism, you want to keep tissues that don't really require glucose from taking it up, so you decrease insulin sensitivity. At the same time you still have to meet energy demands, so you increase lipolysis and release free fatty acids to make up the deficit.** This is called a **glucose-sparing action**: provide an alternative fuel (lipid) and decrease unnecessary glucose uptake. Tissues like the brain don't need insulin to take up glucose. **The net result is decreased lipid synthesis and increased lipid breakdown.**"
+},
+{
+"h": "Target tissue responses to GH (slide 9)",
+"t": "**In muscle, it increases amino acid uptake, which causes nitrogen retention. That's an anabolic effect; it stimulates muscle formation.**"
+},
+{
+"h": "Major actions of GH: direct and indirect (slide 10)",
+"t": "For stature, it works on the long bones, and **it's responsible for about 30% of your growth potential.** If you're destined to be about 183 cm [six feet], without growth hormone you'd be about 122 cm [four feet], and with excess growth hormone you'd be over 213 cm, approaching 244 cm [over seven feet, approaching eight]. So it's plus or minus. **I know of no other single factor that has as much as a 30% effect on growth. But that also means other things control 70% of your growth potential**: proper nutrition, vitamins, exercise, genetics."
+},
+{
+"h": "Major actions of GH: direct and indirect (slide 10)",
+"t": "On metabolism, at the end of the day **it increases lean body mass.** Growth hormone has two kinds of action. **In the liver it causes secretion of IGF-1, and those are the indirect effects.** IGF-1 then acts on cartilage and bone and is required for normal stature, and **IGF-1 has a huge effect in muscle cells**, probably anabolic, increasing amino acid uptake and growth. These are indirect because it is really the IGF-1 doing it. **On the other hand there are direct effects of growth hormone on adipose tissue**, acting on hormone-sensitive lipase, and in many tissues, particularly skeletal muscle, **it decreases glucose uptake, mostly by interacting with insulin. These are direct: there are growth hormone receptors on these tissues.**"
+},
+{
+"h": "Physiological effects of GH on stature (slide 11)",
+"t": "Growth hormone acts on the liver to produce IGF-1, and some of that IGF-1 could go to bone; we couldn't tell the difference. **But even more important is the release of IGF-1 directly within the bone.** **We need thyroid hormone to sustain growth.** **The growth hormone effects seem to be largely mediated by the somatomedins; somatomedin C is exactly the same thing as IGF-1.**"
+},
+{
+"h": "Physiological effects of GH on stature (slide 11)",
+"t": "The idea is that **growth hormone itself may act on the bone progenitor cells** to produce the precursors for osteoblasts and osteoclasts, and **once they're in place, they're activated by IGF-1.** The data for that: **if you're growth hormone deficient and I give you back IGF-1, you still don't grow normally. If you're IGF-1 deficient and have growth hormone, you don't grow normally. You need both normal growth hormone and normal IGF-1 to get normal growth.**"
+},
+{
+"h": "Disorders of stature (slide 12)",
+"t": "**Adult stature requires growth hormone.** If it's absent, you get **pituitary dwarfism, a childhood lack of growth hormone.** It's usually detected after about age 7 to 9. **It's often associated with other pituitary losses**, a generalized pituitary dysfunction. **Pure growth hormone loss does not prevent normal reproduction.** They're just small people; as far as I know they're fine otherwise. They do have a slight exercise intolerance, but it's not a huge effect. [The slide gives 3-4 feet, about 91-122 cm.]"
+},
+{
+"h": "Disorders of stature (slide 12)",
+"t": "**Laron dwarfism is not a problem with growth hormone but with responding to it: a growth hormone receptor issue.**"
+},
+{
+"h": "Disorders of stature (slide 12)",
+"t": "**Gigantism is overproduction in childhood**, when the epiphyseal plates are really stimulated, and people can be well over 213 cm [seven feet], an extra 61 cm [two feet], about 244 cm [eight feet] in stature. Not every very tall person has excess growth hormone; André the Giant probably didn't, and some really tall basketball players don't necessarily have elevated growth hormone either. So it's a factor, but apparently not the only one."
+},
+{
+"h": "Disorders of stature (slide 12)",
+"t": "**Acromegaly is excess growth hormone after the epiphyseal plates have closed.** You don't get much more stature, but the bones are still stimulated, so **the bones become very thick, particularly in the face, and the skin changes**: very big, thick jaws. **So gigantism occurs during or before the pubertal growth spurt, and acromegaly when growth hormone is elevated after the growth spurt and puberty have ended.**"
+},
+{
+"h": "Genetic potential and predicted height (slide 13)",
+"t": "**You do have a genetic potential, and growth hormone really is a facilitator.** You can predict height: **take the average of the mother's and father's heights and add about 6.5 cm for boys or subtract about 6.5 cm for girls** [the lecturer said add or subtract five inches from the average. The slide's formula adds the 5 inches (13 cm) before halving, so it is the average plus or minus about 6.5 cm: (father + mother + 13) / 2 for a boy and (father − 13 + mother) / 2 for a girl, in cm]. So males are taller on average, and there's a real genetic component. **Growth hormone itself controls that plus or minus 30%.**"
+},
+{
+"h": "Metabolic actions of GH: fed vs fasting (slides 14-15)",
+"t": "**The metabolic actions of growth hormone are different in the fed state and in the fasting state.** **In the fed state, growth hormone acting through the liver and IGF-1 is largely anabolic.** It may not be growth in stature, but it's anabolic. This is when you have excess calories available."
+},
+{
+"h": "Metabolic actions of GH: fed vs fasting (slides 14-15)",
+"t": "**The fasting state is in general a catabolic state**, breaking things down. **Now high growth hormone actually leads to decreased IGF-1.** That confused me for years. It's really the state of the body: during fasting the big need is to release things from storage to meet metabolic demands, so IGF-1 goes down. **So growth hormone and IGF-1 don't simply move together. Raising growth hormone doesn't always increase IGF-1; it depends on whether you're fed or fasting.** People say that **in fasting, survival overrides growth.** In modern society, your concern is a skimpy breakfast, not four days without food, but a cave dweller might only eat every four or five days. When calories were around you wanted to scarf them up and store them away, and that's where these hormone roles developed evolutionarily."
+},
+{
+"h": "Metabolic actions of GH: fed vs fasting (slides 14-15)",
+"t": "In the figure, growth hormone acts on liver, muscle and adipose tissue. **The bottom line: in adipose tissue it decreases adiposity, and in muscle it increases anabolic actions. Put those together and you get an increase in lean body mass**: less fat, more muscle. A lot of the intermediate steps are mediated by IGF-1, which stimulates protein synthesis and amino acid uptake; these are the anabolic effects."
+},
+{
+"h": "Other actions of IGF-1 (slide 16)",
+"t": "We've focused on growth hormone acting through the liver and IGF-1, but **a lot of the growth-promoting effects are IGF-1 going out and acting on peripheral tissues, the so-called indirect effects.** Because of this, growth hormone looks a lot like the other pituitary hormones: **you can view the liver as an endocrine gland producing IGF-1.** And it really should be on the slide: **IGF-1 also serves as the major feedback regulator. IGF-1 has about a 20-hour half-life**, so it reflects the releases of growth hormone over time."
+},
+{
+"h": "GH, insulin and IGF-1 are linked (slide 17)",
+"t": "This figure shows the difference between protein intake in the fed state and the fasting state. **When you're fasting there's a fall in IGF-1, and you get increased calorie mobilization to meet the demands of fasting. With excess calories, IGF-1 goes up and leads to retention, the anabolic state.** **So the metabolic actions of growth hormone involve an interaction between insulin and IGF-1.** We haven't done insulin yet, but **insulin really promotes the anabolic side**: it puts glucose into storage."
+},
+{
+"h": "Prolactin objectives (slide 18)",
+"t": "[After a short break.] A quick note for anyone looking at the posted slides: the prolactin ones aren't there. I'll upload them, probably as a separate file for anybody who took notes on the other one. The prolactin material is in the handout notes."
+},
+{
+"h": "Prolactin objectives (slide 18)",
+"t": "This will go fairly quickly. We'll explain the role of hormones in mammary development during puberty. The biggest part of this comes in the separate pregnancy lecture with Dr. Wong, so I'm going through it relatively quickly. We'll look at the basis for the inhibition of milk secretion during pregnancy, the neuroendocrine regulation of milk secretion, and the basis of breast development during pregnancy."
+},
+{
+"h": "Prolactin: actions (slide 19)",
+"t": "**Prolactin falls into the growth and development category: it's needed for normal development of the mammary gland.** Even after a female goes through puberty, **the mammary gland is not fully developed; it is not capable of producing complete milk.** During puberty it grows, a trophic action largely associated with increased estrogen. **The very high estrogen levels of pregnancy do the final growth.** Even then it's still not completely mature: **it requires the rapid withdrawal of the sex steroids to actually get normal milk production.**"
+},
+{
+"h": "Prolactin: actions (slide 19)",
+"t": "**It also has a metabolic action: it stimulates synthesis of the products in milk.** And it plays a major role in pregnancy and postpartum lactation. **Prolactin is found in both males and females.** Its role in males isn't clear, although **high prolactin exposure promotes growth of the mammary gland in males, called gynecomastia.**"
+},
+{
+"h": "The lactotrope: the only pituitary hormone under tonic inhibition (slide 20)",
+"t": "**Lactotropes are the cells in the anterior pituitary that secrete prolactin. Prolactin is not part of any endocrine axis. It's an open-loop system: prolactin is released but has no effect to change the stimulus, so there's no direct negative feedback.**"
+},
+{
+"h": "The lactotrope: the only pituitary hormone under tonic inhibition (slide 20)",
+"t": "**Normally it's under inhibitory influence from the hypothalamus. It's the only pituitary hormone dominated by tonic inhibition**, and you know physiologists like to ask about the exception. For all the other hormones, if you sever the connection between the hypothalamus and the pituitary, the levels fall: growth hormone, ACTH, TSH, LH, FSH. That's called **panhypopituitarism** (pan meaning all). **Except prolactin: if you sever that connection, prolactin levels actually increase.** That's taken as evidence that **the tonic control of prolactin is inhibitory.** So control of prolactin involves a neuroendocrine feedback loop, but not those axis controls."
+},
+{
+"h": "Lactation: development of the breast (slide 21)",
+"t": "**During pregnancy, final maturation of the breast occurs with exposure to prolactin, growth hormone, hCS (chorionic somatomammotropin; you'll hear about it) and the sex steroids.** It takes a lot of hormones to do the final growth of the breast tissue."
+},
+{
+"h": "Lactation: development of the breast (slide 21)",
+"t": "**Immediately after pregnancy, the initiation of lactation requires rapid removal of the sex steroids.** That happens because **delivery of the placenta takes away the main site of sex steroid production during pregnancy.** There are also elevated prolactin levels: **during pregnancy prolactin can be 20-fold normal.** **Once lactation is established, you still need prolactin release with nursing, but the basal level no longer needs to be elevated. So initiation and maintenance of lactation seem to be different processes.**"
+},
+{
+"h": "Lactation: development of the breast (slide 21)",
+"t": "**The major hormones in lactation are oxytocin and prolactin. Oxytocin causes milk already produced and stored in the breast to be ejected to the nipple; prolactin stimulates the synthesis and secretion of milk into the storage sites.** They're coordinated. **Prolactin released during nursing is really preparing for the next bout of nursing**, stimulating milk production and storage for next time."
+},
+{
+"h": "The alveolus (slide 22)",
+"t": "This is the alveolus of the breast. The best I can describe it, it's like a bunch of grapes: alveoli on the ends of stems in a branching pattern, connected to the surface through the lactiferous ducts, about 20 of which arrive at each nipple. **There are two cell types. The inner epithelial cells are secretory cells: this is where prolactin acts. They synthesize milk and secrete it into the lumen. Surrounding the outside are the myoepithelial cells** (myo meaning muscle-like contraction), **the targets for oxytocin.** You secrete and store milk in the lumen; **oxytocin makes the myoepithelial cells contract, raising pressure in the lumen, and that pressure gradient causes milk letdown**, milk flowing to the outside."
+},
+{
+"h": "Breast development (slide 23)",
+"t": "During pregnancy we get breast development, and two things have to develop: the alveoli and the supporting structures like the lactiferous ducts, and they're under somewhat different control. **Estrogen seems to have a primary effect to develop the ducts**, the connection between the alveoli and the outside. **Progesterone seems to be more involved with the alveolus itself.** **Prolactin is really setting up the machinery for lactation.** So it's a series of hormones acting."
+},
+{
+"h": "Breast development (slide 23)",
+"t": "**The last stages of epithelial cell arrangement, with the basement membrane, occur at the end of pregnancy.** Right after birth the breast produces **colostrum**, for about a week. It goes from colostrum to a **transitional milk**, and it takes about two weeks before it's producing **mature milk**. **During that early phase the tight junctions in the breast have not yet formed, and that's positive for the neonate: the mother can transfer immunoglobulins into the milk during those first couple of weeks**, giving the newborn added protection. Later the tight junctions form and that stops. How does it get past the stomach? **In the newborn the stomach is also not fully mature, so it isn't producing acid at the same level.** So nursing has real benefits right after delivery."
+},
+{
+"h": "Initiation of lactation (slide 24)",
+"t": "In the figure, early on (the green trace), **a bout of nursing gives a big release of prolactin. After a couple of months, the same bout of nursing gives a much smaller release.** Once lactation is initiated, that smaller release is sufficient to maintain it, **but you need the high release early on to initiate lactation.** **Notice that the basal levels are elevated along with the pulsatile release, and that seems required for normal initiation.**"
+},
+{
+"h": "Maintenance of lactation (slide 25)",
+"t": "**In the maintenance phase, milk production in the mature gland depends on continued stimulation by prolactin. You still need prolactin, but not as much released, and you don't need the elevated basal level.** [The slide adds that lactation also requires glucocorticoids and insulin, that high estrogen and progesterone inhibit lactation by interfering with prolactin, and that milk comes in stages: colostrum for the first 4-5 days, transitional milk at 5-10 days, mature milk by 14 days.]"
+},
+{
+"h": "Control of PRL secretion: the suckling reflex (slide 26)",
+"t": "This is the control loop. **Mechanical stimulation of the breast activates mechanoreceptors, which signal through the spinal cord up to the hypothalamus, and in the hypothalamus prolactin-inhibiting hormone is decreased.** It used to be called prolactin-inhibiting factor; same thing. **We now know that at least one of these is dopamine. So by reducing the inhibitor we get stimulation: withdrawing the inhibitory factor allows the pituitary to increase prolactin secretion**, which acts on the mammary gland. **Estrogen stimulates and increases these effects; the high estrogen of pregnancy greatly stimulates prolactin release.**"
+},
+{
+"h": "Control of PRL secretion: positive feedback and open loop (slide 27)",
+"t": "In words: **the normal state is tonic inhibition from the hypothalamus to the pituitary, dominated by the inhibitory hormone. To stimulate prolactin we need to remove that.**"
+},
+{
+"h": "Control of PRL secretion: positive feedback and open loop (slide 27)",
+"t": "Don't forget that **TRH also increases prolactin.** But as far as I'm aware, **you do not see a rise in TRH with nursing.** If you inject TRH you get an increase in prolactin, but I'm not sure that's part of the physiological loop. **With nursing, you get inhibition of the inhibitory factor; that's the main controller.** [The slide adds that TRH is important clinically as a test of pituitary function, that there is no feedback control by products (open loop) though there may be some short-loop feedback on the hypothalamus, and that secretion continues throughout life in males as well as females.]"
+},
+{
+"h": "Prolactin in pregnancy and lactation (slide 28)",
+"t": "**Estradiol increases prolactin, particularly in pregnancy.** Most of that estrogen in pregnancy comes from the **placenta**, which is like a factory for hormone production; you'll hear about it in the pregnancy lecture."
+},
+{
+"h": "Prolactin in pregnancy and lactation (slide 28)",
+"t": "But interestingly, **the sex steroids (progesterone and estrogen) have other effects on the mammary gland: they prevent the metabolic action of prolactin. So during pregnancy, when estrogen and progesterone are very high, we do not get milk synthesis, but we do get the trophic actions.** Kind of a perfect system: **why make milk, which is metabolically expensive, if there's no neonate to drink it?** So at delivery the breast is developed and capable of making milk, but it hasn't been wasting it all along."
+},
+{
+"h": "Prolactin in pregnancy and lactation (slide 28)",
+"t": "**It's not just prolactin.** Prolactin seems to be the dominant regulator (the darker line in the figure), **but normal development of the breast also requires insulin, cortisol and thyroid hormone.** [The slide also notes progestin-only birth control during lactation, to avoid the low milk volume seen with estrogen pills.]"
+},
+{
+"h": "Prolactin actions and pathology (slides 29-30)",
+"t": "The sensory input is normally suckling, acting on the hypothalamus to remove the action of dopamine; that's the main one. Could TRH be involved? It could be, but I don't think there's much evidence for it being part of the normal loop. Part of the problem is that nobody would let me sample the connection between their hypothalamus and pituitary during nursing. **Physiologically, it's inhibition of dopamine secretion that results in prolactin release.**"
+},
+{
+"h": "Prolactin actions and pathology (slides 29-30)",
+"t": "**Dopamine antagonists block dopamine's action and can stimulate prolactin release. Dopamine agonists, like bromocriptine, inhibit the pituitary's prolactin release.** [The lecturer was unsure what dopamine agonists are usually given for; this is left out.]"
+},
+{
+"h": "Prolactin actions and pathology (slides 29-30)",
+"t": "We've talked about prolactin's actions to mature and develop the breast. **After delivery, prolactin stimulates milk production: both the synthesis of the constituents of milk and their secretion into the alveolar lumen.** That supports lactation."
+},
+{
+"h": "Prolactin actions and pathology (slides 29-30)",
+"t": "**With excess prolactin in males, you get the stimulatory effect on breast growth but not real milk production**, which is part of the evidence that complete milk needs a whole slew of hormones. The breast may produce something that looks almost like colostrum, but it isn't complete milk. [The lecturer used \"galactorrhea\" here; the slide lists gynecomastia, breast development in males.] That would be a pathological response to a **prolactinoma**. **Prolactinomas are the most prevalent adenoma in the pituitary: there are more tumors of prolactin-secreting cells than of all the other cell types added together.**"
+},
+{
+"h": "Prolactin actions and pathology (slides 29-30)",
+"t": "The other action of prolactin is shown here: **prolactin inhibits gonadotropin-releasing hormone (GnRH).** You'll hear about GnRH in the reproduction lecture; it's the hypothalamic hormone that controls pituitary secretion of FSH and LH, which are required for normal reproductive function. **So prolactin inhibits the normal reproductive cycle and can cause amenorrhea. With a prolactin-secreting tumor, one of the first symptoms often reported in females is loss of the normal menstrual cycle. Males tend to notice the breast development**, because any breast development in a male is immediately obvious as abnormal. **This inhibition of GnRH leads to anovulatory infertility in females, so in infertile females one of the first things they check for is high prolactin.**"
+},
+{
+"h": "Prolactin actions and pathology (slides 29-30)",
+"t": "**The delay in menstrual cycling during breastfeeding makes sense physiologically: you don't want a second pregnancy until you begin to wean from the first.** Breastfeeding is metabolically demanding on the mother. In Western society, exclusive breastfeeding is fairly rare (babies often get bottles with juice and so on), so this isn't complete, and it isn't surprising to have a second pregnancy before weaning. **Prolactin may act at the level of the hypothalamus, giving decreased LH, and it's the LH surge that is lost.**"
+},
+{
+"h": "Prolactin actions and pathology (slides 29-30)",
+"t": "Told you we'd finish early."
+}
+]
+}

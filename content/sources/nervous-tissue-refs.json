@@ -1,0 +1,1111 @@
+{
+"hist_nt1_01": {
+"s": [
+3,
+9,
+19
+],
+"p": [
+2,
+29,
+25,
+66
+],
+"q": [
+"The **CNS** is the **brain and the spinal cord**.",
+"The **retina** also belongs to the CNS.",
+"**White matter** is the **fibers covered with myelin**."
+]
+},
+"hist_nt1_02": {
+"s": [
+16
+],
+"p": [
+51,
+49,
+52
+],
+"q": [
+"Only **neurons** contain Nissl substance.",
+"If you use the Nissl stain anywhere else in the body, the cells will not stain.",
+"So with this stain you nicely see the soma and dendrites, but the axon is missing."
+]
+},
+"hist_nt1_03": {
+"s": [
+11
+],
+"p": [
+34
+],
+"q": [
+"Many neurons clustered in one structure form a nucleus.",
+"Here's another cluster, the **substantia nigra**.",
+"It's a structure responsible for movement, and when those clustered neurons degenerate and disappear, the person has Parkinson's."
+]
+},
+"hist_nt1_04": {
+"s": [
+23,
+6,
+25
+],
+"p": [
+14,
+84,
+13,
+15
+],
+"q": [
+"**Astrocytes** are the **most numerous** cells in the CNS, with a supportive function.",
+"Astrocytes help **clear the neurotransmitter**.",
+"Support the neurons: clean up and transport neurotransmitter, and have metabolic functions.",
+"**Satellite cells** in the PNS have similar supportive functions."
+]
+},
+"hist_nt1_05": {
+"s": [
+30,
+32,
+31
+],
+"p": [
+105,
+106,
+109,
+115
+],
+"q": [
+"There is no little action potential; it is always the same.",
+"It propagates in one direction, as we learned with the neuron doctrine.",
+"When the signal is strong enough, **sodium channels open**, Na+ comes into the cell, and the cell goes more positive."
+]
+},
+"hist_nt1_06": {
+"s": [
+5
+],
+"p": [
+10,
+9,
+11
+],
+"q": [
+"Fibers with the **same function** are wrapped together by the perineurium into a unit, separated from fibers with other functions.",
+"**Endoneurium**: wraps each individual **nerve fiber**, the axon of a neuron.",
+"**Epineurium**: the outer layer of the whole cable."
+]
+},
+"hist_nt1_07": {
+"s": [
+17,
+18,
+13
+],
+"p": [
+42,
+58,
+54,
+56
+],
+"q": [
+"It is not a protrusion of the cell body; it is attached to it.",
+"If the nerve is damaged, it regrows from that place.",
+"It belongs to the cell body, but it is already **very poor in organelles**, getting ready for the axon, which really has no organelles.",
+"Most neurons have myelin because you want to transfer the signal very quickly.",
+"A neuron in your cortex can send one wire all the way down to the spinal cord."
+]
+},
+"hist_nt1_08": {
+"s": [
+27,
+26,
+29
+],
+"p": [
+97,
+93,
+102,
+100
+],
+"q": [
+"These are the **most common synapses in the CNS**.",
+"The postsynaptic membrane has **receptors specific** for that neurotransmitter. Binding activates **channels**, which differ depending on whether you want to excite or inhibit the cell.",
+"It has the **vesicles** storing **neurotransmitter**, the chemical substance that carries the signal further.",
+"The signal is **very fast**, but it is **lost (diminishes)**, because it is not as strong as with a chemical synapse."
+]
+},
+"hist_nt1_09": {
+"s": [
+21
+],
+"p": [
+76,
+72,
+73
+],
+"q": [
+"If a person is bitten by an animal with rabies, the virus travels by axonal transport from the bite site **to the cell body** (retrograde) and destroys the cell body.",
+"The axon cannot get rid of its own debris and used material, so any trash from the axon is transported to the cell body, which takes care of it.",
+"Proteins that nourish the axon are made in the cell body and carried out to the axon by a different motor protein."
+]
+},
+"hist_nt1_10": {
+"s": [
+20,
+25
+],
+"p": [
+70,
+68,
+67
+],
+"q": [
+"In the peripheral nervous system, each myelinated segment has its **own Schwann cell**.",
+"The other Schwann cells cover the next part of the myelin, and the next, and the next.",
+"Both are glial (supporting) cells."
+]
+},
+"hist_nt1_11": {
+"s": [
+12
+],
+"p": [
+36
+],
+"q": [
+"He used a special stain called **Golgi staining**, after another scientist who came up with **staining with silver**.",
+"Silver makes neurons appear dark brown to black.",
+"The interesting thing is that it **stains neurons randomly**, not all of them."
+]
+},
+"hist_nt1_12": {
+"s": [
+4
+],
+"p": [
+5,
+6,
+7,
+4
+],
+"q": [
+"**Dura mater**: the outermost layer, really, really durable.",
+"between them are **channels that drain venous blood**. They work like veins but aren't real veins with walls",
+"**Arachnoid mater**: a very thin layer whose cells are joined by **tight junctions**. That prevents the **cerebrospinal fluid (CSF)** circulating below it from escaping where it shouldn't.",
+"**Pia mater**: the layer that **can't be detached from the brain**; it sits right on the brain and spinal cord. It keeps the brain tissue from soaking in the CSF and dissolving, keeps the brain in shape, and gives the spinal cord the stiffness it needs. It's also **vascular**."
+]
+},
+"hist_nt1_13": {
+"s": [
+17
+],
+"p": [
+54
+],
+"q": [
+"Where the axon attaches. It belongs to the cell body, but it is already **very poor in organelles**, getting ready for the axon, which really has no organelles."
+]
+},
+"hist_nt1_14": {
+"s": [
+28,
+27
+],
+"p": [
+98,
+97
+],
+"q": [
+"The postsynaptic membrane has **receptors specific** for that neurotransmitter.",
+"Binding activates **channels**, which differ depending on whether you want to excite or inhibit the cell."
+]
+},
+"hist_nt1_15": {
+"s": [
+22
+],
+"p": [
+80,
+81
+],
+"q": [
+"For the trigeminal example, the cell body sits in the **ganglion**.",
+"One side gets information from the sensory system and passes it through the axon to the next neuron."
+]
+},
+"hist_nt1_16": {
+"s": [
+24,
+6
+],
+"p": [
+18,
+87,
+13
+],
+"q": [
+"The CNS has cavities inside it, the **ventricles**, where **CSF** circulates and cushions the brain and spinal cord.",
+"Ependymal cells **produce the CSF**.",
+"The PNS doesn't need them.",
+"Inside the ventricles; they produce **cerebrospinal fluid**."
+]
+},
+"hist_nt1_17": {
+"s": [
+33,
+19
+],
+"p": [
+117,
+62,
+66
+],
+"q": [
+"The signal starts in the initial segment and then **jumps** from node to node instead of propagating through the whole nerve, so propagation is much faster.",
+"Some nerves have no myelin, and they transmit information slowly."
+]
+},
+"hist_nt1_18": {
+"s": [
+10
+],
+"p": [
+32
+],
+"q": [
+"The cerebellum is phylogenetically old, so it has fewer layers: **3 layers** in older structures like the cerebellum, and **6 layers in the neocortex** (\"new cortex\"), which is most of the brain."
+]
+},
+"hist_nt1_19": {
+"s": [
+14,
+13,
+15
+],
+"p": [
+41,
+46,
+47,
+45
+],
+"q": [
+"These are protrusions out of the cell body.",
+"Because the dendrites are protrusions of the soma, they contain **similar organelles**, except the nucleus and nucleolus: mitochondria, endoplasmic reticulum, microfilaments and so on.",
+"Since the dendrites are mostly the receivers of information from other neurons, they need more surface area. That is done by **spines**, the little things on the dendrites.",
+"Depending on how much information the cell should receive, spines can **disappear or reappear**."
+]
+},
+"hist_nt1_20": {
+"s": [
+32
+],
+"p": [
+111,
+109,
+110
+],
+"q": [
+"Potassium channels **close more slowly** than sodium channels, so too much K+ leaves and the cell overshoots into hyperpolarization.",
+"When the signal is strong enough, **sodium channels open**, Na+ comes into the cell, and the cell goes more positive.",
+"When it gets too positive, the sodium channels close and **potassium channels open**. K+ goes out, and the cell loses its positive charge."
+]
+},
+"hist_nt1_21": {
+"s": [
+6,
+25
+],
+"p": [
+15,
+13,
+90
+],
+"q": [
+"**Satellite cells** in the PNS have similar supportive functions. Not much difference; just the name."
+]
+},
+"hist_nt1_22": {
+"s": [
+7
+],
+"p": [
+21,
+22,
+23,
+24
+],
+"q": [
+"The fundamental functional unit of the nervous system is the **neuron**, the excitable cell that sends signals and communicates electrically.",
+"Neurons communicate with each other at **synapses**, the places where they touch.",
+"A neuron doesn't communicate with a random neuron; which neurons connect is predetermined.",
+"Signals go in **one direction**."
+]
+},
+"hist_nt1_23": {
+"s": [
+34
+],
+"p": [
+119,
+120
+],
+"q": [
+"If you sever a nerve, the part that is cut off and disconnected from the cell body **degenerates**, but the part still connected to the cell body **regrows and regenerates**.",
+"Slide 34 defines **Wallerian degeneration** as **anterograde degeneration** (the distal segment degenerates)"
+]
+},
+"hist_nt1_24": {
+"s": [
+29
+],
+"p": [
+102,
+100
+],
+"q": [
+"Mostly it is important for **synchronization**: when hypothalamic cells want to release their hormones together, they use electrical synapses.",
+"The signal is **very fast**, but it is **lost (diminishes)**, because it is not as strong as with a chemical synapse.",
+"They are usually in cells that produce hormones, for example in the **hypothalamus**."
+]
+},
+"hist_nt1_25": {
+"s": [
+24,
+6
+],
+"p": [
+19,
+88,
+89
+],
+"q": [
+"In the embryo, neurons are born in certain places and **migrate** to their final destination: some to the cortex, some to the hippocampus. Radial glia direct where they climb and end up.",
+"Normally they're not reactivated, but after brain injury, or for reasons we don't know, they can be, and because it's a developmental tissue it can grow without control and become a **source of brain cancer**.",
+"slide 24 adds that radial glia are **progenitor cells** that go dormant after development and can give rise to **glioblastoma, oligodendroglioma and ependymoma**"
+]
+},
+"hist_nt2_01": {
+"s": [
+3,
+9
+],
+"p": [
+3,
+2,
+28
+],
+"q": [
+"The **PNS** is **everything outside the CNS**.",
+"It has a **somatic** part, which receives sensory input from the surrounding world, and an **autonomic** part, the motor part: your body's unconscious response to signals from outside.",
+"The **CNS** is the **brain and the spinal cord**. Everything in the skull is brain: the **cerebrum** (the big brain) and the **cerebellum** (the small brain at the back). The **retina** also belongs to the CNS.",
+"In the **PNS**, cell bodies sit in a **ganglion**, and the fibers going out form the **nerve**."
+]
+},
+"hist_nt2_02": {
+"s": [
+14
+],
+"p": [
+47
+],
+"q": [
+"Since the dendrites are mostly the receivers of information from other neurons, they need more surface area. That is done by **spines**, the little things on the dendrites.",
+"Depending on how much information the cell should receive, spines can **disappear or reappear**."
+]
+},
+"hist_nt2_03": {
+"s": [
+4
+],
+"p": [
+6,
+5,
+7
+],
+"q": [
+"**Arachnoid mater**: a very thin layer whose cells are joined by **tight junctions**. That prevents the **cerebrospinal fluid (CSF)** circulating below it from escaping where it shouldn't.",
+"**Dura mater**: the outermost layer, really, really durable.",
+"**Pia mater**: the layer that **can't be detached from the brain**; it sits right on the brain and spinal cord."
+]
+},
+"hist_nt2_04": {
+"s": [
+23,
+6
+],
+"p": [
+85,
+16
+],
+"q": [
+"The immune cells. They usually do not produce tumors; they fight tumors.",
+"First you produce **pro-inflammatory cytokines** to respond, and then **anti-inflammatory** signals must stop that production.",
+"**Microglia** are the immune cells of the CNS. They sense problems like an injury or infection in the brain."
+]
+},
+"hist_nt2_05": {
+"s": [
+28
+],
+"p": [
+98,
+99
+],
+"q": [
+"excitatory receptors let **Na+ and Ca2+ in**; inhibitory receptors let **Cl- in or K+ out**"
+]
+},
+"hist_nt2_06": {
+"s": [
+32
+],
+"p": [
+109,
+110,
+111,
+113
+],
+"q": [
+"When the signal is strong enough, **sodium channels open**, Na+ comes into the cell, and the cell goes more positive.",
+"When it gets too positive, the sodium channels close and **potassium channels open**. K+ goes out, and the cell loses its positive charge.",
+"Potassium channels **close more slowly** than sodium channels, so too much K+ leaves and the cell overshoots into hyperpolarization. At that moment the cell **cannot receive any electrical signal**.",
+"Slide 32 says the resting potential is restored by the **Na/K-ATPase pump**"
+]
+},
+"hist_nt2_07": {
+"s": [
+12
+],
+"p": [
+36
+],
+"q": [
+"He used a special stain called **Golgi staining**, after another scientist who came up with **staining with silver**. Silver makes neurons appear dark brown to black.",
+"The interesting thing is that it **stains neurons randomly**, not all of them.",
+"But that helped Cajal draw: in his silver-stained slices he could see what a single neuron looks like, a cell body with processes on both sides.",
+"If every neuron were stained, they'd be packed and overlapping and he couldn't have made such nice drawings."
+]
+},
+"hist_nt2_08": {
+"s": [
+16
+],
+"p": [
+51,
+49,
+45
+],
+"q": [
+"This part of the cell can also be stained by **Nissl stain**, which stains the **Nissl substance**. Only **neurons** contain Nissl substance.",
+"There is **one single nucleus** somewhere in the middle of the cell with **one nucleolus** next to it."
+]
+},
+"hist_nt2_09": {
+"s": [
+34,
+17
+],
+"p": [
+119,
+118,
+58
+],
+"q": [
+"If you sever a nerve, the part that is cut off and disconnected from the cell body **degenerates**, but the part still connected to the cell body **regrows and regenerates**.",
+"As we discussed, in the **CNS** it is very hard to regenerate anything, because the axons do not regrow at the end. In the **PNS** regeneration is possible.",
+"At the end of a peripheral nerve. If the nerve is damaged, it regrows from that place."
+]
+},
+"hist_nt2_10": {
+"s": [
+29
+],
+"p": [
+101,
+102,
+100,
+103
+],
+"q": [
+"The cells sit right next to each other with **no real synaptic cleft**. The presynaptic and postsynaptic sides each have **half of a channel**.",
+"When you want to transfer the signal, the channels move to each other and **align**, so ions or ATP can pass through.",
+"The signal is **very fast**, but it is **lost (diminishes)**, because it is not as strong as with a chemical synapse. Mostly it is important for **synchronization**: when hypothalamic cells want to release their hormones together, they use electrical synapses.",
+"Slide 29 says **gap (tight) junctions**; these are gap junctions."
+]
+},
+"hist_nt2_11": {
+"s": [
+5
+],
+"p": [
+9
+],
+"q": [
+"**Endoneurium**: wraps each individual **nerve fiber**, the axon of a neuron.",
+"**Endo means inside**, the innermost layer."
+]
+},
+"hist_nt2_12": {
+"s": [
+10,
+24
+],
+"p": [
+31,
+19
+],
+"q": [
+"Remember that neurons migrate along radial glia to end up in the right place. If that goes wrong, neurons end up in the wrong layer, say neurons meant for layer 2 end up in layer 6, and cluster there.",
+"Those neurons are badly dysfunctional and make wrong connections, causing deficits and conditions like **epilepsy**.",
+"Radial glia direct where they climb and end up."
+]
+},
+"hist_nt2_13": {
+"s": [
+17,
+16
+],
+"p": [
+54,
+55,
+57,
+58
+],
+"q": [
+"Where the axon attaches. It belongs to the cell body, but it is already **very poor in organelles**, getting ready for the axon, which really has no organelles.",
+"Important, because **this is where the electrical signal starts** before it is transmitted.",
+"The end of the axon. **You should know this**, because it communicates with the next neuron. It commonly contains **vesicles with neurotransmitter**.",
+"At the end of a peripheral nerve. If the nerve is damaged, it regrows from that place. This is **not present in the central nervous system**, which cannot regenerate; a damaged CNS axon stays damaged and never regrows."
+]
+},
+"hist_nt2_14": {
+"s": [
+21
+],
+"p": [
+77,
+78
+],
+"q": [
+"The person had chickenpox earlier, and the virus stays in the body of the neuron. When the person is stressed, the virus wakes up and travels **from the cell body to the nerve ending** (anterograde) and shows up as bumps on the skin."
+]
+},
+"hist_nt2_15": {
+"s": [
+19,
+8,
+33
+],
+"p": [
+25,
+62,
+66,
+17
+],
+"q": [
+"Myelin is basically fat, and fat is white, like lard.",
+"Myelin has interruptions called the **nodes of Ranvier**, which are the electrically sensitive parts of the axon.",
+"The signal starts in the initial segment and then **jumps** from node to node instead of propagating through the whole nerve, so propagation is much faster.",
+"So most signaling fibers are covered with **myelin**, an electrically inactive covering, and the signal jumps between the spots that aren't covered."
+]
+},
+"hist_nt2_16": {
+"s": [
+22
+],
+"p": [
+80
+]
+},
+"hist_nt2_17": {
+"s": [
+20
+],
+"p": [
+68,
+69,
+70
+],
+"q": [
+"Each oligodendrocyte is responsible for many myelin segments, on different axons and on different parts of the same axon. So if one oligodendrocyte dies, a lot of neurons have a problem.",
+"In the peripheral nervous system, each myelinated segment has its **own Schwann cell**. If one Schwann cell dies, who cares?"
+]
+},
+"hist_nt2_18": {
+"s": [
+9,
+8
+],
+"p": [
+25,
+29,
+28,
+27
+],
+"q": [
+"**Gray matter** is the **cell bodies**, which aren't covered with myelin.",
+"In the **PNS**, cell bodies sit in a **ganglion**, and the fibers going out form the **nerve**.",
+"In the **spinal cord** it's exactly upside down: **white matter outside, gray matter inside**."
+]
+},
+"hist_nt2_19": {
+"s": [
+31
+],
+"p": [
+115,
+116
+],
+"q": [
+"Slide 31 says the PNS sensory AP is generated at the **axonal terminal segment**."
+]
+},
+"hist_nt2_20": {
+"s": [
+20
+],
+"p": [
+68,
+69
+],
+"q": [
+"Each oligodendrocyte is responsible for many myelin segments, on different axons and on different parts of the same axon."
+]
+},
+"hist_nt2_21": {
+"s": [
+25,
+6
+],
+"p": [
+15,
+90,
+13
+],
+"q": [
+"**Satellite cells** in the PNS have similar supportive functions."
+]
+},
+"hist_nt2_22": {
+"s": [
+21
+],
+"p": [
+76,
+72
+],
+"q": [
+"If a person is bitten by an animal with rabies, the virus travels by axonal transport from the bite site **to the cell body** (retrograde) and destroys the cell body.",
+"The axon cannot get rid of its own debris and used material, so any trash from the axon is transported to the cell body, which takes care of it."
+]
+},
+"hist_nt2_23": {
+"s": [
+10
+],
+"p": [
+32
+],
+"q": [
+"The cerebellum is phylogenetically old, so it has fewer layers: **3 layers** in older structures like the cerebellum, and **6 layers in the neocortex** (\"new cortex\"), which is most of the brain."
+]
+},
+"hist_nt2_24": {
+"s": [
+23,
+6
+],
+"p": [
+14,
+84,
+13
+],
+"q": [
+"**Astrocytes** are the **most numerous** cells in the CNS, with a supportive function.",
+"Astrocytes help **clear the neurotransmitter**.",
+"Support the neurons: clean up and transport neurotransmitter, and have metabolic functions."
+]
+},
+"hist_nt2_25": {
+"s": [
+29
+],
+"p": [
+101,
+102,
+99
+],
+"q": [
+"When you want to transfer the signal, the channels move to each other and **align**, so ions or ATP can pass through.",
+"The cells sit right next to each other with **no real synaptic cleft**.",
+"The signal is **very fast**, but it is **lost (diminishes)**, because it is not as strong as with a chemical synapse.",
+"chemical synapses have **no loss of signal**"
+]
+},
+"hist_nt3_01": {
+"s": [
+5,
+9
+],
+"p": [
+11,
+10,
+9,
+28
+],
+"q": [
+"**Epineurium**: the outer layer of the whole cable. **Epi means outside**, the outermost layer of a peripheral nerve.",
+"Fibers with the **same function** are wrapped together by the perineurium into a unit, separated from fibers with other functions.",
+"**Endoneurium**: wraps each individual **nerve fiber**, the axon of a neuron.",
+"In the **PNS**, cell bodies sit in a **ganglion**, and the fibers going out form the **nerve**."
+]
+},
+"hist_nt3_02": {
+"s": [
+24,
+6
+],
+"p": [
+19,
+88,
+89
+],
+"q": [
+"In the embryo, neurons are born in certain places and **migrate** to their final destination: some to the cortex, some to the hippocampus. Radial glia direct where they climb and end up.",
+"Afterward they lose that function but stay around.",
+"Normally they're not reactivated, but after brain injury, or for reasons we don't know, they can be, and because it's a developmental tissue it can grow without control and become a **source of brain cancer**.",
+"slide 24 adds that radial glia are **progenitor cells** that go dormant after development"
+]
+},
+"hist_nt3_03": {
+"s": [
+17,
+31
+],
+"p": [
+55,
+54,
+115
+],
+"q": [
+"Important, because **this is where the electrical signal starts** before it is transmitted.",
+"Where the axon attaches."
+]
+},
+"hist_nt3_04": {
+"s": [
+32
+],
+"p": [
+111
+],
+"q": [
+"Potassium channels **close more slowly** than sodium channels, so too much K+ leaves and the cell overshoots into hyperpolarization.",
+"At that moment the cell **cannot receive any electrical signal**."
+]
+},
+"hist_nt3_05": {
+"s": [
+20
+],
+"p": [
+68,
+69,
+17
+],
+"q": [
+"Each oligodendrocyte is responsible for many myelin segments, on different axons and on different parts of the same axon. So if one oligodendrocyte dies, a lot of neurons have a problem.",
+"Myelin is made by **oligodendrocytes** in the CNS and by **Schwann cells** in the PNS."
+]
+},
+"hist_nt3_06": {
+"s": [
+8,
+9
+],
+"p": [
+25,
+28,
+29
+],
+"q": [
+"**White matter** is the **fibers covered with myelin**. Myelin is basically fat, and fat is white, like lard.",
+"In the **PNS**, cell bodies sit in a **ganglion**, and the fibers going out form the **nerve**."
+]
+},
+"hist_nt3_07": {
+"s": [
+32
+],
+"p": [
+113,
+112
+],
+"q": [
+"Slide 32 says the resting potential is restored by the **Na/K-ATPase pump**",
+"Pumps restore the balance and bring the cell back to rest."
+]
+},
+"hist_nt3_08": {
+"s": [
+14,
+17,
+18
+],
+"p": [
+45,
+41,
+58,
+54
+],
+"q": [
+"The soma is the **metabolic center**.",
+"These are protrusions out of the cell body.",
+"At the end of a peripheral nerve. If the nerve is damaged, it regrows from that place.",
+"It belongs to the cell body, but it is already **very poor in organelles**, getting ready for the axon, which really has no organelles."
+]
+},
+"hist_nt3_09": {
+"s": [],
+"p": [
+61,
+60,
+66
+],
+"q": [
+"A person who has a problem in the **cerebellum**, the little brain, cannot do that. They will be reaching somewhere, the hand will be shaking, and when they finally reach it they won't be able to pick it up, because that structure did not calculate all these things.",
+"Then my brain calculates how far it is from my hand, how heavy it is, and how I should pick it up."
+]
+},
+"hist_nt3_10": {
+"s": [
+21
+],
+"p": [
+71,
+72,
+73,
+76
+],
+"q": [
+"The axon contains **motor proteins** that deliver things along the axon in both directions.",
+"The axon cannot get rid of its own debris and used material, so any trash from the axon is transported to the cell body, which takes care of it.",
+"Proteins that nourish the axon are made in the cell body and carried out to the axon by a different motor protein.",
+"If a person is bitten by an animal with rabies, the virus travels by axonal transport from the bite site **to the cell body** (retrograde) and destroys the cell body."
+]
+},
+"hist_nt3_11": {
+"s": [
+9,
+11
+],
+"p": [
+34,
+29,
+25
+],
+"q": [
+"Many neurons clustered in one structure form a nucleus.",
+"**Gray matter** is the **cell bodies**, which aren't covered with myelin. **White matter** is the **fibers covered with myelin**."
+]
+},
+"hist_nt3_12": {
+"s": [
+29,
+27
+],
+"p": [
+102
+],
+"q": [
+"The signal is **very fast**, but it is **lost (diminishes)**, because it is not as strong as with a chemical synapse."
+]
+},
+"hist_nt3_13": {
+"s": [
+24
+],
+"p": [
+18,
+87,
+89
+],
+"q": [
+"The CNS has cavities inside it, the **ventricles**, where **CSF** circulates and cushions the brain and spinal cord.",
+"Inside the ventricles; they produce **cerebrospinal fluid**.",
+"ependymal cells line the ventricles and central canal and have **cilia**"
+]
+},
+"hist_nt3_14": {
+"s": [
+33,
+19
+],
+"p": [
+117,
+62
+],
+"q": [
+"The signal starts in the initial segment and then **jumps** from node to node instead of propagating through the whole nerve, so propagation is much faster.",
+"Some nerves have no myelin, and they transmit information slowly."
+]
+},
+"hist_nt3_15": {
+"s": [
+19
+],
+"p": [
+66
+]
+},
+"hist_nt3_16": {
+"s": [
+26,
+27
+],
+"p": [
+93,
+94,
+91,
+97
+],
+"q": [
+"The end of the axon of one neuron. It has the **vesicles** storing **neurotransmitter**, the chemical substance that carries the signal further.",
+"The gap between the two cells.",
+"The cell body or dendrites are the receptive, **postsynaptic** part.",
+"Neurotransmitter is released from the presynaptic terminal into the cleft. The postsynaptic membrane has **receptors specific** for that neurotransmitter."
+]
+},
+"hist_nt3_17": {
+"s": [
+16
+],
+"p": [
+49,
+51,
+17
+],
+"q": [
+"Only **neurons** contain Nissl substance.",
+"If you use the Nissl stain anywhere else in the body, the cells will not stain.",
+"Myelin is made by **oligodendrocytes** in the CNS and by **Schwann cells** in the PNS."
+]
+},
+"hist_nt3_18": {
+"s": [
+16
+],
+"p": [
+51,
+52
+],
+"q": [
+"So with this stain you nicely see the soma and dendrites, but the axon is missing."
+]
+},
+"hist_nt3_19": {
+"s": [
+29
+],
+"p": [
+102,
+101,
+100
+],
+"q": [
+"Mostly it is important for **synchronization**: when hypothalamic cells want to release their hormones together, they use electrical synapses.",
+"The signal is **very fast**, but it is **lost (diminishes)**, because it is not as strong as with a chemical synapse.",
+"The cells sit right next to each other with **no real synaptic cleft**. The presynaptic and postsynaptic sides each have **half of a channel**."
+]
+},
+"hist_nt3_20": {
+"s": [
+23,
+6
+],
+"p": [
+82,
+14,
+16,
+83,
+87,
+86
+],
+"q": [
+"Now we know glia have a lot of functions, and glia can also be the source of bad things in the brain when something goes wrong.",
+"**Astrocytes** are the **most numerous** cells in the CNS, with a supportive function.",
+"**Microglia** are the immune cells of the CNS.",
+"Inside the ventricles; they produce **cerebrospinal fluid**.",
+"**Oligodendrocytes.** Produce myelin, as discussed."
+]
+},
+"hist_nt3_21": {
+"s": [
+23
+],
+"p": [
+85
+],
+"q": [
+"First you produce **pro-inflammatory cytokines** to respond, and then **anti-inflammatory** signals must stop that production. If the pro-inflammatory side keeps working and the anti-inflammatory side doesn't, it gets out of control, and you get things like allergies, where the immune response is not balanced.",
+"They usually do not produce tumors; they fight tumors."
+]
+},
+"hist_nt3_22": {
+"s": [
+12
+],
+"p": [
+36
+],
+"q": [
+"The interesting thing is that it **stains neurons randomly**, not all of them.",
+"But that helped Cajal draw: in his silver-stained slices he could see what a single neuron looks like, a cell body with processes on both sides.",
+"If every neuron were stained, they'd be packed and overlapping and he couldn't have made such nice drawings."
+]
+},
+"hist_nt3_23": {
+"s": [
+7
+],
+"p": [
+24,
+21,
+23
+],
+"q": [
+"Signals go in **one direction**.",
+"The fundamental functional unit of the nervous system is the **neuron**, the excitable cell that sends signals and communicates electrically.",
+"A neuron doesn't communicate with a random neuron; which neurons connect is predetermined."
+]
+},
+"hist_nt3_24": {
+"s": [
+17,
+34
+],
+"p": [
+58,
+118,
+120
+],
+"q": [
+"At the end of a peripheral nerve. If the nerve is damaged, it regrows from that place. This is **not present in the central nervous system**, which cannot regenerate; a damaged CNS axon stays damaged and never regrows.",
+"As we discussed, in the **CNS** it is very hard to regenerate anything, because the axons do not regrow at the end. In the **PNS** regeneration is possible."
+]
+},
+"hist_nt3_25": {
+"s": [
+4
+],
+"p": [
+7
+],
+"q": [
+"**Pia mater**: the layer that **can't be detached from the brain**; it sits right on the brain and spinal cord.",
+"It's also **vascular**."
+]
+}
+}

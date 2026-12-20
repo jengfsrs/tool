@@ -1,0 +1,1772 @@
+{
+ "hist_dglab_d1_01": {
+  "s": [
+   7,
+   6,
+   2
+  ],
+  "p": [
+   22,
+   4,
+   5
+  ],
+  "q": [
+   "Attempt to identify and define the various layers.",
+   "Remember that the mucosa contains 1) epithelium; 2) lamina propria; 3) muscularis mucosa."
+  ]
+ },
+ "hist_dglab_d1_02": {
+  "s": [
+   7,
+   2
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "The esophagus is not covered by serosa but by a connective tissue covering called adventitia."
+  ]
+ },
+ "hist_dglab_d1_03": {
+  "s": [
+   2,
+   1
+  ],
+  "p": [
+   4,
+   2
+  ],
+  "q": [
+   "Remember that the mucosa contains 1) epithelium; 2) lamina propria; 3) muscularis mucosa."
+  ]
+ },
+ "hist_dglab_d1_04": {
+  "s": [
+   7,
+   2
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "the stratified squamous epithelium of the esophagus"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     10,
+     11,
+     7
+    ],
+    "p": [
+     28,
+     15
+    ],
+    "q": [
+     "This is the epithelium of the esophagus, **stratified squamous epithelium**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d1_05": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "abruptly becomes a mucous-secreting columnar epithelium of the cardiac portion of the stomach",
+   "Where do you see lymphoid cell aggregates?"
+  ]
+ },
+ "hist_dglab_d1_06": {
+  "s": [
+   9,
+   8,
+   2
+  ],
+  "p": [
+   23,
+   6
+  ],
+  "q": [
+   "This is a histological section of which junction within the digestive system?",
+   "At this transition region, the stratified squamous epithelium of the esophagus abruptly becomes a mucous-secreting columnar epithelium"
+  ]
+ },
+ "hist_dglab_d1_07": {
+  "s": [
+   20,
+   8
+  ],
+  "p": [
+   23,
+   6
+  ],
+  "q": [
+   "Morphologically, how would you classify the epithelium seen on both sides of the junction?"
+  ]
+ },
+ "hist_dglab_d1_08": {
+  "s": [
+   11,
+   2
+  ],
+  "p": [
+   7,
+   4
+  ],
+  "q": [
+   "The luminal surface is covered by a mucous-secreting epithelium, which invaginates to form pits."
+  ]
+ },
+ "hist_dglab_d1_09": {
+  "s": [
+   21,
+   2
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "In cross sections of the G.I. tract, identify: a) mucosa; b) submucosa; c) muscularis externa"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     24,
+     23,
+     45
+    ],
+    "p": [
+     60,
+     98
+    ],
+    "q": [
+     "The **cores of these pleats are submucosa**: instead of being straight, the submucosa sticks out like that, and you have multiple pleats along the way, like folds in the intestine."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d1_10": {
+  "s": [
+   11,
+   10,
+   2
+  ],
+  "p": [
+   7,
+   24
+  ],
+  "q": [
+   "Identify parietal cells in a gastric gland."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     15,
+     14
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "Here is a schematic of the gastric, or **fundic**, gland of the central region [Editor's note: \"including the cardiac has a similar morphology\" in the recording; the gland with chief and parietal cells is the fundic/body gland]."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d1_11": {
+  "s": [
+   11,
+   2
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "Which cells are stained a deep purple at the bottom of the gland?"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     39,
+     27
+    ],
+    "p": [
+     85
+    ],
+    "q": [
+     "Here at the **base of the intestinal crypt** you have **enteroendocrine cells**, you have **goblet cells**, but you also have **Paneth cells**, and they're characterized by **granules that stain red, very eosinophilic**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d1_12": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "Define enteroendocrine cells."
+  ]
+ },
+ "hist_dglab_d1_13": {
+  "s": [
+   2
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "The luminal surface is covered by a mucous-secreting epithelium, which invaginates to form pits."
+  ]
+ },
+ "hist_dglab_d1_14": {
+  "s": [
+   21,
+   2
+  ],
+  "p": [
+   7,
+   3
+  ],
+  "q": [
+   "The mucosa also contains gastric glands proper (also called fundic glands)."
+  ]
+ },
+ "hist_dglab_d1_15": {
+  "s": [
+   2
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "Note that the pyloric glands have deeper pits and contain mucous secreting cells."
+  ]
+ },
+ "hist_dglab_d1_16": {
+  "s": [
+   13,
+   12,
+   3
+  ],
+  "p": [
+   9,
+   25
+  ],
+  "q": [
+   "Pyloric glands are substituted by intestinal glands (crypts) and Brunner's (submucosal) glands."
+  ]
+ },
+ "hist_dglab_d1_17": {
+  "s": [
+   3
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "Brunner's (submucosal) glands"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     10,
+     11,
+     7
+    ],
+    "p": [
+     28,
+     26
+    ],
+    "q": [
+     "Here's the lumen; over here is the lamina propria and the submucosa, and you can see **submucosal glands** here."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d1_18": {
+  "s": [
+   3
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "The gastric surface epithelium becomes a simple columnar epithelium with striated border and goblet cells."
+  ]
+ },
+ "hist_dglab_d1_19": {
+  "s": [
+   15,
+   14,
+   3
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "Note the expansion of the mucosa into plicae and villi."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     24,
+     23
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "The **cores of these pleats are submucosa**: instead of being straight, the submucosa sticks out like that, and you have multiple pleats along the way, like folds in the intestine."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d1_20": {
+  "s": [
+   3
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "These are the intestinal glands or crypts of Lieberkuhn and are examples of simple tubular glands."
+  ]
+ },
+ "hist_dglab_d1_21": {
+  "s": [
+   15,
+   14,
+   3
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "At the base of these glands locate Paneth cells."
+  ]
+ },
+ "hist_dglab_d1_22": {
+  "s": [
+   15,
+   3
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "Look for the myenteric (Auerbach's) plexus between the muscular layers."
+  ]
+ },
+ "hist_dglab_d1_23": {
+  "s": [
+   19,
+   4
+  ],
+  "p": [
+   14,
+   11
+  ],
+  "q": [
+   "Find myenteric and submucosal plexuses."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     41,
+     7,
+     10
+    ],
+    "p": [
+     89,
+     29
+    ],
+    "q": [
+     "There is one called **Meissner's plexus, which is present in the submucosa**, and you can see the clusters of neuronal cells."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d1_24": {
+  "s": [
+   4,
+   1
+  ],
+  "p": [
+   12,
+   0
+  ],
+  "q": [
+   "The area close to the mesentery attachment contains lymphatic nodules forming Peyer's patches"
+  ]
+ },
+ "hist_dglab_d1_25": {
+  "s": [
+   17,
+   16,
+   4
+  ],
+  "p": [
+   13,
+   27
+  ],
+  "q": [
+   "crypts of Lieberkuhn are lined almost entirely by goblet cells"
+  ]
+ },
+ "hist_dglab_d1_26": {
+  "s": [
+   22,
+   17,
+   4
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "concentrated generally into three rope-like structures known as teniae coli"
+  ]
+ },
+ "hist_dglab_d1_27": {
+  "s": [
+   22,
+   4
+  ],
+  "p": [
+   13,
+   4
+  ],
+  "q": [
+   "crypts of Lieberkuhn are lined almost entirely by goblet cells"
+  ]
+ },
+ "hist_dglab_d1_28": {
+  "s": [
+   19,
+   18,
+   4
+  ],
+  "p": [
+   14,
+   28
+  ],
+  "q": [
+   "the aggregation of lymphoid tissue may be more massive and the muscularis externa is not organized as teniae coli"
+  ]
+ },
+ "hist_dglab_d1_29": {
+  "s": [
+   4
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "changes to stratified, non-keratinized squamous epithelium of the anus"
+  ]
+ },
+ "hist_dglab_d1_30": {
+  "s": [
+   4
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "skeletal muscle of the external anal sphincter (the internal sphincter is smooth muscle)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     50,
+     8
+    ],
+    "p": [
+     101
+    ],
+    "q": [
+     "It has an **internal anal sphincter, which is smooth muscle**, and an **external anal sphincter**, which is not shown very well here because it's out beyond the internal sphincter."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_01a": {
+  "s": [
+   2,
+   6
+  ],
+  "p": [
+   5,
+   16,
+   22
+  ],
+  "q": [
+   "Identify the type of muscle in the muscularis externa (skeletal, smooth or mixed?) and compare with the muscularis mucosa."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     8,
+     12
+    ],
+    "p": [
+     27,
+     32
+    ],
+    "q": [
+     "As I mentioned, in the **first third of the esophagus it's skeletal muscle, the middle third a mixture of skeletal and smooth, and in the most distal third, approaching the stomach, it's all smooth muscle**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_01b": {
+  "s": [
+   2
+  ],
+  "p": [
+   5,
+   4
+  ],
+  "q": [
+   "compare with the muscularis mucosa"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ]
+ },
+ "hist_dglab_d2_02": {
+  "s": [
+   5,
+   3
+  ],
+  "p": [
+   16,
+   9
+  ],
+  "q": [
+   "a) esophageal glands proper"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     23,
+     8,
+     7
+    ],
+    "p": [
+     59,
+     57
+    ],
+    "q": [
+     "**If you see submucosal glands and stratified squamous epithelium, you're in the esophagus.**"
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_03": {
+  "s": [
+   5,
+   9
+  ],
+  "p": [
+   16,
+   6
+  ],
+  "q": [
+   "c) esophagogastric sphincter"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     50,
+     8
+    ],
+    "p": [
+     101,
+     20
+    ],
+    "q": [
+     "It's **made of skeletal muscle, allowing you some voluntary control over the expulsion of the waste material**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_04a": {
+  "s": [
+   5,
+   2,
+   20
+  ],
+  "p": [
+   17,
+   7
+  ],
+  "q": [
+   "Describe the cell morphology and the secretory product of the gastric surface epithelium."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ]
+ },
+ "hist_dglab_d2_04b": {
+  "s": [
+   5
+  ],
+  "p": [
+   17
+  ],
+  "q": [
+   "the secretory product of the gastric surface epithelium"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     17,
+     15,
+     16
+    ],
+    "p": [
+     47,
+     41
+    ],
+    "q": [
+     "The furthest part of the small intestine is called the **ileum**, and the **ileum makes use of the intrinsic factor**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_05a": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   24,
+   7
+  ],
+  "q": [
+   "Discuss the staining characteristics of parietal cells in a gastric gland."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     28,
+     21,
+     18
+    ],
+    "p": [
+     67,
+     53
+    ],
+    "q": [
+     "Here's the nucleus, the **rough endoplasmic reticulum**, mitochondria, and here's the basal lamina."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_05b": {
+  "s": [
+   10,
+   5
+  ],
+  "p": [
+   24,
+   18
+  ],
+  "q": [
+   "a) parietal cells"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     18,
+     15,
+     17
+    ],
+    "p": [
+     48,
+     41
+    ],
+    "q": [
+     "The **contents are secreted basally and go into the capillaries in the lamina propria**, through the basal lamina into the capillaries."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_06": {
+  "s": [
+   10,
+   5
+  ],
+  "p": [
+   24,
+   18
+  ],
+  "q": [
+   "Explain what is being released by both parietal and chief cells and the directions of the secretions (apically or basally)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     18,
+     15,
+     17
+    ],
+    "p": [
+     48,
+     47
+    ],
+    "q": [
+     "The **contents are secreted basally and go into the capillaries in the lamina propria**, through the basal lamina into the capillaries."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_07": {
+  "s": [
+   5,
+   10
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "b) mucous neck cells"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     15,
+     14
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "Here is a schematic of the gastric, or **fundic**, gland of the central region [Editor's note: \"including the cardiac has a similar morphology\" in the recording; the gland with chief and parietal cells is the fundic/body gland]."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_08a": {
+  "s": [
+   21,
+   1
+  ],
+  "p": [
+   3,
+   7
+  ],
+  "q": [
+   "Identify gastric and pyloric glands, as well as the types of cells present in these glands and their functional significance."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     15,
+     14
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "Here is a schematic of the gastric, or **fundic**, gland of the central region [Editor's note: \"including the cardiac has a similar morphology\" in the recording; the gland with chief and parietal cells is the fundic/body gland]."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_08b": {
+  "s": [
+   2
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "Based on their histological appearance, what do you think is the function of the pyloric glands?"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     16,
+     15,
+     14
+    ],
+    "p": [
+     40,
+     38
+    ],
+    "q": [
+     "They secrete something called **pepsinogen, which immediately gets converted by the acid in the stomach fluid into pepsin**, which is an **active enzyme that breaks down proteins**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_09a": {
+  "s": [
+   13,
+   12,
+   3
+  ],
+  "p": [
+   25,
+   9
+  ],
+  "q": [
+   "Describe the change at the level of the submucosa."
+  ]
+ },
+ "hist_dglab_d2_09b": {
+  "s": [
+   12,
+   3
+  ],
+  "p": [
+   25,
+   9
+  ],
+  "q": [
+   "In which regions would you use the terms pits, crypts, villi, Brunner's glands."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     42,
+     22,
+     23
+    ],
+    "p": [
+     91,
+     57
+    ],
+    "q": [
+     "The glands, both in the small intestine and in the large intestine, are called **crypts of Lieberkühn**, so that's **something constant between the two**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_10a": {
+  "s": [
+   12
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "Define the function of the Brunner's glands."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     23,
+     7,
+     39
+    ],
+    "p": [
+     57,
+     84
+    ],
+    "q": [
+     "**Control of bacterial numbers is partly performed by the Paneth cells**, which produce **lysozyme, which breaks down the wall of bacteria**, and **defensins, which punch holes in the membrane of bacteria**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_10b": {
+  "s": [
+   12
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "Define the function of the Brunner's glands."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     17,
+     15,
+     39
+    ],
+    "p": [
+     47,
+     84
+    ],
+    "q": [
+     "It's involved in the **absorption of vitamin B12**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_11a": {
+  "s": [
+   5,
+   3
+  ],
+  "p": [
+   19,
+   10
+  ],
+  "q": [
+   "Describe how the following enhance surface area of the small intestine"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     24,
+     23,
+     32
+    ],
+    "p": [
+     60,
+     72
+    ],
+    "q": [
+     "The **cores of these pleats are submucosa**: instead of being straight, the submucosa sticks out like that, and you have multiple pleats along the way, like folds in the intestine."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_11b": {
+  "s": [
+   15,
+   3
+  ],
+  "p": [
+   10,
+   19
+  ],
+  "q": [
+   "Note the expansion of the mucosa into plicae and villi."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     45,
+     7,
+     9
+    ],
+    "p": [
+     98,
+     26
+    ],
+    "q": [
+     "Here is the mucosa: the epithelium, the crypts, the lamina propria, the muscularis mucosa, and down here is the submucosa."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_12": {
+  "s": [
+   14,
+   5
+  ],
+  "p": [
+   26,
+   20
+  ],
+  "q": [
+   "Describe the function of Paneth cells. Are they located in other regions of the digestive tract?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     39
+    ],
+    "p": [
+     84
+    ],
+    "q": [
+     "**Control of bacterial numbers is partly performed by the Paneth cells**, which produce **lysozyme, which breaks down the wall of bacteria**, and **defensins, which punch holes in the membrane of bacteria**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_13": {
+  "s": [
+   3,
+   14
+  ],
+  "p": [
+   11,
+   26
+  ],
+  "q": [
+   "The submucosal (Meissner's) plexus, between the submucosa and circular muscle layer, is not as prominent as the myenteric plexus."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     41,
+     7
+    ],
+    "p": [
+     90
+    ],
+    "q": [
+     "[Editor's note: the recording says \"digestive mood types of functions\" for Meissner's plexus; the Lecture 25 summary lists secretion and blood flow for the submucosal plexus and peristalsis for the myenteric plexus."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_14a": {
+  "s": [
+   3,
+   4,
+   1
+  ],
+  "p": [
+   0,
+   10,
+   12
+  ],
+  "q": [
+   "Recognize the distinguishing structural features of the three parts of the small intestine"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     23,
+     7,
+     42
+    ],
+    "p": [
+     57,
+     91
+    ],
+    "q": [
+     "The **colon doesn't have any villi, but it has glands**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_14b": {
+  "s": [
+   3
+  ],
+  "p": [
+   9,
+   0
+  ],
+  "q": [
+   "Brunner's (submucosal) glands"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     23,
+     8,
+     10
+    ],
+    "p": [
+     59,
+     28
+    ],
+    "q": [
+     "**If you see submucosal glands and stratified squamous epithelium, you're in the esophagus.**"
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_15": {
+  "s": [
+   5,
+   4
+  ],
+  "p": [
+   21,
+   13,
+   14,
+   15
+  ],
+  "q": [
+   "Describe at least one difference in structure between the small intestine and the following regions of the large intestine"
+  ]
+ },
+ "hist_dglab_d2_16": {
+  "s": [
+   5
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "Name the function(s) of the following intestinal hormones and enzymes"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     36,
+     23,
+     39
+    ],
+    "p": [
+     79,
+     84
+    ],
+    "q": [
+     "So you have lipids, and they are broken down by **lipases**, enzymes that break down lipid, but they **have to be emulsified by bile acids**, and the **bile acids are produced by the liver**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_17": {
+  "s": [
+   22,
+   16,
+   4
+  ],
+  "p": [
+   13,
+   27
+  ],
+  "q": [
+   "the outer longitudinal layer of the muscularis externa is concentrated generally into three rope-like structures known as teniae coli"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     46,
+     45
+    ],
+    "p": [
+     94
+    ],
+    "q": [
+     "It has an **inner circular layer** and an **outer longitudinal layer**, but the **outer longitudinal layer does not wrap around the surface** of the large intestine."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d2_18": {
+  "s": [
+   19,
+   18
+  ],
+  "p": [
+   28,
+   14
+  ],
+  "q": [
+   "Redefine each of the layers seen in the histological image of the appendix, indicating the major tissue found"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     44,
+     12,
+     7
+    ],
+    "p": [
+     93,
+     21
+    ],
+    "q": [
+     "And it has a mucosa, submucosa and muscularis externa, **organized into two layers**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_01a": {
+  "s": [
+   7,
+   6,
+   2
+  ],
+  "p": [
+   22,
+   5
+  ],
+  "q": [
+   "Identify using the higher magnification of region E (image 2) the type of muscle in the muscularis externa (skeletal, smooth or mixed?)."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     8,
+     12,
+     23
+    ],
+    "p": [
+     27,
+     59
+    ],
+    "q": [
+     "As I mentioned, in the **first third of the esophagus it's skeletal muscle, the middle third a mixture of skeletal and smooth, and in the most distal third, approaching the stomach, it's all smooth muscle**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_01b": {
+  "s": [
+   7,
+   2
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "The esophagus is not covered by serosa but by a connective tissue covering called adventitia."
+  ]
+ },
+ "hist_dglab_d3_02a": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   6,
+   15
+  ],
+  "q": [
+   "Where do you see lymphoid cell aggregates?"
+  ]
+ },
+ "hist_dglab_d3_02b": {
+  "s": [
+   21,
+   2
+  ],
+  "p": [
+   7,
+   8,
+   3
+  ],
+  "q": [
+   "Identify gastric and pyloric glands"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     15,
+     14
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "Here is a schematic of the gastric, or **fundic**, gland of the central region [Editor's note: \"including the cardiac has a similar morphology\" in the recording; the gland with chief and parietal cells is the fundic/body gland]."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_03a": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   24,
+   18
+  ],
+  "q": [
+   "Explain what is being released by both parietal and chief cells"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     17,
+     15
+    ],
+    "p": [
+     47
+    ],
+    "q": [
+     "**Vitamin B12 is important in making red blood cells.**"
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_03b": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "Explain what is being released by both parietal and chief cells"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     16,
+     15
+    ],
+    "p": [
+     44,
+     40
+    ],
+    "q": [
+     "The product is **pepsinogen, transformed into pepsin**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_04a": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "Which direction are hormones of these cells being released, apically or basally?"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     18,
+     15
+    ],
+    "p": [
+     48
+    ],
+    "q": [
+     "The **contents are secreted basally and go into the capillaries in the lamina propria**, through the basal lamina into the capillaries."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_04b": {
+  "s": [
+   11,
+   2
+  ],
+  "p": [
+   7,
+   24
+  ],
+  "q": [
+   "Which cells are stained a deep purple at the bottom of the gland?"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     16,
+     15
+    ],
+    "p": [
+     44
+    ],
+    "q": [
+     "The secretion happens through **vesicles that are packaged by the Golgi apparatus**, and there's an **active endoplasmic reticulum, which is producing the protein**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_05a": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   9,
+   25
+  ],
+  "q": [
+   "Gastric surface epithelium and pits are substituted by the intestinal villi."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     23,
+     8
+    ],
+    "p": [
+     59
+    ],
+    "q": [
+     "**If you see submucosal glands and stratified squamous epithelium, you're in the esophagus.**"
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_05b": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "Pyloric glands are substituted by intestinal glands (crypts) and Brunner's (submucosal) glands."
+  ]
+ },
+ "hist_dglab_d3_06a": {
+  "s": [
+   15,
+   3,
+   4
+  ],
+  "p": [
+   10,
+   12
+  ],
+  "q": [
+   "Note the expansion of the mucosa into plicae and villi."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     24,
+     23,
+     8
+    ],
+    "p": [
+     60,
+     59
+    ],
+    "q": [
+     "The **cores of these pleats are submucosa**: instead of being straight, the submucosa sticks out like that, and you have multiple pleats along the way, like folds in the intestine."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_06b": {
+  "s": [
+   5
+  ],
+  "p": [
+   19,
+   20
+  ],
+  "q": [
+   "c) lipase from the pancreas"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     36,
+     27,
+     25
+    ],
+    "p": [
+     80,
+     62
+    ],
+    "q": [
+     "The triglycerides get **packaged by proteins that are made inside the cell**, in the form of something called **chylomicrons**, and they get **transported out of the cell, into the interstitial fluid, and into lymphatic capillaries like the lacteal**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_07a": {
+  "s": [
+   15,
+   14
+  ],
+  "p": [
+   26,
+   10
+  ],
+  "q": [
+   "Describe the function of Paneth cells."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     39
+    ],
+    "p": [
+     84
+    ],
+    "q": [
+     "**Control of bacterial numbers is partly performed by the Paneth cells**, which produce **lysozyme, which breaks down the wall of bacteria**, and **defensins, which punch holes in the membrane of bacteria**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_07b": {
+  "s": [
+   15,
+   3
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "The apical cytoplasm of these cells is characteristically filled with eosinophilic granules."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     39,
+     27,
+     21
+    ],
+    "p": [
+     85,
+     53
+    ],
+    "q": [
+     "Here at the **base of the intestinal crypt** you have **enteroendocrine cells**, you have **goblet cells**, but you also have **Paneth cells**, and they're characterized by **granules that stain red, very eosinophilic**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_08a": {
+  "s": [
+   17,
+   16,
+   4
+  ],
+  "p": [
+   13,
+   14
+  ],
+  "q": [
+   "the muscularis externa is not organized as teniae coli"
+  ]
+ },
+ "hist_dglab_d3_08b": {
+  "s": [
+   22,
+   4
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "three rope-like structures known as teniae coli"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     46,
+     45
+    ],
+    "p": [
+     96,
+     94
+    ],
+    "q": [
+     "They **contract, and they form the haustra, and they convey waste material down the colon**."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_09a": {
+  "s": [
+   15,
+   3
+  ],
+  "p": [
+   11,
+   26
+  ],
+  "q": [
+   "Discuss the myenteric (Auerbach's) plexus between the muscular layers."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System chapters)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     41,
+     7
+    ],
+    "p": [
+     90
+    ],
+    "q": [
+     "[Editor's note: the recording says \"digestive mood types of functions\" for Meissner's plexus; the Lecture 25 summary lists secretion and blood flow for the submucosal plexus and peristalsis for the myenteric plexus."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_09b": {
+  "s": [
+   3
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "The submucosal (Meissner's) plexus, between the submucosa and circular muscle layer, is not as prominent as the myenteric plexus."
+  ]
+ },
+ "hist_dglab_d3_10a": {
+  "s": [
+   4
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Lymphoid nodules typically indicated the location of this transition."
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     10,
+     11
+    ],
+    "p": [
+     30
+    ],
+    "q": [
+     "Then you see the abrupt change, and you can see these **bumps on the stomach, separated by invaginations, which form tubes called the gastric glands**, and they're branched."
+    ]
+   }
+  ]
+ },
+ "hist_dglab_d3_10b": {
+  "s": [
+   4
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "skeletal muscle of the external anal sphincter (the internal sphincter is smooth muscle)"
+  ],
+  "x": [
+   {
+    "k": "digestive-system",
+    "n": "Digestive System",
+    "s": [
+     50,
+     8
+    ],
+    "p": [
+     101
+    ],
+    "q": [
+     "It has an **internal anal sphincter, which is smooth muscle**, and an **external anal sphincter**, which is not shown very well here because it's out beyond the internal sphincter."
+    ]
+   }
+  ]
+ }
+}

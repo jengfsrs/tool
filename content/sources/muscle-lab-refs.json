@@ -1,0 +1,1095 @@
+{
+ "hist_mt_lab1_01": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   3,
+   40
+  ],
+  "q": [
+   "Note the peripheral location of the muscle nuclei beneath the sarcolemma."
+  ]
+ },
+ "hist_mt_lab1_02": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   1,
+   40,
+   41
+  ],
+  "q": [
+   "Myofibrils are closely packed within the fibers."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     5,
+     6,
+     44
+    ],
+    "p": [
+     20,
+     138
+    ],
+    "q": [
+     "Fibers are a **multinucleated syncytium**, meaning joined together."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_03": {
+  "s": [
+   2
+  ],
+  "p": [
+   6,
+   7
+  ],
+  "q": [
+   "The epimysium is indicated; point to regions of perimysium and endomysium."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     3
+    ],
+    "p": [
+     10
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab1_04": {
+  "s": [
+   2,
+   3
+  ],
+  "p": [
+   6,
+   9
+  ],
+  "q": [
+   "Define regions of the perimysium, regions of the endomysium, and fascicle."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     3
+    ],
+    "p": [
+     10
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab1_05": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   9,
+   12
+  ],
+  "q": [
+   "Plate labels: Image 3 marks fascicles and the perimysium"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     3
+    ],
+    "p": [
+     10
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab1_06": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   10,
+   42
+  ],
+  "q": [
+   "What are the A and I bands composed of?"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     9,
+     14
+    ],
+    "p": [
+     27
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab1_07": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "Which becomes shortened upon contraction."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     11,
+     9
+    ],
+    "p": [
+     31,
+     28
+    ],
+    "q": [
+     "Going from relaxed to contracted, there's more overlap of the thin filament array into the thick filament array."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_08": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "Define sarcomere."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     9,
+     11
+    ],
+    "p": [
+     28
+    ],
+    "q": [
+     "The important concept: the **sarcomere is the repeating unit of the myofibril**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_09": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   10,
+   42
+  ],
+  "q": [
+   "Locate A, I, H and Z bands."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     9,
+     14
+    ],
+    "p": [
+     27
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab1_10": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   13,
+   14,
+   21,
+   43
+  ],
+  "q": [
+   "note the bright magenta areas, which are sites of stored glycogen"
+  ]
+ },
+ "hist_mt_lab1_11": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   13,
+   21
+  ],
+  "q": [
+   "the nuclei of cardiac muscle are located in the center of the fiber"
+  ]
+ },
+ "hist_mt_lab1_12": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   13,
+   44
+  ],
+  "q": [
+   "Note that the diameter of cardiac muscle fiber is narrower than skeletal muscle fiber"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     44,
+     40,
+     42
+    ],
+    "p": [
+     138,
+     132
+    ],
+    "q": [
+     "The individual cells are connected by **intercalated discs**, the dark structures, which contain **adherens junctions** and, importantly, **gap junctions**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_13": {
+  "s": [
+   7
+  ],
+  "p": [
+   18,
+   44
+  ],
+  "q": [
+   "These are always found surrounded by a capsule of connective tissue."
+  ]
+ },
+ "hist_mt_lab1_14": {
+  "s": [
+   6,
+   7
+  ],
+  "p": [
+   19,
+   43
+  ],
+  "q": [
+   "describe why is the cytoplasm of Purkinje fibers so light-staining"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Muscle Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     11,
+     5,
+     7
+    ],
+    "p": [
+     22,
+     21
+    ],
+    "q": [
+     "Many nuclei are **within the fiber, beneath the sarcolemma**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "Where in the heart is this section taken from? Explain."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Cardiovascular System chapter)"
+  ]
+ },
+ "hist_mt_lab1_16": {
+  "s": [
+   6
+  ],
+  "p": [
+   15,
+   17,
+   44
+  ],
+  "q": [
+   "Find branching areas of cardiomyocytes."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     44,
+     40,
+     54
+    ],
+    "p": [
+     138,
+     159
+    ],
+    "q": [
+     "**Spindle-shaped** cells with a **single nucleus**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_17": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   27,
+   29
+  ],
+  "q": [
+   "Explain the structure identified by the arrow. What components are present in this region?"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     46,
+     50
+    ],
+    "p": [
+     136
+    ],
+    "q": [
+     "Where you'd expect another Z line, you see the **intercalated disc**: it sits **just where a Z line would be**, and the **terminal thin filaments insert into the intercalated disc instead of a Z line**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_18": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "What components are present in this region?"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     46,
+     48
+    ],
+    "p": [
+     142,
+     141
+    ],
+    "q": [
+     "Plaque-like adherens junctions (desmosomes) that are **not** where the terminal thin filaments insert; they're on other surfaces between the cells."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_19": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   23
+  ],
+  "q": [
+   "Explain whether this is an electron micrograph of skeletal or cardiac muscle."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     58,
+     57,
+     46
+    ],
+    "p": [
+     165,
+     136
+    ],
+    "q": [
+     "**Dense bodies are thought to be analogous to Z lines** in striated muscle."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_20": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   31,
+   45
+  ],
+  "q": [
+   "The light-staining, spindle-shaped nuclei are located centrally."
+  ]
+ },
+ "hist_mt_lab1_21": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   30,
+   45
+  ],
+  "q": [
+   "Smooth muscle cells are typically elongated with tapered ends; this feature may be difficult to view since cell boundaries are indistinct."
+  ]
+ },
+ "hist_mt_lab1_22": {
+  "s": [
+   12
+  ],
+  "p": [
+   33,
+   45
+  ],
+  "q": [
+   "More often, the section depicts only the cytoplasm of the tapered ends of the fibers and misses the center portion containing the nucleus."
+  ]
+ },
+ "hist_mt_lab1_23": {
+  "s": [
+   14
+  ],
+  "p": [
+   39,
+   42
+  ],
+  "q": [
+   "the membrane of the T-tubules is continuous with the sarcolemma"
+  ]
+ },
+ "hist_mt_lab1_24": {
+  "s": [
+   15
+  ],
+  "p": [
+   38,
+   39
+  ],
+  "q": [
+   "Define the following terms and indicate their location using panel C: dihydropyridine receptor, ryanodine receptor."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     92
+    ],
+    "q": [
+     "A **voltage sensor in the T-tubule**, the **dihydropyridine receptor (DHPR)**, named for the drug it binds, changes conformation."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab1_25": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   36,
+   39,
+   42,
+   45
+  ],
+  "q": [
+   "Together, are these illustrations explaining excitation coupling in smooth or striated muscle? Explain.",
+   "The triads of the reticulum lie at the A-I junctions",
+   "Myofilaments cannot be resolved."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Muscle Tissue chapter)"
+  ]
+ },
+ "hist_mt_lab2_01": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   2,
+   40
+  ],
+  "q": [
+   "the striated or banded appearance of the fibers is evident"
+  ]
+ },
+ "hist_mt_lab2_02": {
+  "s": [
+   1
+  ],
+  "p": [
+   1
+  ],
+  "q": [
+   "Define the term 'structural syncytium'."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     42,
+     40,
+     5
+    ],
+    "p": [
+     132,
+     20
+    ],
+    "q": [
+     "Compared with skeletal muscle, cardiac muscle is a **functional syncytium**, not a true anatomical syncytium."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_03": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   4,
+   7
+  ],
+  "q": [
+   "Image 2 marks the epimysium and the cross sections of individual muscle fibers"
+  ]
+ },
+ "hist_mt_lab2_04": {
+  "s": [
+   1,
+   2,
+   12
+  ],
+  "p": [
+   5,
+   41,
+   45
+  ],
+  "q": [
+   "the peripheral location of the muscle nuclei can be readily appreciated in these sections"
+  ]
+ },
+ "hist_mt_lab2_05": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   9,
+   12
+  ],
+  "q": [
+   "Define regions of the perimysium, regions of the endomysium, and fascicle."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     3
+    ],
+    "p": [
+     10
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab2_06": {
+  "s": [
+   2,
+   3
+  ],
+  "p": [
+   6,
+   9
+  ],
+  "q": [
+   "Define regions of the perimysium, regions of the endomysium, and fascicle."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     3
+    ],
+    "p": [
+     10
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab2_07": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "What are the A and I bands composed of?"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     9,
+     14
+    ],
+    "p": [
+     27
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab2_08": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   10,
+   42
+  ],
+  "q": [
+   "Indicate where you expect to find the H and Z bands."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     46,
+     50
+    ],
+    "p": [
+     136
+    ],
+    "q": [
+     "Where you'd expect another Z line, you see the **intercalated disc**: it sits **just where a Z line would be**, and the **terminal thin filaments insert into the intercalated disc instead of a Z line**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_09": {
+  "s": [
+   4
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "Note the sarcoplasmic reticulum is not evident at the LM level."
+  ]
+ },
+ "hist_mt_lab2_10": {
+  "s": [
+   4
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "Which becomes shortened upon contraction."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     11,
+     9
+    ],
+    "p": [
+     31,
+     28
+    ],
+    "q": [
+     "Going from relaxed to contracted, there's more overlap of the thin filament array into the thick filament array."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_11": {
+  "s": [
+   6
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "Plate labels: Image 5 marks cardiomyocytes, Purkinje fibers, connective tissue septa and a central nucleus."
+  ]
+ },
+ "hist_mt_lab2_12": {
+  "s": [
+   7
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "Myocardial nuclei are oval, larger and lighter stained than erythrocytes."
+  ]
+ },
+ "hist_mt_lab2_13": {
+  "s": [
+   7
+  ],
+  "p": [
+   15,
+   18
+  ],
+  "q": [
+   "These are always found surrounded by a capsule of connective tissue."
+  ]
+ },
+ "hist_mt_lab2_14": {
+  "s": [
+   5,
+   6,
+   7
+  ],
+  "p": [
+   13,
+   18,
+   43
+  ],
+  "q": [
+   "This is a characteristic feature of Purkinje fibers."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     39,
+     41
+    ],
+    "p": [
+     131
+    ],
+    "q": [
+     "The terminal **bundle (Purkinje) fibers** look a bit like working cells but are **larger** and have **a lot of glycogen around the nucleus**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_15": {
+  "s": [
+   6
+  ],
+  "p": [
+   15,
+   16
+  ],
+  "q": [
+   "In the enlarged image in the Plate section, point to intercalated discs."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     42
+    ],
+    "p": [
+     134
+    ],
+    "q": [
+     "In H&E you see **striations** (a lot of these are supercontracted sarcomeres) and, at the ends of the cells, **very darkly staining intercalated discs**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_16": {
+  "s": [
+   9
+  ],
+  "p": [
+   27,
+   29
+  ],
+  "q": [
+   "Explain the structure identified by the arrow."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     46,
+     50
+    ],
+    "p": [
+     136
+    ],
+    "q": [
+     "Where you'd expect another Z line, you see the **intercalated disc**: it sits **just where a Z line would be**, and the **terminal thin filaments insert into the intercalated disc instead of a Z line**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_17": {
+  "s": [
+   8,
+   9
+  ],
+  "p": [
+   23,
+   27,
+   42
+  ],
+  "q": [
+   "Explain whether this is an electron micrograph of skeletal or cardiac muscle.",
+   "The triads of the reticulum lie at the A-I junctions"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     46,
+     50,
+     42
+    ],
+    "p": [
+     136,
+     132
+    ],
+    "q": [
+     "Where you'd expect another Z line, you see the **intercalated disc**: it sits **just where a Z line would be**, and the **terminal thin filaments insert into the intercalated disc instead of a Z line**."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_18": {
+  "s": [
+   5,
+   6,
+   8
+  ],
+  "p": [
+   13,
+   22
+  ],
+  "q": [
+   "Both are striated muscles."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     44,
+     40
+    ],
+    "p": [
+     138
+    ],
+    "q": []
+   }
+  ]
+ },
+ "hist_mt_lab2_19": {
+  "s": [
+   12
+  ],
+  "p": [
+   33,
+   45
+  ],
+  "q": [
+   "Explain why the diameters of cells appear to differ."
+  ]
+ },
+ "hist_mt_lab2_20": {
+  "s": [
+   10
+  ],
+  "p": [
+   30,
+   18,
+   21
+  ],
+  "q": [
+   "Smooth muscle layers are found throughout the walls of hollow structures such as the stomach, intestines, blood vessels.",
+   "These are always found surrounded by a capsule of connective tissue.",
+   "Image 5 marks cardiomyocytes, Purkinje fibers, connective tissue septa and a central nucleus."
+  ]
+ },
+ "hist_mt_lab2_21": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   30,
+   31,
+   45
+  ],
+  "q": [
+   "Cell borders are indistinct."
+  ]
+ },
+ "hist_mt_lab2_22": {
+  "s": [
+   14
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "the sarcoplasmic reticulum; panel B is the matching electron micrograph"
+  ]
+ },
+ "hist_mt_lab2_23": {
+  "s": [
+   14
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "The triads of the reticulum lie at the A-I junctions"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Muscle Tissue chapter)"
+  ]
+ },
+ "hist_mt_lab2_24": {
+  "s": [
+   15
+  ],
+  "p": [
+   38,
+   39
+  ],
+  "q": [
+   "Define the following terms and indicate their location using panel C: dihydropyridine receptor, ryanodine receptor."
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     31,
+     30
+    ],
+    "p": [
+     92
+    ],
+    "q": [
+     "A **voltage sensor in the T-tubule**, the **dihydropyridine receptor (DHPR)**, named for the drug it binds, changes conformation."
+    ]
+   }
+  ]
+ },
+ "hist_mt_lab2_25": {
+  "s": [
+   13,
+   14,
+   15
+  ],
+  "p": [
+   37,
+   42
+  ],
+  "q": [
+   "If you believe that these illustrations are indicating striated muscle, would it be identical in skeletal and cardiac muscle? Explain."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Muscle Tissue chapter)"
+  ],
+  "x": [
+   {
+    "k": "muscle-tissue",
+    "n": "Muscle Tissue",
+    "s": [
+     30,
+     26
+    ],
+    "p": [
+     88
+    ],
+    "q": [
+     "The key is that T-tubules come in **close contact with (some would say touch) the sacs of the sarcoplasmic reticulum**, which in muscle is very specialized to **sequester and release calcium**."
+    ]
+   }
+  ]
+ }
+}

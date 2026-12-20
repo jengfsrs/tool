@@ -1,0 +1,541 @@
+{
+"lecture": "Adrenal and Thyroid",
+"paras": [
+{
+"h": "Outline and what to know (slides 2-3)",
+"t": "This lecture is on the adrenal gland, as part of the endocrine series. Here's the outline. First the basics: the anatomical details, the two major regions of the adrenal gland and the sub-zones of the cortex, what's made where, the regulatory signals that control the hormones released from each section, and something very important in the cortex (not so much the medulla) called **steroidogenesis**. The steroidogenesis pathway leads to hormone production in the cortex; the medulla uses a different pathway. Then we get into the specifics of the four major products of the adrenal gland, **aldosterone, cortisol, androgens and catecholamines**: their release triggers, how they're generated, and their actions once released. At the end, a little about adrenal gland diseases."
+},
+{
+"h": "Outline and what to know (slides 2-3)",
+"t": "After the lecture, make sure you know these points. These are the major themes: the different regions of the adrenal gland and what is released by each; what signaling factors and pathways are used to generate mineralocorticoids, glucocorticoids and catecholamines; the actions of aldosterone, cortisol, androgens and catecholamines; and the common adrenal gland diseases."
+},
+{
+"h": "Location (slides 4-7)",
+"t": "We have two adrenal glands, and they sit right on top of the kidneys. I gave you the kidney lectures a couple of weeks ago, so hopefully you remember where the kidneys are. There's a right and a left adrenal gland, kind of like little cone hats on top of the kidneys. In the human cadaver you can pick them out: number one is the right adrenal gland, two is the left adrenal gland, then the kidneys, and the inferior vena cava, which drains blood out of both the kidneys and the adrenal glands. The cartoon shows the cone, triangle shape sitting on top of the kidney."
+},
+{
+"h": "Anatomy: capsule, cortex, medulla and the three zones (slides 8-9)",
+"t": "If we take one adrenal gland and slice it in half, we can see its anatomical regions. It's encapsulated by a **capsule**, and inside is the business portion where hormones are made: the **cortex** and the **medulla**. The red and blue dots in the middle are blood vessels, which supply the gland with blood and carry away the hormones it generates. A trichrome-stained cross section shows the same sections: the capsule in dark blue, the cortex wrapping around (it looks like two regions of cortex, but it's continuous), and the medulla in the middle; the blank area in the middle is a blood vessel."
+},
+{
+"h": "Anatomy: capsule, cortex, medulla and the three zones (slides 8-9)",
+"t": "The cortex actually has **three zones**. Remember GFR, glomerular filtration rate, from my renal lectures? It comes back around: the same acronym helps you remember the zone names. The outer zone is the **zona glomerulosa**, then the **zona fasciculata**, then the **zona reticularis**. **Each of these zones releases completely different hormones.** So G, F, R: glomerulosa, fasciculata, reticularis. You can also see the blood vessels that stream down across the cortex and medulla, carrying blood in and out of the gland."
+},
+{
+"h": "Cell types of each zone (slide 10)",
+"t": "**By far the cortex makes up the greatest percentage of the adrenal gland, 80 to 90%**, by weight and size. In the zona glomerulosa you find glomerulosa cells, epithelial cells packed into compact round clusters. The fasciculata cells are epithelial too; they're really lipid-rich, and they form elongated cords. Down in the reticularis, the reticularis cells are also epithelial; they still form cords, but compacted down into networks."
+},
+{
+"h": "Cell types of each zone (slide 10)",
+"t": "The medulla is a completely different story. There we have **chromaffin cells**, also known as pheochromocytes. **They're not epithelial cells: they form from specialized sympathetic neurons** [slide: specialized postganglionic sympathetic neurons]. So their architecture is different. That's critically important, because each region releases a different hormone."
+},
+{
+"h": "What each zone releases: salt, sugar, sex (slide 11)",
+"t": "I've got a little memory aid to go with GFR. [The slide was meant to read \"salt\"; the lecturer noted it displayed oddly on the room computer.]"
+},
+{
+"h": "What each zone releases: salt, sugar, sex (slide 11)",
+"t": "**In the zona glomerulosa, think about salt handling: mineralocorticoids.** By mineralocorticoids we mean **aldosterone**. We talked about aldosterone in the renal section. This is where aldosterone is made, and it is signaled by angiotensin to be released. I say salt handling because aldosterone regulates salt, and through that, water balance. **When aldosterone is released, it increases sodium reabsorption, primarily in the kidneys.** By affecting sodium reabsorption it affects water retention, and so blood volume and blood pressure, which go hand in hand."
+},
+{
+"h": "What each zone releases: salt, sugar, sex (slide 11)",
+"t": "**In the zona fasciculata, think about sugar handling: glucocorticoids, the primary one being cortisol.** Cortisol does a lot, but one thing it definitely does is deal with sugar. It regulates glucose metabolism. **It triggers gluconeogenesis, so it makes glucose, increases blood glucose and keeps glucose from being taken up by cells, so glucose stays in the circulation.** It also affects organ function, and **it has anti-inflammatory and immunosuppressive effects**, which are capitalized on pharmacologically: synthetic versions can be given to help with inflammation."
+},
+{
+"h": "What each zone releases: salt, sugar, sex (slide 11)",
+"t": "**In the zona reticularis, think about sex: the sex hormones, androgens.** They regulate development and maintain male characteristics and reproductive activity; they're higher in males but also present in females. The ones released by the reticularis are **DHEA, androstenedione and just a little bit of testosterone**. Not much."
+},
+{
+"h": "What each zone releases: salt, sugar, sex (slide 11)",
+"t": "**For the medulla, think about the fight-or-flight response: the catecholamines, norepinephrine and epinephrine.** Think about the sympathetic nervous system. When it's activated in fight-or-flight situations, the adrenal gland is triggered to release norepinephrine and epinephrine."
+},
+{
+"h": "Blood flow through the gland (slide 12)",
+"t": "How do adrenal hormones and catecholamines reach the rest of the body once they're made? Pretty intuitive: via the circulation. **Blood enters the gland through the capsular artery**, makes its way into the arterioles and then the sinusoids. **These sinusoidal capillaries have a fenestrated endothelium, so they allow pickup of the cortical hormones.** This vascular cascade brings in the nutrients the cells of each region need to produce hormones, picks up the hormones, and then the blood leaves the gland and circulates them to the rest of the body."
+},
+{
+"h": "Blood flow through the gland (slide 12)",
+"t": "Also look at the anatomy here. **Some of the cortical hormones, particularly cortisol from the zona fasciculata, are carried down to the medulla, where they affect the production of catecholamines**, and then the blood exits through the medullary vein."
+},
+{
+"h": "What regulates each zone (slide 13)",
+"t": "What are the main regulators of the hormones from each zone? **For the mineralocorticoid aldosterone, it's angiotensin II: that's the main regulator.** **Hyperkalemia also affects it: high potassium increases aldosterone, which helps excrete potassium.** **ACTH, adrenocorticotropic hormone, is a minor regulator**, and the availability of cholesterol also regulates it. Why? **Because mineralocorticoids are made from a cholesterol backbone, so you need that substrate.**"
+},
+{
+"h": "What regulates each zone (slide 13)",
+"t": "**For glucocorticoids, primarily cortisol, it's ACTH and the availability of cholesterol.** **Same with the sex androgens: ACTH, plus cholesterol as the substrate.**"
+},
+{
+"h": "What regulates each zone (slide 13)",
+"t": "**The catecholamines are a completely different story. The sympathetic nervous system is the main regulator.** **Cortisol produced in the zona fasciculata helps with epinephrine: it helps convert norepinephrine to epinephrine**, so it plays a role. And a major point, make note of this: **instead of cholesterol, as the cortex uses, the medulla uses the amino acid tyrosine to generate the catecholamines.**"
+},
+{
+"h": "What regulates each zone (slide 13)",
+"t": "Notice the commonality: ACTH and the availability of cholesterol regulate the production of mineralocorticoids, glucocorticoids and androgens. **For aldosterone, ACTH is just a minor, transient, acute regulator, but it is the main regulator of cortisol and the sex androgens.**"
+},
+{
+"h": "The CRH-ACTH pathway and its triggers (slide 14)",
+"t": "Let's look at the ACTH pathway. Back up to the brain. **From the hypothalamus, CRH, corticotropin-releasing hormone, is released. It travels down to the anterior pituitary, where it triggers the release of adrenocorticotropic hormone.** ACTH goes into the circulation, reaches the adrenal gland and affects its hormone production."
+},
+{
+"h": "The CRH-ACTH pathway and its triggers (slide 14)",
+"t": "What triggers CRH and ACTH release? Multiple things. **Stress, both psychological and physical.** That includes emotional stress: if you're angry, anxious or scared. Physical stress: pain, trauma, extreme temperatures, infection, exercise. Metabolic stress: hypo- and hyperglycemia, volume contraction. **CRH and ACTH are also released in a circadian rhythm: much greater in the morning around waking, when they peak, coming down in the afternoon and dipping to their lowest levels at night.** That helps us go to sleep, and wake in the morning when it spikes. **Cortisol is a regulator: high levels inhibit ACTH release.** There are other individual molecules with some effect (angiotensin, vasopressin, ghrelin, and inhibitors such as oxytocin and somatostatin), but we're not going to talk about those. We'll talk about cortisol, circadian rhythm and stress."
+},
+{
+"h": "ACTH signaling in adrenal cortical cells (slide 15)",
+"t": "Once ACTH reaches the gland it triggers multiple things. **This is in the cortex, not the medulla.** These are adrenocortical cells, in any of the three zones. **Signaling is completely different in the medulla.**"
+},
+{
+"h": "ACTH signaling in adrenal cortical cells (slide 15)",
+"t": "**The cortical cells have a receptor, the melanocortin 2 receptor, MC2R. ACTH activates MC2R, which activates adenylyl cyclase, which converts ATP to cyclic AMP, and that activates protein kinase A, PKA.**"
+},
+{
+"h": "ACTH signaling in adrenal cortical cells (slide 15)",
+"t": "Before we look at what PKA does, step back. **Cholesterol circulates packaged with proteins and fats in low-density lipoprotein (LDL), and it enters these cells through LDL receptors.** It's stored as cholesterol ester, in endolysosomes or lipid droplets. **Cholesterol esterase frees up cholesterol**, and that's what these zones need to make hormones. A little cholesterol is also made from scratch in these cells. **The cholesterol goes into the mitochondria, where steroidogenesis starts.** **The hormones are made in the mitochondria and the smooth endoplasmic reticulum**; the precursors and intermediates shuttle back and forth until you get the final product of each zone."
+},
+{
+"h": "ACTH signaling in adrenal cortical cells (slide 15)",
+"t": "So how does the PKA pathway affect this? It has a lot of effects. **It increases uptake of LDL through the LDL receptors. It increases cholesterol esterase, to break cholesterol esters down into cholesterol. It increases StAR, steroidogenic acute regulatory protein, which shuttles cholesterol into the mitochondria. And PKA directly increases all the steroidogenesis enzymes needed to produce the hormone end products from cholesterol.** That is how ACTH works here."
+},
+{
+"h": "What is steroidogenesis? Carbon numbering (slides 16-17)",
+"t": "**Steroidogenesis is a multistep biological process by which cholesterol is converted into various steroid hormones through a series of enzymatic reactions. It occurs in the cortex, not the medulla.**"
+},
+{
+"h": "What is steroidogenesis? Carbon numbering (slides 16-17)",
+"t": "**All the hormones made in the cortex come from the cholesterol backbone.** Cholesterol has 27 carbons: four rings and a chain of carbons. **Aldosterone has only 21 carbons**: the steroidogenesis pathway cleaves off carbons and oxidizes a few of the remaining ones. That's the main mineralocorticoid, in the zona glomerulosa. **In the fasciculata you have the glucocorticoid cortisol, also a 21-carbon molecule**, just manipulated a little differently. **The sex hormones, DHEA and androstenedione the main ones, are 19-carbon molecules**: a couple more carbons are cut off, with more oxidation and reduction. **So the backbone structures are very similar, all from cholesterol, but they have really different biological functions**, though sometimes they overlap a little. These slight changes change how they interact with mineralocorticoid, glucocorticoid or sex steroid receptors."
+},
+{
+"h": "The steroidogenesis pathways and enzymes (slides 18-19)",
+"t": "**These products all share a common pathway, the steroidogenesis pathway, though some parts of it are exclusive to particular zones of the cortex.** On the slide the enzymes are in yellow and the steroid intermediates in white. **You don't need to memorize all these enzymes or intermediates, except the ones I'll highlight at the end that are associated with adrenal diseases.** Sometimes there's a deficiency in one of these enzymes, which throws the whole pathway off the rails: you don't produce certain hormones, and you produce too much of others. Walk through it and read it a couple of times so you're familiar with it."
+},
+{
+"h": "The steroidogenesis pathways and enzymes (slides 18-19)",
+"t": "Some enzymes are in all cortical zones (glomerulosa, fasciculata and reticularis) and kick things off. Some are exclusive to the fasciculata and reticularis. Then specific zones have specific enzymes. **In the glomerulosa (green), progesterone moves down the pathway to form aldosterone. In the fasciculata, the middle zone, cortisol is generated. In the reticularis, the sex hormones: DHEA (the main one), androstenedione, and a little testosterone.** Most testosterone is produced by the testes."
+},
+{
+"h": "The steroidogenesis pathways and enzymes (slides 18-19)",
+"t": "A few notes. **ACTH affects most of the enzymes in these pathways, so it's the main regulator of cortisol and sex hormone generation. But angiotensin II and hyperkalemia are the main regulators of aldosterone; ACTH plays only a short, acute, transient role there.** Enzymes have multiple names, certain enzymes are shared by different pathways, and **deficiency in these enzymes can lead to disease**, which we'll cover at the end."
+},
+{
+"h": "The steroidogenesis pathways and enzymes (slides 18-19)",
+"t": "When you look at this, it looks like a ton of enzymes, but **there are really only eight enzymes**, color-coded so you can see what's shared between the zones. There's an enzyme-activity name, which I've used, and a gene-based name; the gene names have changed over the years, so older books use different names. **The enzymes all belong to two superfamilies: cytochrome P450 or hydroxysteroid dehydrogenases.** **Steroidogenesis occurs in the mitochondria and the smooth endoplasmic reticulum**, and the precursors are moved back and forth between them. We're not sure exactly how the shuttling occurs, but we know it does."
+},
+{
+"h": "Aldosterone: release triggers (slides 21-24)",
+"t": "Now each product in more depth: release triggers, how it's generated, and its actions."
+},
+{
+"h": "Aldosterone: release triggers (slides 21-24)",
+"t": "**Aldosterone is made in the zona glomerulosa. Think salt handling: it's the mineralocorticoid.** Three release triggers: **angiotensin II, the main regulator; hyperkalemia, also pretty much a main regulator; and ACTH, just an acute, minor regulator.**"
+},
+{
+"h": "Aldosterone: release triggers (slides 21-24)",
+"t": "**Angiotensin II is the major regulator of aldosterone. It increases the steroidogenesis enzymes and StAR, so it helps transform cholesterol into aldosterone and provides the cholesterol substrate.**"
+},
+{
+"h": "Aldosterone: release triggers (slides 21-24)",
+"t": "What stimulates angiotensin II? **The kidney plays a huge role. Angiotensin II is formed when there's volume contraction, reduced kidney perfusion, or sympathetic nervous system stimulation**, and other pathological, hormonal and obesity-related factors can increase it. We talked about this in depth in the kidney section. To review: **the liver makes angiotensinogen, which is always circulating. When the kidneys are signaled, they increase the proteolytic enzyme renin, which cleaves angiotensinogen to angiotensin I, and ACE in the endothelium forms angiotensin II.** [The recording says renin \"cleaves angiotensin 2 to form angiotensin\"; the renal lectures and slide show angiotensinogen → angiotensin I → angiotensin II.] Angiotensin II goes to the adrenal gland and increases aldosterone release, which plays its role in sodium reabsorption. **Aldosterone has effects elsewhere, but by far its main effect is in the kidneys, on sodium handling: it increases sodium reabsorption and potassium excretion.**"
+},
+{
+"h": "Aldosterone: release triggers (slides 21-24)",
+"t": "**Potassium is a primary, independent regulator of aldosterone.** You don't need the other factors around. **It doesn't need ACTH to upregulate aldosterone.** Hyperkalemia upregulates the steroidogenic enzymes and cholesterol availability, so it increases StAR. **And the effect of hyperkalemia is limited to the zona glomerulosa; it doesn't affect the rest of the adrenal gland.**"
+},
+{
+"h": "Aldosterone: release triggers (slides 21-24)",
+"t": "How does hyperkalemia work? **It depolarizes the cells.** With increased extracellular potassium, potassium has a harder time leaving the cells. These cells normally have a negative charge inside, so if you keep potassium from leaking out, the inside becomes more positive, which depolarizes them. **That opens calcium channels in the membrane; calcium comes in and activates kinases, and the kinases stimulate the steroidogenic enzymes and StAR** to bring in cholesterol."
+},
+{
+"h": "Aldosterone: release triggers (slides 21-24)",
+"t": "**ACTH is only a minor, acute, transient upregulator of the aldosterone steroidogenesis enzymes and StAR.** The factors that trigger ACTH I've shown already: emotional, physical and metabolic stress, circadian rhythm, and pro-inflammatory cytokines."
+},
+{
+"h": "How aldosterone is generated (slide 25)",
+"t": "Back to the steroidogenesis pathway. All these triggers upregulate the aldosterone steroidogenesis enzymes and StAR. **Why is only aldosterone made in the zona glomerulosa? Because only the enzymes needed for aldosterone production are present there.** The enzymes in the green zone are present only in the glomerulosa, not in the rest of the cortex. The ones in gray kick-start the transformation of cholesterol and aren't exclusive to the glomerulosa, but the green ones are."
+},
+{
+"h": "Actions of aldosterone (slides 26-27)",
+"t": "**The main function of aldosterone is to increase sodium reabsorption and potassium excretion in the kidneys**, by increasing Na⁺ and K⁺ transporters there. You see the transporters on the slide (ENaC, the Na⁺/K⁺-ATPase, ROMK, NCC); we talked about each of these in the renal section. **It also affects acid-base transporters, the sodium-hydrogen exchanger and the H⁺-ATPase.**"
+},
+{
+"h": "Actions of aldosterone (slides 26-27)",
+"t": "Aldosterone acts on targets throughout the body. **It has epithelial targets, and the kidneys are the main one**, but it also has non-epithelial and pathological targets. **The big one is the cardiovascular system. Chronically elevated aldosterone, really high levels maintained for a while, leads to inflammation, oxidative stress and fibrosis.** It turns on inflammatory pathways, and that affects the heart and cardiovascular health. **That doesn't happen under normal conditions; there has to be continued pathological upregulation of aldosterone.**"
+},
+{
+"h": "Actions of aldosterone (slides 26-27)",
+"t": "To remind you of the kidney: the nephron is where the work occurs, and each kidney has about a million of them. **Aldosterone works in the distal tubule and the collecting duct; that's where it increases sodium reabsorption and potassium excretion. By increasing sodium reabsorption, and water follows, it affects blood volume and blood pressure.**"
+},
+{
+"h": "Cortisol: release triggers and circadian rhythm (slide 29)",
+"t": "**Cortisol's release trigger is ACTH.** So the triggers are the same ones that release ACTH: stress (emotional, physical and metabolic), **circadian rhythm, which is a big one here**, the immune system and inflammatory cytokines, and **cortisol itself, which has negative feedback: high levels inhibit ACTH**, plus the other factors and inhibitors."
+},
+{
+"h": "Cortisol: release triggers and circadian rhythm (slide 29)",
+"t": "On this graph, time is on the x-axis; blue shading is when we sleep and yellow is when we're awake. **Cortisol is produced in a 24-hour circadian rhythm.** Cortisol is the blue trace and ACTH the red one, and **ACTH increases cortisol production, which is why they move together.** At night there are small peaks of ACTH, but as we get ready to wake up it really starts peaking, and that drives cortisol up. We start mobilizing glucose, putting more glucose into the system, which helps us wake up and get energized. Through the day, cortisol dips, and it's lowest at night, which is what we want: it slows us down and helps us get ready to sleep."
+},
+{
+"h": "Cortisol: release triggers and circadian rhythm (slide 29)",
+"t": "**Cortisol parallels ACTH, but not exactly, because ACTH has a pulsatile behavior. Why? Because of the feedback of cortisol. As cortisol goes up, its negative feedback on the pituitary lowers ACTH release, so ACTH dips, then rises again**, over and over, giving that pulsatile release. **It's important that you know this regulation: circadian rhythm, cortisol and ACTH. Make a mental note of that.**"
+},
+{
+"h": "How cortisol is generated and carried in blood (slide 30)",
+"t": "In the steroidogenesis pathway, cholesterol is transformed by the enzymes common to all zones, and then **the purple enzymes, exclusive to the zona fasciculata, carry it all the way to cortisol.** Why is only cortisol generated in the fasciculata? **Just like aldosterone: those enzymes are found only in the fasciculata**, not in the other zones."
+},
+{
+"h": "How cortisol is generated and carried in blood (slide 30)",
+"t": "**Cortisol is released into the blood, but most of it is bound by proteins. About 90% is bound to corticosteroid-binding globulin, CBG, and serves as reserve cortisol. Some is bound to albumin. Only about 3 to 4% is free, and that is the active cortisol.** The protein-bound cortisol serves as a backup reservoir. **Cortisol is ultimately cleared by the kidneys.**"
+},
+{
+"h": "Actions of cortisol: is it good or bad? (slides 31-32)",
+"t": "You've probably heard of good effects and bad effects of cortisol. **Strictly, it's neither good nor bad, but without it, we die.** It's the stress hormone. **It helps the body respond to danger and injury by controlling inflammation and increasing blood glucose, fatty acids and amino acids.** It does that through different pathways: **it stimulates hepatic gluconeogenesis, which increases glucose, and inhibits peripheral glucose uptake, which keeps glucose in the circulation; it stimulates adipose tissue lipolysis, which raises fatty acids; and it stimulates muscle proteolysis, which raises amino acids. The amino acids help with repair.**"
+},
+{
+"h": "Actions of cortisol: is it good or bad? (slides 31-32)",
+"t": "Here's an example. This person broke their tibia and fibula, a significant fracture. Across the x-axis is minutes after the fracture, against how much cortisol was released. **Within five minutes, cortisol is spiking.** That helps with the inflammation, a really good anti-inflammatory effect, and **by increasing glucose, fatty acids and amino acids, it starts mobilizing what the body needs for repair.** So it has some very good effects, and it helps regulate every organ system in the body."
+},
+{
+"h": "Actions of cortisol: is it good or bad? (slides 31-32)",
+"t": "**But it becomes problematic when levels are consistently too high. We need that circadian rhythm: it has to come up and come back down.**"
+},
+{
+"h": "Actions of cortisol: is it good or bad? (slides 31-32)",
+"t": "The good: the stress response; it triggers the fight-or-flight response and provides a burst of glucose for energy; it plays a role in metabolism; **it helps maintain cardiovascular function and blood pressure; it manages and lowers inflammation; and it helps us wake and sleep through the circadian rhythm.** The bad: **weight gain; health risks such as hypertension and heart disease; insulin resistance and type 2 diabetes; physical change; muscle breakdown; weakened immunity; and mental health effects.** To keep it in check: sleep, exercise, stress reduction and diet help manage cortisol. We don't want constantly high cortisol."
+},
+{
+"h": "Specific actions of cortisol: know the red (slide 33)",
+"t": "There's a lot on this slide. It affects carbohydrate metabolism, inflammation and immunity, the cardiovascular system, bone and calcium homeostasis, the kidneys, the reproductive system, skeletal muscle, the central nervous system, and even has psychological and psychiatric effects. **Read it over so you're familiar with it, but really know the stuff in red.**"
+},
+{
+"h": "Specific actions of cortisol: know the red (slide 33)",
+"t": "**It stimulates hepatic gluconeogenesis, so it increases glucose generation, and it inhibits glucose from being taken up, so glucose stays in the circulation** [slide, in red: induces insulin resistance by decreasing glucose uptake (inhibits GLUT4)]. **It causes muscle breakdown, which liberates amino acids.**"
+},
+{
+"h": "Specific actions of cortisol: know the red (slide 33)",
+"t": "**Its anti-inflammatory effect works by inhibiting NF-κB, a transcription factor that turns on pro-inflammatory cytokines; suppressing it suppresses inflammation. It provides immunosuppression by lowering lymphocytes and eosinophils.**"
+},
+{
+"h": "Specific actions of cortisol: know the red (slide 33)",
+"t": "**In the cardiovascular system, it upregulates α₁-adrenergic receptors. α₁ receptors are related to vasoconstriction.** [Slide: maintaining vascular tone and blood pressure.] **It can also indirectly activate the renin-angiotensin system, increasing angiotensin II.** [Slide: by increasing hepatic angiotensinogen synthesis.]"
+},
+{
+"h": "Specific actions of cortisol: know the red (slide 33)",
+"t": "**It inhibits osteoblast function, reducing bone formation, and increases bone resorption by indirectly stimulating osteoclast activity.**"
+},
+{
+"h": "Specific actions of cortisol: know the red (slide 33)",
+"t": "**It stimulates proteolysis and protein catabolism to liberate amino acids, and in the central nervous system it plays a role in circadian rhythm.** So look this over, but definitely know the ones in red."
+},
+{
+"h": "Synthetic glucocorticoids and the mechanism (slide 34)",
+"t": "Looking at the anti-inflammatory actions: this table shows glucocorticoid and mineralocorticoid activity, and the point is that **the powerful anti-inflammatory activity of cortisol has led to synthetic corticosteroids for treating diseases involving inflammation**, drugs used often in the clinic. At the top are the adrenal steroids, cortisol and aldosterone; below are the synthetics. **Look at the glucocorticoid activity column: everything is relative to cortisol at 1. Higher than 1 means greater glucocorticoid activity, lower means less.**"
+},
+{
+"h": "Synthetic glucocorticoids and the mechanism (slide 34)",
+"t": "**Cortisol's plasma half-life is about an hour to an hour and a half, but its effects last up to about 12 hours.** [Slide: 60-100 minutes, effects 8-12 hours.] The synthetic glucocorticoids have varying half-lives, which affects how long their effects last. **Hydrocortisone mimics cortisol: it has the same chemical structure.** [The recording says \"synthetic cortisone\"; the slide says hydrocortisone has the same structure as cortisol.] Doctors use synthetic glucocorticoids remarkably often, especially hydrocortisone and prednisone; dexamethasone is also used, and it has a lot of glucocorticoid activity. You'll see these in the clinic. Prednisone is given a lot to cut down inflammation. It's a steroid, it's really powerful, and it does the same thing as cortisol."
+},
+{
+"h": "Synthetic glucocorticoids and the mechanism (slide 34)",
+"t": "**What is the mechanism of glucocorticoids, including the synthetics? They have the cholesterol backbone, so they're lipids and can pass through the lipid bilayer. They bind intracellular glucocorticoid receptors, which then translocate into the nucleus, where they upregulate anti-inflammatory genes and downregulate pro-inflammatory genes.** To wrap up the slide, **some of these have a little mineralocorticoid activity, particularly cortisol. That's not its main function, but it does have some.**"
+},
+{
+"h": "Androgens: release triggers (slide 36)",
+"t": "Now the androgens, the sex hormones. **The release trigger is the same as for cortisol: ACTH. The same triggers that upregulate cortisol also upregulate these sex hormones.** The brain responds to these triggers by increasing CRH and ACTH release, and that stimulates adrenal androgen production. Those triggers again: stress (psychological and physical, including emotional, physical and metabolic stressors); **the sex hormones are released in a circadian rhythm too**; the immune system and inflammatory cytokines; and **cortisol loops back around with an inhibitory effect.**"
+},
+{
+"h": "How androgens are generated: DHEA and DHEA-S (slide 37)",
+"t": "In the steroidogenesis pathway, the common enzymes are in gray across the fasciculata and reticularis. **The reticularis is where the sex hormones are made, and the enzyme specific to the reticularis is 17,20-lyase.** It allows the final products to be made there: **DHEA, the main one, some androstenedione, and a little testosterone, not much.**"
+},
+{
+"h": "How androgens are generated: DHEA and DHEA-S (slide 37)",
+"t": "One more thing. **When DHEA is made, it is often sulfated: a sulfate group is added. Why? DHEA-S, with the sulfate, has a much longer half-life. Plain DHEA doesn't stick around long, about 15 to 30 minutes, but DHEA-S sticks around for 10 to 20 hours, and it binds to albumin. So DHEA-S serves as a long-lasting, much more stable reservoir** that can go to peripheral tissues and aid in the formation of testosterone."
+},
+{
+"h": "How androgens are generated: DHEA and DHEA-S (slide 37)",
+"t": "**Why are only androgens generated in the zona reticularis? Because only these enzymes, 17,20-lyase, are found in the reticularis** and not in the other parts of the adrenal cortex."
+},
+{
+"h": "Adrenal androgens in males (slide 38)",
+"t": "In males, the reticularis generates DHEA, DHEA-S, some androstenedione and a little testosterone. **These precursors go to peripheral tissues, which have the enzymes to convert them into testosterone and a little estrogen.** Males have some estrogen too. **Testosterone is the predominant circulating sex steroid in males, but estrogens are physiologically indispensable.** These molecules escape into the circulation, but they also act locally. I'll save the in-depth effects for the male reproductive lecture."
+},
+{
+"h": "Adrenal androgens in males (slide 38)",
+"t": "**In males, by far the main producer of testosterone is the testes**, which also produce estrogen; the testes have all the enzymes needed to make testosterone and estrogens from cholesterol. **Testosterone and estrogens work locally, in peripheral tissues and the testes, and systemically after escaping into the circulation.** **In males, 95% of testosterone comes from the testes and 5% from peripheral tissues after conversion of the adrenal androgen precursors.** The bulk comes from the testes, but the peripheral conversion is still important. **Circulating estrogens in males come about 80% from peripheral aromatization of androgens and 10 to 20% directly from the testes.** This lecture isn't about male and female reproduction; you'll get that later. It just sets that up by looking at what the adrenal gland releases."
+},
+{
+"h": "Adrenal androgens in females (slide 39)",
+"t": "For females the top looks very similar. **The adrenal gland releases the same precursors (DHEA, DHEA-S as the reservoir, androstenedione, very little testosterone), and they go to the same peripheral tissues, which make estrogen and testosterone.** Just as males need estrogen, females have and need a little testosterone. **Estrogen is the dominant sex steroid during the reproductive years, but testosterone is an important physiologic regulator throughout female life**, especially in peripheral tissues. **The main producer of estrogen is the ovaries.** **Before menopause, circulating estrogen comes mainly from the ovaries; after menopause it comes mainly from peripheral tissues, specifically adipose tissue.** Estradiol is the main estrogen we're talking about."
+},
+{
+"h": "Actions of androgens and adrenarche (slide 40)",
+"t": "The systemic functions of androgens in all sexes, just to be aware of: **bone health (bone formation); anabolism (increased protein synthesis and lean muscle mass); metabolism (insulin sensitivity); erythropoiesis**; the brain and central nervous system; and the skin. There are male-specific roles (genital development, puberty, initiating and maintaining spermatogenesis) and female-specific roles (hair growth, being the estrogen source, sexual health including sexual development and libido). **Be familiar with these, especially the systemic functions of androgens.**"
+},
+{
+"h": "Actions of androgens and adrenarche (slide 40)",
+"t": "**A developmental milestone: adrenarche is the structural maturation of the zona reticularis. The zona reticularis doesn't really produce adrenal androgens until around age 6 to 8. Before then it's not doing much, and around 6 to 8 it starts producing these sex hormones. That's called adrenarche. Be familiar with that.**"
+},
+{
+"h": "Actions of androgens and adrenarche (slide 40)",
+"t": "This lecture isn't designed to cover all the functions of the sex hormones in depth. You get that Tuesday, an hour each on male and female."
+},
+{
+"h": "Catecholamines: release triggers and the sympathetic nervous system (slides 42-43)",
+"t": "Now the medulla and the catecholamines. **A totally different biochemical pathway generates the catecholamines compared with the cortex, and the release triggers are completely different. No ACTH here**, except maybe indirectly through cortisol. **The main regulator of norepinephrine and epinephrine is the sympathetic nervous system. Cortisol helps regulate epinephrine generation. And where the cortex depended on cholesterol availability, here it's tyrosine.**"
+},
+{
+"h": "Catecholamines: release triggers and the sympathetic nervous system (slides 42-43)",
+"t": "Triggers that induce the sympathetic nervous system to generate these catecholamines include trauma, anxiety, exercise, pain, low blood volume, hypoglycemia and hypothermia. [Slide list; the recording is garbled here.]"
+},
+{
+"h": "Catecholamines: release triggers and the sympathetic nervous system (slides 42-43)",
+"t": "**The sympathetic nervous system comes out of the brainstem and signals down to the adrenal gland, and it has two arms.** Remember, the autonomic nervous system has sympathetic and parasympathetic divisions with preganglionic and postganglionic neurons. **The sympathetic division can directly innervate target tissues, but its preganglionic neurons also synapse directly on the adrenal medulla, where they activate nicotinic receptors, and that activates the medulla to release norepinephrine and epinephrine, mostly epinephrine, into the bloodstream.** **So you get a double whammy: target tissues are directly innervated by the sympathetic nervous system and also reached through the circulation.**"
+},
+{
+"h": "How norepinephrine and epinephrine are generated (slide 44)",
+"t": "**A totally different pathway: no steroidogenesis. We start with tyrosine, the amino acid.** Tyrosine isn't very water-soluble but it is soluble, so it's in the circulation. **It's a non-essential amino acid: we get it from our diet and our body also makes it.** It makes its way to the chromaffin cells of the medulla, the specialized cells derived from sympathetic neurons. On the slide the precursors are in yellow and the enzymes in red."
+},
+{
+"h": "How norepinephrine and epinephrine are generated (slide 44)",
+"t": "**The first enzymes are stimulated by the sympathetic nervous system, and norepinephrine is formed. The conversion of norepinephrine to epinephrine is stimulated by cortisol: cortisol made in the cortex comes through the circulation to the medulla and stimulates epinephrine formation by stimulating the activity of the enzyme PNMT.** Once epinephrine is made, it's taken up into granules and exocytosed, and this part of the pathway is stimulated by the sympathetic nervous system. **So the sympathetic nervous system drives most of the pathway, except epinephrine generation, which cortisol stimulates by upregulating PNMT.**"
+},
+{
+"h": "How norepinephrine and epinephrine are generated (slide 44)",
+"t": "**How does the adrenal gland decide to release norepinephrine or epinephrine? Two ways. First, there are different types of chromaffin cells: 80% of chromaffin cells in the medulla have PNMT and 20% do not. That's why 80% of what the adrenal medulla releases is epinephrine and 20% is norepinephrine. Second, there are different neural signaling pathways to the different chromaffin cell subtypes**, so release can be made specific one way or the other."
+},
+{
+"h": "Actions of norepinephrine and epinephrine (slides 45-46)",
+"t": "Once in the circulation, **norepinephrine and epinephrine bind adrenergic receptors**. There are subtypes, α₁, α₂, β₁, β₂ and β₃, and each has a somewhat different effect. The important ones: **α₁ is related to constriction of blood vessels. β₁ increases heart rate and stroke volume, increases renin release from the kidneys, and raises blood pressure. β₂ is a dilator: it relaxes smooth muscle, whether in the cardiovascular system, which affects blood pressure, or in the respiratory tree, which helps respiration.** [The recording on GI and bladder effects of β₂ is garbled; the slide gives inhibited digestion and a relaxed bladder.] **So the effect of norepinephrine or epinephrine depends on which adrenergic receptor is activated, and different regions of the body have different adrenergic receptors.**"
+},
+{
+"h": "Actions of norepinephrine and epinephrine (slides 45-46)",
+"t": "A snapshot of the overall effects: the pupils dilate; saliva secretion increases; **the lungs: bronchiole dilation improves respiration; the heart: increased heart rate and contractility; vascular smooth muscle constricts or dilates; the GI tract: digestion is inhibited; the liver: increased gluconeogenesis** [slide: and glycogenolysis, raising blood glucose]; **the kidneys: increased renin secretion**; the bladder relaxes, which blocks urination; male genitalia; the skin, thermoregulation; **adipose tissue: lipolysis, raising fatty acids.**"
+},
+{
+"h": "Adrenal gland diseases (slide 48)",
+"t": "To finish, the important adrenal diseases."
+},
+{
+"h": "Adrenal gland diseases (slide 48)",
+"t": "**Cushing syndrome: way too much cortisol, usually caused by a pituitary or adrenal tumor.**"
+},
+{
+"h": "Adrenal gland diseases (slide 48)",
+"t": "**Addison's disease: Cushing's is too much cortisol; with Addison's you've got to add more, because there's not enough. Not enough cortisol, aldosterone and androgens. It's usually caused by autoimmune destruction of the adrenal glands.**"
+},
+{
+"h": "Adrenal gland diseases (slide 48)",
+"t": "A couple of diseases target the zona glomerulosa and aldosterone production. **Primary hyperaldosteronism, Conn syndrome, usually an adenoma: increased aldosterone caused by a problem in the adrenal gland itself.** **Secondary hyperaldosteronism is not really a problem with the adrenal gland: something outside it causes the gland to produce too much aldosterone. An example is renal artery stenosis: the vessels into the kidney are narrowed, the kidney senses reduced perfusion, angiotensin II gets turned on too much, and you get too much aldosterone.** Too much aldosterone either way, but from different causes, primary or secondary."
+},
+{
+"h": "Adrenal gland diseases (slide 48)",
+"t": "**Targeting the medulla is pheochromocytoma: too much norepinephrine and epinephrine, caused by an adrenal medulla tumor.** Usually in these tumors, the rest of the cortex or medulla isn't producing more; **the tumor cells themselves produce the hormone, because they originate from the particular cell type of that region** of the gland."
+},
+{
+"h": "Adrenal gland diseases (slide 48)",
+"t": "**Then there's the whole class of congenital adrenal hyperplasia (CAH) diseases. These result from deficiencies of certain enzymes within the steroidogenesis pathway: genetic defects.** I show three here. There are more, but these are the ones to know, especially 21-hydroxylase and 11β-hydroxylase deficiency, by far the more prominent ones."
+},
+{
+"h": "21-hydroxylase deficiency (slide 49)",
+"t": "**21-hydroxylase deficiency covers 95% of the cases of congenital adrenal hyperplasia. Be familiar with that enzyme. I'm not requiring you to memorize all these enzymes except the ones associated with these diseases.**"
+},
+{
+"h": "21-hydroxylase deficiency (slide 49)",
+"t": "**If 21-hydroxylase is knocked out, we don't produce aldosterone: low aldosterone. It's also in this part of the pathway in the fasciculata, so we also don't produce cortisol. All those precursors get shunted over: they enter the circulation, go on to the zona reticularis, and we get overproduction of the sex hormones.** **So be familiar with 21-hydroxylase deficiency: low aldosterone, low cortisol, high androgens, which leads to abnormal, very early puberty and ambiguous genitalia in females.** This slide helps show why that happens."
+},
+{
+"h": "11β-hydroxylase deficiency (slide 50)",
+"t": "**Next, 11β-hydroxylase deficiency: not as prominent as 21-hydroxylase, but still about 5% of all CAH cases.** Where is 11β-hydroxylase? It's here in the glomerulosa path, so **we don't produce aldosterone**, and here in the fasciculata, so **we don't produce cortisol: low cortisol and low aldosterone.** **But here's the catch: the block backs up the pathway, intermediates such as pregnenolone and progesterone increase, and 11-deoxycorticosterone increases. That molecule has some mineralocorticoid activity.** So there is high mineralocorticoid activity, not through aldosterone, but through 11-deoxycorticosterone. **It has about 10% of the mineralocorticoid activity of aldosterone**, so it's not as potent, but it does have an effect. **A lot of the precursors also get shunted to the reticularis, giving high androgens**, which again causes abnormal, very early puberty and ambiguous genitalia in females. **What to know: low aldosterone, low cortisol, high androgens and high 11-deoxycorticosterone. Know that.**"
+},
+{
+"h": "11β-hydroxylase deficiency (slide 50)",
+"t": "Those are the adrenal gland diseases to be familiar with. I'm out of time. The last six slides just review what I talked about: the regions and what each releases, the signaling factors in the cortex and medulla, the actions of aldosterone, cortisol, androgens and the catecholamines, and the diseases. That summary is there for you to look at."
+},
+{
+"h": "Overview and objectives (slides 59-60)",
+"t": "The thyroid is a little simpler. It doesn't have as much to it: it does one thing, basically, making the thyroid hormones. What I want to get across today is **how important the thyroid hormones are in your body, and how we need them from early, early development all the way through.** We'll cover the anatomy, histology and function of the thyroid gland; how the thyroid hormones are made; how they're released into the circulation and regulated by peripheral tissues; how the body keeps them under very tight control through the **hypothalamus-pituitary-thyroid axis**; how important they are during development, for bone formation and the central nervous system; their effects on metabolism; and their importance in the cardiovascular and other organ systems."
+},
+{
+"h": "The thyroid gland (slides 61-62)",
+"t": "Where is the thyroid gland? **It's in the anterior neck, right across the front of the trachea.** As dentists you're going to see it all the time. **It's composed of a left and a right lobe and a center branch, the isthmus. It's the only endocrine gland that can be seen and palpated during a routine examination.**"
+},
+{
+"h": "The thyroid gland (slides 61-62)",
+"t": "**The gland is composed of follicles and follicular cells, which trap iodine (which you need to make thyroid hormones) and secrete thyroglobulin, a protein involved in forming the hormones.** Thyroglobulin holds the hormones, stores them and helps in making them; we'll describe that a little later. **These hormones bind nuclear receptors, and that's how they turn on genes.** There are other cells in the thyroid, the C cells, which make calcitonin, important for calcium and phosphate. I'm not really going to talk about that, because it's more involved in bone metabolism."
+},
+{
+"h": "The thyroid gland (slides 61-62)",
+"t": "This figure from your textbook shows the trachea with the thyroid gland right in front. **An H&E section shows the gland is made of follicles.** At low magnification all these little areas are follicles. **Magnify one follicle and you'll see a center area called the colloid, where the thyroid hormones are made and stored, surrounded by the follicular cells.** The follicular cells are associated with endothelial cells, along with some stem cells and C cells, **and they're associated with endothelial cells because the hormones get secreted into the circulation.**"
+},
+{
+"h": "Goiter in hypothyroidism and hyperthyroidism (slides 63-64)",
+"t": "**You can have individuals with hypothyroidism, meaning they're not making enough thyroid hormone.** Here's an individual who has been treated and one who has not. Note the enlargement of the thyroid gland: **that's called goiter formation. It happens because the thyroid gland has stem cells. When you're hypothyroid, not making enough thyroid hormone, the body keeps telling the thyroid gland to make these hormones, so the gland tries to compensate by growing, making more cells and enlarging itself** to make the hormones it needs."
+},
+{
+"h": "Goiter in hypothyroidism and hyperthyroidism (slides 63-64)",
+"t": "**You can also have individuals with hyperthyroidism**, for example due to a cancer, again treated and untreated. **Even in these individuals, you still get growth of the thyroid gland.**"
+},
+{
+"h": "Goiter in hypothyroidism and hyperthyroidism (slides 63-64)",
+"t": "**This growth takes months, if not years, to develop.** It doesn't happen overnight. **But be aware of it, because it's one of the things you'll see in the dental chair.** As your patient lies back, you'll be able to see an enlargement, and they may come to you with it starting to form well before they've seen their primary care physician. So you may want to mention to your patient that they should see their physician because you see something going on."
+},
+{
+"h": "T4, T3 and reverse T3 (slides 65-67)",
+"t": "**All the thyroid hormones are made on the backbone of the amino acid tyrosine.** We start with a prohormone. **Thyroxine, or T4, is called T4 because it has four iodine groups attached.** **T4 is converted to T3 by the deiodinases, enzymes. Types 1 and 2 are found in most cells throughout your body.** **Another deiodinase, type 3, makes reverse T3. Reverse T3 is an inactive form, a byproduct of making thyroid hormones**; the body just isn't perfectly efficient. **Reverse T3 has no biological function.** **T3 is the one most responsible for the biological activity in your body.**"
+},
+{
+"h": "T4, T3 and reverse T3 (slides 65-67)",
+"t": "**Your thyroid gland makes more T4 than T3, but most of the T4 is converted to T3 by your peripheral tissues.** How do we know? **People who have had their thyroid gland removed, for cancer or something else, still have normal levels of thyroid hormone if they take oral T4, because the T4 is converted to T3 in the peripheral tissues** by the type 1 and type 2 deiodinases. **You are not required to know where type 1 or type 2 is found, but you should know that these deiodinases are in peripheral tissues throughout the body, and that type 3 produces reverse T3, which has no biological activity.**"
+},
+{
+"h": "T4, T3 and reverse T3 (slides 65-67)",
+"t": "**Why does T3 have more biological activity? Because it is the one that binds the thyroid hormone receptor in cells: it has a higher affinity for the receptor than T4.** **Both hormones are essential for normal development, growth and metabolism**, so you have to have both. **The thyroid gland makes and stores more T4 than T3, usually in a ratio of about 10 to 1 in healthy individuals**, and **the follicular cells are responsible for producing these hormones.**"
+},
+{
+"h": "Synthesis of thyroid hormones (slides 68-69)",
+"t": "How do the follicular cells do that? **First, you have to get iodine into your body: you must get this mineral in your diet. It's absorbed through your gastrointestinal tract**; you should have about 150 micrograms per day. Don't worry about taking in more: **the excess is rapidly excreted by the kidneys.**"
+},
+{
+"h": "Synthesis of thyroid hormones (slides 68-69)",
+"t": "**A specialized cotransporter on the basolateral membrane of the follicular cells moves the iodide ion into the cell** [slide: the Na⁺/I⁻ cotransporter, NIS]. **It leaves on the other side through an anion exchanger [slide: pendrin] into the colloid.** **In the colloid, the follicular cells also secrete thyroglobulin, which acts as the backbone structure for building the thyroid hormones.** **When the hormones are built, iodide is oxidized to iodine and attached to the thyroglobulin.** [Recording: \"iodine is oxidized to iodine\"; slide: iodide is oxidized to iodine.] **When the body needs the hormones in the circulation, the follicular cells take up the iodinated thyroglobulin, hydrolyze it and release T4 and T3 into the circulation.**"
+},
+{
+"h": "Synthesis of thyroid hormones (slides 68-69)",
+"t": "This figure from your textbook summarizes it. Iodide comes in through the transporter, is taken up by the cell and put into the colloid through pendrin. Thyroglobulin is secreted by the follicular cell and stored in the colloid too. **You need thyroglobulin as the backbone: the hormones are actually constructed on it. On thyroglobulin, iodination occurs with thyroid peroxidase (TPO) helping, then coupling**: you make the mono- and di-iodinated forms, then T3, and T4. **When the body needs T3 and T4, the cell takes up the whole thyroglobulin complex, cleaves T4 and T3 off it, releases them into the circulation, and the thyroglobulin is reused.**"
+},
+{
+"h": "Synthesis of thyroid hormones (slides 68-69)",
+"t": "**Your thyroid gland stores a lot of these hormones, about three to four months' worth**, so it's a nice storage area. **They're not stored as free hormones; they're stored on the thyroglobulin molecule. That's why thyroglobulin is so important.**"
+},
+{
+"h": "Thyroid hormones in the circulation (slide 70)",
+"t": "**Once released into the circulation, they're immediately bound to plasma proteins: thyroxine-binding globulin (TBG), albumin and transthyretin.** Why? **Binding prolongs their half-life. T4 has a half-life of about 8 days, and T3 about 1 day.** **Over 99% of T4 and T3 is bound to plasma proteins, which is why it's very difficult to measure free hormone**, though a patient's blood test will still report free and bound levels."
+},
+{
+"h": "Thyroid hormones in the circulation (slide 70)",
+"t": "**These binding proteins are made by the liver. Binding stabilizes the hormones, increases their half-life, and creates a large buffering pool.** Some of these proteins can increase or decrease. **For example, TBG can be elevated in pregnancy or with oral estrogen therapy, drug use or hepatitis, and decreased in nephrotic syndrome. Yet the levels of free T4 and free T3 remain the same**, because the liver puts so much TBG, albumin and transthyretin into the circulation that it creates a large buffering pool. **Your body wants to keep thyroid hormone levels constant, stabilized, not fluctuating.**"
+},
+{
+"h": "How thyroid hormones act in cells (slides 71-72)",
+"t": "**Once in the circulation, T4 is converted to T3 by the peripheral tissues.** **T4 and T3 enter the cell through transporters. T3 has the high affinity for the receptor; it binds the receptor on DNA, usually as a heterodimer with the retinoid X receptor (RXR), and once bound it activates transcription of genes.** **Most tissues in our body respond to these hormones.**"
+},
+{
+"h": "How thyroid hormones act in cells (slides 71-72)",
+"t": "This textbook figure shows the activation of genes. **In a cell with very low deiodinase, T4 isn't converted to T3, so there's no binding or activity of the heterodimer on the gene and no transcription. In a cell with high deiodinase activity, T4 is converted to T3, and it is T3 that binds the receptor-RXR heterodimer complex and turns on gene transcription.**"
+},
+{
+"h": "Thyroid hormones and basal metabolic rate (slides 73-74)",
+"t": "Why are thyroid hormones so important? **One of their main functions is to set the basal metabolic rate, which we see through heat production and oxygen consumption.** **Thyroid hormones increase the number and activity of mitochondria in cells, and they increase active ion transport through membranes.**"
+},
+{
+"h": "Thyroid hormones and basal metabolic rate (slides 73-74)",
+"t": "In metabolism you have protein synthesis and proteolysis, the breakdown of protein, going on together. **With too much thyroid hormone, the balance tips toward proteolysis, so over time you see a net loss of muscle.** A person with very high thyroid hormone, over months, not overnight, will start losing muscle; **muscle is the main protein store in the body, so they become very weak.**"
+},
+{
+"h": "Thyroid hormones and basal metabolic rate (slides 73-74)",
+"t": "The same goes for lipids: lipolysis, the breakdown of lipids, and lipogenesis, their formation, which the body wants to keep in balance. **With increased thyroid hormone, cholesterol and triglyceride levels fall, because lipolysis outpaces lipogenesis. The opposite occurs in hypothyroidism: more lipogenesis than lipolysis.**"
+},
+{
+"h": "Thyroid hormones and basal metabolic rate (slides 73-74)",
+"t": "**Together these set the basal metabolic rate. With high T3, glucose production, protein synthesis and degradation, lipogenesis and lipolysis are all accelerated, more so lipolysis and protein degradation, and all this activity increases oxygen consumption.** So the patient comes in breathing heavier, because the metabolic rate is up. **And all that energy is released as heat, so the hyperthyroid patient feels warm, often clammy, sometimes sweating even when it's cold outside.**"
+},
+{
+"h": "Thyroid hormones and basal metabolic rate (slides 73-74)",
+"t": "You might say, if I'm hyperthyroid, great, I'll lose weight. That's true, you will, but you also lose muscle, and **the downside is the cardiovascular system.** **Heat production and CO₂ rise because the metabolic rate is up, and systemic vascular resistance and diastolic blood pressure fall. But overall it affects the heart: heart rate and cardiac output increase.** It acts directly on cardiac muscle through the changes listed on the figure. **With increased T3 and T4, the heart beats harder and stronger, and over time the patient develops cardiomyopathy.** That's why, **if a patient has hyperthyroidism, you want to get it under control as fast as possible, because it affects the cardiovascular system.**"
+},
+{
+"h": "Effects on body weight, appetite and muscle (slide 75)",
+"t": "So: **increased thyroid hormone decreases body weight; increases blood flow and cardiac output, with higher heart rate and heart muscle strength**, which is not good in the long term; **and increases respiration and appetite.** The patient says, \"I ate 20 bags of potato chips and didn't gain a pound.\" They can eat anything, because their thyroid hormones are elevated and their metabolism is sped up."
+},
+{
+"h": "Effects on body weight, appetite and muscle (slide 75)",
+"t": "**The opposite occurs in the hypothyroid patient. Instead of heat, they say they're freezing**: it's 35 °C out and the air conditioning is running, and they come in with a winter coat because they're always cold. **Another sign is weight gain right away; that's one of the first symptoms.** They skip breakfast, lunch and dinner and still gain weight that week. **Those symptoms show up well before you see goiter formation.**"
+},
+{
+"h": "Effects on body weight, appetite and muscle (slide 75)",
+"t": "**And very high thyroid hormone causes muscle breakdown and weakness**; as it continues, the person has trouble walking and with strength."
+},
+{
+"h": "Effects on the nervous system (slide 76)",
+"t": "**Thyroid hormones also affect the nervous system. Hyperthyroidism can cause extreme nervousness, worry and even paranoia. With increased thyroid hormone, a patient can feel constantly tired, because they have difficulty sleeping. The opposite occurs in hypothyroidism: the patient is usually very lethargic, sleeping up to 12 to 14 hours a day, groggy, sometimes with poor memory.**"
+},
+{
+"h": "Thyroid hormones in growth and development: cretinism (slides 77-80)",
+"t": "Why are thyroid hormones so important for growth and development? **You've got to have iodine in your diet to make thyroid hormones. If I asked you that on the exam, you should know that.** **If you don't get that mineral, you develop a deficiency, and that deficiency is called cretinism. Cretinism is mental deficiency, short stature, delayed motor development, coarse hair, and excessive subcutaneous fat in the abdominal area.**"
+},
+{
+"h": "Thyroid hormones in growth and development: cretinism (slides 77-80)",
+"t": "**If it happens very early, in the childhood years, dwarfism occurs, because it affects the growth of bones, especially before the fusion of the long bones** [slide: epiphyses of the long bones]. **And the longer hypothyroidism goes on in a child, the greater the chance of mental deficiency.** This picture from Medscape shows a 23-year-old with normal thyroid levels at the back, and in front individuals of the same age with cretinism. That's what happens without enough iodine from early childhood."
+},
+{
+"h": "Thyroid hormones in growth and development: cretinism (slides 77-80)",
+"t": "This textbook graph plots developmental age on the vertical axis against chronological age on the horizontal axis. The red line is normal development with normal thyroid hormone. **Say a hypothyroid child isn't diagnosed until four and a half years of age, and only then starts receiving T4. Their bones start to grow again, so they gain height again, because the long bones haven't fused (that doesn't happen until the teenage years and beyond). What doesn't get back to normal is the development of the brain, the neural tissue.** Unfortunately those children will have the mental capacity of a toddler for the rest of their lives. **That's why in the United States today, when a baby is born, one of the first things we do is a blood test to make sure the thyroid gland is functioning properly; if the baby doesn't have proper thyroid levels, we immediately put the child on supplemental T4.** It's crucial for development."
+},
+{
+"h": "Thyroid hormones in growth and development: cretinism (slides 77-80)",
+"t": "Here's another picture: a normal hand of a four-and-a-half-year-old, and what happens without enough thyroid hormone. **Look at the development of the bones.** We'll talk about how it also affects development of the jaw and the teeth."
+},
+{
+"h": "The hypothalamus-pituitary-thyroid axis (slides 81-82)",
+"t": "So thyroid hormones affect a lot: metabolism, brain function and development, height, the cardiovascular system. **They're so important that your body keeps them under tight control through the hypothalamus-pituitary-thyroid axis.**"
+},
+{
+"h": "The hypothalamus-pituitary-thyroid axis (slides 81-82)",
+"t": "**The pituitary regulates thyroid hormones through TSH, thyroid-stimulating hormone. The hypothalamus stimulates the release of TSH with thyrotropin-releasing hormone, TRH. And T3 and T4 levels provide feedback to both the hypothalamus and the pituitary.**"
+},
+{
+"h": "The hypothalamus-pituitary-thyroid axis (slides 81-82)",
+"t": "**TRH is a tripeptide, released by the hypothalamus, and it travels to the pituitary. You'll never find it in the circulation, because it's only in the brain.** **The TSH receptor is on the thyroid follicular cells. TSH from the pituitary is in the bloodstream, because it has to travel to the thyroid gland, so we use it to measure thyroid activity.** **TSH increases iodine trapping.** There's a ratio, which I'm not going to test you on, that doctors use to check that the thyroid is functioning properly; it changes with a pituitary adenoma secreting high amounts of TSH, or after surgery that removed part of the hypothalamus-pituitary, which lowers TSH."
+},
+{
+"h": "The hypothalamus-pituitary-thyroid axis (slides 81-82)",
+"t": "**To make proper levels of thyroid hormone, you've got to get iodine in your diet. A good source is seafood**, and many cereals, breads, soups and canned products have added iodine, and there's iodized salt. **The fancy salts in supermarkets, like pink Himalayan salt, are not iodized, so if you rely only on those you won't get enough iodine.** You need a balanced diet to get iodine daily."
+},
+{
+"h": "The hypothalamus-pituitary-thyroid axis (slides 81-82)",
+"t": "This diagram is so you remember how the body regulates the amount of thyroid hormone. **The hypothalamus secretes TRH, which tells the pituitary to make TSH. TSH tells the thyroid gland to make the hormones: it binds its receptor on the follicular cells, and the follicular cells make T4 and T3. These go out to the peripheral tissues, where T4 is converted to T3, and if there's enough, T4 and T3 in the bloodstream feed back to the hypothalamus and the pituitary to regulate how much the thyroid produces.** This is the long feedback loop Dr. Thompson talked about very early in the course."
+},
+{
+"h": "Clinical manifestations: goiter and hypothyroidism (slide 83)",
+"t": "**With iodine deficiency you get goiter formation. You're not making enough thyroid hormone, so the pituitary makes more TSH, and that causes growth of the thyroid gland**: it has stem cells, so it tries to compensate by growing. **If not corrected, the patient becomes hypothyroid, and in a young individual it affects growth and mental development.**"
+},
+{
+"h": "Clinical manifestations: goiter and hypothyroidism (slide 83)",
+"t": "**Goiter can also form with excess TSH, as from a pituitary tumor, or with certain drugs**, for example perchlorate and phenobarbital [slide: antithyroid agents, or goitrogens, such as lithium, potassium perchlorate and phenobarbital]. I mention these because you may have a bipolar patient in your clinic who needs their thyroid hormone levels monitored, **because many of them are on lithium.**"
+},
+{
+"h": "Clinical manifestations: goiter and hypothyroidism (slide 83)",
+"t": "**Hypothyroidism is the most common endocrine disease. It affects 1 to 2% of adults and is more common in women than men.** I've had several graduate students develop hypothyroidism during graduate school; it can affect you in your 20s. **There are several causes: radiation therapy for a cancer in the neck, thyroid surgery, viral infections, and medicines such as lithium and interferon** (for example, interferon for MS). **Congenital defects also occur, in the transporter, the TPO enzyme, thyroglobulin, or the pendrin gene**, though only a very low percentage of the population has such a genetic defect."
+},
+{
+"h": "Hashimoto thyroiditis (slide 84)",
+"t": "**The most common hypothyroidism in the United States today is Hashimoto thyroiditis. It's an abnormal autoimmune response in which the body makes antibodies to TPO and/or thyroglobulin, and over time the antibodies slowly destroy thyroid function.**"
+},
+{
+"h": "Hashimoto thyroiditis (slide 84)",
+"t": "**These individuals show signs of hypothyroidism. They'll have high TSH, because the pituitary is trying to respond, saying \"make more thyroid hormone, please,\" but lower levels of T4 and T3. And you'll see TPO and/or thyroglobulin antibodies in the blood**; there are blood tests for all of this. **Over time patients can show goiter formation**, skin changes such as dry skin, peripheral edema, constipation, headache, joint aches, fatigue, **and cold intolerance, as I mentioned for hypothyroidism.** Some of these patients also develop other autoimmune diseases (pernicious anemia, myasthenia gravis, Addison disease, diabetes, ovarian failure). That doesn't mean they'll have several; some patients with Hashimoto thyroiditis may have one of these as well. **Over time, with enough destruction of the gland, thyroglobulin can be released into the circulating blood.**"
+},
+{
+"h": "Graves disease (slides 85-86)",
+"t": "**The other disease we see often is Graves disease, which is hyperthyroidism. It's due to B lymphocytes making antibodies that bind the TSH receptor.** So instead of only the pituitary's TSH, you now have an antibody binding the receptor on the follicular cells and telling them to produce hormone. **It's a double whammy: the follicular cells get TSH from the pituitary, and now this antibody binds the receptor too**, so it's like getting double or triple the signal. That's why you see hyperthyroidism. **With it you get increased iodine trapping, increased synthesis and secretion of thyroid hormones, and over time an enlarged thyroid gland, because the antibody keeps binding the TSH receptor telling the cells to make more, and the gland compensates by growing.**"
+},
+{
+"h": "Graves disease (slides 85-86)",
+"t": "**Hyperthyroid patients show weight loss, sweating, heat intolerance, a forceful heartbeat, muscle weakness and wasting over time, difficulty concentrating, and changes in skin and hair. They often develop bulging eyes.** **Their blood tests show high thyroid hormone but low TSH. TSH is so low because the antibodies are binding the receptors, so the pituitary says, \"I don't need to make more TSH, you're already getting the response.\" It's acting on that feedback loop from the pituitary.** These are the bulging eyes (exophthalmos) you may see in patients with Graves disease who come to your office; **it's affecting the extracellular matrix proteins in the eyes.**"
+},
+{
+"h": "Thyroid disorders and the dentist (slide 87)",
+"t": "**Up to 15% of the general population can manifest a thyroid dysfunction. So before treating a patient, you as a dentist need to know the medical history of the thyroid disorder and any medical therapy the patient is on**, oral T4 supplementation for example. **Communication with the endocrinologist is an important component of the patient's oral health.** **Many signs and symptoms of thyroid disease will come across in your dental examination or your patient questionnaire**: bulging eyes, a slight goiter, a patient mentioning they're hot and sweaty or gaining weight."
+},
+{
+"h": "Oral manifestations of hypothyroidism (slide 88)",
+"t": "**What are the common oral manifestations of hypothyroidism? Remember, everything is slowed down. Think of it as less, less.** **You'll see salivary gland enlargement; very poor periodontal health, with delayed bone resorption, altered tooth morphology and delayed wound healing**, because everything's slowed down, so wounds aren't healing at a normal rate. **The patient may have an anterior open bite, thick lips and mouth breathing; a large tongue (macroglossia), inflammation of the tongue (glossitis), and a salty or metal taste. The enamel shows hypoplasia, because the enamel didn't develop properly**, especially in younger children. **And you might see an undersized or small jaw (micrognathia), because hypothyroidism affects bone development**, as we saw with the hands, so the maxillary and mandibular bone structure is affected too."
+},
+{
+"h": "Oral manifestations of hyperthyroidism (slide 89)",
+"t": "**What about a patient with hyperthyroidism? Everything is sped up: think of it as aging rapidly.** **They're more susceptible to caries and periodontal disease. They may show burning mouth syndrome. They'll have accelerated dental eruption**, especially a younger patient. [Recording: \"accelerated enamel eruption\"; slide: accelerated dental eruption.] **If it's really high, they'll develop maxillary and mandibular osteoporosis.** Again, everything is sped up, aging rapidly, everything being broken down, because the metabolic rate has changed. **Some develop systemic lupus, and some develop Sjögren syndrome, an autoimmune disease in which the body makes antibodies that attack the salivary and tear glands, so the patients suffer from dry mouth.**"
+},
+{
+"h": "Oral manifestations of hyperthyroidism (slide 89)",
+"t": "Those are the oral signs you'll see with hyper- or hypothyroidism."
+}
+]
+}

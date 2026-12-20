@@ -1,0 +1,99 @@
+{
+"lecture": "Accessory Glands of the GI Tract (Lab)",
+"paras": [
+{
+"h": "Lab manual: objectives (p 63)",
+"t": "Describe and explain the structural organization (and function) of the liver, pancreas, and gallbladder.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 63)",
+"t": "Describe the ultrastructure of hepatocytes.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 63)",
+"t": "Explain vascular and bile flow through the liver.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 63)",
+"t": "Distinguish between the exocrine and endocrine portions of the pancreas.",
+"li": true
+},
+{
+"h": "Lab manual: #51 Liver and gallbladder (p 63)",
+"t": "Liver: In this preparation, made by routine methods, hepatic sinusoids appear as narrow slits lined by endothelial cells and Kupffer cells. Portal canals are easy to recognize because of the heavily stained nuclei of the connective tissue. Identify components of the portal triad (i.e., portal (interlobular) vein, hepatic artery and bile duct). Locate potential Canals of Hering or intrahepatic bile ductule."
+},
+{
+"h": "Lab manual: #51 Liver and gallbladder (p 63)",
+"t": "Gallbladder (partially distended): The mucosal layer can be seen in simple folds. The epithelium consists of tall, pale staining cells with oval basal nuclei. Lamina propria consists of richly vascular, loose connective tissue. Interlacing bundles of smooth-muscle form a muscularis layer. Notice that the serosal tunic of the gallbladder is loosely attached to the liver capsule as the adventitial layer."
+},
+{
+"h": "Lab manual: #35 Liver, rat (pp 63-64)",
+"t": "In order to prevent the collapse of hepatic sinusoids, this specimen was fixed by perfusion. As a result, the parenchymal cells can be seen to form hepatic plates separated by the open sinusoids."
+},
+{
+"h": "Lab manual: #35 Liver, rat (pp 63-64)",
+"t": "Notice the arrangement of the hepatic plates into (classical) hepatic lobules with a central vein. At the periphery of the lobules, portal spaces (tracts, canals) of loose connective tissue are seen. These spaces contain the portal triad."
+},
+{
+"h": "Lab manual: #35 Liver, rat (pp 63-64)",
+"t": "Examine at higher magnification the structural and cellular characteristics of hepatic plates, sinusoids and portal spaces. Are hepatic plates continuous from lobule to lobule? Are sinusoids continuous from lobule to lobule? Are lobules separated by connective tissue from one another?"
+},
+{
+"h": "Lab manual: #64 and 64A Pancreas (p 64)",
+"t": "Loose connective tissue septa divide the pancreatic parenchyma into distinct lobules, and into less complete sublobules. Delicate reticular tissue embeds the individual acini. In these preparations, numerous serous acini can be seen, resembling those of the parotid gland."
+},
+{
+"h": "Lab manual: #64 and 64A Pancreas (p 64)",
+"t": "Acini drain through intercalated ducts whose beginnings are lined by pale staining cells, centroacinar cells. The smaller ducts drain into excretory ducts lined by columnar epithelium and surrounded by connective tissue. Embedded into the pancreatic tissue, the cross-sectioned main pancreatic duct and bile duct may be seen."
+},
+{
+"h": "Lab manual: #64 and 64A Pancreas (p 64)",
+"t": "The endocrine pancreatic islets (Langerhans) are few in number. This area of the pancreas will be studied in endocrine Learning module."
+},
+{
+"h": "Lab presentation: liver (images 1-2)",
+"t": "A trichrome stain is a common stain applied to liver specimens and the blue color highlights collagen type I, which is normally present in portal triads and in the walls of blood vessels. In human sections, the 'classic liver lobule' is not demarcated by connective tissue, but in the center is the central vein and around the perimeter are portions of portal triads. Using trichrome to highlight portal triads, boundaries of the liver lobule may be predicted."
+},
+{
+"h": "Lab presentation: liver (images 1-2)",
+"t": "Using Image 1 and Image 2, explain features of the classic liver lobule and the zones of acinus.",
+"li": true
+},
+{
+"h": "Lab presentation: portal triad (image 3)",
+"t": "In this preparation, portal canals are easy to recognize because of the heavily stained nuclei of the connective tissue. Within this section, identified are components of the portal triad (i.e., portal (interlobular) vein, hepatic artery and bile duct)."
+},
+{
+"h": "Lab presentation: portal triad (image 3)",
+"t": "Describe histological details that allows for the identification of each of these structures. Why are there two structures labeled 'Portion of a bile duct'? Why is one of the structures labeled 'Portion of a bile duct' not a bile ductule? Define differences between the bile canaliculi, canal of Hering, and bile ductule.",
+"li": true
+},
+{
+"h": "Lab presentation: gallbladder (image 4)",
+"t": "To the class, identify the lumen of the gallbladder (only a small portion is shown). Using the enlarged view in the plate section, define the type of epithelium. Note there is no submucosa; explain why this helps with the function of the gallbladder. Define the difference between the adventitia seen here and a serosa.",
+"li": true
+},
+{
+"h": "Lab presentation: pancreas (images 5-6)",
+"t": "Loose connective tissue septa divide the pancreatic parenchyma into distinct lobules. Delicate reticular tissue embeds the individual acini. In these preparations, numerous serous acini can be seen, these make up the exocrine portion of the pancreas."
+},
+{
+"h": "Lab presentation: pancreas (images 5-6)",
+"t": "Using image 6, explain: the morphology of acinar units, highlighting the lumen and indicating the apical and basal portion of acinar cells; why the apical portion of acinar cell is eosinophilic; why the basal portion of the acinar cell is basophilic; define centroacinar cells.",
+"li": true
+},
+{
+"h": "Lab presentation: pancreatic acinus (image 7)",
+"t": "Using this illustration of the exocrine pancreatic acinus, discuss the function of acinar and centroacinar cells. Explain what factors regulate the secretions from both acinar cells and ductal cells.",
+"li": true
+},
+{
+"h": "Lab presentation: endocrine pancreas (image 8)",
+"t": "The endocrine portion of the pancreas is composed of the Islets of Langerhans. Note the H&E histological features of the islets of Langerhans compared to the exocrine pancreas. The immunohistochemical image on the left employed an antibody that recognized insulin. What other reagents can be used to identify the islets of Langerhans? Would the staining characteristics be similar to that seen here, or would you expect the staining to be greater or less? Explain.",
+"li": true
+}
+]
+}

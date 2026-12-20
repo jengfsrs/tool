@@ -1,0 +1,429 @@
+{
+"lecture": "Respiratory System",
+"paras": [
+{
+"h": "Introduction and objectives (slides 1-2)",
+"t": "We're really starting, in a way, a new set of lectures for the histology section. We're going to be talking about **systems**, starting with the respiratory system. You've looked at the individual cell types: epithelial cells, endothelial cells, connective tissue, neurons, muscle. Put all of these together and they form what we call **functional units or functional systems**, and we're going to look at the organization of cell types that creates these operationally functional systems."
+},
+{
+"h": "Introduction and objectives (slides 1-2)",
+"t": "The objectives, point by point: describe the overall structure of the **sensory, conducting and respiratory regions** of the system, and understand the different structures of the system in terms of their functional necessity. Throughout histology we're constantly stressing the relationship between the structure of the cells and their function. That's the correlation that we want you to remember out of all of this. So keep thinking structure and function: **if you know what the function is, you should be able to predict the structure, and if you know the structure, you should be able to look at it and know the function.** And then describe the structure and functional components of the **blood-air barrier, which is the business end of the respiratory system**."
+},
+{
+"h": "The respiratory system among the body's tube systems (slide 3)",
+"t": "This is a cartoon I've drawn of the cardiovascular system. You're going to get a lecture from Dr. Etlinger in several weeks about the cardiovascular system, and you're studying the physiology of it now. The cardiovascular system can be thought of in two parts. One is the **systemic circulation**: blood gets pumped out from the heart through the systemic circulation, comes back to the right atrium, and then gets pumped through the **pulmonary** circulation."
+},
+{
+"h": "The respiratory system among the body's tube systems (slide 3)",
+"t": "The cardiovascular system is what we call a **closed tubular system**. It's made up of blood vessels, and it's a closed compartment. It's built so **nothing from the outside world can get in unless it is specifically transported**. If you get stuff in there, you get sepsis, you can have disease. So the whole system is geared so nothing gets in except what we allow under very controlled conditions."
+},
+{
+"h": "The respiratory system among the body's tube systems (slide 3)",
+"t": "What do we put in? Another system, which I'll draw as an **open-ended tube**, is the digestive system. You put food in at one end, digest it, and get what you want out of it: water, salt, nutrients, amino acids. But it's not directly in contact with the circulatory system. It has an interface where the material we want gets transported into the closed tubular system, and what we don't want gets eliminated out the other end. The systemic circulation takes all of that and distributes it to the tissues, transported out of the closed tubular system across the endothelial barrier. So nothing is in the closed tubular system except things we transport in, and nothing leaves unless we transport it out."
+},
+{
+"h": "The respiratory system among the body's tube systems (slide 3)",
+"t": "Another system, which I'll be lecturing on toward the end of this block, is the urinary system. It interfaces with the closed circulatory system as a **blind-ended tube**: we process things in the blood, transport them out, and get rid of the waste as urine, but we don't let anything in from the outside world."
+},
+{
+"h": "The respiratory system among the body's tube systems (slide 3)",
+"t": "Today's lecture is about another system. We also have to have an entrance for **oxygen**. That's the driving force for all the energy we use, and as oxygen is distributed through the systemic circulation, it gets consumed. So we have **another blind-ended tube system, the respiratory system, which interfaces with the pulmonary circulation**. Air enters, the oxygen goes into the blood, and carbon dioxide comes out and gets expelled. **The whole function of this arm of the circulatory system is to oxygenate the blood and remove carbon dioxide.** And the trick is to do all of that **without contaminating, without having things breach, the closed tubular system** of the circulatory system."
+},
+{
+"h": "Conducting and respiratory portions (slide 4)",
+"t": "The respiratory system can be divided into two major parts. One we call the **conducting part**. We call all of it respiratory, but **no respiration occurs there**, in the sense of getting oxygen exchanged into the blood. The whole purpose of the conducting part is to **condition the air and make sure nothing we don't want gets into the region where we actually do the oxygen exchange**. That's the real respiratory domain."
+},
+{
+"h": "Conducting and respiratory portions (slide 4)",
+"t": "The conducting part draws air in through the nasal cavity (the oral cavity is out of the question here, for reasons I'll explain). Air goes down through the nasopharynx, past the oropharynx, past the larynx into the trachea, and then it gets branched into the lungs, into the **primary bronchi**, which branch more and more. This is all conducting airway, until we get into a **transition zone called the bronchioles** and then into the real **respiratory tissue**, where the actual gas exchange occurs. **No oxygen gets into the blood until you get down there.**"
+},
+{
+"h": "Functions of the conducting portion (slide 5)",
+"t": "The functions of the conducting portion are as follows."
+},
+{
+"h": "Functions of the conducting portion (slide 5)",
+"t": "**Protection.** When I suck in air, I'm getting everything in the world: particles, soot, schmutz of all sorts. I have to make sure none of that gets down to the cells where I'm going to do the oxygen exchange. Against **physical** assault, what kind of epithelium would I need? Something like **stratified squamous, because that's a protective epithelium against physical assault**. Then there are **chemical and biological** agents: viruses and bacteria come in as I'm talking to you, so I need a system set up to trap them, and I also want to get rid of noxious chemicals, like organic solvent vapors."
+},
+{
+"h": "Functions of the conducting portion (slide 5)",
+"t": "**Sensory.** While I'm doing this, I'm also sampling the world around me. Built into the respiratory system is a little patch of neuronal tissue, the **olfactory epithelium**, so that while I'm protecting and conditioning the air, I'm also sensing odorants. I think the sense of smell is one of the most important senses we have. It's a component that sits in the conducting part."
+},
+{
+"h": "Functions of the conducting portion (slide 5)",
+"t": "**Conditioning: temperature.** The ambient temperature now is about 60-something degrees, and normal body temperature is about 96. [Editor's note: he is speaking in °F; that is roughly 16-20 °C outside versus about 36-37 °C in the body.] If I let that air go down to where gas exchange occurs, the cells would be chilled. So I have to **warm the air** as it comes in. How? **Blood is what we use to warm the tissues.** So throughout the conducting part, I'm conditioning the air by having a **capillary bed underneath the epithelium**. [A student asked whether anything cools air that's too warm.] That's our skin: the skin is how we release heat, and we'll come back to that when we cover the histology of skin."
+},
+{
+"h": "Functions of the conducting portion (slide 5)",
+"t": "**Conditioning: humidity.** Our cells are mostly water, and the air around us is nowhere near that, not even on a rainy day. If you just pass air over cells, they will dehydrate. So we have to **humidify the air**, pumping water from our tissues into it. The two major functions of conditioning, then, are to **warm the air and saturate it with fluid**, so that by the time it gets down to the very fragile cells where gas exchange occurs, it won't dehydrate them."
+},
+{
+"h": "Nasal cavity (slides 6-8)",
+"t": "Here's a coronal section and a sagittal section of the nasal cavity. Why did I say the oral cavity is not important here? Because **the nasal cavity is where we set up the initial protection and conditioning of the air**. When we suck air in through our nose, it's already set up to start humidifying it and trapping particles. **The oral cavity wouldn't do that.** The nasal cavity is also where the sense of smell is."
+},
+{
+"h": "Nasal cavity (slides 6-8)",
+"t": "In the nasal cavity, **bony plates form little chambers**. When we suck air in through the nose, it doesn't go straight down the air passage, as it would through the oral cavity. It goes into what we call a **turbinate, because the air gets swirled around in these little bony compartments**, and while it swirls, the **epithelium lining those compartments (the conchae or turbinates) starts to condition the air by warming and humidifying it, and traps material**."
+},
+{
+"h": "Nasal cavity (slides 6-8)",
+"t": "At the very top of the nasal cavity is a patch of special epithelium, the **olfactory epithelium**, which sends signals to the brain so we can smell. **In us it's a very small patch; in other animals it's huge.** We don't sense smell the way other animals do."
+},
+{
+"h": "Nasal cavity (slides 6-8)",
+"t": "At the entrance we have **nose hairs, the big filters that get rid of big chunks of particles**. If you lived in Pittsburgh in the early days of the coke plants, the air was full of bits of carbon, and you'd trap huge chunks in your nose. But then you immediately **transition from stratified squamous, which is the skin, into the epithelium that is part of the conditioning system**, and that's what lines the turbinates."
+},
+{
+"h": "Nasal cavity (slides 6-8)",
+"t": "Here's an H&E section through a turbinate. The pink stuff is the bone (Dr. Newman will lecture on bone), forming the rigid walls of a compartment."
+},
+{
+"h": "Respiratory and olfactory epithelium in the nasal cavity (slides 9-10)",
+"t": "Notice there are two types of epithelium here. This is the nasal cavity of a **cat**, and we show it because it has a **very elaborate olfactory epithelium**. We don't have that: **ours is a little tiny patch, less than the size of a nickel**, up near the brain."
+},
+{
+"h": "Respiratory and olfactory epithelium in the nasal cavity (slides 9-10)",
+"t": "One epithelium has **goblet cells**, which you can see at low power, and a **very thin lamina propria**. This is what we call **respiratory epithelium**, and it's the beginning of the conditioning. **Just because it's called respiratory doesn't mean gas exchange goes on there. There's no oxygen exchange. It's called respiratory epithelium because it's part of the respiratory system.** The actual gas exchange occurs farther down. The other epithelium is the **olfactory epithelium**, very elaborate in the cat."
+},
+{
+"h": "Respiratory and olfactory epithelium in the nasal cavity (slides 9-10)",
+"t": "At higher magnification, the airspace is up here. The olfactory epithelium sits on a basement membrane, and below the basement membrane is connective tissue, the lamina propria, which **is connected directly to the surface of the bone** through what's called the **periosteum**, part of the structure of the bone. So the boundary of this structure runs between the bone and the airspace."
+},
+{
+"h": "Respiratory and olfactory epithelium in the nasal cavity (slides 9-10)",
+"t": "In that connective tissue you see profiles of **blood vessels. Why? Because we're warming the air, there are lots of capillaries and lots of blood. That's why when you get hit in the nose, you bleed a lot.** There are **nerves, because the signals from the sensory epithelium go through nerves back to the brain**. And there are **ducts of the olfactory glands, or Bowman's glands**. Those ducts release a **very aqueous fluid onto the surface of these cells, which helps humidify the air coming in and provides a space for odorants to bind to the receptors** within that film of water. Every cell in your body that's near air has a little water cover, some sort of aqueous layer above it, and in the aqueous space above the olfactory epithelium are the receptors for odorants."
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "Here is a schematic. Everybody is sitting on a basement membrane. Some cells have **basally located nuclei**, some have **apically located nuclei**, and some have nuclei that look like they're **in the middle; those turn out to be the bipolar neurons**."
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "All of the cells making up this epithelium are **attached to a common basement membrane**, and because of that we call it **pseudostratified**. **Stratified means some of the cells are not attached to the basement membrane.** In the olfactory epithelium, and in all the other epithelia I'll be talking about, all the cells are attached to a common basement membrane. Because the nuclei are at different heights, the cells look like they're at different heights, so we call it **pseudostratified, falsely stratified**. On the apical surface there are lots of microvilli, and the parts of the neuron that have the receptors for the odorants."
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "The cell types:"
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "The main creature is the **bipolar neuron, which has the receptors for odorants on its surface; when the receptors are occupied, it sends a signal to the brain by depolarizing**.",
+"li": true
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "The **supporting cells, called sustentacular cells, help feed and support the neurons**, contribute factors that help the sense of smell, and have **lots of microvilli on their surface to absorb the fluid** being pumped across by the Bowman's glands.",
+"li": true
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "The **basal stem cells give rise to all the cells that make up the epithelium**.",
+"li": true
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "A special cell found **throughout all the epithelium until we get into the respiratory tissue of the lungs, the brush cell**. It's a **special sensory cell: if there's a particle on it, it senses that something is on the surface, and that says \"I better sneeze to blow it out,\"** communicating back to the brain.",
+"li": true
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "Here's another schematic, minus the brush cell, highlighting the dendritic processes sitting at the surface facing the airspace. These **dendrites are held up by microtubules in a 9 + 2 array, like cilia, but these aren't motile**; they're just lying in the plane. **On the membrane of these dendritic processes are the receptors for the different odorants.** When we smell, odorants get absorbed into the aqueous layer, bind to a receptor, the receptor triggers a depolarization of the membrane, and that tells the brain we smelled something. There are something like 14,000 different receptors, and how that works is really cool, but we won't talk about it here."
+},
+{
+"h": "Cell types of the olfactory epithelium (slides 11-12)",
+"t": "So that's the olfactory part, and there's only a small patch of it. **The rest of the nasal cavity is all respiratory epithelium with goblet cells**, the conditioning epithelium, if you want to call it that."
+},
+{
+"h": "Pharynx and larynx (slides 13-14)",
+"t": "When we get down into the nasopharynx and then the oropharynx, we're faced with an abusive environment from everything we eat. How do we protect ourselves? **We convert the epithelium from the pseudostratified columnar epithelium to a stratified squamous epithelium.** If you follow down through the oral cavity, through the oropharynx and down into the larynx, **all of that is stratified squamous, because we want to protect against physical abuse**."
+},
+{
+"h": "Pharynx and larynx (slides 13-14)",
+"t": "The goal then is to transition from that stratified squamous to the respiratory epithelium that lines the rest of the conducting part for conditioning. **The larynx is a transitional zone** where a lot of interesting things happen; that's where our vocal cords are. When you look at the **vestibule of the larynx, it's all lined by stratified squamous**. Then the business end is to get into a conditioning epithelium, the **respiratory epithelium, again a pseudostratified columnar epithelium**."
+},
+{
+"h": "Pharynx and larynx (slides 13-14)",
+"t": "We're still part of the conducting portion, so besides physical protection we still have to warm and humidify. So there are lots of glands that dump their contents over the surface, including **mucous secretions so we can trap physical particles and get rid of them in the mucus layer**, and **serous secretions, which produce an aqueous secretion to help humidify the air**. Underneath this epithelium are lots of capillaries, because we want to warm the air."
+},
+{
+"h": "Vestibule and infraglottic cavity of the larynx (slides 15-16)",
+"t": "There is a **gradual transition from the stratified epithelium to the respiratory epithelium, both in the epithelium and in the lamina propria** below it. Here is the **stratified squamous epithelium lining the vestibule. It's not keratinized**, but it certainly protects against physical assault by large particles. You see ducts: there are **mucous glands** up here, and some serous glands, so a mucus layer comes onto this surface through the ducts. In the lamina propria, the loose connective tissue this sits on, you'll see **lots of profiles of capillaries, because we're doing the warming**. That's the hallmark of these tissues."
+},
+{
+"h": "Vestibule and infraglottic cavity of the larynx (slides 15-16)",
+"t": "Then we get to the region of the **respiratory epithelium**, the pseudostratified columnar epithelium, sitting on a basement membrane like all epithelia. In the lamina propria below it we see **lots of serous glands, because we're dumping fluid out, and a little less mucus, because the epithelium itself is producing a mucus-like secretion through its goblet cells**. And again, right underneath the surface are lots of capillaries for warming the air. So under the conditioning epithelium, as part of the mucosa, we have the blood vessels, capillaries and serous glands."
+},
+{
+"h": "Squamous metaplasia in smokers (slide 14, revisited)",
+"t": "The transition from stratified squamous to pseudostratified columnar occurs gradually over this region, and when you look at slides in lab with Dr. Zeman you should pay attention to it, because it's about physical protection. What kind of assault do you normally get? Normally, from what we eat. But **if I smoke, which I used to do, the smoke itself is a physical assault, and smokers actually have the stratified squamous epithelium going down farther into the respiratory system as more physical protection**. Other people with this are **coal miners** with coal dust, and people who work where there's a lot of dust or particles. That **pushes the transition zone down into the respiratory system**."
+},
+{
+"h": "Squamous metaplasia in smokers (slide 14, revisited)",
+"t": "**When you stop smoking or leave the coal mine, the transition goes back, because you really want a conditioning system.** So you're pushing this transition back and forth. **When that happens, there's a good chance something will go wrong, and that's where you get cancer** of the throat, cancer of the respiratory system in that region, because you're pushing those transitions back and forth."
+},
+{
+"h": "Trachea (slides 17-18)",
+"t": "These are the tracheal cartilage rings. **Cartilage is very important here.** It's a matrix that is not like bone: **bone is rigid; cartilage is flexible, but it gives form.** The whole idea is to **keep the air passage open**. In the trachea, the form of the airspace is controlled by the shape of **cartilage rings below the epithelium**. That gets finer and finer, and things happen to that cartilage layer as the passages narrow."
+},
+{
+"h": "Trachea (slides 17-18)",
+"t": "Here's a region of the trachea sitting right next to the **esophagus**. The airspace is lined entirely by respiratory epithelium. Holding the airspace in shape is the cartilaginous tracheal ring, **not a complete ring: it has an open end so that it can expand and contract a little bit**."
+},
+{
+"h": "Trachea (slides 17-18)",
+"t": "Going from the airspace out to the cartilage ring: first the **respiratory epithelium. There's no gas exchange, but it's a conditioning epithelium.** It sits on this very pink, **eosinophilic line, the basement membrane. It's the thickest basement membrane we have in our body**, giving very heavy support. It's about 30 µm thick, so it's really thick and obvious. [Editor's note: he first said 300 µm and corrected himself to about 30.] Below that is **loose connective tissue, the lamina propria**. Together, **the epithelium, the basement membrane and the connective tissue below it make up the respiratory mucosa**."
+},
+{
+"h": "Trachea (slides 17-18)",
+"t": "Below that is a region of **dense irregular connective tissue, the submucosa**. What separates the mucosa from the submucosa, besides the different staining of the connective tissue, is an **elastic lamina, a sheet of elastic tissue, which you can't see with these histological stains. It is a unique trait of the trachea.**"
+},
+{
+"h": "Trachea (slides 17-18)",
+"t": "So: respiratory epithelium (no gas exchange, all conditioning), the very thick basement membrane, then the lamina propria. What's in there? **Capillaries, because we're warming.** Then the elastic lamina, and below it the **submucosa, where we find serous glands, mucous glands and more vasculature**. Remember, the function of connective tissue is where we run the electricity and plumbing; all the blood vessels come in through it and branch out above. **All of this is supported on the hyaline cartilage ring.**"
+},
+{
+"h": "Cilia and goblet cells (slide 19)",
+"t": "In a scanning electron micrograph, sitting in the airspace looking down on the apical surface of this epithelium, we see **lots of cilia**. Remember from my cytoskeleton lecture: microtubules make the cilia, and they move with dynein motors. Among the cilia are smoother-looking cells, the **goblet cells, releasing mucus, which traps particles, viruses, bacteria, whatever**."
+},
+{
+"h": "Cilia and goblet cells (slide 19)",
+"t": "The cilia are **motile cilia, because they have dynein motors**, and they beat to move all the junk trapped in the mucus. **They all beat in the same direction: from down here up toward the oral cavity.** So the mucus and whatever it traps are pushed up toward the oral cavity, where we get the choice of spitting it out or swallowing it. **The cilia lining the same epithelium in the nasal cavity beat in the opposite direction, pushing junk in the nasal cavity down toward the oral cavity**, so again we have the choice of spitting it out or swallowing it. So the organization of the cilia and their beating is really critical. The goblet cells produce mucus, plus we get mucus from the glands below."
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "Here's a transmission electron micrograph of the respiratory epithelium, with the connective tissue and the thick basement membrane at the bottom. It's **pseudostratified, because every cell in here, even though the nuclei are at different heights, is attached to the same basement membrane**. So it's not stratified."
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "I've given you a list here. **These are things you should know.**"
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "**Ciliated cells**, beating to move the schmutz out so we can get rid of it.",
+"li": true
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "**Goblet cells, mucus-secreting cells**; you can see the mucus in them, which will be released onto the surface.",
+"li": true
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "**Basal stem cells. Those are the cells that regenerate the cells of this tissue** as they get damaged and age.",
+"li": true
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "**Brush cells**, the ones that tell you there's something there and you need to **sneeze or cough** to get rid of it.",
+"li": true
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "**Small granule cells, called Kulchitsky cells**, or neuroendocrine cells. They're **endocrine cells, which secrete hormones into the blood**.",
+"li": true
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "A special class of cells called **ionocytes**.",
+"li": true
+},
+{
+"h": "Cell types of the respiratory epithelium (slide 20)",
+"t": "I'm telling you about the ionocytes because **the ionocytes are where the CFTR is**. **Cystic fibrosis** is a disease caused by a **defect in a transporter that regulates the water above the surface of the cell and its salt composition**. Without that transporter, you don't get water on the outer surface of the cell, and **you need that water to keep the viscosity of the mucus constant so it can be moved, because the cilia have to push it out**. So the water balance there is partly to keep the cells humidified, but also to keep the mucus at a viscosity that lets it move. In cystic fibrosis that ion transporter won't work, so there's no good water layer, the **mucus is very viscous, the cilia can't move it, and the mucus accumulates in the lung**, all through the air passages. **Bacteria can grow down there**, and it will eventually choke off the air passage and you suffocate. That's one of the major problems of cystic fibrosis: the trapping of mucus because it's too viscous to be moved by the cilia. And the cell type that does this was **discovered just about six years ago. We thought all the cells had this transporter, but only some of the cells have it.**"
+},
+{
+"h": "Brush cells and small granule cells (slide 21)",
+"t": "Here's that **brush cell, which senses whether you need to sneeze or cough**. The other cells are these **small granular neurosecretory cells, sometimes called APUD cells**. They secrete a variety of things: **serotonin**, acetylcholine, **norepinephrine** and lots of other things. [Editor's note: the slide lists serotonin, ACTH, norepinephrine and bombesin; it does not list acetylcholine.] They're again called **Kulchitsky cells**. Occasionally pathologies develop: **small cell carcinomas of the lung are due to mutations in the small granule cells, which give rise to tumors**. The pathologist named them after himself."
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "So that's the trachea. We have a nice, defined air passage, but the goal is oxygen exchange. The first branch off the trachea goes to the two lungs, the **bronchi**. The bronchi have a large air passage, but not the same size as the trachea, which is held up by those cartilaginous rings. We're going to keep **subdividing the air passage until it gets really fine, where we can do gas exchange with a special epithelium**."
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "As the diameter decreases, we still need to maintain the airspace, but a cartilaginous ring won't do that for you, so we have **little pieces of cartilage**. But what's holding the passage in shape is the appearance of **bundles of smooth muscle below the mucosa, below the lamina propria of the epithelium, and that smooth muscle is responsible for holding the shape of the air passage all the way down until we get into the respiratory tissue of the lung**. That's shown in this cartoon as red fibers, and it **appears as soon as you leave the trachea**."
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "What do you need to remember?"
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "**The transition from the trachea to the bronchi is abrupt.**",
+"li": true
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "**Smooth muscle bundles replace the elastic lamina between the mucosa and the submucosa.** The elastic lamina is gone, and you see bundles of smooth muscle in its place.",
+"li": true
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "**The C-shaped rings of cartilage are replaced by plates.**",
+"li": true
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "**The respiratory epithelium is the same respiratory epithelium we had in the nasal cavity, all the way through. It gets smaller (shorter) as the diameter of the air passage gets smaller, but the same cells are all there**, until we get to the bronchioles.",
+"li": true
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "There are glands in the submucosa and mucosa, both mucous and serous, but **at this point usually serous**. **Glands decrease in number as the bronchi branch.**",
+"li": true
+},
+{
+"h": "Trachea to bronchi (slides 22-23)",
+"t": "**As the bronchi get smaller in diameter, the cartilage becomes less abundant and smaller in size. But there will always be cartilage.**",
+"li": true
+},
+{
+"h": "Bronchi in section (slides 24-26)",
+"t": "Here's the pseudostratified columnar epithelium and the basement membrane, and now that we're in the bronchus, the **basement membrane is much thinner. It's not that thick basement membrane of the trachea; that was a hallmark of the trachea.** Then the loose connective tissue, with **lots of capillaries to warm the air**. And then these **bundles of smooth muscle**. Pretty hard to miss, and they weren't there in the trachea. **When you see these bundles of smooth muscle, that tells you you're in a bronchus. That's what's holding the shape of the air passage.** Below that is the submucosa, with glands, ducts, serous glands and mucous glands, and then a piece of cartilage underneath holding the shape. So the difference from the trachea is the **bundles of smooth muscle and a thinner basement membrane**; otherwise it would be hard to tell them apart."
+},
+{
+"h": "Bronchi in section (slides 24-26)",
+"t": "Here's another H&E section farther down in the bronchus: the airspace, the pseudostratified columnar epithelium, cilia on the surface, goblet cells, nuclei at different heights but all the cells attached to the same basement membrane. Then the lamina propria with capillaries to warm the air, loose connective tissue; below that the bundles of smooth muscle; below that the submucosa with dense irregular connective tissue, various glands and blood vessels. Structure and function. It makes sense, doesn't it?"
+},
+{
+"h": "Small bronchi (slide 27)",
+"t": "The bronchi branch several times: primary, secondary, tertiary. **Each time, the diameter gets smaller and the structures get smaller, but it's all the same stuff.** This might be a tertiary bronchus. How do we know it's a bronchus? We see the respiratory epithelium sitting on a thin layer of loose connective tissue, the smooth muscle bundles, the submucosa with glands, and **little pieces of cartilage. As long as we still see a little bit of cartilage, we'll call it a bronchus.**"
+},
+{
+"h": "Small bronchi (slide 27)",
+"t": "Here we're at the very end of being a bronchus. This is a different kind of stain, and the **blue highlights a little piece of cartilage. As long as I can see cartilage at all, it means I'm in a bronchus. A small bronchus, but a bronchus nonetheless.** Here's the airspace, the respiratory epithelium, a very thin lamina propria, the **smooth muscle underneath everything to give it shape**, and that little piece of cartilage, a remnant that can't do much as a little chunk to hold any shape. And now we're near where the actual gas exchange occurs."
+},
+{
+"h": "Bronchioles (slides 28-29)",
+"t": "Now we transition into the intermediate structure, between the air passage and conditioning part and the place where oxygen exchange occurs. The structures in that transition zone are called **bronchioles. The bronchioles are the transition from the conducting airway to the respiratory tissue.**"
+},
+{
+"h": "Bronchioles (slides 28-29)",
+"t": "A bronchiole starts when you've seen the last little bit of cartilage, at **about 1 mm in diameter**. That's pretty small. By the time you're done with the bronchioles, the passages are **about 300 µm**. These are really small air passages. Obviously cartilage isn't going to help you with anything; **you have to use the smooth muscle to maintain the air passage diameter. One millimeter and no cartilage: that's the hallmark.**"
+},
+{
+"h": "Bronchioles (slides 28-29)",
+"t": "The epithelium makes a **gradual transition, in stages**. First, **we lose the glands below the epithelium, which means we also lose the goblet cells in the epithelium**. **We lose the respiratory epithelium entirely: no more ciliated columnar epithelium.** We start seeing **cuboidal epithelium in the terminal bronchiole**. Then we see, mixed with other cells, **flattened cells called type 1 cells, which are part of the actual gas exchange**, and at that point you're only about 300 µm in diameter. **Throughout all of this, the smooth muscle is there. Why? To maintain the dimensions of the air passage.**"
+},
+{
+"h": "Bronchioles (slides 28-29)",
+"t": "In the cartoon, the cartilage is gone, so we're in a bronchiole: the **terminal bronchiole**, and then we see alveolar cells budding off while we're still in the tube; that's the **respiratory bronchiole**. Then we get into the alveolar structures of the actual gas exchange tissue."
+},
+{
+"h": "Terminal and respiratory bronchioles (slides 30-31)",
+"t": "Here, through the lung itself, is the terminal bronchiole, the respiratory bronchiole branching into **alveolar ducts and then alveolar sacs, where the actual oxygen exchange goes on**. Again, **there's no oxygen exchange until you get down here.**"
+},
+{
+"h": "Terminal and respiratory bronchioles (slides 30-31)",
+"t": "The terminal bronchiole is **lined by a cuboidal epithelium of two types: a smooth-looking cell called a club cell, and a ciliated cell**, which is another cuboidal cell. Then you start introducing the **flattened cells where gas exchange can occur, in the respiratory bronchiole**. Beneath that are still bundles of smooth muscle."
+},
+{
+"h": "Terminal and respiratory bronchioles (slides 30-31)",
+"t": "Here's a micrograph looking at the surface of a terminal bronchiole. **All the cells are cuboidal; some are plain cuboidal and some have cilia. The ciliated cells arise from a progenitor cell, which is one of the cuboidal cells here, the club cell.**"
+},
+{
+"h": "Club cells (slides 32-33)",
+"t": "Here's a cartoon of those cells. The ciliated cell is still moving whatever is in the film on the surface, and you can bet the cilia are all beating in the same direction to get it out of your body in one form or another."
+},
+{
+"h": "Club cells (slides 32-33)",
+"t": "And here is the other cell. Depending on the literature, it **used to be called a Clara cell; it's now called a club cell**. I won't go into why the name changed. On national exams you might see both, so Clara cells and club cells are the same thing. [Editor's note: he said the cell was renamed because the physician it was named after became a pariah in the medical community.]"
+},
+{
+"h": "Club cells (slides 32-33)",
+"t": "**In the club cell is lots of smooth endoplasmic reticulum, which is where we have lots of metabolic enzymes that process not only fat but also noxious chemicals**, oxidative intermediates. We also have **secretory vesicles releasing components off the apical surface**."
+},
+{
+"h": "Club cells (slides 32-33)",
+"t": "The function: **the smooth endoplasmic reticulum has cytochrome P450. It detoxifies organic compounds coming in through the air.** So again, it's part of the chemical detoxification we need to protect the cells downstream. The club cell also **secretes a protein from its secretory granules called club cell protein 16 (CC16), which is a lipoprotein**. Its function is in the air passage lumen, **helping trap microorganisms and direct them toward destruction**. But you can think of it as a **marker for lung damage**: it's normally supposed to be in the air passage lumen, and **if you find it in your blood (there's a blood test for that), it means there's a leak in the barrier between the air and the blood**. That would be terrible, because we're trying to keep things in the air out of the blood except by transport. If things are just leaking in, something's damaged, so it's used as a damage marker."
+},
+{
+"h": "Bronchiole in section (slides 34-36)",
+"t": "Here's a section through a bronchiole. You see the cuboidal epithelium, although you can't really make it out well. The reason I'm showing it is that **you still have smooth muscle bundles all the way through, organizing the airspace**. The terminal bronchioles branch into the business end where gas exchange occurs. As we go into that part of the air passage, the **spatial and structural organization is set no longer by cartilage but all by smooth muscle bundles**."
+},
+{
+"h": "Bronchiole in section (slides 34-36)",
+"t": "Here is the region where we actually do gas exchange. This is the terminal bronchiole: look very carefully at the cartoon, these are **all cuboidal cells attached to other cuboidal cells. That's a terminal bronchiole**, and there would be smooth muscle there too. At some point you start introducing **very flat cells, which are actually involved in gas exchange, interrupting regions of cuboidal cells** (club cells and some ciliated cells). **With simple squamous cells in between the cuboidal cells, we call it a respiratory bronchiole, even though no real respiration is going on there; the types of cells involved in real respiration are starting to appear, and that's why it gets the name.** The real business end is when we **lose all the cuboidal cells and just have the squamous cells**, across which oxygen diffuses in and carbon dioxide leaves the blood."
+},
+{
+"h": "Alveoli (slides 37-38)",
+"t": "Here is what we've been building up to. There are capillaries underneath. **Capillaries are very thin blood vessels with a very special type of endothelium that allows the diffusion of gases across it.** That's what's special about it compared to other endothelium: it's designed for efficient diffusion of oxygen and carbon dioxide. **There are no carriers; this is done just by gas diffusion. To diffuse, it has to be really thin. Gas doesn't diffuse easily through a cuboidal structure.** So the whole system here is built to be really thin. Here's the capillary with a red blood cell; we want oxygen to diffuse from the airspace into the capillary and carbon dioxide to go out, oxygenating the red blood cells in circulation."
+},
+{
+"h": "Alveoli (slides 37-38)",
+"t": "All those tubes I showed you, added up, are maybe half a meter. But the **surface area of the lungs is about 800 square feet [Editor's note: about 75 m²], the surface area of a tennis court**. You need that large surface area to get diffusion gas exchange. In your two lungs there are 10⁸ or so, 10⁹, alveoli [Editor's note: the slide says 5 × 10⁸], little compartments where gas exchange occurs, about 100 to 200 µm in diameter. So they're little air sacs, if you will."
+},
+{
+"h": "Septal walls and pulmonary fibrosis (slide 39)",
+"t": "It turns out **only about 30% of that surface area is useful for gas exchange.** So **anything that thickens the wall of those compartments is going to decrease diffusion**, and you're really subject to anything that causes inflammation or damage there; it will decrease your ability to exchange gas, and you'll become oxygen deficient. **Most of our pulmonary diseases have to do with disruption or thickening of this wall.**"
+},
+{
+"h": "Septal walls and pulmonary fibrosis (slide 39)",
+"t": "The **thickness of the septal wall is non-uniform. It contains other structural components and cells, including components of the extracellular matrix.** **Idiopathic pulmonary fibrosis causes septal wall thickening and poor gas exchange.**"
+},
+{
+"h": "Drawing the alveolar wall (slide 40)",
+"t": "I'll draw it. Here's our capillary, the endothelial cell forming the wall, with its nucleus. It's a little blood vessel, **impermeable to anything other than what can diffuse across it**, with transporters so things can come out. Inside is a red blood cell, a biconcave disc that carries oxygen. There's an airspace up here and an airspace down here."
+},
+{
+"h": "Drawing the alveolar wall (slide 40)",
+"t": "To get oxygen into those red blood cells, we have **very specialized cells that form a seal, joined by tight junctions**, and on the other side another cell creating another airspace. **These are the type 1 alveolar cells.** Oxygen has to come in and diffuse across, and carbon dioxide is released, all by diffusion. So the region where we can do gas exchange is only this little region. **The capillaries are sandwiched between epithelia**, and this becomes the wall of the alveoli, the septa we're looking at."
+},
+{
+"h": "Alveolar epithelium (slide 41)",
+"t": "The epithelium lining the alveoli, where the capillaries are embedded, is made of **type 1 alveolar cells, sometimes called type 1 pneumocytes**. They're what I call **ultra squamous: as thin as you can possibly make a cell, because all that allows gas exchange is diffusion. There's no carrier; oxygen just diffuses across, so it has to be really thin.** It turns out that if you count up the nuclei, **40% of the alveolar epithelium is type 1 alveolar cells, but because they're so thin, they make up 95% of the alveolar surface, and they're the site of gas exchange**."
+},
+{
+"h": "Alveolar epithelium (slide 41)",
+"t": "There's another type of alveolar cell, **in the corners, where gas exchange doesn't occur: the type 2 alveolar cells, or type 2 pneumocytes. They're cuboidal. If you count up nuclei, they make up the majority of the cells in the epithelium, but because they're cuboidal, they make up less than 5% of the surface area.** [Editor's note: the slide gives 60% of the alveolar epithelium and 5% of the surface area.] **They secrete surfactant proteins and lipids, and they're also the progenitor cells for type 1. Type 1 cells get reproduced from the type 2 alveolar cells.**"
+},
+{
+"h": "Alveolar ducts and alveoli in section (slides 42-44)",
+"t": "Here's a micrograph of part of the lung. You see one of the **alveolar ducts, and each of these compartments is an alveolus**. Across here is the wall, a **sandwich of type 1 alveolar cell epithelium with capillaries in between**."
+},
+{
+"h": "Alveolar ducts and alveoli in section (slides 42-44)",
+"t": "In H&E, here are several alveolar spaces. **Here are those type 2 alveolar cells, off in the corner.** Here's the septal wall; see how thin it is? That little pale pink thing is the **capillary, sandwiched between epithelial layers whose cells are really, really flat.**"
+},
+{
+"h": "Alveolar ducts and alveoli in section (slides 42-44)",
+"t": "Here's a scanning electron micrograph of an alveolus. Here's the wall, and here's a capillary with a red blood cell captured in the middle, like a little flying saucer. This is where oxygen has to diffuse from the air into the red blood cell, and carbon dioxide is released and exhaled. Some of the cells in the corners are type 2 alveolar cells. **These other cells are macrophages, the alveolar macrophages, our last line of defense against things that get into the lung.**"
+},
+{
+"h": "Alveolar septum diagram (slide 45)",
+"t": "Here's a schematic. Type 2 alveolar cells are off in the corners. Here's a macrophage scarfing up remnants. Here's the apical surface of the type 1 alveolar cells, and here's a pore connecting alveoli. Here's a capillary. I like this picture because it shows some of the **fibroblasts and other things: gas doesn't diffuse into the blood at all of these places, only where the wall is thin enough.**"
+},
+{
+"h": "Alveolar macrophages (slide 46)",
+"t": "**Alveolar macrophages are the last line of defense. They can appear in the bronchioles and in the conducting structures.** In a **bronchoalveolar lavage, they put a little saline in through a tube, aspirate it out, and see what's in there. You would expect to see alveolar macrophages that look like happy macrophages.** If they look like really distressed macrophages, there's something wrong. **If you see other types of immune cells, or blood, or bacteria or viruses in that fluid, then you know there's something wrong.** So you always expect to see macrophages there. They eat stuff, and you can see particles inside them. **Sometimes they're called dust cells, because once they're there, they stay a pretty long time and accumulate junk.** That's what they're supposed to do."
+},
+{
+"h": "The alveolar wall in electron micrographs (slides 47-49)",
+"t": "I'll take you through this quickly; I'm sorry I'm running over. Here is the nucleus of an endothelial cell, the endothelial cell creating the capillary, and red blood cells (they get distorted in transmission EM, but they're red blood cells). Here is the **type 1 alveolar cell** and its nucleus, shrunk by fixation, forming a sandwich around the capillary. Over here **there's connective tissue, material between the layers. You're not going to get oxygen through there, only through regions that are really thin like this. That's why I say only about 30% of the surface is really useful.** Here is the cytoplasm of the type 1 cell, and here the cytoplasm of the capillary endothelial cell."
+},
+{
+"h": "The alveolar wall in electron micrographs (slides 47-49)",
+"t": "Now at very high magnification: here's the airspace, the apical surface of the type 1 alveolar cell, its basal surface; then the basal surface of the endothelial cell and its apical surface. **Because they're epithelial-type cells, they have to attach to a basement membrane, but here we want it as thin as possible. There's no other connective tissue there, other than what the cells themselves produce.** What they sit on is the **fused basal lamina: the endothelial cell is attached to it, and the type 1 alveolar cell is attached to it, and it's made of type IV collagen. The type IV collagen is produced by the type 1 alveolar cell and by the endothelial cell; no other cells are involved.** They make their own attachment to each other, and this is about the thinnest structure you can get. Oxygen gets from the air into the red blood cell, and carbon dioxide is released. **See how thin it is? Anything that got in there, a bacterium, a particle, could ruin it and contaminate our blood**, and we don't want to die. So it's set up that way."
+},
+{
+"h": "The blood-air barrier (slide 50)",
+"t": "So the final story of the **blood-air barrier**: the **attenuated cytoplasmic wall of the capillary endothelial cell; the fused basal lamina of type IV collagen; the attenuated cytoplasmic wall of the type 1 alveolar cell; and then a surfactant produced by the type 2 alveolar cell**. Oxygen has to diffuse through all of that."
+},
+{
+"h": "Surfactant and the type 2 cell (slides 51-53)",
+"t": "Where is that surfactant? It's absolutely critical. **It decreases the surface tension of this 100 µm compartment.** Remember, the alveolus has a water surface on it, because everything has to be humidified, and **the surface tension of that water would collapse it**. So we need something like a **detergent: a surfactant that decreases the surface tension**. It's **produced by the type 2 alveolar cells in the corners of the alveoli. The phospholipid is stored in granules, which are released along with proteins**, and they **spread the lipid as a monolayer over the surface, like oil or a detergent, so the surface tension is decreased and the alveoli can stay open**."
+},
+{
+"h": "Surfactant and the type 2 cell (slides 51-53)",
+"t": "The surfactant itself is a **lipid, dipalmitoylphosphatidylcholine (DPPC)**. The **proteins are also produced by the type 2 alveolar cell**, and there are two families. **Surfactant proteins A and D serve as antimicrobials. Surfactant proteins B and C are required for spreading the lipid that's released. If you don't have surfactant proteins B and C, you die.**"
+},
+{
+"h": "Surfactant and the type 2 cell (slides 51-53)",
+"t": "Before birth you start developing these. [Editor's note: this passage is garbled; he mentions about 24 weeks and 36 weeks of gestation for when the alveoli are ready to receive air.] **If you're not making enough surfactant when you're born, they can put a little detergent-like stuff into the air, but you have to do it all the time. If you can't make SP-B, it's a lethal mutation**, and people who have it don't live. Otherwise you can wait for production to kick in a little later, but it has to be produced. And that creates the surface across which oxygen has to diffuse."
+},
+{
+"h": "Summary (slide 54)",
+"t": "I leave you with this one slide to point out that **the whole purpose of the system is to get oxygen into the circulatory system in a way that nothing else can get in**. The way you get it in is **diffusion, and anything that damages that diffusion barrier will be lethal**. **All of the conditioning and conducting part was set up so we can get that gas exchange without worrying about damage.** I leave you with the heart to remind you that the whole business is to circulate oxygenated blood through your systemic circulation so you can metabolize things. That's it."
+}
+]
+}

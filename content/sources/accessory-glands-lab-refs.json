@@ -1,0 +1,1485 @@
+{
+ "hist_aglab_d1_01": {
+  "s": [
+   6,
+   5,
+   1
+  ],
+  "p": [
+   12,
+   7
+  ],
+  "q": [
+   "in the center is the central vein and around the perimeter are portions of portal triads"
+  ]
+ },
+ "hist_aglab_d1_02": {
+  "s": [
+   5,
+   1
+  ],
+  "p": [
+   12,
+   8
+  ],
+  "q": [
+   "In human sections, the 'classic liver lobule' is not demarcated by connective tissue"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     27,
+     26,
+     25
+    ],
+    "p": [
+     50,
+     44
+    ],
+    "q": [
+     "In **pig and camel liver, we have clear-cut connective tissue septa that demarcate the lobules**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_03": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   13,
+   7
+  ],
+  "q": [
+   "explain features of the classic liver lobule and the zones of acinus"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     25
+    ],
+    "p": [
+     44,
+     45
+    ],
+    "q": [
+     "If we connect this central vein with this central vein and with another central vein up here, and back again, we get a **triangle with the bile duct in the center**, collecting the **exocrine secretions** of the portal lobule."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_04": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "the zones of acinus"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     25
+    ],
+    "p": [
+     45
+    ],
+    "q": [
+     "If we draw a line from this central vein to this bile duct, to the next central vein and back again, we get a **diamond-shaped acinus**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_05": {
+  "s": [
+   8,
+   7,
+   1
+  ],
+  "p": [
+   14,
+   4
+  ],
+  "q": [
+   "Identify components of the portal triad (i.e., portal (interlobular) vein, hepatic artery and bile duct)."
+  ]
+ },
+ "hist_aglab_d1_06": {
+  "s": [
+   1
+  ],
+  "p": [
+   4,
+   7
+  ],
+  "q": [
+   "portal triad (i.e., portal (interlobular) vein, hepatic artery and bile duct)"
+  ]
+ },
+ "hist_aglab_d1_07": {
+  "s": [
+   8,
+   7
+  ],
+  "p": [
+   15,
+   14
+  ],
+  "q": [
+   "Describe histological details that allows for the identification of each of these structures."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     22,
+     23
+    ],
+    "p": [
+     36,
+     39
+    ],
+    "q": [
+     "The **bile duct is surrounded with connective tissue in the portal canal**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_08": {
+  "s": [
+   1,
+   7
+  ],
+  "p": [
+   4,
+   14
+  ],
+  "q": [
+   "Portal canals are easy to recognize because of the heavily stained nuclei of the connective tissue."
+  ]
+ },
+ "hist_aglab_d1_09": {
+  "s": [
+   1
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "hepatic sinusoids appear as narrow slits lined by endothelial cells and Kupffer cells"
+  ]
+ },
+ "hist_aglab_d1_10": {
+  "s": [
+   1
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "lined by endothelial cells and Kupffer cells"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     11,
+     2,
+     14
+    ],
+    "p": [
+     22,
+     27
+    ],
+    "q": [
+     "We also see a **Kupffer cell**, which is the **resident liver macrophage**, found **within the sinusoids**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_11": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   6,
+   7
+  ],
+  "q": [
+   "the parenchymal cells can be seen to form hepatic plates separated by the open sinusoids"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     4,
+     24,
+     25
+    ],
+    "p": [
+     8,
+     43
+    ],
+    "q": [
+     "The connective tissue **follows the blood vessels inward and separates the liver into lobules**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_12": {
+  "s": [
+   1,
+   7
+  ],
+  "p": [
+   4,
+   15
+  ],
+  "q": [
+   "Locate potential Canals of Hering or intrahepatic bile ductule."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     22,
+     23
+    ],
+    "p": [
+     36,
+     39
+    ],
+    "q": [
+     "And the **canal of Hering is only partially lined by cholangiocytes and partially by hepatocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_13": {
+  "s": [
+   10,
+   9,
+   1
+  ],
+  "p": [
+   16,
+   5
+  ],
+  "q": [
+   "Interlacing bundles of smooth-muscle form a muscularis layer."
+  ]
+ },
+ "hist_aglab_d1_14": {
+  "s": [
+   10,
+   9,
+   1
+  ],
+  "p": [
+   5,
+   16
+  ],
+  "q": [
+   "The epithelium consists of tall, pale staining cells with oval basal nuclei."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     39,
+     40
+    ],
+    "p": [
+     74,
+     76
+    ],
+    "q": [
+     "We have an **epithelium lining the lumen** as part of the **mucosa**, and then a **lamina propria that's richly vascularized**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_15": {
+  "s": [
+   9,
+   1
+  ],
+  "p": [
+   16,
+   5
+  ],
+  "q": [
+   "Note there is no submucosa"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     39
+    ],
+    "p": [
+     74
+    ],
+    "q": [
+     "We have an **epithelium lining the lumen** as part of the **mucosa**, and then a **lamina propria that's richly vascularized**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_16": {
+  "s": [
+   1,
+   10
+  ],
+  "p": [
+   5,
+   16
+  ],
+  "q": [
+   "the serosal tunic of the gallbladder is loosely attached to the liver capsule as the adventitial layer"
+  ]
+ },
+ "hist_aglab_d1_17": {
+  "s": [
+   12,
+   11,
+   2
+  ],
+  "p": [
+   17,
+   9,
+   10
+  ],
+  "q": [
+   "Loose connective tissue septa divide the pancreatic parenchyma into distinct lobules"
+  ]
+ },
+ "hist_aglab_d1_18": {
+  "s": [
+   11,
+   2
+  ],
+  "p": [
+   17,
+   9
+  ],
+  "q": [
+   "numerous serous acini can be seen, these make up the exocrine portion of the pancreas"
+  ]
+ },
+ "hist_aglab_d1_19": {
+  "s": [
+   12,
+   11,
+   2
+  ],
+  "p": [
+   18,
+   10
+  ],
+  "q": [
+   "Acini drain through intercalated ducts whose beginnings are lined by pale staining cells, centroacinar cells."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     48,
+     45,
+     57
+    ],
+    "p": [
+     86,
+     100
+    ],
+    "q": [
+     "It turns out that **the centroacinar cell is actually a duct cell**, a duct cell of what's called the **intercalated duct**, which extends from the acinus and carries secretions away into the duct system."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_20": {
+  "s": [
+   17,
+   2
+  ],
+  "p": [
+   10,
+   18
+  ],
+  "q": [
+   "Acini drain through intercalated ducts"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System III: Liver, Gallbladder, and Pancreas)"
+  ]
+ },
+ "hist_aglab_d1_21": {
+  "s": [
+   17,
+   2,
+   16
+  ],
+  "p": [
+   11,
+   20
+  ],
+  "q": [
+   "The endocrine pancreatic islets (Langerhans) are few in number."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     58,
+     60
+    ],
+    "p": [
+     102
+    ],
+    "q": [
+     "We can see the **cells are smaller and more closely packed** than in the exocrine pancreas."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d1_22": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "discuss the function of acinar and centroacinar cells"
+  ]
+ },
+ "hist_aglab_d1_23": {
+  "s": [
+   16,
+   15
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "The immunohistochemical image on the left employed an antibody that recognized insulin."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     58,
+     60,
+     61
+    ],
+    "p": [
+     104,
+     105
+    ],
+    "q": [
+     "Here, an **antibody against insulin** was used to identify the cells that secrete insulin, and you can do the same for glucagon and the other hormones produced by the islet."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_01a": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "the zones of acinus"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     25
+    ],
+    "p": [
+     46,
+     48
+    ],
+    "q": [
+     "**Zone 1 is the most richly vascularized of the three, so it receives nutrients and oxygen first.**"
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_01b": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "the zones of acinus"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     10,
+     25
+    ],
+    "p": [
+     18
+    ],
+    "q": [
+     "The arrow indicates that **blood flows toward the central vein through the sinusoid**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_02": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "explain features of the classic liver lobule"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     25
+    ],
+    "p": [
+     44
+    ],
+    "q": [
+     "If we connect this central vein with this central vein and with another central vein up here, and back again, we get a **triangle with the bile duct in the center**, collecting the **exocrine secretions** of the portal lobule."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_03": {
+  "s": [
+   2,
+   5
+  ],
+  "p": [
+   8,
+   12
+  ],
+  "q": [
+   "Are hepatic plates continuous from lobule to lobule? Are sinusoids continuous from lobule to lobule? Are lobules separated by connective tissue from one another?"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     12,
+     10
+    ],
+    "p": [
+     23
+    ],
+    "q": [
+     "We can see the blue dye **penetrates each and every sinusoid and then enters and fills the central vein**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_04a": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   2,
+   7
+  ],
+  "q": [
+   "Explain vascular and bile flow through the liver."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     10,
+     25,
+     8
+    ],
+    "p": [
+     18,
+     15
+    ],
+    "q": [
+     "The arrow indicates that **blood flows toward the central vein through the sinusoid**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_04b": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   2,
+   7,
+   8
+  ],
+  "q": [
+   "Explain vascular and bile flow through the liver."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     12,
+     10,
+     25
+    ],
+    "p": [
+     23,
+     18
+    ],
+    "q": [
+     "We can see the blue dye **penetrates each and every sinusoid and then enters and fills the central vein**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_05a": {
+  "s": [
+   8,
+   7
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Describe histological details that allows for the identification of each of these structures."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System III: Liver, Gallbladder, and Pancreas)"
+  ]
+ },
+ "hist_aglab_d2_05b": {
+  "s": [
+   8,
+   7
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Why are there two structures labeled 'Portion of a bile duct'?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System III: Liver, Gallbladder, and Pancreas)"
+  ]
+ },
+ "hist_aglab_d2_06": {
+  "s": [
+   8,
+   7
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Why is one of the structures labeled 'Portion of a bile duct' not a bile ductule?"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     22,
+     23
+    ],
+    "p": [
+     36,
+     39
+    ],
+    "q": [
+     "The **bile duct is surrounded with connective tissue in the portal canal**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_07": {
+  "s": [
+   7,
+   1
+  ],
+  "p": [
+   15,
+   4
+  ],
+  "q": [
+   "Define differences between the bile canaliculi, canal of Hering, and bile ductule."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     22,
+     23
+    ],
+    "p": [
+     36,
+     39
+    ],
+    "q": [
+     "The **bile duct is surrounded with connective tissue in the portal canal**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_08": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   1,
+   8
+  ],
+  "q": [
+   "Describe the ultrastructure of hepatocytes."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     15,
+     11,
+     14
+    ],
+    "p": [
+     30,
+     25
+    ],
+    "q": [
+     "We can see the endothelium and a fenestration, and we can see that there is **no barrier beyond the fenestration**, so **plasma can percolate freely through the fenestrations and enter the space of Disse**, which again is filled with microvilli projecting from the hepatocytes."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_09a": {
+  "s": [
+   9,
+   1
+  ],
+  "p": [
+   16,
+   5
+  ],
+  "q": [
+   "Lamina propria consists of richly vascular, loose connective tissue."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     40
+    ],
+    "p": [
+     78
+    ],
+    "q": [
+     "So that fluid has to travel in the opposite direction, **toward the lamina propria**, where the **rich vascularization carries the water away**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_09b": {
+  "s": [
+   9,
+   1
+  ],
+  "p": [
+   16,
+   5
+  ],
+  "q": [
+   "The epithelium consists of tall, pale staining cells with oval basal nuclei."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     40,
+     38
+    ],
+    "p": [
+     76,
+     77
+    ],
+    "q": [
+     "As the bile is being stored in the gallbladder, water is removed."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_10": {
+  "s": [
+   9,
+   1
+  ],
+  "p": [
+   16,
+   5
+  ],
+  "q": [
+   "Define the difference between the adventitia seen here and a serosa."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Digestive System III: Liver, Gallbladder, and Pancreas)"
+  ]
+ },
+ "hist_aglab_d2_11": {
+  "s": [
+   9
+  ],
+  "p": [
+   16,
+   5
+  ],
+  "q": [
+   "Interlacing bundles of smooth-muscle form a muscularis layer."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     39,
+     57
+    ],
+    "p": [
+     75
+    ],
+    "q": [
+     "The **smooth muscle cells in the muscularis externa have receptors for cholecystokinin (CCK)**, which is **released after a meal**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_12a": {
+  "s": [
+   12,
+   11,
+   17
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "why the apical portion of acinar cell is eosinophilic"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     46,
+     45
+    ],
+    "p": [
+     85,
+     82
+    ],
+    "q": [
+     "We can see secretory cells, and **zymogen granules in the apical cytoplasm** awaiting a signal for release into the lumen."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_12b": {
+  "s": [
+   17,
+   12
+  ],
+  "p": [
+   18,
+   19
+  ],
+  "q": [
+   "why the apical portion of acinar cell is eosinophilic"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     49,
+     57,
+     50
+    ],
+    "p": [
+     89,
+     100
+    ],
+    "q": [
+     "We can see the **round nucleus**, the **rough ER**, the **Golgi**, **condensing vacuoles**, and finally the **zymogen granules produced by the Golgi, stored in the apical cytoplasm** and awaiting a signal for exocytosis."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_13": {
+  "s": [
+   12,
+   13,
+   2
+  ],
+  "p": [
+   18,
+   19,
+   10
+  ],
+  "q": [
+   "define centroacinar cells"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     48,
+     46,
+     45
+    ],
+    "p": [
+     88,
+     86
+    ],
+    "q": [
+     "Since they're missing in the pancreas, we need another mechanism, and this is supplied by the **centroacinar cells, which produce fluid to wash the contents into the duct system**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_14": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "Explain what factors regulate the secretions from both acinar cells and ductal cells."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     57,
+     50
+    ],
+    "p": [
+     99,
+     100
+    ],
+    "q": [
+     "Some of these secrete **secretin**, which finds its way to the pancreas, to **receptors on the intercalated duct cells**, which **produce the alkaline fluid**, the alkaline juice we find in pancreatic secretions."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_15a": {
+  "s": [
+   16,
+   15
+  ],
+  "p": [
+   20,
+   3
+  ],
+  "q": [
+   "Note the H&E histological features of the islets of Langerhans compared to the exocrine pancreas."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     58,
+     60
+    ],
+    "p": [
+     102
+    ],
+    "q": [
+     "We can see the **cells are smaller and more closely packed** than in the exocrine pancreas."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_15b": {
+  "s": [
+   16,
+   15
+  ],
+  "p": [
+   20,
+   3
+  ],
+  "q": [
+   "Distinguish between the exocrine and endocrine portions of the pancreas."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     59,
+     58,
+     60
+    ],
+    "p": [
+     103,
+     102
+    ],
+    "q": [
+     "Here's what happens when we label the vasculature: with this red staining we can see that the **islet is richly vascularized compared to the exocrine pancreas**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d2_16": {
+  "s": [
+   15
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "What other reagents can be used to identify the islets of Langerhans?"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     61,
+     60
+    ],
+    "p": [
+     105
+    ],
+    "q": [
+     "A minority, the **D cells, secrete somatostatin, which actually inhibits glucagon and insulin secretion**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_01a": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   12,
+   13
+  ],
+  "q": [
+   "the zones of acinus"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     25
+    ],
+    "p": [
+     48
+    ],
+    "q": [
+     "The overall level of oxygen will be lower, but it will be **lowest in zone 3, which receives oxygen last**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_01b": {
+  "s": [
+   6,
+   5,
+   2
+  ],
+  "p": [
+   12,
+   8
+  ],
+  "q": [
+   "In human sections, the 'classic liver lobule' is not demarcated by connective tissue"
+  ]
+ },
+ "hist_aglab_d3_02a": {
+  "s": [
+   8,
+   7
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Why is one of the structures labeled 'Portion of a bile duct' not a bile ductule?"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     22,
+     23
+    ],
+    "p": [
+     36,
+     39
+    ],
+    "q": [
+     "The **bile duct is surrounded with connective tissue in the portal canal**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_02b": {
+  "s": [
+   8,
+   7
+  ],
+  "p": [
+   14,
+   15
+  ],
+  "q": [
+   "identified are components of the portal triad"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     37
+    ],
+    "p": [
+     72
+    ],
+    "q": [
+     "You have **yellowing of the skin** in jaundice, indicating high levels of bilirubin in your circulation."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_03a": {
+  "s": [
+   10,
+   9,
+   1
+  ],
+  "p": [
+   5,
+   16
+  ],
+  "q": [
+   "Note there is no submucosa"
+  ]
+ },
+ "hist_aglab_d3_03b": {
+  "s": [
+   10,
+   9
+  ],
+  "p": [
+   16,
+   5
+  ],
+  "q": [
+   "Interlacing bundles of smooth-muscle form a muscularis layer."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     39,
+     57
+    ],
+    "p": [
+     75
+    ],
+    "q": [
+     "The **smooth muscle cells in the muscularis externa have receptors for cholecystokinin (CCK)**, which is **released after a meal**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_04a": {
+  "s": [
+   12,
+   2
+  ],
+  "p": [
+   17,
+   10,
+   11
+  ],
+  "q": [
+   "numerous serous acini can be seen, these make up the exocrine portion of the pancreas"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     39,
+     58,
+     60
+    ],
+    "p": [
+     74,
+     102
+    ],
+    "q": [
+     "We have an **epithelium lining the lumen** as part of the **mucosa**, and then a **lamina propria that's richly vascularized**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_04b": {
+  "s": [
+   17,
+   16
+  ],
+  "p": [
+   11,
+   20
+  ],
+  "q": [
+   "Note the H&E histological features of the islets of Langerhans compared to the exocrine pancreas."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     58,
+     60,
+     46
+    ],
+    "p": [
+     102,
+     82
+    ],
+    "q": [
+     "A **very small percentage of the pancreas** consists of these islets, which contain **endocrine cells**, and they're **surrounded by exocrine secretory acini**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_05a": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "Explain what factors regulate the secretions from both acinar cells and ductal cells."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     57
+    ],
+    "p": [
+     99
+    ],
+    "q": [
+     "Some of these secrete **secretin**, which finds its way to the pancreas, to **receptors on the intercalated duct cells**, which **produce the alkaline fluid**, the alkaline juice we find in pancreatic secretions."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_05b": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "discuss the function of acinar and centroacinar cells"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     50,
+     57
+    ],
+    "p": [
+     91
+    ],
+    "q": [
+     "It **cleaves trypsinogen and activates it**, and the **active trypsin then activates chymotrypsinogen, proelastase and the others**."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_06a": {
+  "s": [
+   16,
+   15
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "What other reagents can be used to identify the islets of Langerhans?"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     58,
+     60
+    ],
+    "p": [
+     104
+    ],
+    "q": [
+     "Here, an **antibody against insulin** was used to identify the cells that secrete insulin, and you can do the same for glucagon and the other hormones produced by the islet."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_06b": {
+  "s": [
+   16,
+   15
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "Would the staining characteristics be similar to that seen here, or would you expect the staining to be greater or less?"
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     58,
+     60
+    ],
+    "p": [
+     104
+    ],
+    "q": [
+     "Here, an **antibody against insulin** was used to identify the cells that secrete insulin, and you can do the same for glucagon and the other hormones produced by the islet."
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_09a": {
+  "s": [
+   1
+  ],
+  "p": [
+   1,
+   4
+  ],
+  "q": [
+   "Describe the ultrastructure of hepatocytes."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     14
+    ],
+    "p": [
+     29
+    ],
+    "q": [
+     "**Liver diseases such as cirrhosis can make the hepatic stellate cells convert into another cell type, the myofibroblast.**"
+    ]
+   }
+  ]
+ },
+ "hist_aglab_d3_09b": {
+  "s": [
+   1,
+   7
+  ],
+  "p": [
+   4,
+   15
+  ],
+  "q": [
+   "Locate potential Canals of Hering or intrahepatic bile ductule."
+  ],
+  "x": [
+   {
+    "k": "accessory-glands",
+    "n": "Accessory Glands of the GI Tract",
+    "s": [
+     22
+    ],
+    "p": [
+     37
+    ],
+    "q": [
+     "It has a certain significance because it holds **stem cells that can produce both cholangiocytes and hepatocytes** and regenerate them, so it can produce both cell types necessary for liver function."
+    ]
+   }
+  ]
+ }
+}

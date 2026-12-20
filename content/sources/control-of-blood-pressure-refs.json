@@ -1,0 +1,1007 @@
+{
+"phys_bp1_01": {
+"s": [
+4
+],
+"p": [
+3,
+4,
+5,
+6
+],
+"q": [
+"These are **stretch-type receptors**.",
+"This nerve innervates not only the baroreceptor, the **carotid sinus**, but also the chemoreceptor called the **carotid body**.",
+"**nucleus tractus solitarius**",
+"They **respond to every stretch, every heartbeat**."
+]
+},
+"phys_bp1_02": {
+"s": [
+4
+],
+"p": [
+8,
+7
+],
+"q": [
+"It's **saturated**: even if the pressure increases further, the impulses are already at the maximum level.",
+"So the baroreceptor response to changing arterial blood pressure has a range, **between 60 and 200 mmHg**."
+]
+},
+"phys_bp1_03": {
+"s": [
+6
+],
+"p": [
+14,
+18,
+19
+],
+"q": [
+"This regulation has a specific name: the **depressor response**, mediated by the baroreceptor reflex.",
+"When blood pressure is increased, to decrease heart rate we need to **increase parasympathetic nerve activity**.",
+"To decrease heart rate, you need to increase parasympathetic activity and reduce sympathetic activity."
+]
+},
+"phys_bp1_04": {
+"s": [],
+"p": [
+12,
+13
+],
+"q": [
+"The sympathetic nerve innervating the heart **increases heart rate** and increases contractility, which increases stroke volume.",
+"On the arterioles, they cause **arteriolar constriction, increasing TPR**.",
+"So venous constriction changes venous return, and arteriolar constriction affects TPR."
+]
+},
+"phys_bp1_05": {
+"s": [
+6
+],
+"p": [
+13,
+18
+],
+"q": [
+"Venoconstriction has **little effect on total peripheral resistance**.",
+"Reducing venous vascular tone further increases venous capacity, so the veins can contain more of the circulating blood volume, which reduces venous return"
+]
+},
+"phys_bp1_06": {
+"s": [
+8
+],
+"p": [
+34
+],
+"q": [
+"At a normal PO₂ level, the chemoreceptors are not strongly activated; **unless PO₂ is really reduced, to about 60 mmHg**, they are not significantly activated."
+]
+},
+"phys_bp1_07": {
+"s": [
+10
+],
+"p": [
+39,
+40,
+41
+],
+"q": [
+"So this is a **volume-sensitive receptor in the right atrium**.",
+"It's also a **low-pressure receptor**.",
+"impulses through the **vagus nerve** increase",
+"The response is an increase in heart rate."
+]
+},
+"phys_bp1_08": {
+"s": [
+10
+],
+"p": [
+39,
+41
+],
+"q": [
+"Whenever circulating blood volume is increased, by whatever method, for example **saline infusion**, venous return increases.",
+"The purpose is to **prevent damming up of blood** in those structures: by increasing heart rate, the heart takes more blood away from the large veins and the right atrium."
+]
+},
+"phys_bp1_09": {
+"s": [
+13
+],
+"p": [
+53,
+54,
+55
+],
+"q": [
+"Angiotensin I is then converted by **angiotensin converting enzyme**, ACE, a very famous one, to **angiotensin II**, which has **8 amino acids**.",
+"**Angiotensin II itself is a potent vasoconstrictor.**",
+"When angiotensin II causes the adrenal cortex to release this hormone, it **increases sodium reabsorption in the kidney**.",
+"Increased angiotensin II causes ADH release from the posterior pituitary."
+]
+},
+"phys_bp1_10": {
+"s": [
+13
+],
+"p": [
+56,
+57
+],
+"q": [
+"So the long-term regulation by the renin-angiotensin-aldosterone system, the RAA system, works by **adjusting renal sodium and water reabsorption to control the level of circulating blood volume**, and so to control the cardiovascular system.",
+"So **long-term regulation of arterial blood pressure is maintained by adjusting circulating blood volume**."
+]
+},
+"phys_bp1_11": {
+"s": [
+31
+],
+"p": [
+84,
+85
+],
+"q": [
+"So why is left coronary blood flow higher in diastole?",
+"During systole, aortic pressure is high, but **due to the compression force, systolic coronary blood flow can be much lower than diastolic**.",
+"So in the coronary circulation, **most coronary blood flow occurs during ventricular diastole**"
+]
+},
+"phys_bp1_12": {
+"s": [
+7
+],
+"p": [
+24,
+25,
+26
+],
+"q": [
+"It is **forced expiration with the glottis closed**.",
+"So increased intrathoracic pressure **increases central venous pressure (CVP)**.",
+"Decreased blood pressure initiates the baroreceptor reflex."
+]
+},
+"phys_bp1_13": {
+"s": [
+6
+],
+"p": [
+21,
+22,
+36
+],
+"q": [
+"This means **parasympathetic activity is dominant at rest**, bringing the high intrinsic rate down to the resting heart rate.",
+"When the heart rate becomes **greater than 100 or 110 beats per minute**, then you know sympathetic nerve activity is involved"
+]
+},
+"phys_bp1_14": {
+"s": [
+20
+],
+"p": [
+64
+],
+"q": [
+"each skeletal muscle is supplied by **multiple feed arteries**",
+"**does not involve these feed arteries**",
+"Therefore **sympathetic nerve control of the feed arteries controls blood flow redistribution between working and non-working skeletal muscle**.",
+"providing **collateral supply to prevent ischemia**"
+]
+},
+"phys_bp1_15": {
+"s": [
+21
+],
+"p": [
+66,
+65
+],
+"q": [
+"This isometric contraction **compresses the vessels inside the muscle**, briefly stopping the blood flow.",
+"After releasing the load, **reactive hyperemia** is initiated.",
+"**Isotonic contraction is related to functional hyperemia.**"
+]
+},
+"phys_bp1_16": {
+"s": [
+24
+],
+"p": [
+71,
+72
+],
+"q": [
+"**During inspiration, decreased intrathoracic pressure decreases central venous pressure, therefore increasing venous return.**",
+"During inspiration, **right atrial pressure is reduced**, so central venous pressure is reduced.",
+"Because the **vena cava flow rate increases**."
+]
+},
+"phys_bp1_17": {
+"s": [
+25
+],
+"p": [
+74,
+73
+],
+"q": [
+"The first increase in stroke volume is an **inotropic effect of increased sympathetic nerve activity**.",
+"The fourth increase in stroke volume, from the **muscle pump**, also depends on the **Frank-Starling mechanism**: increased venous return increases stroke volume."
+]
+},
+"phys_bp1_18": {
+"s": [
+26
+],
+"p": [
+76,
+77,
+78
+],
+"q": [
+"In **non-working skeletal muscle, blood flow is reduced**, due to **sympathetic vasoconstriction**.",
+"However, the **metabolite-induced dilation overcomes the sympathetic vasoconstriction**",
+"The **cutaneous circulation depends purely on core temperature**",
+"**The lungs receive 100% of cardiac output.**"
+]
+},
+"phys_bp1_19": {
+"s": [
+33
+],
+"p": [
+90,
+89,
+91
+],
+"q": [
+"But the **maximum coronary flow is reduced, and coronary flow reserve is reduced**.",
+"Occasionally, when you're too excited or do some minor exertion in your backyard, you might feel the ischemia, **angina**."
+]
+},
+"phys_bp1_20": {
+"s": [
+32
+],
+"p": [
+86
+],
+"q": [
+"A **linear relationship**.",
+"It **requires increased blood flow to fully match the increased or changing metabolic rate**."
+]
+},
+"phys_bp1_21": {
+"s": [
+6
+],
+"p": [
+13,
+17
+],
+"q": [
+"The **parasympathetic mainly controls heart rate**; it has **very little effect on TPR** and very little effect on contractility.",
+"So mean arterial blood pressure is affected by heart rate, by stroke volume and by TPR; it is actually a product of these three factors."
+]
+},
+"phys_bp1_22": {
+"s": [
+31
+],
+"p": [
+84,
+85,
+80,
+81
+],
+"q": [
+"The **average blood flow to the coronary tissue is higher during diastole**.",
+"**isovolumic contraction phase, coronary blood flow can reach zero, and can even be pushed back toward the aorta**",
+"They start from the **root of the ascending aorta, just after the aortic valve**, not before it, so they connect with aortic blood.",
+"So the **subendocardial vessels are subject to much higher contraction-induced compression**."
+]
+},
+"phys_bp1_23": {
+"s": [
+7
+],
+"p": [
+28,
+29
+],
+"q": [
+"The reason is that you need to **reduce skeletal muscle activity**.",
+"Skeletal muscle activity, from nervousness or from controlling posture, affects venous return."
+]
+},
+"phys_bp1_24": {
+"s": [
+25
+],
+"p": [
+69,
+73
+],
+"q": [
+"So whenever skeletal muscle contraction increases, **sympathetic nerve activity increases** through this reflex.",
+"the **output is increased sympathetic nerve activity**"
+]
+},
+"phys_bp1_25": {
+"s": [
+31
+],
+"p": [
+80
+],
+"q": [
+"So the **pressure gradient for the coronary circulation is between the aorta**, where the coronary arteries start, **and the right atrium**."
+]
+},
+"phys_bp2_01": {
+"s": [
+4
+],
+"p": [
+7,
+8,
+9
+],
+"q": [
+"**When mean arterial pressure increases, the firing rate increases. When mean arterial pressure decreases, the firing rate decreases.**",
+"When the mean arterial pressure is **less than 60 mmHg**, the receptor does not respond to those low pressures.",
+"If the rising slope of the pressure, called dP/dt, increases, the firing rate at each pressure level can be further increased",
+"**most sensitive range is just within the physiological range of mean arterial pressure**"
+]
+},
+"phys_bp2_02": {
+"s": [
+6
+],
+"p": [
+20,
+21
+],
+"q": [
+"If blood pressure is reduced, for example in **hemorrhage**, the baroreceptor reflex will try to bring blood pressure back to normal.",
+"Again we use these three factors: increase heart rate, increase stroke volume and/or increase TPR."
+]
+},
+"phys_bp2_03": {
+"s": [
+4,
+6
+],
+"p": [
+4,
+7,
+18
+],
+"q": [
+"This nerve innervates not only the baroreceptor, the **carotid sinus**, but also the chemoreceptor called the **carotid body**.",
+"**When mean arterial pressure increases, the firing rate increases. When mean arterial pressure decreases, the firing rate decreases.**",
+"When blood pressure is increased, to decrease heart rate we need to **increase parasympathetic nerve activity**."
+]
+},
+"phys_bp2_04": {
+"s": [],
+"p": [
+11,
+12,
+13
+],
+"q": [
+"For the parasympathetic, it's mainly the **vagus**.",
+"The parasympathetic nerve releases **acetylcholine**, acting on the SA node, **decreasing heart rate**.",
+"The **parasympathetic mainly controls heart rate**; it has **very little effect on TPR** and very little effect on contractility.",
+"So venous constriction changes venous return, and arteriolar constriction affects TPR."
+]
+},
+"phys_bp2_05": {
+"s": [
+7
+],
+"p": [
+26
+],
+"q": [
+"For example, if a patient blowing into a balloon or syringe cannot raise the heart rate to a certain level, then you know the parasympathetic or the sympathetic nerves may be affected."
+]
+},
+"phys_bp2_06": {
+"s": [
+8
+],
+"p": [
+34
+],
+"q": [
+"So with a **slight change in CO₂, the breathing rate increases**, but you need quite a large change in PO₂ to increase the breathing rate."
+]
+},
+"phys_bp2_07": {
+"s": [
+8
+],
+"p": [
+36
+],
+"q": [
+"So the **chemoreceptor reflex is a backup system**: when blood pressure decreases to 60 mmHg, the chemoreceptor reflex is activated and takes over the job of the baroreceptor reflex."
+]
+},
+"phys_bp2_08": {
+"s": [
+8
+],
+"p": [
+31,
+37
+],
+"q": [
+"These bodies **receive the highest flow per unit of tissue in our body**.",
+"So the **primary response is increased respiration**.",
+"causing **vasoconstriction that shifts blood from other tissues to the vital organs**"
+]
+},
+"phys_bp2_09": {
+"s": [
+13
+],
+"p": [
+52,
+54,
+55
+],
+"q": [
+"**Renin is an enzyme released from the kidney.**",
+"**increased sympathetic nerve activity to the kidneys**",
+"it **increases sodium reabsorption in the kidney**",
+"Besides vasoconstriction, **ADH increases water reabsorption in the kidneys**."
+]
+},
+"phys_bp2_10": {
+"s": [
+13
+],
+"p": [
+53,
+56,
+57
+],
+"q": [
+"Angiotensin I is then converted by **angiotensin converting enzyme**, ACE, a very famous one, to **angiotensin II**, which has **8 amino acids**.",
+"So the effects of aldosterone and ADH together **increase sodium and water reabsorption in the kidneys**, reduce urine production, and therefore **increase circulating blood volume**."
+]
+},
+"phys_bp2_11": {
+"s": [
+31
+],
+"p": [
+83,
+85
+],
+"q": [
+"the red band? **Isovolumic contraction**.",
+"**isovolumic contraction phase, coronary blood flow can reach zero, and can even be pushed back toward the aorta**",
+"But does aortic pressure ever reach zero? Never"
+]
+},
+"phys_bp2_12": {
+"s": [
+33
+],
+"p": [
+89
+],
+"q": [
+"The **maximum coronary blood flow is also not affected**, and **coronary flow reserve is maintained**.",
+"That's why we call this narrowing a **silent killer** in the coronary circulation."
+]
+},
+"phys_bp2_13": {
+"s": [
+33
+],
+"p": [
+88,
+92,
+94
+],
+"q": [
+"The **ratio of maximum coronary blood flow to resting coronary blood flow is called coronary flow reserve**",
+"The **normal coronary flow reserve is about four to five times**.",
+"**Resting coronary vessels have very strong tone**",
+"the arteriolar dilation has to continue until it's **fully exhausted**"
+]
+},
+"phys_bp2_14": {
+"s": [
+20,
+26
+],
+"p": [
+64,
+76
+],
+"q": [
+"Therefore **sympathetic nerve control of the feed arteries controls blood flow redistribution between working and non-working skeletal muscle**.",
+"In **non-working skeletal muscle, blood flow is reduced**, due to **sympathetic vasoconstriction**."
+]
+},
+"phys_bp2_15": {
+"s": [
+21
+],
+"p": [
+67
+],
+"q": [
+"The dilation **starts in the terminal arterioles**, because those arterioles control skeletal muscle capillary perfusion.",
+"As more muscle fibers become active, more metabolites are released, which **further dilates more upstream arterioles**"
+]
+},
+"phys_bp2_16": {
+"s": [
+24
+],
+"p": [
+71,
+72
+],
+"q": [
+"Central venous pressure is the downstream side of the pressure gradient for venous return; if it decreases further, venous return increases.",
+"During inspiration, **right atrial pressure is reduced**, so central venous pressure is reduced."
+]
+},
+"phys_bp2_17": {
+"s": [
+25
+],
+"p": [
+73,
+74,
+70
+],
+"q": [
+"Sympathetic nerve activity can be increased by this reflex, the metaboreflex, and also by so-called **central command**.",
+"The third, the **adrenal gland releasing epinephrine**, which increases stroke volume: again an **inotropic effect**.",
+"Rhythmic contraction of skeletal muscle compresses the veins, and rhythmic compression of the veins **facilitates venous return**."
+]
+},
+"phys_bp2_18": {
+"s": [
+26
+],
+"p": [
+76
+],
+"q": [
+"In working skeletal muscle, is there sympathetic vasoconstriction too? We do have it.",
+"However, the **metabolite-induced dilation overcomes the sympathetic vasoconstriction**"
+]
+},
+"phys_bp2_19": {
+"s": [
+26
+],
+"p": [
+78
+],
+"q": [
+"**The lungs receive 100% of cardiac output.**",
+"Can you answer? **The lungs.**"
+]
+},
+"phys_bp2_20": {
+"s": [
+33
+],
+"p": [
+91,
+94
+],
+"q": [
+"Further increase the narrowing to **90%**: **resting coronary blood flow is reduced**, and **coronary flow reserve is almost exhausted**.",
+"the arteriolar dilation has to continue until it's **fully exhausted**, and then **resting coronary blood flow is reduced**"
+]
+},
+"phys_bp2_21": {
+"s": [],
+"p": [
+80,
+84
+],
+"q": [
+"There are only **two coronary arteries, the left and right**.",
+"The other is the large artery running down the front of the left side of the heart, the **left anterior descending artery**, the famous **LAD**.",
+"The venous blood flows back to the **coronary sinus**, which connects directly to the **right atrium**.",
+"actually **the majority of people are right coronary dominant**"
+]
+},
+"phys_bp2_22": {
+"s": [
+6
+],
+"p": [
+15,
+17
+],
+"q": [
+"So mean arterial blood pressure is affected by heart rate, by stroke volume and by TPR; it is actually a product of these three factors."
+]
+},
+"phys_bp2_23": {
+"s": [
+7
+],
+"p": [
+29
+],
+"q": [
+"So what changes with the tilt? **Venous return is reduced** by this posture change.",
+"What kind of response does it initiate? A **pressor response**."
+]
+},
+"phys_bp2_24": {
+"s": [
+21
+],
+"p": [
+65
+],
+"q": [
+"**Isotonic contraction is related to functional hyperemia.**",
+"So **functional hyperemia is due to metabolite-induced vasodilation**."
+]
+},
+"phys_bp2_25": {
+"s": [],
+"p": [
+81
+],
+"q": [
+"The **small coronary arteries come off the large coronary arteries perpendicularly**",
+"So the **subendocardial vessels are subject to much higher contraction-induced compression**."
+]
+},
+"phys_bp3_01": {
+"s": [
+8
+],
+"p": [
+4,
+31
+],
+"q": [
+"This nerve innervates not only the baroreceptor, the **carotid sinus**, but also the chemoreceptor called the **carotid body**.",
+"The aortic arch, and the chemoreceptors called the aortic bodies, are innervated by the **vagus**, the tenth cranial nerve.",
+"They are also innervated by the **glossopharyngeal nerve for the carotid bodies** and the **vagus for the aortic bodies**."
+]
+},
+"phys_bp3_02": {
+"s": [
+4
+],
+"p": [
+9,
+8
+],
+"q": [
+"If the rising slope of the pressure, called dP/dt, increases, the firing rate at each pressure level can be further increased"
+]
+},
+"phys_bp3_03": {
+"s": [
+7
+],
+"p": [
+29,
+7
+],
+"q": [
+"So what changes with the tilt? **Venous return is reduced** by this posture change.",
+"**When mean arterial pressure increases, the firing rate increases. When mean arterial pressure decreases, the firing rate decreases.**"
+]
+},
+"phys_bp3_04": {
+"s": [
+6
+],
+"p": [
+18,
+14
+],
+"q": [
+"When blood pressure is increased, to decrease heart rate we need to **increase parasympathetic nerve activity**.",
+"To reduce contractility and stroke volume, **decrease sympathetic nerve activity**.",
+"Reducing sympathetic activity to the arterioles reduces TPR.",
+"Reducing venous vascular tone further increases venous capacity, so the veins can contain more of the circulating blood volume, which reduces venous return"
+]
+},
+"phys_bp3_05": {
+"s": [
+6
+],
+"p": [
+21,
+22
+],
+"q": [
+"What is the **intrinsic heart rate? 100 to 110**.",
+"When the heart rate becomes **greater than 100 or 110 beats per minute**, then you know sympathetic nerve activity is involved"
+]
+},
+"phys_bp3_06": {
+"s": [
+8
+],
+"p": [
+34,
+31
+],
+"q": [
+"So these receptors are very sensitive to changes in PO₂ and PCO₂.",
+"They are sensitive to changes in **PO₂**, changes in **PCO₂**, and changes in hydrogen ion, which is **pH**."
+]
+},
+"phys_bp3_07": {
+"s": [
+10
+],
+"p": [
+38,
+39,
+41
+],
+"q": [
+"The Bainbridge reflex, on the other hand, is **very sensitive to volume change**.",
+"So this is a **volume-sensitive receptor in the right atrium**.",
+"The purpose is to **prevent damming up of blood** in those structures: by increasing heart rate, the heart takes more blood away from the large veins and the right atrium."
+]
+},
+"phys_bp3_08": {
+"s": [
+10
+],
+"p": [
+42,
+43
+],
+"q": [
+"What pathological condition can you think of? **Right heart failure**.",
+"The increased pulmonary artery pressure increases the **afterload for the right side of the heart**, and eventually the right side of the heart starts to fail."
+]
+},
+"phys_bp3_09": {
+"s": [
+13
+],
+"p": [
+53,
+54,
+55
+],
+"q": [
+"Angiotensin I is then converted by **angiotensin converting enzyme**, ACE, a very famous one, to **angiotensin II**, which has **8 amino acids**.",
+"Aldosterone is a **steroid hormone** from the **adrenal gland**, the cortex region.",
+"**synthesized in the hypothalamus** and **stored in the posterior pituitary gland**",
+"Besides vasoconstriction, **ADH increases water reabsorption in the kidneys**."
+]
+},
+"phys_bp3_10": {
+"s": [
+13
+],
+"p": [
+57,
+54
+],
+"q": [
+"So **long-term regulation of arterial blood pressure is maintained by adjusting circulating blood volume**.",
+"However, what we're discussing here is not this acute angiotensin II-induced vasoconstriction."
+]
+},
+"phys_bp3_11": {
+"s": [
+31
+],
+"p": [
+84,
+85
+],
+"q": [
+"During systole, aortic pressure is high, but **due to the compression force, systolic coronary blood flow can be much lower than diastolic**.",
+"So in the coronary circulation, **most coronary blood flow occurs during ventricular diastole**"
+]
+},
+"phys_bp3_12": {
+"s": [
+33
+],
+"p": [
+91,
+94
+],
+"q": [
+"Further increase the narrowing to **90%**: **resting coronary blood flow is reduced**, and **coronary flow reserve is almost exhausted**."
+]
+},
+"phys_bp3_13": {
+"s": [
+33
+],
+"p": [
+90,
+92
+],
+"q": [
+"When the narrowing increases to, for example, **70%**, is there a significant change in **resting coronary flow? No.**",
+"But the **maximum coronary flow is reduced, and coronary flow reserve is reduced**.",
+"However, because tone is already present in the arterioles, **partial dilation of these resistance vessels reduces the arteriolar resistance**"
+]
+},
+"phys_bp3_14": {
+"s": [
+21
+],
+"p": [
+63,
+65,
+66,
+67
+],
+"q": [
+"During exercise, skeletal muscle's share can go up to **80%** in certain types of exercise.",
+"**Isotonic contraction is related to functional hyperemia.**",
+"This isometric contraction **compresses the vessels inside the muscle**, briefly stopping the blood flow.",
+"The dilation **starts in the terminal arterioles**, because those arterioles control skeletal muscle capillary perfusion."
+]
+},
+"phys_bp3_15": {
+"s": [
+25
+],
+"p": [
+74
+],
+"q": [
+"The second, the increase in stroke volume from **venoconstriction**: the mechanism is the **Frank-Starling mechanism**, due to increased venous return.",
+"The third, the **adrenal gland releasing epinephrine**, which increases stroke volume: again an **inotropic effect**."
+]
+},
+"phys_bp3_16": {
+"s": [
+24
+],
+"p": [
+72
+],
+"q": [
+"How do we know venous return increased? Because the **vena cava flow rate increases**.",
+"Venous return is flow, volume per unit time."
+]
+},
+"phys_bp3_17": {
+"s": [
+26
+],
+"p": [
+77,
+76,
+78
+],
+"q": [
+"which don't participate in exercise: their blood flow is reduced.",
+"**Kidney blood flow can be reduced** too.",
+"However, the **metabolite-induced dilation overcomes the sympathetic vasoconstriction**",
+"**The lungs receive 100% of cardiac output.**"
+]
+},
+"phys_bp3_18": {
+"s": [
+25
+],
+"p": [
+73,
+69
+],
+"q": [
+"Sympathetic nerve activity can be increased by this reflex, the metaboreflex, and also by so-called **central command**."
+]
+},
+"phys_bp3_19": {
+"s": [
+32
+],
+"p": [
+86
+],
+"q": [
+"A **linear relationship**.",
+"It **requires increased blood flow to fully match the increased or changing metabolic rate**."
+]
+},
+"phys_bp3_20": {
+"s": [
+33
+],
+"p": [
+92,
+93
+],
+"q": [
+"The large coronary artery with the narrowing, plus all the coronary arterioles, and the resistance of the capillaries, venules and veins, are **in series**, so you can add up the total resistance.",
+"However, because tone is already present in the arterioles, **partial dilation of these resistance vessels reduces the arteriolar resistance**"
+]
+},
+"phys_bp3_21": {
+"s": [
+6
+],
+"p": [
+13
+],
+"q": [
+"On the arterioles, they cause **arteriolar constriction, increasing TPR**.",
+"Venoconstriction has **little effect on total peripheral resistance**."
+]
+},
+"phys_bp3_22": {
+"s": [
+7
+],
+"p": [
+25
+],
+"q": [
+"So increased intrathoracic pressure **increases central venous pressure (CVP)**.",
+"If central venous pressure increases, **venous return is reduced**."
+]
+},
+"phys_bp3_23": {
+"s": [
+8
+],
+"p": [
+37
+],
+"q": [
+"So the **primary response is increased respiration**."
+]
+},
+"phys_bp3_24": {
+"s": [
+13
+],
+"p": [
+53,
+54,
+55
+],
+"q": [
+"Angiotensin I is then converted by **angiotensin converting enzyme**, ACE, a very famous one, to **angiotensin II**, which has **8 amino acids**.",
+"**Angiotensin II itself is a potent vasoconstrictor.**"
+]
+},
+"phys_bp3_25": {
+"s": [
+6
+],
+"p": [
+21
+],
+"q": [
+"What is the **intrinsic heart rate? 100 to 110**.",
+"This means **parasympathetic activity is dominant at rest**, bringing the high intrinsic rate down to the resting heart rate."
+]
+}
+}

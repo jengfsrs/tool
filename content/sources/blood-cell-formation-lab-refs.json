@@ -1,0 +1,1389 @@
+{
+ "hist_bflab_d1_01": {
+  "s": [
+   15,
+   1,
+   2
+  ],
+  "p": [
+   3,
+   7
+  ],
+  "q": [
+   "The large cells, 25 to 75 micrometers, are megakaryocytes in increasing stages of maturation."
+  ]
+ },
+ "hist_bflab_d1_02": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "Proerythroblast. 15-20 µm diameter, basophilic cytoplasm, large nucleus, finely granular chromatin, prominent nucleoli."
+  ]
+ },
+ "hist_bflab_d1_03": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "Basophilic erythroblast. 12-16 µm diameter, deeply basophilic cytoplasm, nucleus smaller, with coarsely clumped chromatin, no nucleoli."
+  ]
+ },
+ "hist_bflab_d1_04": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "Polychromatophilic erythroblast. 10-12 µm diameter, cytoplasm varies from blue-gray to slate-gray."
+  ]
+ },
+ "hist_bflab_d1_05": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "Acidophilic erythroblast. 8-10 µm diameter, small pyknotic nucleus, acidophilic or slightly grayed cytoplasm."
+  ]
+ },
+ "hist_bflab_d1_06": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "Reticulocyte. Slightly larger than mature erythrocyte"
+  ]
+ },
+ "hist_bflab_d1_07": {
+  "s": [
+   14,
+   2
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "They are 15 to 20 micrometers in diameter, and possess a large nucleus, with dispersed chromatin and one or more nucleoli, and basophilic cytoplasm."
+  ]
+ },
+ "hist_bflab_d1_08": {
+  "s": [
+   14,
+   6,
+   5
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "when non-specific (azurophilic) granules appear, when specific granules appear"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "Here's the **promyelocyte, with no specific granules, just azurophilic granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_09": {
+  "s": [
+   14,
+   2
+  ],
+  "p": [
+   6,
+   20
+  ],
+  "q": [
+   "Myelocytes and metamyelocytes are classified according to an increasing accumulation of specific granules (neutrophilic, eosinophilic or basophilic) and nuclear configuration."
+  ]
+ },
+ "hist_bflab_d1_10": {
+  "s": [
+   14,
+   6
+  ],
+  "p": [
+   6,
+   19
+  ],
+  "q": [
+   "describe the change in nuclear shape throughout the progressive stages of granulopoiesis"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "The next stage is **segmentation of the nucleus into lobes**, a different number for neutrophils, basophils and eosinophils, and that's the **mature granulocyte**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_11": {
+  "s": [
+   14,
+   2
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "Look for the C-shaped nucleus in neutrophilic metamyelocytes or band cells."
+  ]
+ },
+ "hist_bflab_d1_12": {
+  "s": [
+   12,
+   2
+  ],
+  "p": [
+   7,
+   23
+  ],
+  "q": [
+   "The nucleus is multilobed and is situated in a basophilic cytoplasm that eventually \"sheds\" platelets."
+  ]
+ },
+ "hist_bflab_d1_13": {
+  "s": [
+   2
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "Myeloblasts, lymphoblasts and proerythroblasts are 3 immature cell types that are morphologically similar."
+  ]
+ },
+ "hist_bflab_d1_14": {
+  "s": [
+   2
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "characterized by increasing nuclear pyknosis, decreasing cytoplasmic basophilia and decreasing cell size"
+  ]
+ },
+ "hist_bflab_d1_15": {
+  "s": [
+   2
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "The large cells, 25 to 75 micrometers, are megakaryocytes"
+  ]
+ },
+ "hist_bflab_d1_16": {
+  "s": [
+   1
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "they generally display a \"pale\" juxtanuclear area, the Golgi zone, in a deeply basophilic cytoplasm. The nucleus is heteropyknotic and eccentrically placed."
+  ]
+ },
+ "hist_bflab_d1_17": {
+  "s": [
+   7
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "Define Giemsa stain."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Blood chapter, hemopoiesis)"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     5,
+     36,
+     34
+    ],
+    "p": [
+     7,
+     45
+    ],
+    "q": [
+     "They typically use **Giemsa stain or Wright stain**, which has **eosin** and an equivalent to hematoxylin known as **methylene blue**, plus some other components."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_18": {
+  "s": [
+   1
+  ],
+  "p": [
+   2
+  ],
+  "q": [
+   "Search for an area where the erythrocytes are pink and round (poorly preserved cells are frequently angular)."
+  ]
+ },
+ "hist_bflab_d1_19": {
+  "s": [
+   4,
+   2
+  ],
+  "p": [
+   18,
+   6
+  ],
+  "q": [
+   "band cell"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "The next stage is **segmentation of the nucleus into lobes**, a different number for neutrophils, basophils and eosinophils, and that's the **mature granulocyte**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_20": {
+  "s": [
+   4
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "platelet demarcation channel"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Blood chapter, hemopoiesis)"
+  ]
+ },
+ "hist_bflab_d1_21": {
+  "s": [
+   4
+  ],
+  "p": [
+   18,
+   0
+  ],
+  "q": [
+   "erythropoietin"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     17,
+     19,
+     29
+    ],
+    "p": [
+     40,
+     63
+    ],
+    "q": [
+     "**EPO is a mitogenic and differentiation factor produced in the kidney.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_22": {
+  "s": [
+   4
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "red marrow"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     4
+    ],
+    "p": [
+     11
+    ],
+    "q": [
+     "It's all going to be marrow, and that's called the **myeloid phase** of hematopoiesis."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_23": {
+  "s": [
+   4
+  ],
+  "p": [
+   18,
+   0
+  ],
+  "q": [
+   "stroma"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     37,
+     40
+    ],
+    "p": [
+     72
+    ],
+    "q": [
+     "**A type of reticular cell, sometimes called an adventitial cell, and now called a CAR cell.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_24": {
+  "s": [
+   4
+  ],
+  "p": [
+   15,
+   1
+  ],
+  "q": [
+   "Define the characteristics of the multipotential hematopoietic stem cell."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     7,
+     40,
+     8
+    ],
+    "p": [
+     15,
+     17
+    ],
+    "q": [
+     "Because one daughter becomes itself, the stem cell is **self-renewing**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_25": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "At which stage can you distinguish cells of each specific lineage (neutrophils, eosinophils, basophils)?"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     57
+    ],
+    "q": [
+     "**The first time you can see a colored granule that tells you basophil, neutrophil or eosinophil, you can name it: it's a myelocyte** of that name."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d1_26": {
+  "s": [
+   1
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "Neutrophils, eosinophils and basophils are stored in large numbers in bone marrow."
+  ]
+ },
+ "hist_bflab_d2_01a": {
+  "s": [
+   4,
+   6
+  ],
+  "p": [
+   14,
+   19
+  ],
+  "q": [
+   "Compare the morphology of eosinophilic promyelocytes and metamyelocytes."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "Here's the **promyelocyte, with no specific granules, just azurophilic granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_01b": {
+  "s": [
+   7,
+   14
+  ],
+  "p": [
+   20,
+   6
+  ],
+  "q": [
+   "Compare and contrast features of developing cells of the neutrophilic and eosinophilic lineages."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     57
+    ],
+    "q": [
+     "A **basophilic myelocyte** has basophilic granules, a **neutrophilic myelocyte** neutrophilic granules, and an **eosinophilic myelocyte** eosinophilic granules."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_02": {
+  "s": [
+   4,
+   3
+  ],
+  "p": [
+   17,
+   10
+  ],
+  "q": [
+   "Define the chemical basis for the polychromatophilic staining of erythroblasts."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     20,
+     21
+    ],
+    "p": [
+     47,
+     48
+    ],
+    "q": [
+     "**Before you make hemoglobin, you have to make the machinery to make hemoglobin: ribosomes, tRNA, mRNA.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_03a": {
+  "s": [
+   4,
+   12
+  ],
+  "p": [
+   16,
+   7
+  ],
+  "q": [
+   "Indicate several morphologic differences between granulopoiesis and megakaryopoiesis."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "Then it **makes specific granules and we call it a myelocyte, which divides several times.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_03b": {
+  "s": [
+   4,
+   2
+  ],
+  "p": [
+   16,
+   7
+  ],
+  "q": [
+   "a basophilic cytoplasm that eventually \"sheds\" platelets"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     31
+    ],
+    "p": [
+     64
+    ],
+    "q": [
+     "**The megakaryocyte sits next to the sinus, where the blood from the marrow is being dumped, and pinches off platelets from its processes.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_04a": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   19,
+   6
+  ],
+  "q": [
+   "describe the change in nuclear shape throughout the progressive stages of granulopoiesis"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "The next stage is **segmentation of the nucleus into lobes**, a different number for neutrophils, basophils and eosinophils, and that's the **mature granulocyte**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_04b": {
+  "s": [
+   5
+  ],
+  "p": [
+   19,
+   6
+  ],
+  "q": [
+   "Myelocytes and metamyelocytes are classified according to an increasing accumulation of specific granules"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "Then **the nucleus starts indenting, and it's a metamyelocyte, still making granules, and no more mitosis: the number you have at this point is the number you get.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_05": {
+  "s": [
+   14,
+   6
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "when non-specific (azurophilic) granules appear, when specific granules appear"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     55,
+     60
+    ],
+    "q": [
+     "**Histologists called it by one common name, the promyelocyte, but each lineage actually has its own promyelocyte**, because the promyelocyte is the committed progenitor cell."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_06": {
+  "s": [
+   13,
+   3,
+   10
+  ],
+  "p": [
+   11,
+   12,
+   22
+  ],
+  "q": [
+   "explain morphological changes during the different stages of erythropoiesis"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28,
+     20
+    ],
+    "p": [
+     60,
+     49
+    ],
+    "q": [
+     "The next stage is **segmentation of the nucleus into lobes**, a different number for neutrophils, basophils and eosinophils, and that's the **mature granulocyte**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_07a": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "acidophilic cytoplasm contains remnants of ribonucleoprotein stainable as a network or web"
+  ]
+ },
+ "hist_bflab_d2_07b": {
+  "s": [
+   3
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "Reticulocyte. Slightly larger than mature erythrocyte"
+  ]
+ },
+ "hist_bflab_d2_08": {
+  "s": [
+   3,
+   13
+  ],
+  "p": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "q": [
+   "Proerythroblast. 15-20 µm diameter"
+  ]
+ },
+ "hist_bflab_d2_09": {
+  "s": [
+   12
+  ],
+  "p": [
+   23,
+   7
+  ],
+  "q": [
+   "Describe histological features and function of the megakaryocyte."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     30
+    ],
+    "p": [
+     62
+    ],
+    "q": [
+     "**Platelets are fragments of a very large cell called the megakaryocyte.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_10": {
+  "s": [
+   15,
+   1
+  ],
+  "p": [
+   2
+  ],
+  "q": [
+   "In a smear the general architecture of the marrow is lost as the cells are spread onto the slide."
+  ]
+ },
+ "hist_bflab_d2_11": {
+  "s": [
+   1
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "they generally display a \"pale\" juxtanuclear area, the Golgi zone, in a deeply basophilic cytoplasm"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Blood chapter, hemopoiesis)"
+  ]
+ },
+ "hist_bflab_d2_12a": {
+  "s": [
+   14,
+   2
+  ],
+  "p": [
+   6,
+   20
+  ],
+  "q": [
+   "and nuclear configuration"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "The next stage is **segmentation of the nucleus into lobes**, a different number for neutrophils, basophils and eosinophils, and that's the **mature granulocyte**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_12b": {
+  "s": [
+   14,
+   2
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "Look for the C-shaped nucleus in neutrophilic metamyelocytes or band cells."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "Then **the nucleus elongates, and we call that a band cell**; we still know which kind from its specific granules."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_13": {
+  "s": [
+   4
+  ],
+  "p": [
+   18,
+   0
+  ],
+  "q": [
+   "erythropoietin"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     17,
+     19
+    ],
+    "p": [
+     81,
+     40
+    ],
+    "q": [
+     "We won't go into how erythropoietin is made; I'll show you where it's made and why it's released when we do the kidney, because **its production is sensitive to the amount of oxygen, which is how you regulate red cell number.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_14": {
+  "s": [
+   12
+  ],
+  "p": [
+   23,
+   1
+  ],
+  "q": [
+   "Describe the sequence of differentiation of cells during erythropoiesis, granulopoiesis, and platelet formation."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     30
+    ],
+    "p": [
+     63,
+     66
+    ],
+    "q": [
+     "**The cytokine driving it is thrombopoietin, and the megakaryocyte lineage has a receptor for thrombopoietin.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d2_15": {
+  "s": [
+   1
+  ],
+  "p": [
+   0
+  ],
+  "q": [
+   "Describe the organization of the bone marrow and the role of specific microenvironment and factors"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     39,
+     37
+    ],
+    "p": [
+     77,
+     76
+    ],
+    "q": [
+     "**The stem cell binds that membrane-bound ligand, and while it's physically associated with the adventitial cell it can't divide, so it stays dormant, or quiescent.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_01a": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   9,
+   17
+  ],
+  "q": [
+   "deeply basophilic cytoplasm"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     20,
+     21
+    ],
+    "p": [
+     47
+    ],
+    "q": [
+     "**Before you make hemoglobin, you have to make the machinery to make hemoglobin: ribosomes, tRNA, mRNA.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_01b": {
+  "s": [
+   13,
+   2
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "Myeloblasts, lymphoblasts and proerythroblasts are 3 immature cell types that are morphologically similar."
+  ]
+ },
+ "hist_bflab_d3_02a": {
+  "s": [
+   13,
+   3,
+   2
+  ],
+  "p": [
+   10,
+   11,
+   5
+  ],
+  "q": [
+   "decreasing cytoplasmic basophilia"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     20,
+     27,
+     21
+    ],
+    "p": [
+     49,
+     48
+    ],
+    "q": [
+     "[Editor's note: the slides put the orthochromatophilic erythroblast before nuclear loss: proerythroblast, basophilic erythroblast, polychromatophilic erythroblast, orthochromatophilic erythroblast, reticulocyte, erythrocyte."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_02b": {
+  "s": [
+   13,
+   2
+  ],
+  "p": [
+   5,
+   11
+  ],
+  "q": [
+   "increasing nuclear pyknosis, decreasing cytoplasmic basophilia and decreasing cell size"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     20,
+     27
+    ],
+    "p": [
+     49
+    ],
+    "q": [
+     "[Editor's note: the slides put the orthochromatophilic erythroblast before nuclear loss: proerythroblast, basophilic erythroblast, polychromatophilic erythroblast, orthochromatophilic erythroblast, reticulocyte, erythrocyte."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_03a": {
+  "s": [
+   14,
+   5
+  ],
+  "p": [
+   6,
+   19
+  ],
+  "q": [
+   "explain morphological changes during the different stages of granulopoiesis"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "Then **the nucleus starts indenting, and it's a metamyelocyte, still making granules, and no more mitosis: the number you have at this point is the number you get.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_03b": {
+  "s": [
+   14,
+   5
+  ],
+  "p": [
+   6,
+   19
+  ],
+  "q": [
+   "describe the change in nuclear shape throughout the progressive stages of granulopoiesis"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     60
+    ],
+    "q": [
+     "We usually call it a metamyelocyte **when the nucleus is indented about halfway.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_04a": {
+  "s": [
+   14,
+   7
+  ],
+  "p": [
+   20,
+   6
+  ],
+  "q": [
+   "Compare and contrast features of developing cells of the neutrophilic and eosinophilic lineages."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     57
+    ],
+    "q": [
+     "A **basophilic myelocyte** has basophilic granules, a **neutrophilic myelocyte** neutrophilic granules, and an **eosinophilic myelocyte** eosinophilic granules."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_04b": {
+  "s": [
+   14,
+   5
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "At which stage can you distinguish cells of each specific lineage (neutrophils, eosinophils, basophils)?"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     57,
+     60
+    ],
+    "q": [
+     "**The first time you can see a colored granule that tells you basophil, neutrophil or eosinophil, you can name it: it's a myelocyte** of that name."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_05a": {
+  "s": [
+   12
+  ],
+  "p": [
+   23
+  ],
+  "q": [
+   "Describe histological features and function of the megakaryocyte."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     30
+    ],
+    "p": [
+     63,
+     66
+    ],
+    "q": [
+     "**Thrombopoietin is a hormone produced in the liver and also in the kidney**, like erythropoietin."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_05b": {
+  "s": [
+   15,
+   2
+  ],
+  "p": [
+   7
+  ],
+  "q": [
+   "a basophilic cytoplasm that eventually \"sheds\" platelets"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     31
+    ],
+    "p": [
+     64
+    ],
+    "q": [
+     "**The megakaryocyte sits next to the sinus, where the blood from the marrow is being dumped, and pinches off platelets from its processes.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_06a": {
+  "s": [
+   15,
+   1,
+   2
+  ],
+  "p": [
+   3,
+   7
+  ],
+  "q": [
+   "Try to distinguish these mature forms among the immature and developing granulocytes."
+  ]
+ },
+ "hist_bflab_d3_06b": {
+  "s": [
+   15,
+   1
+  ],
+  "p": [
+   3
+  ],
+  "q": [
+   "Neutrophils, eosinophils and basophils are stored in large numbers in bone marrow."
+  ]
+ },
+ "hist_bflab_d3_07a": {
+  "s": [
+   4
+  ],
+  "p": [
+   15,
+   1
+  ],
+  "q": [
+   "Define the characteristics of the multipotential hematopoietic stem cell."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Blood chapter, hemopoiesis)"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     12
+    ],
+    "p": [
+     32
+    ],
+    "q": [
+     "About **one in every 10^5 nucleated cells in your bone marrow is a stem cell**."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_07b": {
+  "s": [
+   4
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Define the characteristics of the multipotential hematopoietic stem cell."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     8,
+     13,
+     12
+    ],
+    "p": [
+     36,
+     33
+    ],
+    "q": [
+     "Each line on this map represents a committed progenitor cell: one gives rise to the red blood cells, another to the granulocytic lineages, neutrophil, basophil or eosinophil."
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_08a": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "Reticulocyte. Slightly larger than mature erythrocyte"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     30,
+     20
+    ],
+    "p": [
+     63,
+     49
+    ],
+    "q": [
+     "It's **released into the systemic circulation, and it regulates the number of platelets by regulating the number and maturation of the megakaryocytes.**"
+    ]
+   }
+  ]
+ },
+ "hist_bflab_d3_08b": {
+  "s": [
+   13,
+   3
+  ],
+  "p": [
+   11,
+   12
+  ],
+  "q": [
+   "small pyknotic nucleus"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     20,
+     27,
+     22
+    ],
+    "p": [
+     49,
+     51
+    ],
+    "q": [
+     "[Editor's note: the slides put the orthochromatophilic erythroblast before nuclear loss: proerythroblast, basophilic erythroblast, polychromatophilic erythroblast, orthochromatophilic erythroblast, reticulocyte, erythrocyte."
+    ]
+   }
+  ]
+ }
+}

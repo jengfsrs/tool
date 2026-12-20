@@ -1,0 +1,594 @@
+{
+"lecture": "Cardiac Muscle and Cardiac Mechanical Properties",
+"paras": [
+{
+"h": "Lecture overview",
+"t": "Starting today, we continue with my part of the cardiovascular section. Dr. Rota gave you the first lecture on the action potential and heart rate regulation. Now we'll continue with myocardial contraction, the cardiac cycle, then the peripheral circulation: hemodynamics, microcirculation, blood pressure regulation, and so on."
+},
+{
+"h": "Lecture overview",
+"t": "You'll find some differences starting today. In previous lectures we probably emphasized terms and some underlying mechanisms. From today, you not only need to understand the terms and the steps, you also need to understand the **regulation and control**. You need to be able to **reason from one change to the next**: what are the underlying mechanisms, and why can you make that reasoning? That's the beauty of physiology. You can do a lot of logical thinking, and based on your understanding you can predict how one change leads to another."
+},
+{
+"h": "Lecture overview",
+"t": "Today we'll discuss cardiac muscle contraction. These are the lecture objectives, and the next slide shows the topics. I highlight these slides so you can use them when you review."
+},
+{
+"h": "Lecture overview",
+"t": "The first objective is the mechanism of **excitation-contraction coupling**. We learned this in the skeletal muscle lecture, and here it is again in cardiac muscle, so you need to find the major differences between the two kinds of muscle and why they matter. Then the temporal relationship, which is mainly the steps of E-C coupling, and again the differences between skeletal and cardiac muscle. We only briefly mentioned the **length-tension relationship** for skeletal muscle, but here we're going to emphasize it very much. You need to understand the underlying mechanisms and the difference between cardiac and skeletal muscle."
+},
+{
+"h": "Lecture overview",
+"t": "For cardiac muscle, **preload** and **contractility** are two new things compared with skeletal muscle. They're specific features of cardiac muscle, and they're very important regulators of cardiac contractile force."
+},
+{
+"h": "Lecture overview",
+"t": "So the lecture has three topics: E-C coupling, then preload, then contractility. At the end I've included several practice questions, as sentences or as MCQs. If we have time, we'll go through them."
+},
+{
+"h": "1. Comparison of the three types of muscle",
+"t": "Let's start with E-C coupling. You've seen this multiple times. The main function of cardiac muscle is to move blood, pumping it into the peripheral circulation. Together with the circulating blood volume and the blood vessels, it also maintains blood pressure. We'll emphasize that in the hemodynamics section."
+},
+{
+"h": "1. Comparison of the three types of muscle",
+"t": "This table emphasizes some specific differences between cardiac and skeletal muscle. I've highlighted three things. The first two you've probably already discussed:"
+},
+{
+"h": "1. Comparison of the three types of muscle",
+"t": "**Receptors.** Some receptors are very important in cardiac muscle compared with skeletal muscle, such as the **beta receptors** on cardiac myocytes.",
+"li": true
+},
+{
+"h": "1. Comparison of the three types of muscle",
+"t": "**Intrinsic rhythmicity.** The heart is a rhythmically contracting organ, and its rate and contraction are controlled by the autonomic nervous system.",
+"li": true
+},
+{
+"h": "1. Comparison of the three types of muscle",
+"t": "**Extracellular calcium.** In skeletal muscle, the calcium transient, the rise in intracellular calcium, depends mainly on calcium released from the sarcoplasmic reticulum (SR) after an action potential, from the internal calcium store. But in cardiac muscle, **extracellular Ca2+ is rapidly important for contraction**. Two things there: extracellular calcium is needed for E-C coupling, and the response is very fast. We're going to emphasize this.",
+"li": true
+},
+{
+"h": "1. Comparison of the three types of muscle",
+"t": "That's a very brief comparison of skeletal and cardiac muscle. Any questions? We won't go into the others. The troponin system exists in cardiac muscle, the same as in skeletal muscle. Caldesmon isn't involved, and we won't discuss it. I don't even really know what caldesmon is. Do you? It's mainly found in smooth muscle. It binds the actin filament and handles the interaction between myosin, actin, and calcium-calmodulin. But in cardiac muscle it's not important."
+},
+{
+"h": "1. Comparison of the three types of muscle",
+"t": "As I mentioned, we probably won't examine you on which protein is located in which part. That's more cell biology or histology. But in the skeletal muscle exam we did have this type of question, and it was a wonderful, very simple question: where is the **ryanodine receptor** located? I thought it was a giveaway. Yes, in the sarcoplasmic reticulum, specifically in the **terminal cisternae**. It's a free point, but so many students got it wrong and selected T-tubules. **T-tubules and the sarcoplasmic reticulum are two different membrane systems.** Please pay attention to this. If anything isn't clear, a concept or any sentence of mine, stop me. That goes for students on Zoom too."
+},
+{
+"h": "1. Comparison of the three types of muscle › Cardiac sarcomere and sarcoplasmic reticulum",
+"t": "We don't need to discuss this figure further, since we covered it in skeletal muscle. It's basically the structure of the sarcomere. Any questions? The **intercalated discs** are the electrical and mechanical connections between cells. I think Dr. Rota probably already covered this. Cardiac muscle cells are much smaller than skeletal muscle cells. Any questions on this slide? You should know it."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "Now the important part of the first topic, E-C coupling. Let's look at this cartoon in detail, recognize the structures, then discuss their function. As I said, from now on you need to know not only the terms but also the underlying mechanisms."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**L-type Ca2+ channel (DHPR).** This L-type calcium channel is also called the **dihydropyridine receptor (DHPR)**. Make connections here. In the smooth muscle section, Dr. Wallin also mentioned many calcium channels required for smooth muscle contraction. Later, in pharmacology and your future practice, you'll meet many **calcium channel blockers**. You should be able to link this to vascular smooth muscle: a calcium channel blocker blocks calcium entry into vascular smooth muscle, which dilates the vessels and decreases peripheral resistance. Cardiac muscle has this calcium channel too. Amlodipine is a dihydropyridine receptor blocker, and nifedipine is another one. There are also non-dihydropyridine calcium channel blockers, which have more effect on the heart, while nifedipine and amlodipine generally have more effect on the peripheral vessels. So you're studying the calcium channel in both cardiac and smooth muscle, and in the future you should be able to connect them. All right, I always tend to say too much."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**T-tubules.** What's special about the T-tubules? They're an **invagination of the cell membrane**, so the inside of a T-tubule contains extracellular fluid. Calcium concentration inside the T-tubule is the same as in extracellular fluid, much higher than intracellular, in the millimolar range. On the T-tubule membrane sits the L-type calcium channel, the dihydropyridine receptor, which means it can be inhibited by dihydropyridines such as amlodipine and nifedipine. Blocking it decreases calcium entry into cardiac cells, which can decrease heart rate and contractility."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**Ryanodine receptor (RyR).** The second structure, as we mentioned, is on the SR, more specifically on the **terminal cisternae**. It's a calcium channel."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**Troponin C (TnC).** Troponin C is the calcium-binding protein. (Where is troponin C here? Why did I put it there? Anyway.) When intracellular calcium rises, calcium binds troponin C, which initiates the thin and thick filament interaction, then cross-bridge cycling and muscle contraction."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**SERCA pump.** We've also discussed the main function of the SERCA pump, pumping calcium from the sarcoplasm into the SR. What's the difference between the sarcoplasm and the sarcoplasmic reticulum? Both are inside the cell. The sarcoplasm is the cytoplasm of the muscle cell, the gel-like solution inside the cell. The SR is a separate membrane compartment inside it. I realize you haven't studied cell biology and histology yet, so I apologize. I should introduce the terminology more carefully. I keep thinking about the ryanodine receptor question and why so many of you got it wrong."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**Phospholamban (PLN).** Phospholamban is the SERCA pump regulator. Normally it **inhibits** the SERCA pump."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**Pumps on the sarcolemma.** There are several other pumps on the membrane:"
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**NCX**, the Na+-Ca2+ exchanger: three sodium in, one calcium out. It's driven by the chemical gradient of sodium. Extracellular sodium is more than 100 mM; intracellular sodium is around 10 mM, a 10-fold difference. So the driving force for this exchanger, or antiporter, is mainly the sodium gradient.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**Na+-K+ ATPase**: both ions move against their chemical gradients, so it needs energy from ATP.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The structures",
+"t": "**Sarcolemmal Ca2+ ATPase**: calcium is pumped from intracellular to extracellular against its gradient, so it also needs ATP.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Temporal relationship: action potential, Ca2+ transient, contraction",
+"t": "Now E-C coupling. This is the temporal relationship, with the action potential shown here. What's the major difference between the skeletal muscle and cardiac muscle action potentials? Both start polarized, then depolarize. This is phase 0, then phases 1, 2, 3, and 4. Phase 0 is sodium influx, as Dr. Rota mentioned. So what's the major difference? Look at the duration. **The cardiac action potential is long-lasting, several hundred milliseconds.** In skeletal muscle, the action potential lasts a few milliseconds, in most cases less than 5 ms. Very short, very quick."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Temporal relationship: action potential, Ca2+ transient, contraction",
+"t": "The action potential is followed by the rise in intracellular calcium, called the **calcium transient**, and then cardiac muscle contraction begins. That's the temporal relationship. Similar to E-C coupling in skeletal muscle: action potential, calcium transient, then muscle twitch."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "Once the action potential starts, it spreads quickly along the cell membrane, through the intercalated discs from one cell to the next, and into the cell through the T-tubules. Depolarization of the T-tubule membrane activates a specific calcium channel, the **L-type calcium channel**. \"L-type\" is a classification: there are L-type, R-type, P-type, and many other types of calcium channels. L stands for long-lasting. It's also called the dihydropyridine receptor. It's a **voltage-gated** calcium channel. Why voltage-gated? At the resting membrane potential, the channel isn't activated. During depolarization, at phase 0, when the membrane potential flips from very negative to less negative or even positive, the channel is activated."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "Once the channel is activated, its conductance increases. The T-tubule contains extracellular fluid with a high calcium concentration, so calcium enters the cell down its chemical gradient. That's the first calcium into the cardiac myocyte."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "This incoming calcium quickly activates another calcium channel, the **ryanodine receptor**, on the terminal cisternae of the SR, increasing its conductance. Inside the SR, calcium concentration is much higher than in the cytoplasm, around 100 to 400 µM, while cytoplasmic calcium is in the submicromolar range, around 100 nM. [Editor's note: the slide lists SR Ca2+ as 1.5 mM.] This huge chemical gradient releases calcium quickly from the SR into the cytoplasm."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "So two sources contribute to the rising calcium transient:"
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "The **trigger pool**: calcium from the extracellular fluid, about **30%** of the calcium transient.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "The **activator pool**: calcium from the SR, about **70 to 75%** of the calcium transient.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "The initial extracellular calcium causes the SR calcium release. This process is called **calcium-induced calcium release (CICR)**, a specific feature of cardiac muscle. The released calcium raises the intracellular calcium concentration, calcium binds troponin C, cross-bridge cycling is activated, and the cardiac muscle contracts. We won't repeat that last process; it's very similar to skeletal muscle."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › The steps of E-C coupling",
+"t": "To summarize the contraction phase: we need to increase intracellular calcium, and the steps differ from skeletal muscle. First, excitation, with a much longer action potential. Then activation of the L-type calcium channel, so calcium enters the sarcoplasm, the cytoplasmic region inside the cell. The SR is inside the cytoplasm, but they're two different compartments. Calcium entry causes calcium release from the cisternae through the ryanodine receptor: calcium-induced calcium release."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Troponin C is below saturation",
+"t": "One more thing I'd like to point out. When intracellular calcium rises, calcium binds troponin C. Normally, especially in cardiac tissue, **troponin C saturation is relatively low**. The rising calcium doesn't occupy all the binding sites on troponin C, which leaves room for more calcium to bind. Then troponin can move more tropomyosin away to expose more myosin-binding sites on the actin filament, so cross-bridge cycling and **contraction force increase**. That's an underlying mechanism by which the heart increases its contraction. For example, during exercise cardiac contraction increases. How? By increasing intracellular calcium, which can bind more troponin C, increasing contractility. So normally, troponin C binding is below the saturation level."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Relaxation phase",
+"t": "That was the contraction phase. Now the relaxation phase. What's the mechanism? The first thing to think about is the change in intracellular calcium. Intracellular calcium has to fall to start relaxation. How? The calcium transient came from the trigger pool and the activator pool, so part of the calcium has to be taken back into the SR, and part has to be pumped out of the cell. Two processes:"
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Relaxation phase",
+"t": "**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A). SERCA is normally inhibited by **phospholamban**, but phospholamban can be phosphorylated, which reduces its inhibition of SERCA. We'll discuss this later under regulation of contractility.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Relaxation phase",
+"t": "**Ca2+ extrusion, about 30%.** Calcium is pumped out by the **Na+-Ca2+ exchanger (NCX)** and by the ATP-dependent **sarcolemmal Ca2+ pump**.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Relaxation phase",
+"t": "Once intracellular calcium falls, calcium dissociates from troponin C, and the cardiac muscle relaxes."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Relaxation phase",
+"t": "Those are the details of excitation-contraction coupling. You need to know the steps and the major differences between cardiac and skeletal muscle. Any questions? We spent quite a lot of time on these slides."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Major steps and key Ca2+-handling proteins",
+"t": "Here's a brief summary of the major steps, already summarized for you, along with the key proteins involved in calcium handling. Look at this slide and think about the function of each protein."
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Major steps and key Ca2+-handling proteins",
+"t": "Sarcolemmal depolarization opens voltage-gated Ca2+ channels (LTCC, DHPR).",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Major steps and key Ca2+-handling proteins",
+"t": "Ca2+ entry activates RyRs on the terminal cisternae, causing Ca2+-induced Ca2+ release.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Major steps and key Ca2+-handling proteins",
+"t": "The rise in sarcoplasmic Ca2+ leads to Ca2+ binding troponin C and contraction.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Major steps and key Ca2+-handling proteins",
+"t": "Ca2+ sequestration and Ca2+ extrusion.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Major steps and key Ca2+-handling proteins",
+"t": "The fall in cytosolic Ca2+ leads to dissociation of Ca2+ from troponin C and relaxation.",
+"li": true
+},
+{
+"h": "2. Excitation-contraction coupling in cardiac muscle › Major steps and key Ca2+-handling proteins",
+"t": "Key Ca2+-handling proteins: LTCC (DHPR), RyR, troponin C, SERCA, phospholamban, NCX, and the sarcolemmal Ca2+ ATPase. [Editor's note: this list is taken from slide 8.]"
+},
+{
+"h": "3. Acute modulation of contractile strength: skeletal vs. cardiac muscle",
+"t": "The third topic under E-C coupling is how contractile strength is modulated in skeletal muscle versus cardiac muscle."
+},
+{
+"h": "3. Acute modulation of contractile strength: skeletal vs. cardiac muscle",
+"t": "In skeletal muscle, as we've discussed, contractile strength is increased by **recruitment**, bringing in more contractile units, or motor units. The second type is frequency, or temporal, summation. When the frequency is high enough, **tetanization** can be induced. [Editor's note: the recording mixes up the terms here, calling motor unit recruitment \"summation\" and frequency summation \"recruitment.\"]"
+},
+{
+"h": "3. Acute modulation of contractile strength: skeletal vs. cardiac muscle",
+"t": "But in cardiac muscle, tetanization can't happen. First, the **action potential lasts much, much longer** than in skeletal muscle. Second, there's the **refractory period**, which you learned on Tuesday. It has an **absolute refractory period**: no matter how strong the stimulus, the muscle can't be activated again during this period. Then there's a **relative refractory period**. If an extra action potential arrives during this time, an abnormal cardiac contraction can be induced, such as the **PVCs**, premature ventricular contractions, that we often mention. Have you heard the term? I had a lot of PVCs when I was young, and I still have them these days. In most cases these extra beats are asymptomatic. In a severe condition, you treat the patient with lifestyle changes or even a beta blocker, or you can put a catheter into the heart and burn (ablate) the specific region to reduce the excitable spot and suppress the PVCs. So because of the long action potential and the refractory period, **tetanization can't be initiated in cardiac muscle**."
+},
+{
+"h": "3. Acute modulation of contractile strength: skeletal vs. cardiac muscle",
+"t": "So how do we increase contractile force in cardiac muscle? In skeletal muscle, as we said, by recruitment, summation, and tetanization. But the heart is a chamber, a pump. All the cardiac myocytes have to work together to pump blood from the ventricle into the aorta or the pulmonary artery. So there's **100% recruitment**, and as we said, **no tetanization**. The last two items are the important ones. Modulation of contractile strength in cardiac muscle is based on two mechanisms: it's **regulated by preload** and **regulated by contractility**. In the following sections we'll discuss what preload is and what contractility is."
+},
+{
+"h": "3. Acute modulation of contractile strength: skeletal vs. cardiac muscle",
+"t": "| Skeletal muscle | Cardiac muscle | | --- | --- | | Recruitment of fibers | 100% recruitment | | Summation and tetanization | No tetanization (long refractory period) | | Limited effect of preload (fixed origins and insertions) | Regulated by preload | |  | Regulated by contractility |",
+"tbl": [
+[
+"Skeletal muscle",
+"Cardiac muscle"
+],
+[
+"Recruitment of fibers",
+"100% recruitment"
+],
+[
+"Summation and tetanization",
+"No tetanization (long refractory period)"
+],
+[
+"Limited effect of preload (fixed origins and insertions)",
+"Regulated by preload"
+],
+[
+"",
+"Regulated by contractility"
+]
+]
+},
+{
+"h": "3. Acute modulation of contractile strength: skeletal vs. cardiac muscle",
+"t": "These are the key points and questions for the first section. Go through them and specifically try to answer the questions. That's Part I, E-C coupling."
+},
+{
+"h": "Part II. Preload › Preload in cardiac muscle",
+"t": "Let's start Part II, preload. Here are the subtopics. What do we know so far about preload? It's an important variable. In the previous slide we compared cardiac and skeletal muscle: preload is a very important regulator of cardiac muscle contraction, but in skeletal muscle its effect is very limited. Why? Skeletal muscles are attached to bones by their **origins and insertions**, so their length can change only a little in vivo, and preload has little effect on the force they develop. That's only in vivo. If you take a piece of skeletal muscle out in the laboratory, you can stretch it much longer than cardiac muscle; we'll discuss that. So in the body, preload plays a limited role in skeletal muscle but is a major regulator in cardiac muscle. The second point follows from the first: initial sarcomere length can vary much more in cardiac muscle than in skeletal muscle in vivo."
+},
+{
+"h": "1. Length-tension relationship",
+"t": "First, the length-tension relationship. Look at this figure. Heart contraction can be divided into two phases: **diastole**, and **systole**, the term for cardiac muscle contraction. The figure shows two curves."
+},
+{
+"h": "1. Length-tension relationship",
+"t": "During diastole, as the cardiac muscle is stretched more, or the ventricular chamber fills with more blood, the initial sarcomere length, or the chamber volume, increases. That traces out the bottom curve, the **diastolic** length-tension curve. It's made of many points connected together. Pick any point: say the initial length, or ventricular filling, is at this level. Then systole starts, and the pressure or force generated during systole is at this level. That's how to read the slide. Each level of stretch corresponds to a level of systolic pressure or force."
+},
+{
+"h": "1. Length-tension relationship",
+"t": "So what's the general impression from this figure? **Increasing the initial stretch during diastole, up to a certain level, increases the force developed during systole.** The initial length can be sarcomere length, fiber length, chamber volume, or circumference. That's the basic phenomenon of the length-tension relationship."
+},
+{
+"h": "1. Length-tension relationship › Definition and measurement of preload",
+"t": "This initial length has a specific term: **preload**. The precise definition: preload is the **stretch on the cardiac muscle before contraction is activated**. From this definition we get many measurements of preload."
+},
+{
+"h": "1. Length-tension relationship › Definition and measurement of preload",
+"t": "**In isolated muscle**: sarcomere length, the length of one muscle fiber, or the length of a bundle of fibers, the muscle length. All can be used as an index of preload.",
+"li": true
+},
+{
+"h": "1. Length-tension relationship › Definition and measurement of preload",
+"t": "**In the whole heart or ventricle**: **ventricular end-diastolic volume (EDV)**. It's specifically the volume at the end of diastole, not at any time. It can be LVEDV for the left ventricle or RVEDV for the right. More volume at end-diastole gives more stretch, so sarcomere, fibril, fiber, and muscle length all increase.",
+"li": true
+},
+{
+"h": "1. Length-tension relationship › Definition and measurement of preload",
+"t": "**Ventricular end-diastolic pressure (EDP).** Look at this curve: when end-diastolic volume increases, pressure also increases. Why? Think of a rubber band: stretching it more takes more force. Or put water into a balloon: the more water, the more it stretches the wall and the more pressure it creates. In the ventricle, more end-diastolic volume creates higher end-diastolic pressure.",
+"li": true
+},
+{
+"h": "1. Length-tension relationship › Definition and measurement of preload",
+"t": "**Right atrial pressure (RAP).** This one takes logical thinking. The atrium and ventricle are separate compartments, so why can right atrial pressure be an index of preload? We haven't gotten to ventricular filling yet, but think about it: you need a pressure gradient to fill the ventricle. If you want water to flow from one bucket into another, you raise the first bucket higher. Same here. To fill the ventricle during diastole, atrial pressure has to be higher, so blood can flow from the atrium into the ventricle. That's why right atrial pressure can be used as an index of preload.",
+"li": true
+},
+{
+"h": "1. Length-tension relationship › Definition and measurement of preload",
+"t": "We have a question. [A student asks about the top of the curve.] For the length-tension relationship we have two curves, diastolic and systolic. Once preload increases to a certain level, the systolic curve reaches its maximum. Increasing preload further actually decreases the force generated. We'll come to that point; we also discussed it for skeletal muscle."
+},
+{
+"h": "1. Length-tension relationship › Definition and measurement of preload",
+"t": "So for the whole heart we mentioned three indices: end-diastolic volume, end-diastolic pressure, and right atrial pressure."
+},
+{
+"h": "1. Length-tension relationship › Factors affecting preload",
+"t": "Again, use logical thinking. One factor is **circulating blood volume**, although we haven't discussed it yet. Here's an example. At the scene of a car accident, a person is injured with internal bleeding and has low blood pressure. Why? For every one of us, circulating blood volume is a fixed number at a given time in a physiological condition: about **7% of body weight**. I'm 70 kg, so 7% of 70 kg is about 5000 mL. We'll discuss this in the hemodynamics lecture. So I have 5 L of blood circulating in the entire cardiovascular system."
+},
+{
+"h": "1. Length-tension relationship › Factors affecting preload",
+"t": "In the accident, say my spleen ruptures and bleeds. Circulating blood volume falls, so less blood returns to the heart. Reasonable? Which part of the heart receives venous blood first? The right atrium. Less blood returns to the right atrium, so **right atrial pressure falls**. RAP is an index of preload. Lower RAP reduces ventricular filling, so **EDV falls**, preload falls, the force developed during systole falls, cardiac output falls, and blood pressure falls. Those are all the connections from hemorrhage to reduced blood pressure: decreased circulating blood volume, decreased right atrial pressure, decreased preload, decreased cardiac output. We'll discuss the mechanisms further."
+},
+{
+"h": "1. Length-tension relationship › Factors affecting preload",
+"t": "Venous return, right atrial pressure, all of these we haven't covered yet. Once we've discussed them, go back to this slide and think through all these factors and the mechanisms by which they affect preload. [Editor's note: the slide lists the factors affecting preload as circulating blood volume, venous return, right atrial pressure, and diastolic duration (heart rate).]"
+},
+{
+"h": "2. Frank-Starling law",
+"t": "Now let's quickly go to the Frank-Starling mechanism. Frank and Starling are actually two people. The earlier one, **Otto Frank**, worked on the frog or toad heart, an amphibian heart. When I studied medicine many years ago, the physiology course was about 240 hours, and about half of that time was experiments. We perfused toad hearts a lot. The toad has one ventricle and two atria, so it's different from the mammalian heart. We repeated many of these experiments."
+},
+{
+"h": "2. Frank-Starling law",
+"t": "This shows systolic curves at different diastolic pressures, the four circles. As diastolic filling increases, the developed systolic pressure increases. The summary data show that increasing the initial stretch, the initial filling, increases the developed pressure. That's Otto Frank's contribution."
+},
+{
+"h": "2. Frank-Starling law",
+"t": "To answer your earlier question: the **active curve** shown here is the mathematical difference between the total developed force and the passive stretch. They go in different directions. Once stretch reaches the top, further passive stretch increases wall tension and so ventricular pressure, and the subtraction makes the active curve decline. That was Frank's finding."
+},
+{
+"h": "2. Frank-Starling law",
+"t": "About 20 years later, **Ernest Starling** did additional experiments in a mammalian heart, here a dog heart. He changed right atrial pressure (there are many ways to do that) and measured the corresponding stroke volume and cardiac output. Cardiac output equals stroke volume times heart rate. What's stroke volume? The volume the ventricle ejects into the aorta with each contraction. Cardiac output is how much is ejected per minute. If heart rate is 72 and stroke volume in a regular person is about 70 mL, cardiac output is about 5 L, or 5000 mL, per minute. So by increasing right atrial pressure, an index of preload, cardiac output increased. That's Starling's contribution."
+},
+{
+"h": "2. Frank-Starling law",
+"t": "CO = HR \\times SV",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -0.186ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"16.154ex\" height=\"1.781ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -705 7140 787\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"mi\"><path data-c=\"1D436\" d=\"M50 252Q50 367 117 473T286 641T490 704Q580 704 633 653Q642 643 648 636T656 626L657 623Q660 623 684 649Q691 655 699 663T715 679T725 690L740 705H746Q760 705 760 698Q760 694 728 561Q692 422 692 421Q690 416 687 415T669 413H653Q647 419 647 422Q647 423 648 429T650 449T651 481Q651 552 619 605T510 659Q484 659 454 652T382 628T299 572T226 479Q194 422 175 346T156 222Q156 108 232 58Q280 24 350 24Q441 24 512 92T606 240Q610 253 612 255T628 257Q648 257 648 248Q648 243 647 239Q618 132 523 55T319 -22Q206 -22 128 53T50 252Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(760,0)\"><path data-c=\"1D442\" d=\"M740 435Q740 320 676 213T511 42T304 -22Q207 -22 138 35T51 201Q50 209 50 244Q50 346 98 438T227 601Q351 704 476 704Q514 704 524 703Q621 689 680 617T740 435ZM637 476Q637 565 591 615T476 665Q396 665 322 605Q242 542 200 428T157 216Q157 126 200 73T314 19Q404 19 485 98T608 313Q637 408 637 476Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(1800.8,0)\"><path data-c=\"3D\" d=\"M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(2856.6,0)\"><path data-c=\"1D43B\" d=\"M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(3744.6,0)\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(4725.8,0)\"><path data-c=\"D7\" d=\"M630 29Q630 9 609 9Q604 9 587 25T493 118L389 222L284 117Q178 13 175 11Q171 9 168 9Q160 9 154 15T147 29Q147 36 161 51T255 146L359 250L255 354Q174 435 161 449T147 471Q147 480 153 485T168 490Q173 490 175 489Q178 487 284 383L389 278L493 382Q570 459 587 475T609 491Q630 491 630 471Q630 464 620 453T522 355L418 250L522 145Q606 61 618 48T630 29Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(5726,0)\"><path data-c=\"1D446\" d=\"M308 24Q367 24 416 76T466 197Q466 260 414 284Q308 311 278 321T236 341Q176 383 176 462Q176 523 208 573T273 648Q302 673 343 688T407 704H418H425Q521 704 564 640Q565 640 577 653T603 682T623 704Q624 704 627 704T632 705Q645 705 645 698T617 577T585 459T569 456Q549 456 549 465Q549 471 550 475Q550 478 551 494T553 520Q553 554 544 579T526 616T501 641Q465 662 419 662Q362 662 313 616T263 510Q263 480 278 458T319 427Q323 425 389 408T456 390Q490 379 522 342T554 242Q554 216 546 186Q541 164 528 137T492 78T426 18T332 -20Q320 -22 298 -22Q199 -22 144 33L134 44L106 13Q83 -14 78 -18T65 -22Q52 -22 52 -14Q52 -11 110 221Q112 227 130 227H143Q149 221 149 216Q149 214 148 207T144 186T142 153Q144 114 160 87T203 47T255 29T308 24Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(6371,0)\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g></g></g></svg>"
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law is and why it matters",
+"t": "What we need to know is the physiological significance of the Frank-Starling mechanism, shown on this slide. I've put the answers in sentences here."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law is and why it matters",
+"t": "What is the Frank-Starling law? **The Frank-Starling law of the heart is the heart's ability to increase its force of contraction when the cardiac muscle fibers are stretched by increased ventricular filling, increased preload.** That's the definition. It describes the length-tension relationship."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law is and why it matters",
+"t": "What's the physiological significance? **The heart pumps the blood it receives.** It can pump more blood when it receives more. Ventricular diastolic filling regulates stroke volume and cardiac output, the work of the heart. That's a wonderful significance."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law is and why it matters",
+"t": "Also, we have two ventricles, right and left, and in the steady state their stroke volumes and cardiac outputs have to be equal. The Frank-Starling law explains why. The left ventricle pumps blood into the systemic circulation, and all of it returns to the right side of the heart as venous return. So the left ventricular output becomes the venous return to the right side. If left ventricular output increases, venous return to the right heart increases, preload increases, and right-sided output also increases. It's a dynamic balance. That's the beauty of preload regulating cardiac output."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law is and why it matters",
+"t": "All right, let's take a break and come back to continue."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law is and why it matters",
+"t": "&#91;Break.]"
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law predicts",
+"t": "Let's start. Good question: what can the Frank-Starling law predict? Say a person's circulating blood volume is reduced. Based on the Frank-Starling mechanism, how do you predict the following changes? With decreased circulating blood volume, venous return falls, so less blood returns to the right heart and atrial pressure falls. What happens to preload? It falls. If preload falls, what happens to stroke volume and cardiac output? They fall. So from your understanding of the Frank-Starling mechanism, you can go from one change and predict the consequent changes."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law predicts",
+"t": "We said the person in the car accident has internal bleeding, so circulating blood volume is reduced. Then venous return falls, right atrial pressure falls, preload falls, and by the Frank-Starling mechanism stroke volume and cardiac output fall. Then we have to treat this patient. How do you treat hemorrhage, decreased circulating blood volume? First, you have to restore the circulating blood volume, with a **blood transfusion or another fluid infusion, an IV infusion**. If circulating blood volume increases, what can you predict from the Frank-Starling mechanism? Venous return increases, preload increases, stroke volume and cardiac output increase, so blood pressure can be restored."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law predicts",
+"t": "That's the physiological significance. Based on the Frank-Starling mechanism and certain changes, evidence, symptoms, or lab measurements, you can predict other changes. If preload increases, you know stroke volume will increase. If preload decreases for whatever reason, such as hemorrhage, or **dehydration** in very hot weather when you don't drink enough fluid, circulating blood volume decreases, so preload decreases. If you know dehydration reduces preload, use the Frank-Starling mechanism to predict that it may decrease cardiac output and blood pressure. A person may faint. Based on your understanding, you can predict a lot of things."
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law predicts",
+"t": "\\uparrow VR \\rightarrow \\uparrow RAP \\rightarrow \\uparrow \\text{diastolic filling} \\rightarrow \\uparrow \\text{preload} \\rightarrow \\uparrow SV",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -0.466ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"53.776ex\" height=\"2.086ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -716 23769 922\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"mo\"><path data-c=\"2191\" d=\"M27 414Q17 414 17 433Q17 437 17 439T17 444T19 447T20 450T22 452T26 453T30 454T36 456Q80 467 120 494T180 549Q227 607 238 678Q240 694 251 694Q259 694 261 684Q261 677 265 659T284 608T320 549Q340 525 363 507T405 479T440 463T467 455T479 451Q483 447 483 433Q483 413 472 413Q467 413 458 416Q342 448 277 545L270 555V-179Q262 -193 252 -193H250H248Q236 -193 230 -179V555L223 545Q192 499 146 467T70 424T27 414Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(777.8,0)\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(1546.8,0)\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(2583.6,0)\"><g data-mml-node=\"text\"><path data-c=\"2192\" d=\"M56 237T56 250T70 270H835Q719 357 692 493Q692 494 692 496T691 499Q691 511 708 511H711Q720 511 723 510T729 506T732 497T735 481T743 456Q765 389 816 336T935 261Q944 258 944 250Q944 244 939 241T915 231T877 212Q836 186 806 152T761 85T740 35T732 4Q730 -6 727 -8T711 -11Q691 -11 691 0Q691 7 696 25Q728 151 835 230H70Q56 237 56 250Z\"></path></g><g data-mml-node=\"text\" transform=\"translate(1000,0)\"><path data-c=\"2191\" d=\"M27 414Q17 414 17 433Q17 437 17 439T17 444T19 447T20 450T22 452T26 453T30 454T36 456Q80 467 120 494T180 549Q227 607 238 678Q240 694 251 694Q259 694 261 684Q261 677 265 659T284 608T320 549Q340 525 363 507T405 479T440 463T467 455T479 451Q483 447 483 433Q483 413 472 413Q467 413 458 416Q342 448 277 545L270 555V-179Q262 -193 252 -193H250H248Q236 -193 230 -179V555L223 545Q192 499 146 467T70 424T27 414Z\"></path></g></g><g data-mml-node=\"mi\" transform=\"translate(4361.3,0)\"><path data-c=\"1D445\" d=\"M230 637Q203 637 198 638T193 649Q193 676 204 682Q206 683 378 683Q550 682 564 680Q620 672 658 652T712 606T733 563T739 529Q739 484 710 445T643 385T576 351T538 338L545 333Q612 295 612 223Q612 212 607 162T602 80V71Q602 53 603 43T614 25T640 16Q668 16 686 38T712 85Q717 99 720 102T735 105Q755 105 755 93Q755 75 731 36Q693 -21 641 -21H632Q571 -21 531 4T487 82Q487 109 502 166T517 239Q517 290 474 313Q459 320 449 321T378 323H309L277 193Q244 61 244 59Q244 55 245 54T252 50T269 48T302 46H333Q339 38 339 37T336 19Q332 6 326 0H311Q275 2 180 2Q146 2 117 2T71 2T50 1Q33 1 33 10Q33 12 36 24Q41 43 46 45Q50 46 61 46H67Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628Q287 635 230 637ZM630 554Q630 586 609 608T523 636Q521 636 500 636T462 637H440Q393 637 386 627Q385 624 352 494T319 361Q319 360 388 360Q466 361 492 367Q556 377 592 426Q608 449 619 486T630 554Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(5120.3,0)\"><path data-c=\"1D434\" d=\"M208 74Q208 50 254 46Q272 46 272 35Q272 34 270 22Q267 8 264 4T251 0Q249 0 239 0T205 1T141 2Q70 2 50 0H42Q35 7 35 11Q37 38 48 46H62Q132 49 164 96Q170 102 345 401T523 704Q530 716 547 716H555H572Q578 707 578 706L606 383Q634 60 636 57Q641 46 701 46Q726 46 726 36Q726 34 723 22Q720 7 718 4T704 0Q701 0 690 0T651 1T578 2Q484 2 455 0H443Q437 6 437 9T439 27Q443 40 445 43L449 46H469Q523 49 533 63L521 213H283L249 155Q208 86 208 74ZM516 260Q516 271 504 416T490 562L463 519Q447 492 400 412L310 260L413 259Q516 259 516 260Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(5870.3,0)\"><path data-c=\"1D443\" d=\"M287 628Q287 635 230 637Q206 637 199 638T192 648Q192 649 194 659Q200 679 203 681T397 683Q587 682 600 680Q664 669 707 631T751 530Q751 453 685 389Q616 321 507 303Q500 302 402 301H307L277 182Q247 66 247 59Q247 55 248 54T255 50T272 48T305 46H336Q342 37 342 35Q342 19 335 5Q330 0 319 0Q316 0 282 1T182 2Q120 2 87 2T51 1Q33 1 33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM645 554Q645 567 643 575T634 597T609 619T560 635Q553 636 480 637Q463 637 445 637T416 636T404 636Q391 635 386 627Q384 621 367 550T332 412T314 344Q314 342 395 342H407H430Q542 342 590 392Q617 419 631 471T645 554Z\"></path></g><g data-mml-node=\"mo\" transform=\"translate(6899.1,0)\"><g data-mml-node=\"text\"><path data-c=\"2192\" d=\"M56 237T56 250T70 270H835Q719 357 692 493Q692 494 692 496T691 499Q691 511 708 511H711Q720 511 723 510T729 506T732 497T735 481T743 456Q765 389 816 336T935 261Q944 258 944 250Q944 244 939 241T915 231T877 212Q836 186 806 152T761 85T740 35T732 4Q730 -6 727 -8T711 -11Q691 -11 691 0Q691 7 696 25Q728 151 835 230H70Q56 237 56 250Z\"></path></g><g data-mml-node=\"text\" transform=\"translate(1000,0)\"><path data-c=\"2191\" d=\"M27 414Q17 414 17 433Q17 437 17 439T17 444T19 447T20 450T22 452T26 453T30 454T36 456Q80 467 120 494T180 549Q227 607 238 678Q240 694 251 694Q259 694 261 684Q261 677 265 659T284 608T320 549Q340 525 363 507T405 479T440 463T467 455T479 451Q483 447 483 433Q483 413 472 413Q467 413 458 416Q342 448 277 545L270 555V-179Q262 -193 252 -193H250H248Q236 -193 230 -179V555L223 545Q192 499 146 467T70 424T27 414Z\"></path></g></g><g data-mml-node=\"mtext\" transform=\"translate(8676.9,0)\"><path data-c=\"64\" d=\"M376 495Q376 511 376 535T377 568Q377 613 367 624T316 637H298V660Q298 683 300 683L310 684Q320 685 339 686T376 688Q393 689 413 690T443 693T454 694H457V390Q457 84 458 81Q461 61 472 55T517 46H535V0Q533 0 459 -5T380 -11H373V44L365 37Q307 -11 235 -11Q158 -11 96 50T34 215Q34 315 97 378T244 442Q319 442 376 393V495ZM373 342Q328 405 260 405Q211 405 173 369Q146 341 139 305T131 211Q131 155 138 120T173 59Q203 26 251 26Q322 26 373 103V342Z\"></path><path data-c=\"69\" d=\"M69 609Q69 637 87 653T131 669Q154 667 171 652T188 609Q188 579 171 564T129 549Q104 549 87 564T69 609ZM247 0Q232 3 143 3Q132 3 106 3T56 1L34 0H26V46H42Q70 46 91 49Q100 53 102 60T104 102V205V293Q104 345 102 359T88 378Q74 385 41 385H30V408Q30 431 32 431L42 432Q52 433 70 434T106 436Q123 437 142 438T171 441T182 442H185V62Q190 52 197 50T232 46H255V0H247Z\" transform=\"translate(556,0)\"></path><path data-c=\"61\" d=\"M137 305T115 305T78 320T63 359Q63 394 97 421T218 448Q291 448 336 416T396 340Q401 326 401 309T402 194V124Q402 76 407 58T428 40Q443 40 448 56T453 109V145H493V106Q492 66 490 59Q481 29 455 12T400 -6T353 12T329 54V58L327 55Q325 52 322 49T314 40T302 29T287 17T269 6T247 -2T221 -8T190 -11Q130 -11 82 20T34 107Q34 128 41 147T68 188T116 225T194 253T304 268H318V290Q318 324 312 340Q290 411 215 411Q197 411 181 410T156 406T148 403Q170 388 170 359Q170 334 154 320ZM126 106Q126 75 150 51T209 26Q247 26 276 49T315 109Q317 116 318 175Q318 233 317 233Q309 233 296 232T251 223T193 203T147 166T126 106Z\" transform=\"translate(834,0)\"></path><path data-c=\"73\" d=\"M295 316Q295 356 268 385T190 414Q154 414 128 401Q98 382 98 349Q97 344 98 336T114 312T157 287Q175 282 201 278T245 269T277 256Q294 248 310 236T342 195T359 133Q359 71 321 31T198 -10H190Q138 -10 94 26L86 19L77 10Q71 4 65 -1L54 -11H46H42Q39 -11 33 -5V74V132Q33 153 35 157T45 162H54Q66 162 70 158T75 146T82 119T101 77Q136 26 198 26Q295 26 295 104Q295 133 277 151Q257 175 194 187T111 210Q75 227 54 256T33 318Q33 357 50 384T93 424T143 442T187 447H198Q238 447 268 432L283 424L292 431Q302 440 314 448H322H326Q329 448 335 442V310L329 304H301Q295 310 295 316Z\" transform=\"translate(1334,0)\"></path><path data-c=\"74\" d=\"M27 422Q80 426 109 478T141 600V615H181V431H316V385H181V241Q182 116 182 100T189 68Q203 29 238 29Q282 29 292 100Q293 108 293 146V181H333V146V134Q333 57 291 17Q264 -10 221 -10Q187 -10 162 2T124 33T105 68T98 100Q97 107 97 248V385H18V422H27Z\" transform=\"translate(1728,0)\"></path><path data-c=\"6F\" d=\"M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z\" transform=\"translate(2117,0)\"></path><path data-c=\"6C\" d=\"M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z\" transform=\"translate(2617,0)\"></path><path data-c=\"69\" d=\"M69 609Q69 637 87 653T131 669Q154 667 171 652T188 609Q188 579 171 564T129 549Q104 549 87 564T69 609ZM247 0Q232 3 143 3Q132 3 106 3T56 1L34 0H26V46H42Q70 46 91 49Q100 53 102 60T104 102V205V293Q104 345 102 359T88 378Q74 385 41 385H30V408Q30 431 32 431L42 432Q52 433 70 434T106 436Q123 437 142 438T171 441T182 442H185V62Q190 52 197 50T232 46H255V0H247Z\" transform=\"translate(2895,0)\"></path><path data-c=\"63\" d=\"M370 305T349 305T313 320T297 358Q297 381 312 396Q317 401 317 402T307 404Q281 408 258 408Q209 408 178 376Q131 329 131 219Q131 137 162 90Q203 29 272 29Q313 29 338 55T374 117Q376 125 379 127T395 129H409Q415 123 415 120Q415 116 411 104T395 71T366 33T318 2T249 -11Q163 -11 99 53T34 214Q34 318 99 383T250 448T370 421T404 357Q404 334 387 320Z\" transform=\"translate(3173,0)\"></path><path data-c=\"20\" d=\"\" transform=\"translate(3617,0)\"></path><path data-c=\"66\" d=\"M273 0Q255 3 146 3Q43 3 34 0H26V46H42Q70 46 91 49Q99 52 103 60Q104 62 104 224V385H33V431H104V497L105 564L107 574Q126 639 171 668T266 704Q267 704 275 704T289 705Q330 702 351 679T372 627Q372 604 358 590T321 576T284 590T270 627Q270 647 288 667H284Q280 668 273 668Q245 668 223 647T189 592Q183 572 182 497V431H293V385H185V225Q185 63 186 61T189 57T194 54T199 51T206 49T213 48T222 47T231 47T241 46T251 46H282V0H273Z\" transform=\"translate(3867,0)\"></path><path data-c=\"69\" d=\"M69 609Q69 637 87 653T131 669Q154 667 171 652T188 609Q188 579 171 564T129 549Q104 549 87 564T69 609ZM247 0Q232 3 143 3Q132 3 106 3T56 1L34 0H26V46H42Q70 46 91 49Q100 53 102 60T104 102V205V293Q104 345 102 359T88 378Q74 385 41 385H30V408Q30 431 32 431L42 432Q52 433 70 434T106 436Q123 437 142 438T171 441T182 442H185V62Q190 52 197 50T232 46H255V0H247Z\" transform=\"translate(4173,0)\"></path><path data-c=\"6C\" d=\"M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z\" transform=\"translate(4451,0)\"></path><path data-c=\"6C\" d=\"M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z\" transform=\"translate(4729,0)\"></path><path data-c=\"69\" d=\"M69 609Q69 637 87 653T131 669Q154 667 171 652T188 609Q188 579 171 564T129 549Q104 549 87 564T69 609ZM247 0Q232 3 143 3Q132 3 106 3T56 1L34 0H26V46H42Q70 46 91 49Q100 53 102 60T104 102V205V293Q104 345 102 359T88 378Q74 385 41 385H30V408Q30 431 32 431L42 432Q52 433 70 434T106 436Q123 437 142 438T171 441T182 442H185V62Q190 52 197 50T232 46H255V0H247Z\" transform=\"translate(5007,0)\"></path><path data-c=\"6E\" d=\"M41 46H55Q94 46 102 60V68Q102 77 102 91T102 122T103 161T103 203Q103 234 103 269T102 328V351Q99 370 88 376T43 385H25V408Q25 431 27 431L37 432Q47 433 65 434T102 436Q119 437 138 438T167 441T178 442H181V402Q181 364 182 364T187 369T199 384T218 402T247 421T285 437Q305 442 336 442Q450 438 463 329Q464 322 464 190V104Q464 66 466 59T477 49Q498 46 526 46H542V0H534L510 1Q487 2 460 2T422 3Q319 3 310 0H302V46H318Q379 46 379 62Q380 64 380 200Q379 335 378 343Q372 371 358 385T334 402T308 404Q263 404 229 370Q202 343 195 315T187 232V168V108Q187 78 188 68T191 55T200 49Q221 46 249 46H265V0H257L234 1Q210 2 183 2T145 3Q42 3 33 0H25V46H41Z\" transform=\"translate(5285,0)\"></path><path data-c=\"67\" d=\"M329 409Q373 453 429 453Q459 453 472 434T485 396Q485 382 476 371T449 360Q416 360 412 390Q410 404 415 411Q415 412 416 414V415Q388 412 363 393Q355 388 355 386Q355 385 359 381T368 369T379 351T388 325T392 292Q392 230 343 187T222 143Q172 143 123 171Q112 153 112 133Q112 98 138 81Q147 75 155 75T227 73Q311 72 335 67Q396 58 431 26Q470 -13 470 -72Q470 -139 392 -175Q332 -206 250 -206Q167 -206 107 -175Q29 -140 29 -75Q29 -39 50 -15T92 18L103 24Q67 55 67 108Q67 155 96 193Q52 237 52 292Q52 355 102 398T223 442Q274 442 318 416L329 409ZM299 343Q294 371 273 387T221 404Q192 404 171 388T145 343Q142 326 142 292Q142 248 149 227T179 192Q196 182 222 182Q244 182 260 189T283 207T294 227T299 242Q302 258 302 292T299 343ZM403 -75Q403 -50 389 -34T348 -11T299 -2T245 0H218Q151 0 138 -6Q118 -15 107 -34T95 -74Q95 -84 101 -97T122 -127T170 -155T250 -167Q319 -167 361 -139T403 -75Z\" transform=\"translate(5841,0)\"></path></g><g data-mml-node=\"mo\" transform=\"translate(15295.7,0)\"><g data-mml-node=\"text\"><path data-c=\"2192\" d=\"M56 237T56 250T70 270H835Q719 357 692 493Q692 494 692 496T691 499Q691 511 708 511H711Q720 511 723 510T729 506T732 497T735 481T743 456Q765 389 816 336T935 261Q944 258 944 250Q944 244 939 241T915 231T877 212Q836 186 806 152T761 85T740 35T732 4Q730 -6 727 -8T711 -11Q691 -11 691 0Q691 7 696 25Q728 151 835 230H70Q56 237 56 250Z\"></path></g><g data-mml-node=\"text\" transform=\"translate(1000,0)\"><path data-c=\"2191\" d=\"M27 414Q17 414 17 433Q17 437 17 439T17 444T19 447T20 450T22 452T26 453T30 454T36 456Q80 467 120 494T180 549Q227 607 238 678Q240 694 251 694Q259 694 261 684Q261 677 265 659T284 608T320 549Q340 525 363 507T405 479T440 463T467 455T479 451Q483 447 483 433Q483 413 472 413Q467 413 458 416Q342 448 277 545L270 555V-179Q262 -193 252 -193H250H248Q236 -193 230 -179V555L223 545Q192 499 146 467T70 424T27 414Z\"></path></g></g><g data-mml-node=\"mtext\" transform=\"translate(17073.4,0)\"><path data-c=\"70\" d=\"M36 -148H50Q89 -148 97 -134V-126Q97 -119 97 -107T97 -77T98 -38T98 6T98 55T98 106Q98 140 98 177T98 243T98 296T97 335T97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 61 434T98 436Q115 437 135 438T165 441T176 442H179V416L180 390L188 397Q247 441 326 441Q407 441 464 377T522 216Q522 115 457 52T310 -11Q242 -11 190 33L182 40V-45V-101Q182 -128 184 -134T195 -145Q216 -148 244 -148H260V-194H252L228 -193Q205 -192 178 -192T140 -191Q37 -191 28 -194H20V-148H36ZM424 218Q424 292 390 347T305 402Q234 402 182 337V98Q222 26 294 26Q345 26 384 80T424 218Z\"></path><path data-c=\"72\" d=\"M36 46H50Q89 46 97 60V68Q97 77 97 91T98 122T98 161T98 203Q98 234 98 269T98 328L97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 60 434T96 436Q112 437 131 438T160 441T171 442H174V373Q213 441 271 441H277Q322 441 343 419T364 373Q364 352 351 337T313 322Q288 322 276 338T263 372Q263 381 265 388T270 400T273 405Q271 407 250 401Q234 393 226 386Q179 341 179 207V154Q179 141 179 127T179 101T180 81T180 66V61Q181 59 183 57T188 54T193 51T200 49T207 48T216 47T225 47T235 46T245 46H276V0H267Q249 3 140 3Q37 3 28 0H20V46H36Z\" transform=\"translate(556,0)\"></path><path data-c=\"65\" d=\"M28 218Q28 273 48 318T98 391T163 433T229 448Q282 448 320 430T378 380T406 316T415 245Q415 238 408 231H126V216Q126 68 226 36Q246 30 270 30Q312 30 342 62Q359 79 369 104L379 128Q382 131 395 131H398Q415 131 415 121Q415 117 412 108Q393 53 349 21T250 -11Q155 -11 92 58T28 218ZM333 275Q322 403 238 411H236Q228 411 220 410T195 402T166 381T143 340T127 274V267H333V275Z\" transform=\"translate(948,0)\"></path><path data-c=\"6C\" d=\"M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z\" transform=\"translate(1392,0)\"></path><path data-c=\"6F\" d=\"M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z\" transform=\"translate(1670,0)\"></path><path data-c=\"61\" d=\"M137 305T115 305T78 320T63 359Q63 394 97 421T218 448Q291 448 336 416T396 340Q401 326 401 309T402 194V124Q402 76 407 58T428 40Q443 40 448 56T453 109V145H493V106Q492 66 490 59Q481 29 455 12T400 -6T353 12T329 54V58L327 55Q325 52 322 49T314 40T302 29T287 17T269 6T247 -2T221 -8T190 -11Q130 -11 82 20T34 107Q34 128 41 147T68 188T116 225T194 253T304 268H318V290Q318 324 312 340Q290 411 215 411Q197 411 181 410T156 406T148 403Q170 388 170 359Q170 334 154 320ZM126 106Q126 75 150 51T209 26Q247 26 276 49T315 109Q317 116 318 175Q318 233 317 233Q309 233 296 232T251 223T193 203T147 166T126 106Z\" transform=\"translate(2170,0)\"></path><path data-c=\"64\" d=\"M376 495Q376 511 376 535T377 568Q377 613 367 624T316 637H298V660Q298 683 300 683L310 684Q320 685 339 686T376 688Q393 689 413 690T443 693T454 694H457V390Q457 84 458 81Q461 61 472 55T517 46H535V0Q533 0 459 -5T380 -11H373V44L365 37Q307 -11 235 -11Q158 -11 96 50T34 215Q34 315 97 378T244 442Q319 442 376 393V495ZM373 342Q328 405 260 405Q211 405 173 369Q146 341 139 305T131 211Q131 155 138 120T173 59Q203 26 251 26Q322 26 373 103V342Z\" transform=\"translate(2670,0)\"></path></g><g data-mml-node=\"mo\" transform=\"translate(20577.2,0)\"><g data-mml-node=\"text\"><path data-c=\"2192\" d=\"M56 237T56 250T70 270H835Q719 357 692 493Q692 494 692 496T691 499Q691 511 708 511H711Q720 511 723 510T729 506T732 497T735 481T743 456Q765 389 816 336T935 261Q944 258 944 250Q944 244 939 241T915 231T877 212Q836 186 806 152T761 85T740 35T732 4Q730 -6 727 -8T711 -11Q691 -11 691 0Q691 7 696 25Q728 151 835 230H70Q56 237 56 250Z\"></path></g><g data-mml-node=\"text\" transform=\"translate(1000,0)\"><path data-c=\"2191\" d=\"M27 414Q17 414 17 433Q17 437 17 439T17 444T19 447T20 450T22 452T26 453T30 454T36 456Q80 467 120 494T180 549Q227 607 238 678Q240 694 251 694Q259 694 261 684Q261 677 265 659T284 608T320 549Q340 525 363 507T405 479T440 463T467 455T479 451Q483 447 483 433Q483 413 472 413Q467 413 458 416Q342 448 277 545L270 555V-179Q262 -193 252 -193H250H248Q236 -193 230 -179V555L223 545Q192 499 146 467T70 424T27 414Z\"></path></g></g><g data-mml-node=\"mi\" transform=\"translate(22355,0)\"><path data-c=\"1D446\" d=\"M308 24Q367 24 416 76T466 197Q466 260 414 284Q308 311 278 321T236 341Q176 383 176 462Q176 523 208 573T273 648Q302 673 343 688T407 704H418H425Q521 704 564 640Q565 640 577 653T603 682T623 704Q624 704 627 704T632 705Q645 705 645 698T617 577T585 459T569 456Q549 456 549 465Q549 471 550 475Q550 478 551 494T553 520Q553 554 544 579T526 616T501 641Q465 662 419 662Q362 662 313 616T263 510Q263 480 278 458T319 427Q323 425 389 408T456 390Q490 379 522 342T554 242Q554 216 546 186Q541 164 528 137T492 78T426 18T332 -20Q320 -22 298 -22Q199 -22 144 33L134 44L106 13Q83 -14 78 -18T65 -22Q52 -22 52 -14Q52 -11 110 221Q112 227 130 227H143Q149 221 149 216Q149 214 148 207T144 186T142 153Q144 114 160 87T203 47T255 29T308 24Z\"></path></g><g data-mml-node=\"mi\" transform=\"translate(23000,0)\"><path data-c=\"1D449\" d=\"M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z\"></path></g></g></g></svg>"
+},
+{
+"h": "2. Frank-Starling law › What the Frank-Starling law predicts",
+"t": "You certainly need to know the measures of preload. Go back and understand all these preload measurements, or indices."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › (1) Thick and thin filament overlap",
+"t": "The third part is the underlying mechanism of the length-tension relationship in cardiac muscle. I don't think we need to spend a lot of time on the first mechanism: the length-tension relationship explained by **thick and thin filament overlap**. Stretching the muscle fiber, increasing sarcomere length, changes how much the thin (actin) and thick (myosin) filaments overlap. When the muscle is very short, the filaments collide, and the force developed is very much reduced."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › (1) Thick and thin filament overlap",
+"t": "This is skeletal muscle. Skeletal muscle has a **plateau** at the optimal fiber length, two points from **2.0 to 2.2 µm**. That's a specific feature. In vivo, skeletal muscle preload is mainly in this area, the normal working range, around the optimal sarcomere length. When sarcomere length is less than 2 µm, the colliding effect decreases the force. When it's stretched beyond 2.2 µm, there's less overlap, so force is reduced. That's the first mechanism contributing to the length-tension relationship. Any questions?"
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › Cardiac vs. skeletal length-tension curves",
+"t": "Now let's compare the length-tension relationship from the overlap mechanism in skeletal and cardiac muscle. The thin solid line is the length-tension relationship for skeletal muscle. In vivo, the normal working range is rather narrow in skeletal muscle compared with cardiac muscle, because the ventricle can fill with more blood and stretch much more. But in vitro, as on this slide, isolated skeletal muscle sarcomeres can be stretched over a much wider range than cardiac muscle."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › Cardiac vs. skeletal length-tension curves",
+"t": "The thick black line is the length-tension relationship for cardiac muscle. Compared with skeletal muscle, its range is much, much narrower. And in cardiac muscle there's **no plateau**. The optimal length is only one point, **2.2 µm**. At that length, the thin and thick filament overlap is optimal, 100%, and the force generated is highest."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › Cardiac vs. skeletal length-tension curves",
+"t": "The rising part, stretching from a very short sarcomere length up to the optimal position, is the **ascending limb**. Compared with skeletal muscle, how is cardiac muscle's ascending limb different? It's **much steeper**. Correct? So we need to ask why the ascending limb in cardiac muscle is so much steeper than in skeletal muscle. That's what we'll discuss next."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › Cardiac vs. skeletal length-tension curves",
+"t": "Also, the stretch range of cardiac sarcomeres is much smaller than skeletal muscle, only from about **1.8 µm** up to about **2.3 µm**, with 2.2 here. You can't actually stretch a cardiac sarcomere beyond this point, so the curve is **truncated** at about 2.3 µm. The mechanism isn't fully understood, but it's a fact. [Editor's note: the slide puts the maximum at 2.3 to 2.4 µm and says the curve is truncated because cardiac sarcomeres are hard to stretch beyond 2.4 µm.] Those are the major differences I need to point out."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › (2) Length-dependent changes in Ca2+ sensitivity",
+"t": "Why is the rising limb so much steeper in cardiac muscle? That brings us to the second mechanism of the length-tension relationship. The first is the overlap mechanism. The second is **length-dependent changes in Ca2+ sensitivity**."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › (2) Length-dependent changes in Ca2+ sensitivity",
+"t": "How do we understand this? Look at this figure. It shows force development of a cardiac sarcomere, with intracellular calcium concentration on the x-axis. The sarcomere length is fixed, here at about 2.2 µm, the optimal length. But when the intracellular calcium concentration increases, force increases further. Length isn't changing; just changing calcium increases the developed force."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › (2) Length-dependent changes in Ca2+ sensitivity",
+"t": "That phenomenon led to the second mechanism, which is made clearer by the next slide. This is the control condition, whatever the sarcomere length is. Now increase or reduce sarcomere length without changing calcium. Draw a vertical line here: at that calcium concentration, the calcium is the same for all three sarcomere lengths. But the longer the stretch, the greater the force developed. So there's a second mechanism behind the steeper ascending limb."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › (2) Length-dependent changes in Ca2+ sensitivity",
+"t": "The results suggest that **increasing the sarcomere length of cardiac muscle induces a length-dependent increase in Ca2+ sensitivity**. So there are two mechanisms, and this effect is **in addition to** filament overlap. In fact, **filament overlap contributes about 40%** of the length-tension relationship, and the **length-dependent increase in Ca2+ sensitivity contributes about 60%**. Because this mechanism is more prominent in cardiac muscle, the ascending limb of the cardiac length-tension relationship is steeper than in skeletal muscle."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › (2) Length-dependent changes in Ca2+ sensitivity",
+"t": "One thing I need to clarify: does skeletal muscle have length-dependent calcium sensitivity? It does. But its contribution isn't as important as in cardiac muscle, and the underlying mechanism in skeletal muscle is more complicated. For example, when skeletal muscle is shorter, calcium release from the SR can be reduced, and when the sarcomere is shorter than optimal, the calcium concentration itself can be reduced. Because of these complicated mechanisms, the rising limb in skeletal muscle isn't as steep as in cardiac muscle. In cardiac muscle, the steeper ascending limb comes from two mechanisms, overlap and, contributing more, the length-dependent increase in calcium sensitivity."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › Key points and questions (preload)",
+"t": "This is the summary slide for Part II, preload. The **ascending limb of the length-tension relationship is explained partly by thick and thin filament overlap and partly by a length-dependent increase in Ca2+ sensitivity.** The detailed molecular mechanism isn't required, and it isn't fully understood."
+},
+{
+"h": "3. Mechanistic basis of the length-tension relationship › Key points and questions (preload)",
+"t": "The **Frank-Starling law of the heart** is very important. You need to know it, and if one variable is given, you should be able to use the Frank-Starling mechanism to predict the other changes. For the indicators of preload, how to measure preload, I listed probably more than seven or eight variables you can use. And the physiological significance: if preload increases, the Frank-Starling law predicts that stroke volume increases."
+},
+{
+"h": "Part III. Contractility › Overview (slide 28)",
+"t": "Now we go to the last part, which is **contractility**. Contractility is the other way to modulate cardiac contractile force. The first way is preload; the second way is contractility. This is very different from skeletal muscle, which uses summation and recruitment."
+},
+{
+"h": "Part III. Contractility › Overview (slide 28)",
+"t": "In other words, contractility is the **inotropic** effect. The **chronotropic** effect in the heart is an increase in heart rate. The inotropic effect is an increase in contractility. There are lots of inotropic agents: **norepinephrine** is one, and increased **sympathetic nerve activity** is another."
+},
+{
+"h": "Part III. Contractility › Overview (slide 28)",
+"t": "In this session we discuss the length-tension relationship, the force-velocity relationship, maximum dP/dt, and then the mechanism by which norepinephrine increases contractility. **Ejection fraction** we will discuss in the next lecture. These are the ways to evaluate whether contractility has changed."
+},
+{
+"h": "Part III. Contractility › Overview (slide 28)",
+"t": "&#91;Editor's note: the slide defines contractility as a change in cardiac performance independent of changes in preload or afterload, and lists EF = SV/EDV as the fourth method.]"
+},
+{
+"h": "1. Length-tension relationship (slide 29)",
+"t": "First, the length-tension relationship. This figure shows only **developed force**. The passive force at the bottom is not shown, so this is only part of the length-tension relationship. The x-axis is the initial sarcomere length, and the y-axis is the force developed."
+},
+{
+"h": "1. Length-tension relationship (slide 29)",
+"t": "If you increase the initial sarcomere length, the force developed by the heart muscle or the whole ventricle increases, so the point moves from **A to C**. In another piece of muscle or another experimental condition, increasing the initial length moves the point from **B to D**. So the summary is: **with preload, the point moves within the curve.** A to C is the effect of preload on one curve; B to D is the effect of preload on the other. What about **C to A**? Same thing, still a movement within the same curve, so it is a decrease in preload."
+},
+{
+"h": "1. Length-tension relationship (slide 29)",
+"t": "So how do you determine whether contractility is increased? Look at A to B. At the same initial sarcomere length (draw a vertical line), the force developed is greater. Without changing preload, the force increases. That is **increased contractility**. The B-D curve comes from giving **norepinephrine**. If I give you two curves and ask the mechanism from A to B, you should know it is increased contractility, not preload. **With contractility, the point moves between curves.**"
+},
+{
+"h": "1. Length-tension relationship (slide 29)",
+"t": "From D to C? Decreased contractility. Contractility can be reduced by a **beta blocker**, or in **heart failure**."
+},
+{
+"h": "1. Length-tension relationship (slide 29)",
+"t": "A student asked: can we explain **A to D**? First, two curves are involved. Second, sarcomere length increases. So the increased force comes from **two mechanisms: increased preload and increased contractility**. When would this happen physiologically? Think about running from here up to the dental office upstairs. That's **exercise**. You activate your skeletal muscle and your sympathetic nervous system. Venous return increases, so preload increases (Frank-Starling mechanism). Sympathetic nerve activity also increases, so contractility increases too. Very good question."
+},
+{
+"h": "2. Force-velocity relationship, Vmax (slides 30 to 32)",
+"t": "The second method is the **force-velocity relationship**, or **Vmax**. We covered this briefly in skeletal muscle: force and shortening velocity are **inversely related**. At zero load, shortening velocity is highest. As load increases, shortening velocity decreases."
+},
+{
+"h": "2. Force-velocity relationship, Vmax (slides 30 to 32)",
+"t": "The same is true in cardiac muscle. Slide 30 is a very old figure and we won't go into the details, but it defines the **initial velocity**: the slope of the tangent line at the start of shortening (dl/dt). Initial velocity is the highest velocity for a given load. Slide 31 shows that as load increases (the curves from 0 to 3.7, whatever the load unit is), the initial velocity, the slope of that tangent line, decreases. Zero load has the highest initial velocity."
+},
+{
+"h": "2. Force-velocity relationship, Vmax (slides 30 to 32)",
+"t": "**The first two slides (30 and 31) we are not going to test. Slide 32 is the important one.**"
+},
+{
+"h": "2. Force-velocity relationship, Vmax (slides 30 to 32)",
+"t": "The load-velocity curve **shifts upward when norepinephrine is given**. Norepinephrine increases contractility, so shortening velocity increases. How do you measure it? With **Vmax**, the velocity at **zero load**. If Vmax increases, contractility increased. Or pick any given load, draw a vertical line (for example at load = 1), and compare initial velocity: control is lower, and with norepinephrine the initial velocity is higher at the same load. So an increase in Vmax, or in initial velocity at any given load, tells you contractility is increased. If a beta blocker is given, contractility falls, so Vmax falls and initial velocity at any load falls too."
+},
+{
+"h": "2. Force-velocity relationship, Vmax (slides 30 to 32)",
+"t": "&#91;Editor's note: slide 32 also states that **Vmax at zero load is not affected by changes in preload** (three preload levels share the same Vmax), while at a given afterload a greater preload gives a greater initial velocity. The lecturer did not go through these points aloud.]"
+},
+{
+"h": "3. Maximum dP/dt (slide 33)",
+"t": "The third way is **dP/dt**: P is pressure, t is time. It's like speed. If I drive from here to the Whitestone Bridge, about 48 km, leaving at 10:30 and arriving at 11:00, then distance over time is 48 km per 30 minutes. [Editor's note: the lecturer said 30 miles; converted to about 48 km.] dl/dt is a velocity; dP/dt is the same idea for pressure."
+},
+{
+"h": "3. Maximum dP/dt (slide 33)",
+"t": "The solid curve is the **control**: left ventricular pressure over one cardiac cycle. During systole ventricular pressure rises. Draw a tangent line at the initial rise and you get the rate of pressure change, which is **maximal dP/dt**. Peak pressure in the control is about **120 mm Hg**."
+},
+{
+"h": "3. Maximum dP/dt (slide 33)",
+"t": "With **norepinephrine**, developed pressure is much higher, and the slope of the tangent line (max dP/dt) is much steeper than control. So increased contractility means increased developed ventricular pressure and increased dP/dt. [Editor's note: the slide also notes norepinephrine induces faster relaxation, and curve C is a failing heart.]"
+},
+{
+"h": "3. Maximum dP/dt (slide 33)",
+"t": "This is the **more practical way to measure contractility clinically**. Put a catheter into the ventricle and measure dP/dt and maximum pressure. Shifting the length-tension curve or the force-velocity curve is more of a laboratory method."
+},
+{
+"h": "3. Maximum dP/dt (slide 33)",
+"t": "On an exam, if I give you multiple curves and tell you A is the control, and ask what happened in B, with options like heart failure, hemorrhage, or norepinephrine, can you pick norepinephrine? Draw the tangent lines to convince yourself. If the slope is steeper, max dP/dt is increased. If maximum pressure is increased, then B must be norepinephrine administration or sympathetic activation."
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37)",
+"t": "The underlying mechanism is complicated. What you need to know: norepinephrine binds to the **beta receptor**. Beta-1 or beta-2? [Editor's note: the recording says \"Did Dr. Roder mention this?\", likely Dr. Rota, and refers to Dr. Warren's lecture; names are unclear.] Beta receptors are also in vascular smooth muscle. How to remember? Think of the word **cardiovascular**. Cardio comes first, so **cardiac is beta-1**; vascular comes second, so **vascular is beta-2**. That's what I learned in medical school, and I'm passing it on to you."
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37)",
+"t": "When norepinephrine binds the **beta-1 receptor**, it activates **adenylyl cyclase (AC)**, which converts ATP to **cyclic AMP**. cAMP acts as a second messenger and activates **protein kinase A (PKA)**. PKA then phosphorylates several key proteins. So the key mechanism is **cAMP-dependent activation of PKA**. The targets:"
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37)",
+"t": "**L-type calcium channel (dihydropyridine receptor)**: phosphorylation increases Ca++ influx from the extracellular space, so the **trigger pool** increases, which activates more of the activator pool. The calcium transient increases. Remember that troponin C is not saturated, so more calcium means more Ca++ bound to troponin C and a stronger contraction.",
+"li": true
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37)",
+"t": "**Ryanodine receptor**: phosphorylation increases its conductance, so for a given trigger pool, more calcium is released. The **activator pool** increases, which further increases the calcium transient and contraction.",
+"li": true
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37)",
+"t": "**Phospholamban**: normally phospholamban inhibits the **SERCA** pump. When phospholamban is phosphorylated, that inhibition is reduced, so SERCA pumps more calcium back into the SR. Intracellular calcium falls faster and **relaxation is faster**. [Editor's note: the recording says \"PKC-dependent\" here; the slide and the rest of the lecture say PKA.]",
+"li": true
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37)",
+"t": "**Troponin I**: troponin I has a regulatory effect on troponin C. Phosphorylation reduces its inhibitory role. [Editor's note: per slide 37, TnI phosphorylation speeds Ca++ dissociation from TnC, which contributes to faster relaxation.]",
+"li": true
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37)",
+"t": "**Cardiac myosin binding protein C (cMyBP-C)**: we discussed this in skeletal muscle. It links the thin and thick filaments and facilitates cross-bridge formation. Phosphorylation **increases the rate of cross-bridge cycling**, so contraction velocity increases.",
+"li": true
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37) › What it looks like (slide 37)",
+"t": "In the control condition, the calcium transient is followed by the force of contraction. With beta stimulation, here using **isoproterenol** (a non-selective beta agonist), the **calcium transient is much larger**. Do you see the difference? Following that, the maximum force is higher, the slope of the rising contraction is steeper, and the **relaxation phase is much faster**."
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37) › What it looks like (slide 37)",
+"t": "Putting it together:"
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37) › What it looks like (slide 37)",
+"t": "**Stronger contraction**: L-type channel phosphorylation increases Ca++ entry (bigger trigger pool), which triggers more ryanodine receptor release. Ryanodine receptor phosphorylation also raises its own conductance. Both together boost **calcium-induced calcium release**, so the calcium transient rises, force rises, dP/dt rises, and maximum pressure rises.",
+"li": true
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37) › What it looks like (slide 37)",
+"t": "**Faster relaxation**: phospholamban phosphorylation and troponin I phosphorylation both speed relaxation. Faster sequestration also keeps SR calcium high, which maintains the gradient for the next release.",
+"li": true
+},
+{
+"h": "5. Mechanism of norepinephrine/sympathetic effects on E-C coupling (slides 36 and 37) › What it looks like (slide 37)",
+"t": "**Faster contraction velocity**: cMyBP-C phosphorylation increases cross-bridge cycling.",
+"li": true
+},
+{
+"h": "Key points and practice questions (slide 38 onward)",
+"t": "That's all we're going to discuss. Go through the key points and questions. [Editor's note: slide 38 summarizes contractility as increased ability to develop force or stroke volume not explained by preload or afterload; norepinephrine increases force, rate of force development, and rate of relaxation, measurable as isometric force, ventricular pressure, stroke volume, dP/dt, or Vmax; via PKA it causes (a) increased Ca++ influx, (b) enhanced SR Ca++ release, (c) faster cross-bridge cycling, (d) quicker Ca++ unloading from troponin C, and (e) faster Ca++ sequestration into the SR.]"
+},
+{
+"h": "Key points and practice questions (slide 38 onward)",
+"t": "I included four slides of practice questions, with the related slide numbers so you can go back. **For each multiple choice question, don't just find the correct answer. Know why the others are incorrect.** The key is hidden at the very end."
+},
+{
+"h": "Key points and practice questions (slide 38 onward)",
+"t": "**Question 1.** All of the following are true of cardiac muscle except one. Answer: **E**, \"excitation-contraction coupling relies exclusively on intracellular calcium stores.\" That describes skeletal muscle. Cardiac muscle requires calcium-induced calcium release."
+},
+{
+"h": "Key points and practice questions (slide 38 onward)",
+"t": "The next question is the same type, easy for a lecturer to manipulate. All are true except the last one: \"contractile performance is varied by changes in muscle fiber recruitment.\" Recruitment is specific to skeletal muscle. In cardiac muscle, 100% of fibers participate. So A through D are correct statements, and you need to understand why."
+},
+{
+"h": "Key points and practice questions (slide 38 onward)",
+"t": "The hidden key: **for MCQs 1 to 5, the last option is the correct answer.** Please go through all of these. If there are any bonus questions, they should come from here."
+},
+{
+"h": "Key points and practice questions (slide 38 onward)",
+"t": "One more example: if A is control, what happened in B? **Norepinephrine was administered.** Maximum developed pressure is increased, and maximum dP/dt is increased. Okay, I'll let you go."
+}
+]
+}

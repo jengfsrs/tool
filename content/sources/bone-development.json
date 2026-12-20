@@ -1,0 +1,217 @@
+{
+"lecture": "Bone Development and Repair",
+"paras": [
+{
+"h": "Objectives (slides 1 and 2)",
+"t": "I'm going to follow up on the cartilage and bone lecture and talk about how bone develops and how it gets repaired. In order to do that, I have to talk first about how cartilage develops, because, as I mentioned, there are many bones in the body that **begin as cartilage primordia, also called cartilage models**."
+},
+{
+"h": "Objectives (slides 1 and 2)",
+"t": "We're going to look at **chondrogenesis**, the development of cartilage. You're going to see that there are **two different routes by which bone develops**: one is called **endochondral** and one is called **intramembranous**, and I'll describe what they are and their similarities and differences. We're going to look at the **growth plate of long bones** and the function of the **periosteum** during bone development and repair. We're going to look at the **hormonal control of osteoblasts and osteoclasts**, explain the mechanisms of **bone repair**, relating the reparative processes to embryonic and fetal processes, and then relate bone repair mechanisms to **orthodontics**, very briefly, just one slide for that."
+},
+{
+"h": "Objectives (slides 1 and 2)",
+"t": "I'll just remind you that in the adult body we have cartilage, shown in magenta, and bone, shown in white. **All of these long bones and many other bones begin as cartilage.** They develop into the correct pattern of the bony skeleton, but using cartilage tissue, in the embryo and fetus. Then there's a **replacement process where most of that cartilage turns into bone**."
+},
+{
+"h": "Limb chondrogenesis (slide 3)",
+"t": "Let's look at chondrogenesis. The limbs are a good place to focus on for this. This is a drawing of a human embryo at about 25 days of development, and the **limb buds**, the protrusions from the body, have already been established. By about 50 days, you have the **entire limb skeleton laid out, not as bone, but as cartilage**."
+},
+{
+"h": "Limb chondrogenesis (slide 3)",
+"t": "If we look closely at the limb bud, there is a mass of **mesenchyme**. Remember, **mesenchyme is loose embryonic connective tissue**, and that's shown in this light gray color. There's no cartilage in it yet. It's going to turn partly into cartilage and partly into the spaces between the cartilages. The whole thing is covered by an **ectoderm**. We'll see that at the very tip of the limb there is a **ridge of ectoderm that produces a growth factor called FGF8**, fibroblast growth factor 8, and that's very important in the **outgrowth of the limb**."
+},
+{
+"h": "Limb chondrogenesis (slide 3)",
+"t": "Over time, some of the **mesenchyme condenses**. What that means is that the cells come together and pack very tightly, and that **condensation is mediated by extracellular matrix proteins; fibronectin is one of them**. The cells are pulled together, and they signal to each other to form a new tissue, and that new tissue is cartilage. So you have condensed mesenchyme, and the **condensed mesenchyme differentiates into cartilage**, until the whole thing grows out and you have the cartilage skeleton."
+},
+{
+"h": "Limb chondrogenesis (slide 3)",
+"t": "You can see this happens in a direction. The part of the limb that's closest to the body is called **proximal**; proximal literally means near, near the body. The part farthest from the body is called **distal**. So the development occurs in a **proximodistal direction**: this is first, this is next, and this is last. The **condensation occurs proximodistally, and chondrogenesis, cartilage differentiation, occurs proximodistally**. If this is caused to stop by some damage somewhere along the way, you can get proximal structures but be **missing distal structures, because the proximal structures form first**."
+},
+{
+"h": "Apical ectodermal ridge and split hand/split foot malformation (slides 4 and 5)",
+"t": "Here's a cross-section of the limb. There's a thin layer, actually **two cell layers of epithelium**, and you can see it projects into a little protrusion here. If you look at it in three dimensions by scanning electron microscopy, you can see it's a **ridge**. The cross-section just shows this projection, but it's a ridge that goes around the tip of the limb. That ridge, the **apical ectodermal ridge, is a source of FGF8**."
+},
+{
+"h": "Apical ectodermal ridge and split hand/split foot malformation (slides 4 and 5)",
+"t": "So **if the ridge is damaged during development, you can get truncation**. What's happening here is that most of the proximal structures have developed, but the **distal structures fail to develop**. When this happens, it's called **split hand/split foot malformation**. That's an old term, from before anyone knew the genetic or molecular basis. It's actually **heterogeneous**, in the sense that children presenting with this malformation could have different causes. Some causes **prevent the ridge from developing or make the ridge recede prematurely**. Or the **ridge can form, but the gene for FGF8 is damaged**, so that you have the ridge but you don't get the growth factor the ridge normally makes. There are several other reasons why this might happen, but it's all called split hand/split foot, and you can get malformations like this."
+},
+{
+"h": "Apical ectodermal ridge and split hand/split foot malformation (slides 4 and 5)",
+"t": "There are also things that happen in the mesenchyme. That was an anomaly in the ectoderm, but the **mesenchyme can fail to respond to the FGF8**. So you could have a **normal ridge and still have split hand/split foot malformation**, because the mesenchyme stops responding at some point and then won't grow out and differentiate."
+},
+{
+"h": "Precartilage mesenchymal condensation and fibronectin (slides 6 to 9)",
+"t": "This is what happens normally. **Precartilage mesenchyme undergoes a condensation** over time in different places in the developing limb. You can see the cells are initially scattered in the extracellular matrix, and then there's a **concentration of one or more extracellular molecules**, shown in brown here, and that causes the cells to accumulate, to be drawn into this region, and they form these condensations. They **contact each other, signal each other, and then differentiate into cartilage**."
+},
+{
+"h": "Precartilage mesenchymal condensation and fibronectin (slides 6 to 9)",
+"t": "This is an experimental setup. These are limb-forming cells, from a chicken embryo. The cells are densely arranged across the whole surface of the petri dish, but in some places they become more compact. If we look with a **fibronectin antibody by immunofluorescence**, we find that **where the cells are compact, the fibronectin is very high in concentration**. And **you can inhibit the fibronectin, and then you don't get the condensations**. So fibronectin is **one of the causal factors for forming the condensations**."
+},
+{
+"h": "Precartilage mesenchymal condensation and fibronectin (slides 6 to 9)",
+"t": "Fibronectin, you recall, is a **dimeric molecule**. It's **alternatively spliced**, so the two halves can have different protein sequences, even though they're specified by the same gene."
+},
+{
+"h": "Cartilage keeps blood vessels out (slides 10 and 11)",
+"t": "Another thing that happens when cartilage develops: **cartilage is avascular**. Remember, there are no blood vessels in cartilage. **The mesenchyme itself has blood vessels in it, but the blood vessels recede during development**, so that the cartilage itself lacks blood vessels."
+},
+{
+"h": "Cartilage keeps blood vessels out (slides 10 and 11)",
+"t": "Here's an experiment that was done quite a long time ago, but it's a very good experiment. This background with all the blood vessels is the membrane of a **fertile chicken egg** [Editor's note: the chorioallantoic (CA) membrane, labeled on the slide]. It's often used even to this day as a way of seeing whether blood vessels can grow into a tissue, like a tumor or any experimental tissue. A **piece of rib from a rabbit** was taken, and remember, the rib is **partly bone and partly cartilage**, with a tide mark between the two regions. The circle is a plastic ring. So: chicken egg membrane with the blood vessels, rabbit rib with bone and cartilage, and plastic. It's a complicated slide, but take a look at it after class; **you should know this experiment**."
+},
+{
+"h": "Cartilage keeps blood vessels out (slides 10 and 11)",
+"t": "What happens is that if you put the rib down, **blood vessels grow into the bone**. **The bone is very permissive for blood vessel entry.** These are the chicken egg blood vessels growing into the bone, but **they stay out of the cartilage**. The people who did this experiment wanted to know: is it because the bone has some attractive molecule that's causing the blood vessels to grow in? Or is it because the cartilage has some repellent molecule that's keeping the blood vessels out?"
+},
+{
+"h": "Cartilage keeps blood vessels out (slides 10 and 11)",
+"t": "So they took another piece of rib and put it in a **concentrated salt solution, to extract the loosely associated proteins** from both sides of the rib. Then they set up the same experiment. Now we're looking from underneath: here are the blood vessels, here is bone, and here is cartilage, and now **blood vessels are growing into the cartilage as well**."
+},
+{
+"h": "Cartilage keeps blood vessels out (slides 10 and 11)",
+"t": "The conclusion is that **the cartilage had some loosely associated factor, which turns out to be a protein, that prevented the blood vessels from growing in**, and the salt extracted that factor. The bone stayed the same; nothing important for blood vessel growth was taken out of it. So **it's not that bone has something that attracts the blood vessels; the tissue itself is permissive. The cartilage had something that was repelling the blood vessels.**"
+},
+{
+"h": "Compact bone and the two modes of ossification (slides 12 to 14)",
+"t": "Now we're going to talk about bone and how it develops. Just to remind you, there is bone that is compact and bone that is spongy. This is compact bone, with the bone cells arranged in **Haversian systems**. It's vascular; you have blood vessels running through it, and you have some stem cells."
+},
+{
+"h": "Compact bone and the two modes of ossification (slides 12 to 14)",
+"t": "Bone can form by **two different routes**, but **the result is the same**: you can have Haversian systems, you can have spongy bone, you can have compact bone. It just happens in two different ways."
+},
+{
+"h": "Compact bone and the two modes of ossification (slides 12 to 14)",
+"t": "In one case you have what's called **membranous or intramembranous ossification**. You have mesenchyme, and the mesenchyme cells condense, but in this case **they don't push out the blood vessels; the blood vessels remain**, and the cells **directly form bone**. Why is it called membranous or intramembranous bone? You know the term membrane as the covering of a cell, but any flattened tissue in anatomy is often called a membrane, like the embryonic membranes, the fetal membranes, the mucous membrane. Here it's the **mesenchymal membrane** that forms these bones. These tend to be **flat bones, like the bones of the skull, and parts of the jaw** [Editor's note: the recording also says \"the kneecap\" here; the slides don't list it]."
+},
+{
+"h": "Compact bone and the two modes of ossification (slides 12 to 14)",
+"t": "**Other bones, like the long bones, the bony parts of the ribs and the vertebrae, form from cartilage.** As I showed you before, the cartilage forms in the structure that will eventually be a bone, and then **that cartilage gets replaced by bone**. We're going to look at both of these processes. The term **anlage** on this slide is just a German term meaning a **form or primordium**. I'm going to talk about this complicated process first, and then we'll go on to intramembranous bone."
+},
+{
+"h": "Endochondral ossification (slide 15)",
+"t": "Here is **endochondral ossification, ossification that happens within cartilage**. You start out with the **cartilage model, or template, or primordium**. Everything shown in **light blue is hyaline cartilage**. Everything shown in **black is bone**. Everything shown in **purple is cartilage that is undergoing change**: the **cells hypertrophy, which means that they swell**, the **matrix becomes more scant, and calcium salts accumulate** in the cartilage. So it's called **hypertrophied mineralized cartilage**. It's a **transitional tissue; that's the tissue that gets replaced by bone**, a step along the way, and it's shown in purple. The **red are blood vessels**."
+},
+{
+"h": "Endochondral ossification (slide 15)",
+"t": "Let's start here. This cartilage has a **perichondrium around it, except at the very tips**. Remember, **the joints don't have perichondrium on their surfaces**, but the whole rest of the cartilage is covered with a perichondrium. **In the very center, the perichondrium turns into a periosteum**, and you can see in these cross-sections that the **bone forming from the periosteum surrounds the center of the cartilage**, like a **collar or a cylinder** around the cartilage. So the perichondrium turns into a periosteum, and the periosteum produces bone."
+},
+{
+"h": "Endochondral ossification (slide 15)",
+"t": "When that happens, **the environment inside changes**, and you get the **chondrocytes undergoing swelling, hypertrophy, and the cartilage undergoing mineralization**. You can see in the cross-section that the **new bone is surrounding hypertrophied cartilage**."
+},
+{
+"h": "Endochondral ossification (slide 15)",
+"t": "Then **blood vessels grow in from the new periosteum**, and they bring in a population of cells. Remember I talked about osteoclasts? That cell type comes in. At this stage they're called **chondroclasts, because they're not going to be chewing away bone; they're going to be chewing away hypertrophied calcified cartilage**. So chondroclasts come in and begin to take away that hypertrophied cartilage. The **blood vessels also bring in stem cells that produce marrow** in the cavity that's left behind, so the space starts filling up with marrow. There's no labeling for the marrow, but you have blood vessels, and you have **bone now forming inside as well as outside**. This whole cavity expands; this is called the **primary center of ossification**."
+},
+{
+"h": "Endochondral ossification (slide 15)",
+"t": "The cartilage cells at these regions line up, so that when the **chondrocytes divide by interstitial growth**, remember those isogenous groups, **all the growth is in the length**, and the whole thing gets **longer in both directions**."
+},
+{
+"h": "Endochondral ossification (slide 15)",
+"t": "Then you get a **secondary center**, and later **two secondary centers**. **There are no tertiary centers**; there's a primary center and secondary centers. When the secondary center develops, **this region turns into a disk: this is the growth plate, or the epiphyseal plate**, and that happens down here as well. Finally, **the production of bone overtakes the replacement of cartilage, and there's no more plate**. That **happens during adolescence**. So this all happens before birth, and then there are **growth plates in the young child that finally complete in adolescence**, and then you get the **definitive length of the bone**."
+},
+{
+"h": "Endochondral ossification (slide 15)",
+"t": "You can see at the end of the process there's a little bit of cartilage left over that never gets used up, and that's at the joints, becoming the joint surfaces. These are the **articular cartilages**, and you can see they are **descendants of the cartilage from this cartilaginous model**."
+},
+{
+"h": "Endochondral bone formation in micrographs (slides 16 to 20)",
+"t": "Now I'm going to show you some light micrographs that indicate what's going on. This one is arranged horizontally. These are bones in the **fingers**, so there's a chain of bones. You can see the secondary centers haven't started up yet, but this is a **primary center**. Here's the **marrow cavity**. This is connective tissue, the **periosteum**. This orange tissue is **bone**, and this is the **transitional tissue where the cartilage is being replaced by bone**."
+},
+{
+"h": "Endochondral bone formation in micrographs (slides 16 to 20)",
+"t": "If we look closely, this is the primary center over here, and here's the beginning of a secondary center over here. You can see the **chondrocytes are lined up in chains**, so when interstitial growth occurs, the whole bone **elongates**. These are all chondrocytes, and these are isogenous groups. But you can see that as you approach the primary center, **the cells are swollen. They have glycogen and lipid in them, and this makes them hypertrophied.** So these are chondrocytes, but they're **hypertrophied chondrocytes**."
+},
+{
+"h": "Endochondral bone formation in micrographs (slides 16 to 20)",
+"t": "Another thing that's occurring here is that a **new kind of collagen is produced in the transitional tissue, in the hypertrophied cartilage. It's called type 10 collagen.** Remember you use Roman numerals for the collagens, type I, II, III, IV, so type 10 is written **type X**. When you see type X collagen, you know that you're dealing with **hypertrophied chondrocytes in a developing bone; that's the only place where that kind of collagen forms**."
+},
+{
+"h": "Endochondral bone formation in micrographs (slides 16 to 20)",
+"t": "Here's a pretty advanced region. Here are **hypertrophied chondrocytes**. The light-colored tissue is cartilage, but **bone is forming on its surface**, and these are **osteoclasts, and they begin to chew away the bone**. So there's **constant remodeling**."
+},
+{
+"h": "Endochondral bone formation in micrographs (slides 16 to 20)",
+"t": "In the first stages of bone formation, and I used this term last time too, **the first bone matrix that forms is called osteoid. It has type I collagen, but it doesn't have hydroxyapatite yet.** So it has to get remodeled, and then it becomes **mineralized**, and over time you get the **layering** that you see in **Haversian systems or in the lamellae of spongy bone**. You wind up with the bone we saw in the schematics, with its layers of osteocytes, but it happens in this progressive way."
+},
+{
+"h": "Endochondral bone formation in micrographs (slides 16 to 20)",
+"t": "This is a close-up; you've seen this before. This is an **osteoclast involved in remodeling**. This is cartilage over here, and bone is forming here, so you might call this a **chondroclast or an osteoclast; they're probably the same cell type**. Again, this is a **Howship's lacuna**, and this is an osteoclast."
+},
+{
+"h": "The growth zone (slide 21)",
+"t": "This schematic shows the whole thing. It's a schematic, but it's actually an accurate drawing of what's going on. You have the primary center and the secondary center. The **bone is shown in red**, the **calcified cartilage is shown in blue**. Then the **zone of reserve cartilage**, the **zone of proliferation** (all cartilage), the **zone of hypertrophy**, the **zone of calcified cartilage**, bone, and osteoclasts. The **shaft of the bone is called the diaphysis**. The **ends of the bones are called the epiphyses**, and this whole thing is called the **epiphyseal plate, which is the same as the growth plate**."
+},
+{
+"h": "The growth zone (slide 21)",
+"t": "I should mention that **if the growth plate is damaged during childhood or adolescence, before the bone has reached its definitive size, then you can get limbs that are not the same length**. There are procedures that can be used to correct that, and I'll get into that. **The growth plate is what's responsible for producing the definitive length of the bone.**"
+},
+{
+"h": "Intramembranous ossification (slides 22 to 27)",
+"t": "Now we're going to talk about intramembranous bone formation. This is part of a **rat's skull**. There's a lot going on here. There are actually **teeth developing** in the upper portion of the skull. I'm not going to talk about the development of teeth; you're going to hear about that later in your program. This is the **nasal septum, which is hyaline cartilage**. But the teeth are embedded in bone, the **alveolar and bundle bone** that we talked about last time, and that **develops by intramembranous bone formation**. So we're going to focus on the tissue around the teeth. There are other places where intramembranous bone forms as well: **parts of the face, the cranium**, and so on."
+},
+{
+"h": "Intramembranous ossification (slides 22 to 27)",
+"t": "This is a very **early stage**. You have **mesenchymal cells** and **osteoblasts at different stages**. **An osteoblast becomes an osteocyte once it's completely surrounded by matrix.** There's connective tissue, bone is forming here, and **there are blood vessels**; this is a capillary, for example, and there are others."
+},
+{
+"h": "Intramembranous ossification (slides 22 to 27)",
+"t": "Here's a schematic of what's going on. This is a **trabecula of newly formed bone**. This **yellowish tissue is osteoid. That is the least mature bone, one of its first forms.** This is the **mesenchyme**; these cells haven't yet begun to form bone. This is an **osteoclast**, and blood vessels, and here you see bone forming. These are the **lining cells**. **The mesenchyme winds up on the surface of the trabeculae, and it becomes osteoblasts that then turn into osteocytes.**"
+},
+{
+"h": "Intramembranous ossification (slides 22 to 27)",
+"t": "This is a somewhat more advanced picture, an **intermediate stage**. This is a **growing bone trabecula**. You can see an osteoclast here, the **osteoblasts on the surface**, and the **mesenchyme condensing to begin to form more bone**. Here is another osteoclast, **multinucleated**. **The osteoclasts are very active here.** This is a capillary."
+},
+{
+"h": "Intramembranous ossification (slides 22 to 27)",
+"t": "And here's an **advanced stage**. You can see the bone: **the blue is osteoid, but the red is definitive bone**, and there are osteoclasts. You can see that it's turning into bone."
+},
+{
+"h": "Immature and mature bone (slide 28)",
+"t": "Once the bone forms and you look at it microscopically, **you have no way of knowing whether it formed by intramembranous or endochondral ossification unless you know what bone you're looking at**, because **on a tissue, microscopic level, the bone looks the same**. It could be compact, could be spongy, could be alveolar."
+},
+{
+"h": "Immature and mature bone (slide 28)",
+"t": "When bone forms initially, you have blood vessels, the **collagen is randomly arranged, and the cells are randomly arranged**. It's **only after several cycles of remodeling that you have mature bone, with layered arrangements of osteocytes and lamellae**."
+},
+{
+"h": "Molecular regulators of bone formation (slide 29)",
+"t": "This shows that there is **hormonal and cytokine control of bone formation**, and this **continues somewhat into the adult, where remodeling continues**. Some important features here are the controls of osteoclasts."
+},
+{
+"h": "Molecular regulators of bone formation (slide 29)",
+"t": "**Osteoclasts have a receptor on them called the RANK receptor**, and the RANK receptor is **stimulated by RANK ligand**. **RANK ligand is made by osteoblasts and other cell types**, so there's always RANK ligand around to activate osteoclasts. But you don't want to overdo it with the osteoclasts, so **osteoblasts also make something called osteoprotegerin, OPG, and that blocks RANK ligand**. RANK ligand encounters OPG, so it can **no longer attach to the RANK receptor**, and that **slows down the activity of osteoclasts**."
+},
+{
+"h": "Molecular regulators of bone formation (slide 29)",
+"t": "**Parathyroid hormone activates the parathyroid hormone receptor on osteoblasts and causes them to make RANK ligand.** So **parathyroid hormone indirectly activates osteoclasts**. The parathyroid gland, which is next to the thyroid gland, is a paired gland. It's involved in activating osteoclasts, but that is **kept under control by OPG and other factors**."
+},
+{
+"h": "Molecular regulators of bone formation (slide 29)",
+"t": "You also have **fibroblast growth factor receptor 3 (FGFR3)**, which is the receptor for other FGFs. Remember, FGF8 is involved in limb development, but this is **FGF18**; there are lots of FGFs. **FGF18, through FGFR3, inhibits the proliferation of cartilage.** So things are kept in check: they're activated, but they're also kept in check."
+},
+{
+"h": "Fracture repair (slides 30 to 34)",
+"t": "For repair, this is an old picture, a drawing of an **experimentally broken rabbit rib**, completely broken through. The way it heals is that **a blood clot forms within a day or two, and that splints it somewhat**. But then what you get is a **restoration of processes that happened in the fetus and in the embryo**. You get the **periosteum turning back into a perichondrium**, and that starts to **produce cartilage, which increases the splinting effect**. So you get something like **endochondral bone formation happening on the outside, and intramembranous bone formation on the inside**."
+},
+{
+"h": "Fracture repair (slides 30 to 34)",
+"t": "After about a week, you have what's called an **external callus**, formed from **cartilage that has been produced by the newly formed perichondrium**. And inside, you have **cells being activated without any cartilage participation, forming new bone, ectopic bone**, and that weaves together the bone on the inside; that's called the **internal callus**. So you have an **external callus of cartilage and an internal callus forming bone**."
+},
+{
+"h": "Fracture repair (slides 30 to 34)",
+"t": "Then the whole thing gets **remodeled**. Ultimately, **the ectopic bone is taken away by osteoclasts, and the cartilage is resolved by chondroclasts**, and the whole thing weaves together. You can go through all of these steps in this figure, and you can see that over time **a broken bone is healed by the external callus, the internal callus, and remodeling** along the way."
+},
+{
+"h": "Fitbone surgery and orthodontics (slides 35 and 36)",
+"t": "I mentioned that there are ways of restoring the length of a bone that has not grown to its full length. This is called **Fitbone surgery**, and it **takes advantage of the fact that bone can get remodeled**. A screw is put into the limb that they want to lengthen. They **break the bone and turn the screw so that there's a very tiny gap, about a millimeter**, and **the bone gets repaired**; then the screw is turned again and another gap is formed. Over maybe a year, you can get a lot of new bone forming [Editor's note: the recording says \"half a meter or more\" in a year; the slide gives 1 mm a day]. The screw is controlled from the outside, and by now it could be wireless."
+},
+{
+"h": "Fitbone surgery and orthodontics (slides 35 and 36)",
+"t": "So **the ability to remodel bone is very tangible, unlike cartilage, which you can't remodel this way**. This is used in **orthodontics**, where you put in **appliances that exert pressure**. **You're not really acting on the tooth itself; you're acting on the bone.** Little by little you turn the screw, **new bone forms and bone is taken away**, and you get the configuration you want over time. So it's **the same principle as the Fitbone surgery**. Any questions?"
+}
+]
+}

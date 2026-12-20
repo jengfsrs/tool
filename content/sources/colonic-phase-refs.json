@@ -1,0 +1,1149 @@
+{
+"phys_cp_d1_01": {
+"s": [
+3
+],
+"p": [
+2
+],
+"q": [
+"caused by the **segmenting contraction of the circular muscle**",
+"only the circular muscle contracts, not the longitudinal muscle"
+]
+},
+"phys_cp_d1_02": {
+"s": [
+4
+],
+"p": [
+6,
+7
+],
+"q": [
+"Segmentation does not provide a moving-forward force",
+"**slows the fecal stream**",
+"provides **sufficient time for water absorption**"
+]
+},
+"phys_cp_d1_03": {
+"s": [
+4
+],
+"p": [
+7
+],
+"q": [
+"**Water absorption happens mostly in the ascending colon**"
+]
+},
+"phys_cp_d1_04": {
+"s": [
+4,
+7
+],
+"p": [
+8,
+26
+],
+"q": [
+"peristalsis plays the major role: it provides the moving-forward force to push the solid stool forward",
+"occasional **short peristaltic runs with multi-haustral contractions in the transverse colon**"
+]
+},
+"phys_cp_d1_05": {
+"s": [
+4,
+3
+],
+"p": [
+9,
+3
+],
+"q": [
+"mass movement happens only **three to five times per day**, but with **sustained peristalsis**",
+"Most mass movements happen in the **descending colon**"
+]
+},
+"phys_cp_d1_06": {
+"s": [
+3
+],
+"p": [
+4
+],
+"q": [
+"Serotonin seems to play a more important role in the colon than in the small intestine",
+"co-released **serotonin (5-HT)**"
+]
+},
+"phys_cp_d1_07": {
+"s": [
+5,
+7
+],
+"p": [
+12
+],
+"q": [
+"The defecation center is located in the **sacral spinal cord, S2 to S4**",
+"The control center is in the **brain**"
+]
+},
+"phys_cp_d1_08": {
+"s": [
+5,
+7
+],
+"p": [
+13,
+16,
+27
+],
+"q": [
+"It communicates with the ano-rectal area through the **pelvic nerves**",
+"the defecation center connects with the control center **through the spinal cord**",
+"The defecation center then causes **voluntary relaxation of the EAS**",
+"and upstream with the brain control center **through the spinal cord**"
+]
+},
+"phys_cp_d1_09": {
+"s": [
+5,
+6
+],
+"p": [
+17
+],
+"q": [
+"the control center sends a **\"hold\"** message",
+"it causes **voluntary contraction of the EAS** to hold the event"
+]
+},
+"phys_cp_d1_10": {
+"s": [
+5,
+6
+],
+"p": [
+14
+],
+"q": [
+"This is immediately followed by **relaxation of the internal anal sphincter (IAS)**",
+"so this relaxation is **reflexive**"
+]
+},
+"phys_cp_d1_11": {
+"s": [
+6
+],
+"p": [
+21,
+20
+],
+"q": [
+"**lacks circular muscle and is surrounded only by longitudinal muscle fibers**",
+"Then there is an **active pressure increase**, which means the **longitudinal muscle contracts**"
+]
+},
+"phys_cp_d1_12": {
+"s": [
+6
+],
+"p": [
+22,
+14
+],
+"q": [
+"**basal (resting) tone is involuntarily controlled by the ENS**",
+"The IAS is **smooth muscle**",
+"they control the basal tone of the IAS through the ENS"
+]
+},
+"phys_cp_d1_13": {
+"s": [
+6,
+5
+],
+"p": [
+25,
+23
+],
+"q": [
+"The **EAS is striated muscle**",
+"immediately followed by **involuntary contraction of the EAS**",
+"**basal tone is controlled by both involuntary and voluntary neurogenic mechanisms through the sacral spinal cord**",
+"the EAS is the **last gate of the entire GI tract**"
+]
+},
+"phys_cp_d1_14": {
+"s": [
+5,
+6
+],
+"p": [
+15
+],
+"q": [
+"It is important because it **holds the stool within the anal canal**",
+"If only the IAS relaxed without EAS contraction, that would cause **incontinence**"
+]
+},
+"phys_cp_d1_15": {
+"s": [
+7,
+6
+],
+"p": [
+16,
+19,
+22
+],
+"q": [
+"The defecation center then causes **voluntary relaxation of the EAS**",
+"First, an immediate contraction, which is involuntary",
+"**basal (resting) tone is involuntarily controlled by the ENS**"
+]
+},
+"phys_cp_d1_16": {
+"s": [
+9
+],
+"p": [
+30
+],
+"q": [
+"Fluid enters the GI tract via **ingestion** and via **secretion** from the exocrine glands and the intestine",
+"the **ingestion, is about 2 liters per day**"
+]
+},
+"phys_cp_d1_17": {
+"s": [
+9,
+14
+],
+"p": [
+32
+],
+"q": [
+"**water secretion equals water absorption**",
+"**either increased secretion, or reduced absorption, or both**"
+]
+},
+"phys_cp_d1_18": {
+"s": [
+10,
+15
+],
+"p": [
+34,
+61
+],
+"q": [
+"**nutrient-driven sodium and water absorption**",
+"absorbed by **sodium-glucose transporter 1 (SGLT1)**",
+"in the **postprandial period**"
+]
+},
+"phys_cp_d1_19": {
+"s": [
+10,
+15
+],
+"p": [
+35
+],
+"q": [
+"the **luminal side becomes more negative**",
+"**chloride diffuses paracellularly**",
+"This chloride absorption is **passive**"
+]
+},
+"phys_cp_d1_20": {
+"s": [
+10
+],
+"p": [
+36
+],
+"q": [
+"This is the **second phase, between meals**",
+"**sodium-hydrogen exchanger (NHE3)**",
+"**chloride-bicarbonate exchanger (DRA)**"
+]
+},
+"phys_cp_d1_21": {
+"s": [
+10
+],
+"p": [
+37
+],
+"q": [
+"the **DRA exchanger does not work very well in the jejunum**",
+"It is important in the **ileum**, and the **colon** is where it is most important"
+]
+},
+"phys_cp_d1_22": {
+"s": [
+11,
+15
+],
+"p": [
+39,
+63
+],
+"q": [
+"**chloride is active**",
+"which provides the driving force for **sodium to follow paracellularly**",
+"**Sodium and water follow paracellularly**"
+]
+},
+"phys_cp_d1_23": {
+"s": [
+11,
+15
+],
+"p": [
+40,
+63
+],
+"q": [
+"**any factor that increases cAMP can activate CFTR**",
+"**Any stimulus that activates cAMP will stimulate CFTR to increase chloride secretion**"
+]
+},
+"phys_cp_d1_24": {
+"s": [
+11,
+15
+],
+"p": [
+40,
+63
+],
+"q": [
+"the **Na⁺-K⁺-2Cl⁻ cotransporter (NKCC1)** supplies the chloride for secretion",
+"the **basolateral NKCC1** provides the chloride"
+]
+},
+"phys_cp_d1_25": {
+"s": [
+11,
+14
+],
+"p": [
+41
+],
+"q": [
+"These bacteria produce an **enterotoxin that activates cAMP**",
+"This diarrhea is due to **increased chloride secretion**"
+]
+},
+"phys_cp_d1_26": {
+"s": [
+12,
+16
+],
+"p": [
+44,
+47
+],
+"q": [
+"the colon contains **sodium channels, ENaC**",
+"the same two exchangers as in the small intestine between meals",
+"**absorption of short-chain fatty acids**",
+"the **paracellular junction in the colon is very tight**"
+]
+},
+"phys_cp_d1_27": {
+"s": [
+13,
+12
+],
+"p": [
+54,
+56,
+45
+],
+"q": [
+"dietary fiber (nondigested carbohydrate) is fermented into **short-chain fatty acids**",
+"it is **absorbed together with sodium**",
+"But this is a **correlation, an association, not cause and result**",
+"These are released from **dietary fiber**"
+]
+},
+"phys_cp_d1_28": {
+"s": [
+13
+],
+"p": [
+53
+],
+"q": [
+"the fiber stays in the colon and cannot be absorbed",
+"eating a lot of dietary fiber is a good way to increase bowel movement"
+]
+},
+"phys_cp_d1_29": {
+"s": [
+12,
+16
+],
+"p": [
+65
+],
+"q": [
+"the **colonic epithelium, in effect, secretes KHCO₃ in exchange for the absorption of NaCl**"
+]
+},
+"phys_cp_d1_30": {
+"s": [
+12,
+16
+],
+"p": [
+47,
+48,
+65
+],
+"q": [
+"**luminal side becomes much more negative, about 30 mV**",
+"**potassium is secreted into the lumen**",
+"**tight paracellular junctions that restrict paracellular negative-charge (chloride) flux**"
+]
+},
+"phys_cp_d1_31": {
+"s": [
+12,
+16
+],
+"p": [
+48,
+65
+],
+"q": [
+"the absorption of chloride by DRA is associated with **bicarbonate secretion**",
+"**bicarbonate in exchange for chloride by DRA**"
+]
+},
+"phys_cp_d1_32": {
+"s": [
+12,
+16
+],
+"p": [
+49,
+66
+],
+"q": [
+"Diarrhea causes hypokalemia and metabolic acidosis",
+"**excessive diarrhea can cause both metabolic acidosis, from losing too much bicarbonate, and hypokalemia, from losing too much potassium**"
+]
+},
+"phys_cp_d1_33": {
+"s": [
+12,
+14
+],
+"p": [
+50,
+51
+],
+"q": [
+"due to **reduced chloride absorption**, because DRA does not work",
+"so it is associated with **metabolic alkalosis**"
+]
+},
+"phys_cp_d1_34": {
+"s": [
+14,
+16
+],
+"p": [
+60,
+58,
+59
+],
+"q": [
+"the **VIP tumor**",
+"Reduced absorption: the example is **congenital chloride diarrhea**",
+"The **transit time is too short**"
+]
+},
+"phys_cp_d1_35": {
+"s": [
+14,
+16
+],
+"p": [
+60
+],
+"q": [
+"**VIP activates cAMP**",
+"That is why we call it **pancreatic cholera**: VIP stimulates cAMP"
+]
+},
+"phys_cp_d1_36": {
+"s": [
+16,
+9
+],
+"p": [
+68
+],
+"q": [
+"it is due to **lactase deficiency**",
+"This diarrhea is **osmolality dependent**"
+]
+},
+"phys_cp_d1_37": {
+"s": [
+14
+],
+"p": [
+59
+],
+"q": [
+"The **transit time is too short**, so there is **less time for absorption**"
+]
+},
+"phys_cp_d2_01": {
+"s": [
+4
+],
+"p": [
+6,
+7
+],
+"q": [
+"**slows the fecal stream**",
+"provides **sufficient time for water absorption**",
+"**Water absorption happens mostly in the ascending colon**"
+]
+},
+"phys_cp_d2_02": {
+"s": [
+4,
+7
+],
+"p": [
+8,
+9,
+26
+],
+"q": [
+"In the **transverse colon**, peristalsis plays the major role",
+"In the **descending colon** the most important pattern is the **mass movement**",
+"occasional **short peristaltic runs with multi-haustral contractions in the transverse colon**"
+]
+},
+"phys_cp_d2_03": {
+"s": [
+5,
+7
+],
+"p": [
+13,
+18
+],
+"q": [
+"the defecation center connects with the control center **through the spinal cord**",
+"whether the EAS undergoes voluntary relaxation or voluntary contraction depends on the message from the control center"
+]
+},
+"phys_cp_d2_04": {
+"s": [
+5,
+6
+],
+"p": [
+15,
+14
+],
+"q": [
+"If only the IAS relaxed without EAS contraction, that would cause **incontinence**",
+"The IAS relaxes to receive the stool into the anal canal"
+]
+},
+"phys_cp_d2_05a": {
+"s": [
+6
+],
+"p": [
+22,
+25
+],
+"q": [
+"**basal (resting) tone is involuntarily controlled by the ENS**",
+"**basal tone is controlled by both involuntary and voluntary neurogenic mechanisms through the sacral spinal cord**"
+]
+},
+"phys_cp_d2_05b": {
+"s": [
+6,
+5
+],
+"p": [
+14,
+15
+],
+"q": [
+"this relaxation is **reflexive**",
+"This contraction is also **reflexive, not voluntary**"
+]
+},
+"phys_cp_d2_06a": {
+"s": [
+6
+],
+"p": [
+22
+],
+"q": [
+"In response to the rise in rectal pressure, the **IAS relaxes**, so its pressure falls"
+]
+},
+"phys_cp_d2_06b": {
+"s": [
+6,
+5
+],
+"p": [
+23,
+19
+],
+"q": [
+"immediately followed by **involuntary contraction of the EAS**, which holds the stool in the anal canal",
+"First, an immediate contraction, which is involuntary"
+]
+},
+"phys_cp_d2_07": {
+"s": [
+10
+],
+"p": [
+35
+],
+"q": [
+"it creates a **transmembrane potential difference**",
+"Sodium absorption is **active**",
+"creates the electrochemical gradient that lets chloride be absorbed passively"
+]
+},
+"phys_cp_d2_08a": {
+"s": [
+10,
+11
+],
+"p": [
+35,
+39
+],
+"q": [
+"Sodium absorption is **active**",
+"in absorption, sodium is active and chloride and water are passive"
+]
+},
+"phys_cp_d2_08b": {
+"s": [
+11
+],
+"p": [
+39
+],
+"q": [
+"in secretion, **chloride is active**",
+"the only difference is that the secretion of chloride is active, followed by passive secretion of sodium and water"
+]
+},
+"phys_cp_d2_09": {
+"s": [
+11,
+14,
+15
+],
+"p": [
+41,
+60,
+63
+],
+"q": [
+"These bacteria produce an **enterotoxin that activates cAMP**",
+"**VIP activates cAMP**",
+"the **basolateral NKCC1** provides the chloride",
+"**Sodium and water follow paracellularly**"
+]
+},
+"phys_cp_d2_10a": {
+"s": [
+12,
+16
+],
+"p": [
+47,
+48
+],
+"q": [
+"the **paracellular junction in the colon is very tight**",
+"**potassium is secreted into the lumen**",
+"In the small intestine the difference is only about 5 mV"
+]
+},
+"phys_cp_d2_10b": {
+"s": [
+12,
+16
+],
+"p": [
+47
+],
+"q": [
+"**luminal side becomes much more negative, about 30 mV**",
+"In the small intestine the difference is only about 5 mV"
+]
+},
+"phys_cp_d2_11a": {
+"s": [
+12,
+16
+],
+"p": [
+49,
+66
+],
+"q": [
+"Diarrhea causes hypokalemia and metabolic acidosis",
+"**excessive diarrhea can cause both metabolic acidosis, from losing too much bicarbonate, and hypokalemia, from losing too much potassium**"
+]
+},
+"phys_cp_d2_11b": {
+"s": [
+12,
+14
+],
+"p": [
+51
+],
+"q": [
+"**hydrogen is still pumped into the lumen, but without bicarbonate**",
+"so it is associated with **metabolic alkalosis**"
+]
+},
+"phys_cp_d2_12": {
+"s": [
+12,
+16
+],
+"p": [
+50
+],
+"q": [
+"in cholera the high chloride is due to **increased secretion**",
+"here the high chloride is due to **reduced chloride absorption**"
+]
+},
+"phys_cp_d2_13": {
+"s": [
+13,
+12
+],
+"p": [
+45,
+54
+],
+"q": [
+"These are released from **dietary fiber**",
+"it is **absorbed together with sodium**"
+]
+},
+"phys_cp_d2_14": {
+"s": [
+14,
+16
+],
+"p": [
+58,
+59,
+68,
+60
+],
+"q": [
+"Reduced absorption: the example is **congenital chloride diarrhea**",
+"The **transit time is too short**",
+"This diarrhea is **osmolality dependent**",
+"**VIP activates cAMP**"
+]
+},
+"phys_cp_d2_15a": {
+"s": [
+12,
+10
+],
+"p": [
+44,
+61
+],
+"q": [
+"the colon contains **sodium channels, ENaC**",
+"Sodium is mainly absorbed in two phases"
+]
+},
+"phys_cp_d2_15b": {
+"s": [
+12,
+16
+],
+"p": [
+64
+],
+"q": [
+"In the colon, absorption of NaCl is mediated three ways"
+]
+},
+"phys_cp_d2_16": {
+"s": [
+12,
+10,
+16
+],
+"p": [
+47,
+65,
+37
+],
+"q": [
+"the **paracellular junction in the colon is very tight**",
+"the **colonic epithelium, in effect, secretes KHCO₃ in exchange for the absorption of NaCl**",
+"the **colon** is where it is most important",
+"In the small intestine the difference is only about 5 mV"
+]
+},
+"phys_cp_d3_01a": {
+"s": [
+12,
+16
+],
+"p": [
+49
+],
+"q": [
+"Diarrhea causes hypokalemia and metabolic acidosis"
+]
+},
+"phys_cp_d3_01b": {
+"s": [
+12,
+14
+],
+"p": [
+51
+],
+"q": [
+"**hydrogen is still pumped into the lumen, but without bicarbonate**",
+"really loses hydrochloric acid",
+"so it is associated with **metabolic alkalosis**"
+]
+},
+"phys_cp_d3_02a": {
+"s": [
+12,
+14,
+16
+],
+"p": [
+50,
+67
+],
+"q": [
+"in cholera the high chloride is due to **increased secretion**",
+"here the high chloride is due to **reduced chloride absorption**",
+"Alternatively, **deficiency of DRA**"
+]
+},
+"phys_cp_d3_02b": {
+"s": [
+14,
+12,
+16
+],
+"p": [
+58,
+63,
+67
+],
+"q": [
+"Reduced absorption: the example is **congenital chloride diarrhea**",
+"**Any stimulus that activates cAMP will stimulate CFTR to increase chloride secretion**",
+"**metabolic alkalosis, due to loss of hydrogen**"
+]
+},
+"phys_cp_d3_03a": {
+"s": [
+5,
+6,
+7
+],
+"p": [
+13,
+15,
+19
+],
+"q": [
+"the defecation center connects with the control center **through the spinal cord**",
+"This contraction is also **reflexive, not voluntary**",
+"So the **EAS has both involuntary and voluntary responses**"
+]
+},
+"phys_cp_d3_03b": {
+"s": [
+6,
+5
+],
+"p": [
+25,
+15
+],
+"q": [
+"**basal tone is controlled by both involuntary and voluntary neurogenic mechanisms through the sacral spinal cord**",
+"If only the IAS relaxed without EAS contraction, that would cause **incontinence**"
+]
+},
+"phys_cp_d3_04a": {
+"s": [
+6,
+5
+],
+"p": [
+20,
+22,
+23
+],
+"q": [
+"rectal distension induces an increase in rectal pressure",
+"the **IAS relaxes**, so its pressure falls",
+"the curve would show **continued voluntary contraction**"
+]
+},
+"phys_cp_d3_04b": {
+"s": [
+6,
+5
+],
+"p": [
+23
+],
+"q": [
+"involuntary contraction followed by voluntary relaxation",
+"If the control center sends \"go\", the EAS undergoes **voluntary relaxation**"
+]
+},
+"phys_cp_d3_05a": {
+"s": [
+10
+],
+"p": [
+35
+],
+"q": [
+"the **luminal side becomes more negative**",
+"**chloride diffuses paracellularly**",
+"**water follows by osmosis**"
+]
+},
+"phys_cp_d3_05b": {
+"s": [
+10,
+12,
+16
+],
+"p": [
+35,
+47
+],
+"q": [
+"through the **loose (leaky) paracellular junctions** to be absorbed",
+"that **prevents the negative charge (chloride) from diffusing out**",
+"**water follows by osmosis**"
+]
+},
+"phys_cp_d3_06a": {
+"s": [
+11,
+14,
+15
+],
+"p": [
+63,
+60
+],
+"q": [
+"the **basolateral NKCC1** provides the chloride",
+"**VIP activates cAMP**",
+"**Any stimulus that activates cAMP will stimulate CFTR to increase chloride secretion**"
+]
+},
+"phys_cp_d3_06b": {
+"s": [
+11,
+15
+],
+"p": [
+39,
+41
+],
+"q": [
+"When chloride enters the lumen, the lumen becomes more negative",
+"which provides the driving force for **sodium to follow paracellularly**",
+"These bacteria produce an **enterotoxin that activates cAMP**"
+]
+},
+"phys_cp_d3_07a": {
+"s": [
+12,
+16
+],
+"p": [
+47,
+48
+],
+"q": [
+"Because all these cations are absorbed, the **luminal side becomes much more negative, about 30 mV**",
+"the very negative membrane potential provides the **driving force through apical potassium channels**"
+]
+},
+"phys_cp_d3_07b": {
+"s": [
+12,
+16,
+10
+],
+"p": [
+47,
+65
+],
+"q": [
+"However, the **paracellular junction in the colon is very tight**",
+"**tight paracellular junctions that restrict paracellular negative-charge (chloride) flux**",
+"In the small intestine the difference is only about 5 mV"
+]
+},
+"phys_cp_d3_08a": {
+"s": [
+13
+],
+"p": [
+55,
+56
+],
+"q": [
+"The transporter is the **sodium monocarboxylate transporter 1 (SMCT1)**",
+"in patients with a problem or deficiency of this transporter, there is a **higher frequency of colon cancer**"
+]
+},
+"phys_cp_d3_08b": {
+"s": [
+13
+],
+"p": [
+56
+],
+"q": [
+"But this is a **correlation, an association, not cause and result**",
+"short-chain fatty acids have an **inhibitory effect on epithelial cell mutation**"
+]
+},
+"phys_cp_d3_09a": {
+"s": [
+4,
+14
+],
+"p": [
+7,
+59
+],
+"q": [
+"**Water absorption happens mostly in the ascending colon**",
+"The **transit time is too short**, so there is **less time for absorption**",
+"Another is **anxiety or emotional upset**"
+]
+},
+"phys_cp_d3_09b": {
+"s": [
+14,
+16
+],
+"p": [
+59,
+68
+],
+"q": [
+"The **transit time is too short**, so there is **less time for absorption**",
+"**intestinal hypermotility**, which shortens transit time"
+]
+},
+"phys_cpq_01": {
+"s": [
+4,
+3
+],
+"p": [
+3
+],
+"q": [
+"Most mass movements happen in the **descending colon**"
+]
+},
+"phys_cpq_02": {
+"s": [
+6,
+5,
+7
+],
+"p": [
+22,
+18
+],
+"q": [
+"**basal (resting) tone is involuntarily controlled by the ENS**",
+"whether the EAS undergoes voluntary relaxation or voluntary contraction depends on the message from the control center"
+]
+},
+"phys_cpq_03": {
+"s": [
+12,
+10
+],
+"p": [
+44
+],
+"q": [
+"the colon contains **sodium channels, ENaC**"
+]
+},
+"phys_cpq_04": {
+"s": [
+11,
+15
+],
+"p": [
+41
+],
+"q": [
+"These bacteria produce an **enterotoxin that activates cAMP**"
+]
+},
+"phys_cpq_05": {
+"s": [
+12,
+16
+],
+"p": [
+51,
+50
+],
+"q": [
+"so it is associated with **metabolic alkalosis**",
+"due to **reduced chloride absorption**, because DRA does not work"
+]
+}
+}

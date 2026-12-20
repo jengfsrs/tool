@@ -1,0 +1,1849 @@
+{
+ "hist_urlab_d1_01": {
+  "s": [
+   18,
+   1
+  ],
+  "p": [
+   9,
+   17
+  ],
+  "q": [
+   "Spherical renal corpuscles are scattered among the tubules."
+  ]
+ },
+ "hist_urlab_d1_02": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   9,
+   10
+  ],
+  "q": [
+   "No renal corpuscles are present in this area."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     7,
+     5,
+     9
+    ],
+    "p": [
+     16,
+     23
+    ],
+    "q": [
+     "So, a simple rule: **if you see renal corpuscles, you know you're in the cortex; if you don't, you know you're in the medulla.**"
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_03": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "these can be distinguished by diameter, cell height, and the brush border"
+  ]
+ },
+ "hist_urlab_d1_04": {
+  "s": [
+   19,
+   2,
+   7
+  ],
+  "p": [
+   12,
+   26
+  ],
+  "q": [
+   "Discuss morphological features of the proximal convoluted (PC) tubules."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     39,
+     38,
+     14
+    ],
+    "p": [
+     76,
+     42
+    ],
+    "q": [
+     "**basal nuclei, brush border**) to the **descending thin limb, a squamous cell**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_05": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "the cell boundaries are distinct (unlike proximal and distal tubules) and the lumens are large"
+  ]
+ },
+ "hist_urlab_d1_06": {
+  "s": [
+   19,
+   2,
+   7
+  ],
+  "p": [
+   11,
+   12,
+   26
+  ],
+  "q": [
+   "Point out the parietal and visceral layers of Bowman's capsule."
+  ]
+ },
+ "hist_urlab_d1_07": {
+  "s": [
+   2,
+   6
+  ],
+  "p": [
+   11,
+   26
+  ],
+  "q": [
+   "spherical tuft of capillaries form the glomerulus"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     16,
+     11
+    ],
+    "p": [
+     28
+    ],
+    "q": [
+     "Sometimes they call the renal corpuscle the glomerulus."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_08": {
+  "s": [
+   4,
+   19
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "a) parietal layer of Bowman's capsule"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     16,
+     17
+    ],
+    "p": [
+     47,
+     50
+    ],
+    "q": [
+     "Here's the wall of Bowman's capsule, its epithelial layer, called the **parietal (wall) layer**, and it's just a **simple squamous epithelium**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_09": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "Attempt to find examples of vascular and urinary poles of the renal corpuscles in your slide."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     15,
+     60,
+     58
+    ],
+    "p": [
+     46,
+     93
+    ],
+    "q": [
+     "The renal corpuscle is **where the vascular part, the glomerular capillary, meets the nephron tube**, and it's **where filtration begins**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_10": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "vascular and urinary poles"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     16,
+     9,
+     47
+    ],
+    "p": [
+     48,
+     82
+    ],
+    "q": [
+     "As the filtrate leaves Bowman's capsule, the **proximal convoluted tubule** begins, and that's where we start absorbing what we want back into the blood, because that's where the peritubular capillaries surround it."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_11": {
+  "s": [
+   19,
+   2,
+   7
+  ],
+  "p": [
+   12,
+   26
+  ],
+  "q": [
+   "The cells of the macula densa are particularly tall and their nuclei crowded together."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     63,
+     65
+    ],
+    "p": [
+     96
+    ],
+    "q": [
+     "They're called macula densa because they're **columnar and their nuclei are closer together**, so in an **H&E stain they look like a dense spot**; you'll see that in slides."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_12": {
+  "s": [
+   2,
+   6
+  ],
+  "p": [
+   12,
+   26
+  ],
+  "q": [
+   "The macula densa is a special region of the distal segment near the vascular pole of the renal corpuscle."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     63,
+     65
+    ],
+    "p": [
+     96
+    ],
+    "q": [
+     "Here's the distal straight tubule meeting its own renal corpuscle."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_13": {
+  "s": [
+   4,
+   6
+  ],
+  "p": [
+   23,
+   26
+  ],
+  "q": [
+   "what three components comprise the JG apparatus?"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     63,
+     66,
+     65
+    ],
+    "p": [
+     95,
+     96
+    ],
+    "q": [
+     "The **macula densa** cells are specialized cells in the **straight part of the distal tubule**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_14": {
+  "s": [
+   9,
+   8
+  ],
+  "p": [
+   27,
+   19
+  ],
+  "q": [
+   "Indicate what the following are: P, E, C."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     20,
+     21
+    ],
+    "p": [
+     52,
+     55
+    ],
+    "q": [
+     "[Editor's note: here he used a student, Sam, as a model: an outstretched arm as the glomerular capillary, fingers of two people interdigitating as podocyte foot processes."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_15": {
+  "s": [
+   9,
+   8
+  ],
+  "p": [
+   27
+  ],
+  "q": [
+   "Define the type of electron micrograph."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     20,
+     21,
+     19
+    ],
+    "p": [
+     55,
+     56
+    ],
+    "q": [
+     "The plasma can only get out through the holes, through the basement membrane, between the pedicels, into the urinary space."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_16": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   12,
+   29
+  ],
+  "q": [
+   "describe the features that allow for the identification of thick limbs, thin limbs, and collecting ducts"
+  ]
+ },
+ "hist_urlab_d1_17": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   12,
+   20
+  ],
+  "q": [
+   "In the medulla there are several types of thin-walled tubules"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     14,
+     28,
+     39
+    ],
+    "p": [
+     43,
+     76
+    ],
+    "q": [
+     "In the **outer stripe** there are **no thin loops of Henle**, just the **proximal straight tubule, the distal straight tubule and the collecting ducts**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_18": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   28
+  ],
+  "q": [
+   "Describe the features that allow for the identification of the ascending thick limb, descending thin limb, and collecting tubule."
+  ]
+ },
+ "hist_urlab_d1_19": {
+  "s": [
+   11,
+   10,
+   4
+  ],
+  "p": [
+   28,
+   20
+  ],
+  "q": [
+   "d) thick ascending limb of Henle's loop"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     36,
+     40
+    ],
+    "p": [
+     73
+    ],
+    "q": [
+     "\"Thin\" means it's **not a cuboidal epithelium; it's a squamous epithelium**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_20": {
+  "s": [
+   13,
+   12,
+   2
+  ],
+  "p": [
+   29,
+   10
+  ],
+  "q": [
+   "The medulla contains parallel tubules, which give this area a striated appearance."
+  ]
+ },
+ "hist_urlab_d1_21": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "The tip of the pyramid (papilla) projects into a calyx."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     6,
+     5,
+     7
+    ],
+    "p": [
+     13,
+     17
+    ],
+    "q": [
+     "So you can see the lobe, or pyramid, with the medulla below the arcuate vessels and the cortex above them."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_22": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   13,
+   24
+  ],
+  "q": [
+   "What type of epithelium lines the calyces?"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     70,
+     56
+    ],
+    "p": [
+     102
+    ],
+    "q": [
+     "The epithelium lining the tube (**calyx, ureter, bladder**) is a **transitional epithelium**, now given the name **urothelium**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_23": {
+  "s": [
+   2,
+   5
+  ],
+  "p": [
+   14,
+   24
+  ],
+  "q": [
+   "fills a space called the renal sinus"
+  ]
+ },
+ "hist_urlab_d1_24": {
+  "s": [
+   21,
+   3
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "inner longitudinal, middle circular, outer longitudinal"
+  ]
+ },
+ "hist_urlab_d1_25": {
+  "s": [
+   15,
+   14,
+   3
+  ],
+  "p": [
+   15,
+   30
+  ],
+  "q": [
+   "The star-shaped lumen and the lining transitional epithelium are distinctive features of the ureter."
+  ]
+ },
+ "hist_urlab_d1_26": {
+  "s": [
+   3,
+   21
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "inner longitudinal, middle circular, outer longitudinal"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     70,
+     71
+    ],
+    "p": [
+     104
+    ],
+    "q": [
+     "Under it is a **dense irregular connective tissue**, and outside that are **bundles of smooth muscle**: longitudinal, circular, and occasionally an outer longitudinal layer."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_27": {
+  "s": [
+   21,
+   3
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Examine the epithelium."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Urinary System chapter)"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     75,
+     74
+    ],
+    "p": [
+     107
+    ],
+    "q": [
+     "And **the umbrella cells lining all of this are impermeable to any components of the urine**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_28": {
+  "s": [
+   17,
+   16,
+   3
+  ],
+  "p": [
+   16,
+   31
+  ],
+  "q": [
+   "Notice the richness of cells in the lamina propria (loose connective tissue)"
+  ]
+ },
+ "hist_urlab_d1_29": {
+  "s": [
+   3
+  ],
+  "p": [
+   16
+  ],
+  "q": [
+   "the superior surface of the human bladder is covered by a serosa whereas the inferior and posterior sides are lined by adventitia"
+  ]
+ },
+ "hist_urlab_d1_30": {
+  "s": [
+   5
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "1 lobe, 2 renal columns, 3 medullary rays, 4 major calyces, 5 minor calyces, 6 renal cortex"
+  ]
+ },
+ "hist_urlab_d1_31": {
+  "s": [
+   1
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "The human kidney is multilobar."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     5,
+     6
+    ],
+    "p": [
+     10
+    ],
+    "q": [
+     "This triangle would be a pyramid in three dimensions, and that's what we call the **lobe of the kidney**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d1_32": {
+  "s": [
+   2
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "The paucity of connective tissue within this organ is a unique feature."
+  ]
+ },
+ "hist_urlab_d2_01a": {
+  "s": [
+   2,
+   6,
+   19
+  ],
+  "p": [
+   12,
+   26,
+   3
+  ],
+  "q": [
+   "Explain how the morphology seen here will differ from that of the distal convoluted tubules"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     41,
+     43,
+     28
+    ],
+    "p": [
+     80,
+     66
+    ],
+    "q": [
+     "Here's a distal tubule: **no brush border, apical nuclei**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_01b": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   12,
+   3
+  ],
+  "q": [
+   "these can be distinguished by diameter, cell height, and the brush border"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     28,
+     14,
+     29
+    ],
+    "p": [
+     66,
+     72
+    ],
+    "q": [
+     "So **the brush border is the dead giveaway** that you're looking at a proximal tubule."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_02": {
+  "s": [
+   9,
+   4
+  ],
+  "p": [
+   19,
+   1,
+   27
+  ],
+  "q": [
+   "List the structural components of the filtration barrier"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     25,
+     24
+    ],
+    "p": [
+     61,
+     57
+    ],
+    "q": [
+     "It's **very thick, 300 to 400 nanometers**, mostly **type IV collagen**, and it also contains **negatively charged proteoglycans**, synthesized by the epithelial and endothelial cells."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_03a": {
+  "s": [
+   9,
+   8
+  ],
+  "p": [
+   27,
+   1
+  ],
+  "q": [
+   "Describe its composition."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     25,
+     24
+    ],
+    "p": [
+     61
+    ],
+    "q": [
+     "It's **very thick, 300 to 400 nanometers**, mostly **type IV collagen**, and it also contains **negatively charged proteoglycans**, synthesized by the epithelial and endothelial cells."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_03b": {
+  "s": [
+   4
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "describe the ultrafiltrate found in the urinary space"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     25,
+     28
+    ],
+    "p": [
+     62
+    ],
+    "q": [
+     "Only a small fraction of albumin leaks through the filtration barrier, and that gets **picked up in the proximal convoluted tubule, digested into amino acids**, and the amino acids are used again to make proteins."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_04": {
+  "s": [
+   4,
+   6
+  ],
+  "p": [
+   23,
+   2,
+   26
+  ],
+  "q": [
+   "Explain the structure and possible function of each of the components of the juxtaglomerular apparatus"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     63,
+     66
+    ],
+    "p": [
+     95
+    ],
+    "q": [
+     "The **juxtaglomerular (JG) cells are actually smooth muscle cells**, primarily of the **afferent arteriole**, and they store **granules containing an enzyme called renin**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_05a": {
+  "s": [
+   4
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "b) most protein absorption"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     25,
+     28,
+     43
+    ],
+    "p": [
+     62,
+     68
+    ],
+    "q": [
+     "Only a small fraction of albumin leaks through the filtration barrier, and that gets **picked up in the proximal convoluted tubule, digested into amino acids**, and the amino acids are used again to make proteins."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_05b": {
+  "s": [
+   4
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "c) cells responsive to aldosterone"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     51,
+     54,
+     47
+    ],
+    "p": [
+     87,
+     82
+    ],
+    "q": [
+     "Here's one of the collecting ducts: cuboidal, not a lot of mitochondria."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_06": {
+  "s": [
+   4
+  ],
+  "p": [
+   22,
+   6
+  ],
+  "q": [
+   "Indicate how the following capillary beds are involved in kidney function"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     60,
+     58
+    ],
+    "p": [
+     93
+    ],
+    "q": [
+     "Then the **afferent arteriole** comes off into a **glomerular capillary** and leaves as the **efferent arteriole** into the **peritubular capillary network**, or, if the nephron is **juxtamedullary**, it goes down as the straight **vasa recta**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_07a": {
+  "s": [
+   13,
+   12,
+   2
+  ],
+  "p": [
+   29,
+   12
+  ],
+  "q": [
+   "describe the features that allow for the identification of thick limbs, thin limbs, and collecting ducts"
+  ]
+ },
+ "hist_urlab_d2_07b": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   28,
+   10
+  ],
+  "q": [
+   "Is this section from the cortex or medulla of the kidney? Explain."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     7,
+     5,
+     39
+    ],
+    "p": [
+     16,
+     76
+    ],
+    "q": [
+     "Between the medullary rays is something **found only in the cortex and not in the medulla**: the little structures labeled RC, the **renal corpuscles**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_08": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   9,
+   10
+  ],
+  "q": [
+   "Can you distinguish between the outer and inner zone of the medulla?"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     9,
+     38
+    ],
+    "p": [
+     41
+    ],
+    "q": [
+     "These zones stain a little differently and are called the **outer stripe** and the **inner stripe**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_09": {
+  "s": [
+   18,
+   4
+  ],
+  "p": [
+   17
+  ],
+  "q": [
+   "b) medullary ray"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Urinary System chapter)"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     9,
+     10,
+     7
+    ],
+    "p": [
+     23,
+     15
+    ],
+    "q": [
+     "So the proximal and distal tubules each have a **convoluted part and a straight part**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_10": {
+  "s": [
+   4,
+   5
+  ],
+  "p": [
+   17,
+   25
+  ],
+  "q": [
+   "a) lobe and lobule"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Urinary System chapter)"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     5,
+     6,
+     60
+    ],
+    "p": [
+     10,
+     93
+    ],
+    "q": [
+     "This triangle would be a pyramid in three dimensions, and that's what we call the **lobe of the kidney**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_11": {
+  "s": [
+   5,
+   4
+  ],
+  "p": [
+   17,
+   25
+  ],
+  "q": [
+   "c) renal column"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Urinary System chapter)"
+  ]
+ },
+ "hist_urlab_d2_12": {
+  "s": [
+   4
+  ],
+  "p": [
+   18
+  ],
+  "q": [
+   "explain the difference between cortical and juxtamedullary corpuscles"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     14,
+     13
+    ],
+    "p": [
+     40
+    ],
+    "q": [
+     "Nephrons sitting **close to the border between the cortex and the medulla** tend to have **very long thin loops of Henle**, and they're the ones involved in **setting up the osmotic gradient**: the **juxtamedullary nephrons**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_13": {
+  "s": [
+   5,
+   2,
+   20
+  ],
+  "p": [
+   24,
+   13
+  ],
+  "q": [
+   "Describe these components found in the renal sinus"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Urinary System chapter)"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     70,
+     56
+    ],
+    "p": [
+     102
+    ],
+    "q": [
+     "The epithelium lining the tube (**calyx, ureter, bladder**) is a **transitional epithelium**, now given the name **urothelium**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_14": {
+  "s": [
+   3,
+   14,
+   21
+  ],
+  "p": [
+   15,
+   30
+  ],
+  "q": [
+   "Explain features of the ureter."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     70,
+     71
+    ],
+    "p": [
+     104
+    ],
+    "q": [
+     "Under it is a **dense irregular connective tissue**, and outside that are **bundles of smooth muscle**: longitudinal, circular, and occasionally an outer longitudinal layer."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_15": {
+  "s": [
+   17,
+   16,
+   3
+  ],
+  "p": [
+   16,
+   31
+  ],
+  "q": [
+   "Indicate regions of smooth muscle and dense irregular connective tissue."
+  ]
+ },
+ "hist_urlab_d2_16": {
+  "s": [
+   21,
+   16
+  ],
+  "p": [
+   31,
+   24
+  ],
+  "q": [
+   "What type of epithelium is observed?"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     74,
+     75
+    ],
+    "p": [
+     106,
+     107
+    ],
+    "q": [
+     "It's a **stratified epithelium**, but organized a little differently: the nuclei of the surface cells are arranged differently, and **they don't look really squamous**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_17": {
+  "s": [
+   4,
+   11
+  ],
+  "p": [
+   20,
+   4,
+   28
+  ],
+  "q": [
+   "Give the cytological features of the cell types"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     41,
+     12
+    ],
+    "p": [
+     79
+    ],
+    "q": [
+     "The rest is the same: **basally located mitochondria, many of them, and a highly infolded basolateral plasma membrane**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d2_18": {
+  "s": [
+   1
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "Discuss endocrine and exocrine functions of the kidney."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     4
+    ],
+    "p": [
+     7
+    ],
+    "q": [
+     "It produces **prostaglandins**, and it handles the metabolism of **vitamin D3**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_01a": {
+  "s": [
+   18,
+   1
+  ],
+  "p": [
+   9,
+   10
+  ],
+  "q": [
+   "Spherical renal corpuscles are scattered among the tubules."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     5,
+     6
+    ],
+    "p": [
+     11
+    ],
+    "q": [
+     "The inner region is the **medulla**, which has an **outer medulla** and an **inner medulla**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_01b": {
+  "s": [
+   18,
+   2
+  ],
+  "p": [
+   10,
+   17
+  ],
+  "q": [
+   "b) medullary ray"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     7,
+     5,
+     58
+    ],
+    "p": [
+     16,
+     15
+    ],
+    "q": [
+     "Between the medullary rays is something **found only in the cortex and not in the medulla**: the little structures labeled RC, the **renal corpuscles**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_02a": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "the cell boundaries are distinct (unlike proximal and distal tubules) and the lumens are large"
+  ]
+ },
+ "hist_urlab_d3_02b": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   12,
+   21
+  ],
+  "q": [
+   "b) most protein absorption"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     25,
+     28,
+     12
+    ],
+    "p": [
+     62,
+     33
+    ],
+    "q": [
+     "Only a small fraction of albumin leaks through the filtration barrier, and that gets **picked up in the proximal convoluted tubule, digested into amino acids**, and the amino acids are used again to make proteins."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_03a": {
+  "s": [
+   9,
+   8
+  ],
+  "p": [
+   19,
+   1
+  ],
+  "q": [
+   "Describe the molecular components of the glomerular filtration barrier."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     25,
+     28,
+     20
+    ],
+    "p": [
+     62,
+     52
+    ],
+    "q": [
+     "Only a small fraction of albumin leaks through the filtration barrier, and that gets **picked up in the proximal convoluted tubule, digested into amino acids**, and the amino acids are used again to make proteins."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_03b": {
+  "s": [
+   9,
+   8
+  ],
+  "p": [
+   27,
+   19
+  ],
+  "q": [
+   "Describe its composition."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     25,
+     24
+    ],
+    "p": [
+     63
+    ],
+    "q": [
+     "More common are **mutations in type IV collagen**, leading to diseases called **Alport syndrome** and **Goodpasture syndrome**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_04a": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   23,
+   2
+  ],
+  "q": [
+   "b) macula densa"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     66,
+     63
+    ],
+    "p": [
+     97
+    ],
+    "q": [
+     "Aldosterone then acts as a hormone to **increase the activity of the sodium-potassium ATPase pump in the collecting ducts, to recapture sodium in the cortex**, so we raise the sodium in our blood."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_04b": {
+  "s": [
+   19,
+   2
+  ],
+  "p": [
+   12,
+   23
+  ],
+  "q": [
+   "The macula densa is a special region of the distal segment near the vascular pole of the renal corpuscle."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     63,
+     66
+    ],
+    "p": [
+     95
+    ],
+    "q": [
+     "The **macula densa** cells are specialized cells in the **straight part of the distal tubule**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_05a": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   20,
+   12
+  ],
+  "q": [
+   "c) thin ascending limb of Henle's loop"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     39,
+     38
+    ],
+    "p": [
+     76
+    ],
+    "q": [
+     "**basal nuclei, brush border**) to the **descending thin limb, a squamous cell**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_05b": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   21,
+   4
+  ],
+  "q": [
+   "Describe the ultrastructure of cells located in different portions of the nephron and in the collecting tubules and ducts."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     40,
+     12,
+     55
+    ],
+    "p": [
+     75,
+     89
+    ],
+    "q": [
+     "Water leaves and equilibrates going down into the hyperosmotic medulla, but on the way back up you're **taking more salt out than water**, and that's how you **create the hyperosmotic gradient**: the **asymmetry in the distribution of those aquaporins**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_06a": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   28,
+   10
+  ],
+  "q": [
+   "Is this section from the cortex or medulla of the kidney? Explain."
+  ]
+ },
+ "hist_urlab_d3_06b": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   20,
+   28
+  ],
+  "q": [
+   "d) thick ascending limb of Henle's loop"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     41,
+     62,
+     12
+    ],
+    "p": [
+     99,
+     79
+    ],
+    "q": [
+     "But in the **ascending thin limb and up through the thick distal straight tubule there are no aquaporins**, so ions can equilibrate or be pumped out but **water can't leave**, and this **sets up and maintains the hyperosmotic gradient**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_07a": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "The tip of the pyramid (papilla) projects into a calyx."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     70,
+     56,
+     71
+    ],
+    "p": [
+     102,
+     104
+    ],
+    "q": [
+     "The epithelium lining the tube (**calyx, ureter, bladder**) is a **transitional epithelium**, now given the name **urothelium**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_07b": {
+  "s": [
+   20,
+   2
+  ],
+  "p": [
+   10,
+   14
+  ],
+  "q": [
+   "Note the location of the large blood vessels."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     6,
+     5,
+     60
+    ],
+    "p": [
+     13,
+     30
+    ],
+    "q": [
+     "That branches into the **arcuate artery**, with arcuate veins tracking along, and the arcuate vessels run **at the border between the cortex and the medulla**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_08a": {
+  "s": [
+   15,
+   14,
+   3
+  ],
+  "p": [
+   15,
+   30
+  ],
+  "q": [
+   "The star-shaped lumen and the lining transitional epithelium are distinctive features of the ureter."
+  ]
+ },
+ "hist_urlab_d3_08b": {
+  "s": [
+   15,
+   3
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Examine the epithelium."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     70,
+     71
+    ],
+    "p": [
+     104
+    ],
+    "q": [
+     "At higher magnification you see the transitional epithelium, the dense irregular connective tissue, and the smooth muscle **bundles, not sheets**, which contract a little differently."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_09a": {
+  "s": [
+   17,
+   16
+  ],
+  "p": [
+   31,
+   16
+  ],
+  "q": [
+   "What type of epithelium is observed?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Urinary System chapter)"
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     70,
+     56,
+     75
+    ],
+    "p": [
+     102,
+     107
+    ],
+    "q": [
+     "The epithelium lining the tube (**calyx, ureter, bladder**) is a **transitional epithelium**, now given the name **urothelium**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_09b": {
+  "s": [
+   3
+  ],
+  "p": [
+   16
+  ],
+  "q": [
+   "the superior surface of the human bladder is covered by a serosa whereas the inferior and posterior sides are lined by adventitia"
+  ]
+ },
+ "hist_urlab_d3_10a": {
+  "s": [
+   13,
+   12,
+   2
+  ],
+  "p": [
+   29,
+   10,
+   12
+  ],
+  "q": [
+   "Is this section from the cortex or medulla of the kidney? Explain."
+  ],
+  "x": [
+   {
+    "k": "urinary-system",
+    "n": "Urinary System",
+    "s": [
+     14,
+     41,
+     9
+    ],
+    "p": [
+     42,
+     78
+    ],
+    "q": [
+     "In the **inner stripe** we see the **distal straight tubule, the descending thin limb and collecting ducts, but not the proximal straight tubule**."
+    ]
+   }
+  ]
+ },
+ "hist_urlab_d3_10b": {
+  "s": [
+   13,
+   2
+  ],
+  "p": [
+   12,
+   29
+  ],
+  "q": [
+   "the cell boundaries are distinct (unlike proximal and distal tubules)"
+  ]
+ }
+}

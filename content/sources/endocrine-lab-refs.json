@@ -1,0 +1,767 @@
+{
+ "hist_en_lab1_01": {
+  "s": [
+   2
+  ],
+  "p": [
+   0,
+   2
+  ],
+  "q": [
+   "The final diagram shows the posterior pituitary formed from the infundibulum and the anterior pituitary formed from Rathke's pouch"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_02": {
+  "s": [
+   2
+  ],
+  "p": [
+   0,
+   2,
+   38
+  ],
+  "q": [
+   "Pars distalis: cells are arranged in clumps and cords in the anterior lobe."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_03": {
+  "s": [
+   2
+  ],
+  "p": [
+   0,
+   39
+  ],
+  "q": [
+   "Pars tuberalis: this portion surrounds the infundibulum, the stalk-like extension continuous with the pars nervosa."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_04": {
+  "s": [
+   1,
+   2
+  ],
+  "p": [
+   0,
+   39
+  ],
+  "q": [
+   "The cell cords consist predominantly of basophils. A vestigial cleft (lumen of Rathke's pouch) may be present."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_05": {
+  "s": [
+   1
+  ],
+  "p": [
+   1
+  ],
+  "q": [
+   "the anterior pituitary has a vascular link to the hypothalamus and the posterior pituitary has a neuronal link to the hypothalamus."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_06": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   4,
+   7
+  ],
+  "q": [
+   "Explain why cells are commonly referred to acidophils and basophils."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_07": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   7,
+   38
+  ],
+  "q": [
+   "The cells of this portion either take up stain (chromophils) or they do not (chromophobes)."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_08": {
+  "s": [
+   3
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "Name the specific categories of cells belonging to acidophils and basophils."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_09": {
+  "s": [
+   3
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "Can you distinguish individual cell types (for example, thyrotropes from corticotropes) using H&E?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_10": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   9,
+   15,
+   40
+  ],
+  "q": [
+   "the fibers are axons which come from nerve cells in the hypothalamus."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_11": {
+  "s": [
+   5
+  ],
+  "p": [
+   10,
+   40
+  ],
+  "q": [
+   "Is the pars nervosa a true endocrine gland or is it a region where hormones are stored?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_12": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   13,
+   40
+  ],
+  "q": [
+   "The nuclei in the posterior lobe all belong to pituicytes (glial cells) or blood vessels"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_13": {
+  "s": [
+   7,
+   8
+  ],
+  "p": [
+   18,
+   23
+  ],
+  "q": [
+   "What is the eosinophilic stained center of each follicle. What is the major protein found in this region?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_14": {
+  "s": [
+   7,
+   8
+  ],
+  "p": [
+   17,
+   23,
+   41
+  ],
+  "q": [
+   "Describe the features of thyroid follicles."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   21
+  ],
+  "q": [
+   "What hormone is released by follicular cells?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_16": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   24,
+   42
+  ],
+  "q": [
+   "The chief cells are numerous and small."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_17": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   26,
+   42
+  ],
+  "q": [
+   "Their nuclei are darkly stained and closely packed."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_18": {
+  "s": [
+   9
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "Is release of this hormone under the control of the hypothalamus-pituitary axis?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_19": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   27,
+   28
+  ],
+  "q": [
+   "delineate the three regions of the cortex (zona glomerulosa, fasciculata, and reticularis)."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_20": {
+  "s": [
+   11
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "Explain which class of hormones (glucocorticoids, minerocorticoids, androgens) are released in each region."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_21": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   30,
+   31
+  ],
+  "q": [
+   "Why do these cells have a foamy appearance?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_22": {
+  "s": [
+   11
+  ],
+  "p": [
+   43
+  ],
+  "q": [
+   "In the medulla there is only one type of cell, the chromaffin cell. Chromaffin cells are referred to as modified neurons."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_23": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   32,
+   37
+  ],
+  "q": [
+   "Panel B, immunohistochemistry using an antibody against the hormone secreted by beta cells."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_24": {
+  "s": [
+   13,
+   15
+  ],
+  "p": [
+   33,
+   34,
+   44
+  ],
+  "q": [
+   "the B (insulin) cells tend to be located centrally in the islet while other cells, A (glucagon), D (somatostatin) lie in the periphery."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab1_25": {
+  "s": [
+   13
+  ],
+  "p": [
+   35,
+   44
+  ],
+  "q": [
+   "D (somatostatin)"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_01": {
+  "s": [
+   2
+  ],
+  "p": [
+   2
+  ],
+  "q": [
+   "The final diagram shows the posterior pituitary formed from the infundibulum"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_02": {
+  "s": [
+   2
+  ],
+  "p": [
+   0,
+   39,
+   40
+  ],
+  "q": [
+   "a loose fibrous (rather than cellular) appearance is characteristic of the posterior lobe."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_03": {
+  "s": [
+   1
+  ],
+  "p": [
+   0,
+   39
+  ],
+  "q": [
+   "Pars tuberalis: this portion surrounds the infundibulum"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_04": {
+  "s": [
+   1
+  ],
+  "p": [
+   1,
+   40
+  ],
+  "q": [
+   "the posterior pituitary has a neuronal link to the hypothalamus."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_05": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   4,
+   7
+  ],
+  "q": [
+   "Explain why cells are commonly referred to acidophils and basophils."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_06": {
+  "s": [
+   5
+  ],
+  "p": [
+   38
+  ],
+  "q": [
+   "the uneven staining appearance of the pars distalis is attributed to the varying concentrations of the different cell types throughout this region."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_07": {
+  "s": [
+   3
+  ],
+  "p": [
+   6
+  ],
+  "q": [
+   "What do each cell release and what factor is controlling their release?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_08": {
+  "s": [
+   3
+  ],
+  "p": [
+   1,
+   6
+  ],
+  "q": [
+   "What do each cell release and what factor is controlling their release?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_09": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   9,
+   15,
+   40
+  ],
+  "q": [
+   "a loose fibrous (rather than cellular) appearance is characteristic of the posterior lobe."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_10": {
+  "s": [
+   5
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "Which hormones are located in the pars nervosa, where are they produced, and give examples of target organs/tissue."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_11": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   14,
+   40
+  ],
+  "q": [
+   "Herring bodies are stores of neurosecretory material."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_12": {
+  "s": [
+   7,
+   8
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "Using the inset image, point to the apical and basal sides of the follicular cells."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_13": {
+  "s": [
+   7,
+   8
+  ],
+  "p": [
+   20,
+   23
+  ],
+  "q": [
+   "Some of the small vacuoles adjacent to the apical surface of cells are visualized, explain what they represent."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_14": {
+  "s": [
+   7
+  ],
+  "p": [
+   22,
+   41
+  ],
+  "q": [
+   "Are C-cells (parafollicular cells) numerous? What hormone is released from C-cells?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   16,
+   41
+  ],
+  "q": [
+   "Is the height of follicular cells the same in all follicles?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_16": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   24,
+   26,
+   42
+  ],
+  "q": [
+   "Oxyphil cells, are less numerous, occur in aggregations, are eosinophilic and distinctive to the parathyroid gland."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_17": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   24,
+   26,
+   42
+  ],
+  "q": [
+   "Notice the several fat cells within the glandular parenchyma."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_18": {
+  "s": [
+   9
+  ],
+  "p": [
+   42
+  ],
+  "q": [
+   "The cytoplasm is scanty and pale, since it contains a lot of glycogen"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_19": {
+  "s": [
+   9
+  ],
+  "p": [
+   25
+  ],
+  "q": [
+   "What is a major target of the hormone?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_20": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   27,
+   31
+  ],
+  "q": [
+   "Image 8 shows the positioning of the cortex relative to the medulla."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_21": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "What structures would you expect to find in an electron micrographic image of cells in this section of the adrenal gland?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_22": {
+  "s": [
+   11
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "Explain which class of hormones (glucocorticoids, minerocorticoids, androgens) are released in each region."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_23": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   37,
+   44
+  ],
+  "q": [
+   "the major cell types of the islets of Langerhans can be demonstrated by specific staining procedures and are not readily evident with H&E."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_24": {
+  "s": [
+   13,
+   15
+  ],
+  "p": [
+   33,
+   44
+  ],
+  "q": [
+   "A (glucagon), D (somatostatin) lie in the periphery."
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ },
+ "hist_en_lab2_25": {
+  "s": [
+   13
+  ],
+  "p": [
+   36
+  ],
+  "q": [
+   "Clinically, how would you determine if the lack of production was the reason for low insulin levels?"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Endocrine Organs chapter)"
+  ]
+ }
+}

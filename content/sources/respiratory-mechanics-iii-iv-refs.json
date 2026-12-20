@@ -1,0 +1,3701 @@
+{
+ "phys_rmb1_01": {
+  "s": [
+   4,
+   17
+  ],
+  "p": [
+   5,
+   6,
+   33,
+   46
+  ],
+  "q": [
+   "**the lungs pull in, the thorax pulls out, and that tension where they join creates a negative pressure. That keeps the lungs from collapsing.** A collapsed lung is very difficult to inflate.",
+   "Second, **intrapleural pressure stays negative throughout inspiration** and is more negative at the end.",
+   "**There's no air in the chest wall; air there is a pneumothorax.** So what we draw as a negative pressure outside the lung is really a negative tension at the junction between chest wall and lungs; for practical purposes it behaves like a negative pressure, and **that negative pressure outside stretches the lungs out**.",
+   "**So there's a greater distending force at the apex**, while inside the alveoli the pressure is still atmospheric because the airways are open."
+  ]
+ },
+ "phys_rmb1_02": {
+  "s": [
+   14
+  ],
+  "p": [
+   37,
+   38
+  ],
+  "q": [
+   "That raises alveolar pressure to **+38: the +30 plus the 8 of elastic recoil** [he put it as 30 minus a minus 8].",
+   "So **pressure falls along the airway from the maximum in the alveolus to the minimum at the mouth**; halfway along you've lost about half: **38 becomes about 19**."
+  ]
+ },
+ "phys_rmb1_03": {
+  "s": [
+   5
+  ],
+  "p": [
+   14,
+   13
+  ],
+  "q": [
+   "They contract the inspiratory muscles and lower the pressure, **the machine detects that, turns on and forces air in**."
+  ]
+ },
+ "phys_rmb1_04": {
+  "s": [
+   23,
+   24,
+   25
+  ],
+  "p": [
+   56,
+   60,
+   63,
+   72
+  ],
+  "q": [
+   "**but not linearly. As you stretch the lungs more, their elastance goes up.** **Elastance is the pressure change for a given change in volume; compliance is the change in volume for a given pressure change. They're reciprocals**",
+   "**Up high, the slope flattens, so the same change in pressure causes much less change in volume, or the same volume change needs a much greater pressure change. At the top of the elastance curve that costs a huge pressure difference, and that's work.**",
+   "**In emphysema even a small change in pressure causes a big change in volume.** You might think that's good, less work.",
+   "**So in the presence of surfactant, lung compliance is increased, or elastance is decreased.** It normalizes the surface tension for the radius, so **the smaller alveolus has less surface tension and doesn't generate a higher pressure**."
+  ]
+ },
+ "phys_rmb1_05": {
+  "s": [
+   47,
+   42,
+   36
+  ],
+  "p": [
+   97,
+   92,
+   83
+  ],
+  "q": [
+   "**Here it's essentially 100%: FEV1/FVC is essentially one. These are stiff lungs; there's not a lot of air in them to begin with because you can't inflate them, but you can get it all out quickly, because the airways don't collapse.**",
+   "normal spirometry gets out about **80% in one second**; with obstruction, after one second **only about half** is out.",
+   "**Each box is one second.** In one second this subject gets out about four liters of a total of five, so **four-fifths, about 80%, in one second**."
+  ]
+ },
+ "phys_rmb1_06": {
+  "s": [
+   11
+  ],
+  "p": [
+   25,
+   26,
+   27,
+   28
+  ],
+  "q": [
+   "when you go to sleep you **lose the resting tone of the skeletal muscle** around this area and it collapses.",
+   "**Obesity**, particularly adipose tissue in the neck, can compress the area.",
+   "**Alcohol** also relaxes skeletal muscle.",
+   "swollen tissues or an infection, anything that raises the pressure outside."
+  ]
+ },
+ "phys_rmb1_07": {
+  "s": [
+   18,
+   17
+  ],
+  "p": [
+   47,
+   49
+  ],
+  "q": [
+   "**when you take a breath its volume doesn't change as much: it's already closer to the high-elastance part of the curve, so it gets less air during respiration**, even though it starts more distended.",
+   "**So there's less ventilation at the top. Ventilation is much better at the base**, which starts out more compressed because of gravity."
+  ]
+ },
+ "phys_rmb1_08": {
+  "s": [
+   20,
+   22
+  ],
+  "p": [
+   52,
+   53,
+   55
+  ],
+  "q": [
+   "Air coming in, through a puncture in the chest wall or a disrupted alveolus, **breaks the liquid layer and the tension, and the lung retracts away from the chest wall and collapses**.",
+   "**The chest wall expands at the same time.** Not only is the chest normally pulling the lungs open, the lungs are pulling the chest wall in.",
+   "**It occurs most commonly at the apex, not surprisingly, because that's where gravity is trying to pull the lung away from the chest wall, so it's under greater tension all the time.** Normally the ruptured alveolus forms **flaps that reseal**.",
+   "**Risk is higher in males than females**, and in people with an **elongated chest: tall, with a relatively narrow chest wall**."
+  ]
+ },
+ "phys_rmb1_09": {
+  "s": [
+   26
+  ],
+  "p": [
+   69
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**."
+  ]
+ },
+ "phys_rmb1_10": {
+  "s": [
+   34,
+   36
+  ],
+  "p": [
+   80,
+   83
+  ],
+  "q": [
+   "**So what we really look at is the ratio, FEV1/FVC**: how much air you get out in one second relative to the total.",
+   "**Each box is one second.** In one second this subject gets out about four liters of a total of five, so **four-fifths, about 80%, in one second**."
+  ]
+ },
+ "phys_rmb1_11": {
+  "s": [
+   14
+  ],
+  "p": [
+   34,
+   2,
+   3,
+   6
+  ],
+  "q": [
+   "**No gradient, no flow, static.** Pleural pressure is about **−5**.",
+   "**That reduction in pressure from volume expansion is the driving force that brings air in.**",
+   "That raises the pressure in the lungs, creates a reverse gradient, and air flows out.",
+   "Because air has rushed in and **the volume of air in the lungs has increased**, which brings the pressure back up."
+  ]
+ },
+ "phys_rmb1_12": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   21,
+   22,
+   23,
+   29
+  ],
+  "q": [
+   "**it goes below the starting point and then above it, exactly like normal breathing. We just start at a higher pressure.** This is **continuous positive airway pressure, CPAP**.",
+   "**the airways are distended and airway resistance is lowered**.",
+   "With CPAP therapy one wears a mask over the nose and mouth; **the pressure in the mask is always higher than atmospheric**, and the subject breathes in.",
+   "**You implant a stimulator whose electrodes go to the nerves supplying that area. When it turns on, it contracts the muscles around the airway, which reverses the effect on the airway.**"
+  ]
+ },
+ "phys_rmb1_13": {
+  "s": [
+   14
+  ],
+  "p": [
+   39,
+   38
+  ],
+  "q": [
+   "**30 outside and only 19 inside: a compressive force that would occlude the airway**.",
+   "**Any time you have flow through a resistance, pressure falls along it.** With five resistors in series, the pressure at any point along them is lower than at the beginning."
+  ]
+ },
+ "phys_rmb1_14": {
+  "s": [
+   46,
+   48,
+   47
+  ],
+  "p": [
+   98,
+   97,
+   96,
+   90
+  ],
+  "q": [
+   "**The lung volumes are all decreased in restrictive disease. That's one of the distinctions.**",
+   "**Here it's essentially 100%: FEV1/FVC is essentially one. These are stiff lungs; there's not a lot of air in them to begin with because you can't inflate them, but you can get it all out quickly, because the airways don't collapse.**",
+   "**Restrictive disease is characterized by an increase in elasticity: decreased compliance, stiffer lungs.** **Essentially all the volumes are less.** The maximum volume is less, because the lungs are hard to inflate.",
+   "**Not only are the lungs stiff, so are the airways, so they don't collapse as much and a higher flow rate is maintained longer.** But the volumes are all low."
+  ]
+ },
+ "phys_rmb1_15": {
+  "s": [
+   25,
+   32,
+   30
+  ],
+  "p": [
+   64,
+   76,
+   74
+  ],
+  "q": [
+   "**With very low elastance, you have to stretch the lungs a lot to develop a force that counterbalances the chest wall. So emphysema patients are often called barrel-chested**",
+   "**in an emphysema patient with low elasticity, FRC is high.**",
+   "**The elastic properties of the lungs and the chest wall determine the FRC.**"
+  ]
+ },
+ "phys_rmb1_16": {
+  "s": [
+   35
+  ],
+  "p": [
+   82
+  ],
+  "q": [
+   "**The spirometer can only measure changes in volume.** We can tell when we're at total lung capacity but not what that value is, **so anything that contains the residual volume can't be measured by spirometry.** We look at how fast you can get the air out, what fraction in a period of time."
+  ]
+ },
+ "phys_rmb1_17": {
+  "s": [
+   19
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**Gravity affects blood flow more than it affects ventilation.** Both fall toward the apex, but blood flow falls more.",
+   "**The V/Q ratio increases going up toward the apex.** [He said the ratio \"is actually improved up here near the apex\"; the slide says it increases toward the apex.]"
+  ]
+ },
+ "phys_rmb1_18": {
+  "s": [
+   8
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "**With restricted airflow on expiration, not all the air is out at the end of the expiratory phase, so the next breath starts at an expanded volume. That's called air trapping.** It's measured clinically, and every now and then they **pause the ventilator to make sure all the air can escape**.",
+   "**If there isn't enough time between breaths, not all the air gets out. So any airway obstruction is a problem.** Normally the recoil of the chest wall pushes all the air back out."
+  ]
+ },
+ "phys_rmb1_19": {
+  "s": [
+   26,
+   27,
+   28
+  ],
+  "p": [
+   66,
+   69,
+   71,
+   70
+  ],
+  "q": [
+   "**Surface tension arises any time you have a water-air interface.** Water isn't charged, but it's **polarized**, so the molecules attract their neighbors.",
+   "**normalizes the surface tension for the radius: as the radius gets smaller, the surface tension gets smaller in the presence of surfactant**.",
+   "**If you fill the lungs with saline, it takes less force to inflate them, because there's no water-air interface and so no surface tension to overcome.** In a normal air-filled lung there's an inflation phase and a deflation phase.",
+   "This is a big problem in **premature babies**, where they literally **drip artificial surfactant into the lungs**."
+  ]
+ },
+ "phys_rmb1_20": {
+  "s": [
+   16,
+   38
+  ],
+  "p": [
+   40,
+   85
+  ],
+  "q": [
+   "**Once you reach a certain level and collapse these airways, you can't get any more flow, no matter how hard you try**, because pushing harder just collapses them again.",
+   "A reminder that **we have an effort-independent driving force, and the effort independence comes from the fact that raising intrathoracic pressure collapses the airways**."
+  ]
+ },
+ "phys_rmb1_21": {
+  "s": [
+   12
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**You implant a stimulator whose electrodes go to the nerves supplying that area. When it turns on, it contracts the muscles around the airway, which reverses the effect on the airway.**"
+  ]
+ },
+ "phys_rmb1_22": {
+  "s": [
+   34,
+   37
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**You're bigger than she is and your vital capacity is larger, which has nothing to do with lung function; the ratio normalizes for those differences in vital capacity.**"
+  ]
+ },
+ "phys_rmb1_23": {
+  "s": [
+   41,
+   45,
+   50
+  ],
+  "p": [
+   100,
+   91,
+   95
+  ],
+  "q": [
+   "**The big thing in obstructive disease is a decrease in FEV1 relative to forced vital capacity. That's the hallmark. In restrictive disease that ratio can actually be elevated.**",
+   "**Obstructive disease is characterized by an increase in airway resistance**: chronic bronchitis, asthma, emphysema all affect airway resistance.",
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**",
+   "**The big thing in obstructive disease is a decrease in FEV1 relative to forced vital capacity. That's the hallmark. In restrictive disease that ratio can actually be elevated.** **In obstructive disease you get a normal amount of air in or out; it just takes a long time. In restrictive disease you can get it all out quickly; there's just not much in it to start with.**"
+  ]
+ },
+ "phys_rmb1_24": {
+  "s": [
+   11
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "**The primary event is the critical negative pressure during inspiration.** When you inspire, the negative pressure in the lungs is transmitted all the way up the airway, so even near the top the pressure is a little negative.",
+   "**the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**"
+  ]
+ },
+ "phys_rmb1_25": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   16,
+   15
+  ],
+  "q": [
+   "**It expands the lungs, keeps them open all the time and prevents the alveoli from collapsing.** Once inspiration starts the pattern is exactly the same; we just **start from a higher resting pressure, and that keeps the lungs distended**.",
+   "**Intra-alveolar pressure is always in the positive range.** Modern machines just hold it there."
+  ]
+ },
+ "phys_rmb2_01": {
+  "s": [
+   41,
+   43
+  ],
+  "p": [
+   63,
+   100,
+   91
+  ],
+  "q": [
+   "**Emphysema is the classic low-elastance lung**, often found in smokers; something in the smoke breaks down the elastin and collagen.",
+   "**The big thing in obstructive disease is a decrease in FEV1 relative to forced vital capacity. That's the hallmark. In restrictive disease that ratio can actually be elevated.**",
+   "**Obstructive disease is characterized by an increase in airway resistance**: chronic bronchitis, asthma, emphysema all affect airway resistance.",
+   "**it changes the elastance of the airways too, so the airways collapse more easily. So emphysema really becomes an obstructive disease, a resistance problem.**"
+  ]
+ },
+ "phys_rmb2_02": {
+  "s": [
+   3,
+   4
+  ],
+  "p": [
+   18,
+   9
+  ],
+  "q": [
+   "On the ventilator, **intrapleural pressure goes positive because we're pushing air into the lungs and pushing the chest wall out**.",
+   "In the slide example intrapleural pressure only rises from negative to zero, but **with a higher tidal volume it could go positive**; there's nothing magic about ending at atmospheric."
+  ]
+ },
+ "phys_rmb2_03": {
+  "s": [
+   45,
+   34
+  ],
+  "p": [
+   95,
+   80
+  ],
+  "q": [
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**",
+   "**So what we really look at is the ratio, FEV1/FVC**: how much air you get out in one second relative to the total."
+  ]
+ },
+ "phys_rmb2_04": {
+  "s": [
+   4,
+   14
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "**the lungs pull in, the thorax pulls out, and that tension where they join creates a negative pressure. That keeps the lungs from collapsing.**"
+  ]
+ },
+ "phys_rmb2_05": {
+  "s": [
+   14,
+   4
+  ],
+  "p": [
+   37,
+   38,
+   40
+  ],
+  "q": [
+   "You contract the chest wall muscles, stop contracting the diaphragm, and **raise intrapleural pressure, to +30 in this example** (nothing magic about it).",
+   "**+38: the +30 plus the 8 of elastic recoil** [he put it as 30 minus a minus 8].",
+   "**Any time you have flow through a resistance, pressure falls along it.** With five resistors in series, the pressure at any point along them is lower than at the beginning.",
+   "**Once you reach a certain level and collapse these airways, you can't get any more flow, no matter how hard you try**, because pushing harder just collapses them again."
+  ]
+ },
+ "phys_rmb2_06": {
+  "s": [
+   23,
+   24
+  ],
+  "p": [
+   59,
+   57,
+   60
+  ],
+  "q": [
+   "**The work per breath is the pressure times the change in volume.** With deep breaths it takes a huge change in pressure to get the same change in volume.",
+   "**slow, deep breathing is a more efficient way to get air into the alveoli, and the problem is the work**.",
+   "**Up high, the slope flattens, so the same change in pressure causes much less change in volume, or the same volume change needs a much greater pressure change. At the top of the elastance curve that costs a huge pressure difference, and that's work.**"
+  ]
+ },
+ "phys_rmb2_07": {
+  "s": [
+   18,
+   17
+  ],
+  "p": [
+   48,
+   49
+  ],
+  "q": [
+   "**At the apex, already partly distended, the same change in distending force gives a much smaller volume change.** Elastance is the reciprocal of compliance; elastance is really the recoil force.",
+   "**So there's less ventilation at the top. Ventilation is much better at the base**, which starts out more compressed because of gravity."
+  ]
+ },
+ "phys_rmb2_08": {
+  "s": [
+   22,
+   21
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**Spontaneous pneumothorax** is the **spontaneous rupture of an alveolus**.",
+   "**It occurs most commonly at the apex, not surprisingly, because that's where gravity is trying to pull the lung away from the chest wall, so it's under greater tension all the time.** Normally the ruptured alveolus forms **flaps that reseal**.",
+   "**It occurs most commonly at the apex, not surprisingly, because that's where gravity is trying to pull the lung away from the chest wall, so it's under greater tension all the time.** Normally the ruptured alveolus forms **flaps that reseal**. If they don't, it's an emergency: they go in with a syringe and a tube and draw the air out, and if the wall reattaches you usually do fine.",
+   "**elongated chest: tall, with a relatively narrow chest wall**."
+  ]
+ },
+ "phys_rmb2_09": {
+  "s": [
+   27
+  ],
+  "p": [
+   71
+  ],
+  "q": [
+   "**If you fill the lungs with saline, it takes less force to inflate them, because there's no water-air interface and so no surface tension to overcome.** In a normal air-filled lung there's an inflation phase and a deflation phase."
+  ]
+ },
+ "phys_rmb2_10": {
+  "s": [
+   14
+  ],
+  "p": [
+   37,
+   38,
+   39
+  ],
+  "q": [
+   "That raises alveolar pressure to **+38: the +30 plus the 8 of elastic recoil** [he put it as 30 minus a minus 8].",
+   "So **pressure falls along the airway from the maximum in the alveolus to the minimum at the mouth**; halfway along you've lost about half: **38 becomes about 19**.",
+   "Now **30 outside and only 19 inside: a compressive force that would occlude the airway**."
+  ]
+ },
+ "phys_rmb2_11": {
+  "s": [
+   11
+  ],
+  "p": [
+   26
+  ],
+  "q": [
+   "**Obesity**, particularly adipose tissue in the neck, can compress the area.",
+   "They often don't notice a problem during the day, but as soon as they sleep, that compressive force plus the lowered pressure on inspiration collapses it."
+  ]
+ },
+ "phys_rmb2_12": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   15,
+   17,
+   16
+  ],
+  "q": [
+   "**Intra-alveolar pressure is always in the positive range.** Modern machines just hold it there.",
+   "With PEEP **there's always a positive pressure, so the alveoli are always somewhat distended**, which prevents them from getting too small and collapsing.",
+   "Collapse of the alveoli is called **atelectasis**. [Transcribed as \"adolescence\".] You do something like this on your own: every so often you **yawn**.",
+   "**It expands the lungs, keeps them open all the time and prevents the alveoli from collapsing.** Once inspiration starts the pattern is exactly the same; we just **start from a higher resting pressure, and that keeps the lungs distended**."
+  ]
+ },
+ "phys_rmb2_13": {
+  "s": [
+   49,
+   40
+  ],
+  "p": [
+   90,
+   98
+  ],
+  "q": [
+   "**In restrictive disease all the volumes are low. The lungs are stiff and you can't expand them much.** The one interesting thing: **at any given volume, the flow rate is higher in restrictive disease.** Why?",
+   "**total lung capacity is reduced, residual volume is reduced, and the maximum flow rates aren't very different because the airways don't collapse**, but there's not much air to begin with."
+  ]
+ },
+ "phys_rmb2_14": {
+  "s": [
+   35,
+   37,
+   13
+  ],
+  "p": [
+   82,
+   84,
+   81,
+   31
+  ],
+  "q": [
+   "**The spirometer can only measure changes in volume.** We can tell when we're at total lung capacity but not what that value is, **so anything that contains the residual volume can't be measured by spirometry.** We look at how fast you can get the air out, what fraction in a period of time.",
+   "**So the three things you need for spirometry are sex, height and age, because they all change the predicted value.**",
+   "try harder and you can reach a higher rate; **it's measured near total lung capacity**, the initial value.",
+   "**We normally use a forced expiration.** We don't look much at inspiration, because **when you breathe in you lower the thoracic pressure, which holds the airways open, so they don't change much**."
+  ]
+ },
+ "phys_rmb2_15": {
+  "s": [
+   17,
+   18,
+   19
+  ],
+  "p": [
+   46,
+   50,
+   49
+  ],
+  "q": [
+   "**The lungs are more distended at the apex than at the base**, even at rest, sitting in a chair.",
+   "**Gravity affects blood flow more than it affects ventilation.** Both fall toward the apex, but blood flow falls more.",
+   "**If you lie down, that goes away.** That's why sitting up in bed can change your breathing pattern a little.",
+   "**So there's less ventilation at the top. Ventilation is much better at the base**, which starts out more compressed because of gravity."
+  ]
+ },
+ "phys_rmb2_16": {
+  "s": [
+   30,
+   31,
+   32
+  ],
+  "p": [
+   74,
+   64
+  ],
+  "q": [
+   "**FRC is the volume of the lungs at the end of a passive expiration.** **If the lungs are very distensible, with low elasticity, that volume will be higher.** So the change in elasticity that affects inflation also affects the FRC.",
+   "**FRC is the equilibrium point where the chest wall pulling out is exactly balanced by the lungs pulling in**, because they're attached.",
+   "**The elastic properties of the lungs and the chest wall determine the FRC.**",
+   "**With very low elastance, you have to stretch the lungs a lot to develop a force that counterbalances the chest wall. So emphysema patients are often called barrel-chested**: you can see the big chest."
+  ]
+ },
+ "phys_rmb2_17": {
+  "s": [
+   20,
+   21
+  ],
+  "p": [
+   52,
+   53,
+   54
+  ],
+  "q": [
+   "Air coming in, through a puncture in the chest wall or a disrupted alveolus, **breaks the liquid layer and the tension, and the lung retracts away from the chest wall and collapses**.",
+   "**asymmetric, and that's one of the giveaways: if one side of the chest is expanded relative to the other**, start worrying.",
+   "a gunshot wound, a stab wound, a tree limb through the chest wall."
+  ]
+ },
+ "phys_rmb2_18": {
+  "s": [
+   26,
+   28
+  ],
+  "p": [
+   69,
+   67
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**.",
+   "**Laplace's law: the pressure inside is proportional to the surface tension divided by the radius** (P = 2ST/r on the slide)."
+  ]
+ },
+ "phys_rmb2_19": {
+  "s": [
+   9,
+   5
+  ],
+  "p": [
+   21,
+   22
+  ],
+  "q": [
+   "**it goes below the starting point and then above it, exactly like normal breathing. We just start at a higher pressure.**",
+   "**The person is breathing on their own; it's spontaneous breathing that starts from a higher initial pressure**, through a pressurized circuit."
+  ]
+ },
+ "phys_rmb2_20": {
+  "s": [
+   10
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "sleeping with a mask connected to a long tube, and because the pressure is higher, **they feel like they're always fighting to get air out against the higher pressure**."
+  ]
+ },
+ "phys_rmb2_21": {
+  "s": [
+   48,
+   40
+  ],
+  "p": [
+   90
+  ],
+  "q": [
+   "**Not only are the lungs stiff, so are the airways, so they don't collapse as much and a higher flow rate is maintained longer.** But the volumes are all low.",
+   "**at any given volume, the flow rate is higher in restrictive disease.** Why?"
+  ]
+ },
+ "phys_rmb2_22": {
+  "s": [
+   32,
+   30
+  ],
+  "p": [
+   64,
+   76
+  ],
+  "q": [
+   "**With very low elastance, you have to stretch the lungs a lot to develop a force that counterbalances the chest wall. So emphysema patients are often called barrel-chested**",
+   "**in an emphysema patient with low elasticity, FRC is high.**"
+  ]
+ },
+ "phys_rmb2_23": {
+  "s": [
+   34,
+   45
+  ],
+  "p": [
+   79,
+   93,
+   80,
+   95
+  ],
+  "q": [
+   "**FEV1 is how much air you can get out in one second.** That can range from 100% of the vital capacity to only a fraction of it.",
+   "**the big one to look at is the ratio. FEV1 itself is reduced for that sex, size and age, but then you have to know all of those, so it's easier to look at the ratio, which is reduced.** You should understand why these values change with restricted airways.",
+   "**You're bigger than she is and your vital capacity is larger, which has nothing to do with lung function; the ratio normalizes for those differences in vital capacity.**",
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**"
+  ]
+ },
+ "phys_rmb2_24": {
+  "s": [
+   14
+  ],
+  "p": [
+   6,
+   36,
+   4
+  ],
+  "q": [
+   "Because air has rushed in and **the volume of air in the lungs has increased**, which brings the pressure back up.",
+   "**End-inspiration.** Fully expanded, pleural pressure about **−8**, but air has come in, the volume is bigger, and **alveolar pressure is back to atmospheric**."
+  ]
+ },
+ "phys_rmb2_25": {
+  "s": [
+   5
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "That dip is the signal the machine uses to start an inspiration. [This is assisted control mode ventilation, ACMV, on the slide.]"
+  ]
+ },
+ "phys_rmb3_01": {
+  "s": [
+   3,
+   8
+  ],
+  "p": [
+   8,
+   18,
+   20
+  ],
+  "q": [
+   "**raise the pressure at the start of the respiratory tract and force air in. That's a ventilator.** That's not physiology, that's a clinical intervention.",
+   "**Airflow is highest at the start**, when the pump turns on and the gradient is maximal; as the lungs expand, their recoil (the counterforce of stretching them) grows and flow falls.",
+   "**If there isn't enough time between breaths, not all the air gets out. So any airway obstruction is a problem.** Normally the recoil of the chest wall pushes all the air back out. **With restricted airflow on expiration, not all the air is out at the end of the expiratory phase, so the next breath starts at an expanded volume. That's called air trapping.**",
+   "**With restricted airflow on expiration, not all the air is out at the end of the expiratory phase, so the next breath starts at an expanded volume. That's called air trapping.** It's measured clinically, and every now and then they **pause the ventilator to make sure all the air can escape**."
+  ]
+ },
+ "phys_rmb3_02": {
+  "s": [
+   34,
+   36
+  ],
+  "p": [
+   79,
+   83
+  ],
+  "q": [
+   "**FEV1 is how much air you can get out in one second.** That can range from 100% of the vital capacity to only a fraction of it.",
+   "**Each box is one second.** In one second this subject gets out about four liters of a total of five, so **four-fifths, about 80%, in one second**."
+  ]
+ },
+ "phys_rmb3_03": {
+  "s": [
+   17
+  ],
+  "p": [
+   46,
+   49
+  ],
+  "q": [
+   "**If you lie down, that goes away.** That's why sitting up in bed can change your breathing pattern a little.",
+   "All of this is in the upright lung; lie down and the effect goes away."
+  ]
+ },
+ "phys_rmb3_04": {
+  "s": [
+   16,
+   38,
+   14
+  ],
+  "p": [
+   85,
+   41,
+   44
+  ],
+  "q": [
+   "A reminder that **we have an effort-independent driving force, and the effort independence comes from the fact that raising intrathoracic pressure collapses the airways**.",
+   "**The gradient is fixed at its maximum, so any change in flow has to be due to resistance.** With an **obstructive disease** constricting the airways, you'd expect less airflow, and we can measure that.",
+   "**initially the maximum rate changes with effort, but over the later part there's an envelope, a maximum flow for each volume that you hit whether you tried a little or a lot.** That's where the term effort independence comes from, and **we make our measurements there**.",
+   "We don't do much with inspiration, because **trying harder on inspiration just pulls the airways open more**."
+  ]
+ },
+ "phys_rmb3_05": {
+  "s": [
+   26,
+   28
+  ],
+  "p": [
+   72,
+   69,
+   66
+  ],
+  "q": [
+   "**So in the presence of surfactant, lung compliance is increased, or elastance is decreased.** It normalizes the surface tension for the radius, so **the smaller alveolus has less surface tension and doesn't generate a higher pressure**.",
+   "**normalizes the surface tension for the radius: as the radius gets smaller, the surface tension gets smaller in the presence of surfactant**.",
+   "**Surface tension arises any time you have a water-air interface.** Water isn't charged, but it's **polarized**, so the molecules attract their neighbors."
+  ]
+ },
+ "phys_rmb3_06": {
+  "s": [
+   25
+  ],
+  "p": [
+   62,
+   63
+  ],
+  "q": [
+   "**They don't stretch much: compared with normal the curve is depressed, so any given change in transmural pressure changes the volume less.**",
+   "**In emphysema even a small change in pressure causes a big change in volume.** You might think that's good, less work."
+  ]
+ },
+ "phys_rmb3_07": {
+  "s": [
+   11,
+   10
+  ],
+  "p": [
+   24,
+   25,
+   27,
+   23
+  ],
+  "q": [
+   "**the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**",
+   "when you go to sleep you **lose the resting tone of the skeletal muscle** around this area and it collapses.",
+   "**Alcohol** also relaxes skeletal muscle.",
+   "With CPAP therapy one wears a mask over the nose and mouth; **the pressure in the mask is always higher than atmospheric**, and the subject breathes in."
+  ]
+ },
+ "phys_rmb3_08": {
+  "s": [
+   42,
+   47,
+   45
+  ],
+  "p": [
+   95,
+   92
+  ],
+  "q": [
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**",
+   "normal spirometry gets out about **80% in one second**; with obstruction, after one second **only about half** is out."
+  ]
+ },
+ "phys_rmb3_09": {
+  "s": [
+   14
+  ],
+  "p": [
+   36,
+   4
+  ],
+  "q": [
+   "**End-inspiration.** Fully expanded, pleural pressure about **−8**, but air has come in, the volume is bigger, and **alveolar pressure is back to atmospheric**.",
+   "You know it's the alveolus because **at the beginning and end of inspiration** (and the end of inspiration is the beginning of expiration) **the alveolar pressure is zero**, not different from atmospheric."
+  ]
+ },
+ "phys_rmb3_10": {
+  "s": [
+   14
+  ],
+  "p": [
+   37,
+   39
+  ],
+  "q": [
+   "That raises alveolar pressure to **+38: the +30 plus the 8 of elastic recoil** [he put it as 30 minus a minus 8].",
+   "**30 outside and only 19 inside: a compressive force that would occlude the airway**."
+  ]
+ },
+ "phys_rmb3_11": {
+  "s": [
+   21,
+   20
+  ],
+  "p": [
+   54,
+   52,
+   53
+  ],
+  "q": [
+   "a gunshot wound, a stab wound, a tree limb through the chest wall.",
+   "Air coming in, through a puncture in the chest wall or a disrupted alveolus, **breaks the liquid layer and the tension, and the lung retracts away from the chest wall and collapses**.",
+   "**The chest wall expands at the same time.** Not only is the chest normally pulling the lungs open, the lungs are pulling the chest wall in.",
+   "And since it's not attached, breathing in and out can't pull it open, so **that lung becomes essentially nonfunctional**."
+  ]
+ },
+ "phys_rmb3_12": {
+  "s": [
+   9,
+   5
+  ],
+  "p": [
+   21,
+   16
+  ],
+  "q": [
+   "**it goes below the starting point and then above it, exactly like normal breathing. We just start at a higher pressure.**",
+   "**It expands the lungs, keeps them open all the time and prevents the alveoli from collapsing.** Once inspiration starts the pattern is exactly the same; we just **start from a higher resting pressure, and that keeps the lungs distended**."
+  ]
+ },
+ "phys_rmb3_13": {
+  "s": [
+   3,
+   6
+  ],
+  "p": [
+   19
+  ],
+  "q": [
+   "**In both cases the real principle is that there has to be a distending force across the lung. The pressure from inside to outside has to change; that's what expands the lungs. How you generate it doesn't much matter: lower it outside or raise it inside. Physiologically, we lower the pressure outside.**",
+   "**In both cases the real principle is that there has to be a distending force across the lung. The pressure from inside to outside has to change; that's what expands the lungs. How you generate it doesn't much matter: lower it outside or raise it inside. Physiologically, we lower the pressure outside.** That's the **transmural pressure**."
+  ]
+ },
+ "phys_rmb3_14": {
+  "s": [
+   24,
+   25,
+   27
+  ],
+  "p": [
+   56,
+   60,
+   63,
+   71
+  ],
+  "q": [
+   "**but not linearly. As you stretch the lungs more, their elastance goes up.** **Elastance is the pressure change for a given change in volume; compliance is the change in volume for a given pressure change. They're reciprocals**",
+   "**Up high, the slope flattens, so the same change in pressure causes much less change in volume, or the same volume change needs a much greater pressure change. At the top of the elastance curve that costs a huge pressure difference, and that's work.**",
+   "**In emphysema even a small change in pressure causes a big change in volume.** You might think that's good, less work.",
+   "**If you fill the lungs with saline, it takes less force to inflate them, because there's no water-air interface and so no surface tension to overcome.** In a normal air-filled lung there's an inflation phase and a deflation phase."
+  ]
+ },
+ "phys_rmb3_15": {
+  "s": [
+   39
+  ],
+  "p": [
+   87
+  ],
+  "q": [
+   "**Why not real volumes? To get real volumes you'd have to know residual volume, which spirometry can't measure; it would take some other technique.** If a book shows absolute numbers, that's how.",
+   "What the spirometer measures is the change in volume: zero to seven means the forced vital capacity changed the volume by seven liters."
+  ]
+ },
+ "phys_rmb3_16": {
+  "s": [
+   41,
+   45
+  ],
+  "p": [
+   91,
+   95,
+   100
+  ],
+  "q": [
+   "**Asthma is the classic. What do you do to fix asthma? Take an inhaler, and it dilates the airways.**",
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**",
+   "**The big thing in obstructive disease is a decrease in FEV1 relative to forced vital capacity. That's the hallmark. In restrictive disease that ratio can actually be elevated.**",
+   "**The big thing in obstructive disease is a decrease in FEV1 relative to forced vital capacity. That's the hallmark. In restrictive disease that ratio can actually be elevated.** **In obstructive disease you get a normal amount of air in or out; it just takes a long time. In restrictive disease you can get it all out quickly; there's just not much in it to start with.**"
+  ]
+ },
+ "phys_rmb3_17": {
+  "s": [
+   14
+  ],
+  "p": [
+   36,
+   35
+  ],
+  "q": [
+   "**End-inspiration.** Fully expanded, pleural pressure about **−8**, but air has come in, the volume is bigger, and **alveolar pressure is back to atmospheric**.",
+   "Alveolar pressure falls below atmospheric and air flows into the alveoli."
+  ]
+ },
+ "phys_rmb3_18": {
+  "s": [
+   29,
+   26
+  ],
+  "p": [
+   73,
+   70,
+   69
+  ],
+  "q": [
+   "**Newborns born before about 34 weeks** (\"I think it's like 34 weeks; I may have it on the slide somewhere\") **aren't producing surfactant**, so they drip a little in to normalize it.",
+   "This is a big problem in **premature babies**, where they literally **drip artificial surfactant into the lungs**.",
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**."
+  ]
+ },
+ "phys_rmb3_19": {
+  "s": [
+   37
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**So the three things you need for spirometry are sex, height and age, because they all change the predicted value.**"
+  ]
+ },
+ "phys_rmb3_20": {
+  "s": [
+   11
+  ],
+  "p": [
+   28,
+   24
+  ],
+  "q": [
+   "swollen tissues or an infection, anything that raises the pressure outside.",
+   "**Normally the palate area is anchored to the surrounding tissues, particularly muscle, which keeps it open.** But anything that raises the pressure outside that airway a little means that when you breathe in and lower the pressure inside, **the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**"
+  ]
+ },
+ "phys_rmb3_21": {
+  "s": [
+   22,
+   17
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**It occurs most commonly at the apex, not surprisingly, because that's where gravity is trying to pull the lung away from the chest wall, so it's under greater tension all the time.** Normally the ruptured alveolus forms **flaps that reseal**."
+  ]
+ },
+ "phys_rmb3_22": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   74,
+   75
+  ],
+  "q": [
+   "**FRC is the equilibrium point where the chest wall pulling out is exactly balanced by the lungs pulling in**, because they're attached.",
+   "**the chest wall pulls out, the lungs pull back in, and where the two forces balance is the FRC.**"
+  ]
+ },
+ "phys_rmb3_23": {
+  "s": [
+   48,
+   46
+  ],
+  "p": [
+   98,
+   96,
+   97,
+   90
+  ],
+  "q": [
+   "**The lung volumes are all decreased in restrictive disease. That's one of the distinctions.**",
+   "**Residual volume is lower** [he first said \"higher\", then corrected himself]; we don't measure it with spirometry, but it would be pulled back.",
+   "**Here it's essentially 100%: FEV1/FVC is essentially one. These are stiff lungs; there's not a lot of air in them to begin with because you can't inflate them, but you can get it all out quickly, because the airways don't collapse.**",
+   "**Not only are the lungs stiff, so are the airways, so they don't collapse as much and a higher flow rate is maintained longer.** But the volumes are all low."
+  ]
+ },
+ "phys_rmb3_24": {
+  "s": [
+   4
+  ],
+  "p": [
+   12,
+   11
+  ],
+  "q": [
+   "It can become positive in two situations: **during inspiration with positive pressure ventilation**, and **during active expiration**, because you're contracting the muscles.",
+   "**Take a maximum inspiration and force it out.** You contract the expiratory muscles of the thorax, compress it, and can push the pressure above atmospheric."
+  ]
+ },
+ "phys_rmb3_25": {
+  "s": [
+   19
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**Gravity affects blood flow more than it affects ventilation.** Both fall toward the apex, but blood flow falls more.",
+   "**The V/Q ratio increases going up toward the apex.** [He said the ratio \"is actually improved up here near the apex\"; the slide says it increases toward the apex.]"
+  ]
+ },
+ "phys_rmb_d1_01": {
+  "s": [
+   4,
+   14
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "**the lungs pull in, the thorax pulls out, and that tension where they join creates a negative pressure. That keeps the lungs from collapsing.**"
+  ]
+ },
+ "phys_rmb_d1_02": {
+  "s": [
+   14,
+   20
+  ],
+  "p": [
+   33,
+   52
+  ],
+  "q": [
+   "**The fluid in the intrapleural space essentially attaches the lung to the chest wall.** In summer you set an ice-cold, sweating glass on a coaster, pick it up, and the coaster comes with it: **the fluid attaches the glass to the coaster through surface tension**."
+  ]
+ },
+ "phys_rmb_d1_03": {
+  "s": [
+   4,
+   14
+  ],
+  "p": [
+   4,
+   6,
+   12,
+   36
+  ],
+  "q": [
+   "You know it's the alveolus because **at the beginning and end of inspiration** (and the end of inspiration is the beginning of expiration) **the alveolar pressure is zero**, not different from atmospheric.",
+   "Second, **intrapleural pressure stays negative throughout inspiration** and is more negative at the end."
+  ]
+ },
+ "phys_rmb_d1_04": {
+  "s": [
+   4,
+   3
+  ],
+  "p": [
+   12,
+   11
+  ],
+  "q": [
+   "It can become positive in two situations: **during inspiration with positive pressure ventilation**, and **during active expiration**, because you're contracting the muscles."
+  ]
+ },
+ "phys_rmb_d1_05": {
+  "s": [
+   3
+  ],
+  "p": [
+   8,
+   10
+  ],
+  "q": [
+   "**raise the pressure at the start of the respiratory tract and force air in. That's a ventilator.**"
+  ]
+ },
+ "phys_rmb_d1_06": {
+  "s": [
+   5
+  ],
+  "p": [
+   14,
+   15
+  ],
+  "q": [
+   "They contract the inspiratory muscles and lower the pressure, **the machine detects that, turns on and forces air in**."
+  ]
+ },
+ "phys_rmb_d1_07": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   16,
+   17
+  ],
+  "q": [
+   "Why do that? **It expands the lungs, keeps them open all the time and prevents the alveoli from collapsing.** Once inspiration starts the pattern is exactly the same; we just **start from a higher resting pressure, and that keeps the lungs distended**."
+  ]
+ },
+ "phys_rmb_d1_08": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   22,
+   23
+  ],
+  "q": [
+   "**The person is breathing on their own; it's spontaneous breathing that starts from a higher initial pressure**, through a pressurized circuit."
+  ]
+ },
+ "phys_rmb_d1_09": {
+  "s": [
+   8
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "**With restricted airflow on expiration, not all the air is out at the end of the expiratory phase, so the next breath starts at an expanded volume. That's called air trapping.**"
+  ]
+ },
+ "phys_rmb_d1_10": {
+  "s": [
+   11
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "**The primary event is the critical negative pressure during inspiration.** When you inspire, the negative pressure in the lungs is transmitted all the way up the airway, so even near the top the pressure is a little negative."
+  ]
+ },
+ "phys_rmb_d1_11": {
+  "s": [
+   11
+  ],
+  "p": [
+   25,
+   26,
+   27,
+   28
+  ],
+  "q": [
+   "when you go to sleep you **lose the resting tone of the skeletal muscle** around this area and it collapses."
+  ]
+ },
+ "phys_rmb_d1_12": {
+  "s": [
+   12
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**You implant a stimulator whose electrodes go to the nerves supplying that area. When it turns on, it contracts the muscles around the airway, which reverses the effect on the airway.**"
+  ]
+ },
+ "phys_rmb_d1_13": {
+  "s": [
+   13
+  ],
+  "p": [
+   32
+  ],
+  "q": [
+   "For a forced expiration, you take a maximum breath in, so the inspiratory reserve is zero, and then force out as much air as you can, **from total lung capacity down to residual volume**, with maximal contraction of the chest."
+  ]
+ },
+ "phys_rmb_d1_14": {
+  "s": [
+   14
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "That raises alveolar pressure to **+38: the +30 plus the 8 of elastic recoil** [he put it as 30 minus a minus 8]."
+  ]
+ },
+ "phys_rmb_d1_15": {
+  "s": [
+   14
+  ],
+  "p": [
+   38
+  ],
+  "q": [
+   "What happens to pressure along the airway? **Any time you have flow through a resistance, pressure falls along it.** With five resistors in series, the pressure at any point along them is lower than at the beginning."
+  ]
+ },
+ "phys_rmb_d1_16": {
+  "s": [
+   16,
+   38
+  ],
+  "p": [
+   40
+  ],
+  "q": [
+   "That's **effort independence**: be careful, it becomes effort independent **once you've tried hard enough to collapse the airways**; further effort does nothing."
+  ]
+ },
+ "phys_rmb_d1_17": {
+  "s": [
+   17
+  ],
+  "p": [
+   46
+  ],
+  "q": [
+   "**The lungs are more distended at the apex than at the base**, even at rest, sitting in a chair."
+  ]
+ },
+ "phys_rmb_d1_18": {
+  "s": [
+   18,
+   17
+  ],
+  "p": [
+   49,
+   47
+  ],
+  "q": [
+   "**So there's less ventilation at the top. Ventilation is much better at the base**"
+  ]
+ },
+ "phys_rmb_d1_19": {
+  "s": [
+   19
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**The V/Q ratio increases going up toward the apex.** [He said the ratio \"is actually improved up here near the apex\"; the slide says it increases toward the apex.]"
+  ]
+ },
+ "phys_rmb_d1_20": {
+  "s": [
+   17
+  ],
+  "p": [
+   46
+  ],
+  "q": [
+   "**If you lie down, that goes away.** That's why sitting up in bed can change your breathing pattern a little."
+  ]
+ },
+ "phys_rmb_d1_21": {
+  "s": [
+   20,
+   21
+  ],
+  "p": [
+   52,
+   53
+  ],
+  "q": [
+   "**The chest wall expands at the same time.** Not only is the chest normally pulling the lungs open, the lungs are pulling the chest wall in."
+  ]
+ },
+ "phys_rmb_d1_22": {
+  "s": [
+   22
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**It occurs most commonly at the apex, not surprisingly, because that's where gravity is trying to pull the lung away from the chest wall, so it's under greater tension all the time.** Normally the ruptured alveolus forms **flaps that reseal**."
+  ]
+ },
+ "phys_rmb_d1_23": {
+  "s": [
+   23,
+   24
+  ],
+  "p": [
+   56
+  ],
+  "q": [
+   "**Elastance is the pressure change for a given change in volume; compliance is the change in volume for a given pressure change. They're reciprocals**"
+  ]
+ },
+ "phys_rmb_d1_24": {
+  "s": [
+   24
+  ],
+  "p": [
+   56,
+   60
+  ],
+  "q": [
+   "**but not linearly. As you stretch the lungs more, their elastance goes up.**"
+  ]
+ },
+ "phys_rmb_d1_25": {
+  "s": [
+   25
+  ],
+  "p": [
+   62,
+   63
+  ],
+  "q": [
+   "**Fibrotic disease is restrictive.** Fibrosis is collagen and fibers building up in the lungs, **making them stiff**."
+  ]
+ },
+ "phys_rmb_d1_26": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   74
+  ],
+  "q": [
+   "**FRC is the equilibrium point where the chest wall pulling out is exactly balanced by the lungs pulling in**, because they're attached."
+  ]
+ },
+ "phys_rmb_d1_27": {
+  "s": [
+   24
+  ],
+  "p": [
+   59
+  ],
+  "q": [
+   "**The work per breath is the pressure times the change in volume.** With deep breaths it takes a huge change in pressure to get the same change in volume."
+  ]
+ },
+ "phys_rmb_d1_28": {
+  "s": [
+   26
+  ],
+  "p": [
+   65
+  ],
+  "q": [
+   "\"I don't want to go crazy about it.\" **Surfactant is produced in the lungs by type II epithelial cells** [transcribed \"these type of epithelial cells\"]."
+  ]
+ },
+ "phys_rmb_d1_29": {
+  "s": [
+   26
+  ],
+  "p": [
+   66
+  ],
+  "q": [
+   "**Surface tension arises any time you have a water-air interface.** Water isn't charged, but it's **polarized**, so the molecules attract their neighbors."
+  ]
+ },
+ "phys_rmb_d1_30": {
+  "s": [
+   26,
+   28
+  ],
+  "p": [
+   67,
+   69
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**."
+  ]
+ },
+ "phys_rmb_d1_31": {
+  "s": [
+   27
+  ],
+  "p": [
+   71
+  ],
+  "q": [
+   "**If you fill the lungs with saline, it takes less force to inflate them, because there's no water-air interface and so no surface tension to overcome.** In a normal air-filled lung there's an inflation phase and a deflation phase."
+  ]
+ },
+ "phys_rmb_d1_32": {
+  "s": [
+   29
+  ],
+  "p": [
+   73,
+   70
+  ],
+  "q": [
+   "**Newborns born before about 34 weeks** (\"I think it's like 34 weeks; I may have it on the slide somewhere\") **aren't producing surfactant**, so they drip a little in to normalize it."
+  ]
+ },
+ "phys_rmb_d1_33": {
+  "s": [
+   34
+  ],
+  "p": [
+   79
+  ],
+  "q": [
+   "**FEV1 is how much air you can get out in one second.** That can range from 100% of the vital capacity to only a fraction of it."
+  ]
+ },
+ "phys_rmb_d1_34": {
+  "s": [
+   34,
+   37
+  ],
+  "p": [
+   80
+  ],
+  "q": [
+   "**You're bigger than she is and your vital capacity is larger, which has nothing to do with lung function; the ratio normalizes for those differences in vital capacity.**"
+  ]
+ },
+ "phys_rmb_d1_35": {
+  "s": [
+   36
+  ],
+  "p": [
+   83
+  ],
+  "q": [
+   "**Each box is one second.** In one second this subject gets out about four liters of a total of five, so **four-fifths, about 80%, in one second**."
+  ]
+ },
+ "phys_rmb_d1_36": {
+  "s": [
+   37
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**So the three things you need for spirometry are sex, height and age, because they all change the predicted value.**"
+  ]
+ },
+ "phys_rmb_d1_37": {
+  "s": [
+   35
+  ],
+  "p": [
+   82
+  ],
+  "q": [
+   "**The spirometer can only measure changes in volume.** We can tell when we're at total lung capacity but not what that value is, **so anything that contains the residual volume can't be measured by spirometry.** We look at how fast you can get the air out, what fraction in a period of time."
+  ]
+ },
+ "phys_rmb_d1_38": {
+  "s": [
+   41
+  ],
+  "p": [
+   91
+  ],
+  "q": [
+   "**Obstructive disease is characterized by an increase in airway resistance**: chronic bronchitis, asthma, emphysema all affect airway resistance."
+  ]
+ },
+ "phys_rmb_d1_39": {
+  "s": [
+   46,
+   48
+  ],
+  "p": [
+   96
+  ],
+  "q": [
+   "**Restrictive disease is characterized by an increase in elasticity: decreased compliance, stiffer lungs.** **Essentially all the volumes are less.** The maximum volume is less, because the lungs are hard to inflate."
+  ]
+ },
+ "phys_rmb_d1_40": {
+  "s": [
+   45
+  ],
+  "p": [
+   95
+  ],
+  "q": [
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**"
+  ]
+ },
+ "phys_rmb_d1_41": {
+  "s": [
+   47,
+   42
+  ],
+  "p": [
+   97,
+   92
+  ],
+  "q": [
+   "normal spirometry gets out about **80% in one second**; with obstruction, after one second **only about half** is out."
+  ]
+ },
+ "phys_rmb_d1_42": {
+  "s": [
+   49
+  ],
+  "p": [
+   89
+  ],
+  "q": [
+   "**All I want you to know from this is that I can distinguish a restrictive pattern, not much air in the lungs to begin with, from an obstructive pattern, where I can get air in but can't get it out very well.**"
+  ]
+ },
+ "phys_rmb_d2_01a": {
+  "s": [
+   4,
+   13
+  ],
+  "p": [
+   6,
+   36
+  ],
+  "q": [
+   "Why does alveolar pressure go back up to zero by the end of inspiration? Because air has rushed in and **the volume of air in the lungs has increased**, which brings the pressure back up.",
+   "So alveolar pressure goes atmospheric, below atmospheric, back to atmospheric."
+  ]
+ },
+ "phys_rmb_d2_01b": {
+  "s": [
+   13
+  ],
+  "p": [
+   36,
+   6
+  ],
+  "q": [
+   "but air has come in, the volume is bigger, and **alveolar pressure is back to atmospheric**"
+  ]
+ },
+ "phys_rmb_d2_02a": {
+  "s": [
+   4
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "A collapsed lung is very difficult to inflate."
+  ]
+ },
+ "phys_rmb_d2_02b": {
+  "s": [
+   4,
+   13
+  ],
+  "p": [
+   5,
+   33
+  ],
+  "q": [
+   "**the lungs pull in, the thorax pulls out, and that tension where they join creates a negative pressure. That keeps the lungs from collapsing.**",
+   "**the fluid attaches the glass to the coaster through surface tension**."
+  ]
+ },
+ "phys_rmb_d2_03a": {
+  "s": [
+   3,
+   7
+  ],
+  "p": [
+   9,
+   11,
+   18
+  ],
+  "q": [
+   "In the slide example intrapleural pressure only rises from negative to zero, but **with a higher tidal volume it could go positive**; there's nothing magic about ending at atmospheric.",
+   "Note that **intrapleural pressure increases with inspiration on the ventilator**, which is fairly unusual."
+  ]
+ },
+ "phys_rmb_d2_03b": {
+  "s": [
+   3,
+   5
+  ],
+  "p": [
+   9,
+   13
+  ],
+  "q": [
+   "**Alveolar pressure also rises during inspiration**, because air flows in and increases the volume.",
+   "intra-alveolar pressure goes **positive** as air is pushed in"
+  ]
+ },
+ "phys_rmb_d2_03c": {
+  "s": [
+   3,
+   7
+  ],
+  "p": [
+   9,
+   18
+  ],
+  "q": [
+   "In the slide example intrapleural pressure only rises from negative to zero, but **with a higher tidal volume it could go positive**; there's nothing magic about ending at atmospheric.",
+   "On the ventilator, **intrapleural pressure goes positive because we're pushing air into the lungs and pushing the chest wall out**."
+  ]
+ },
+ "phys_rmb_d2_04a": {
+  "s": [
+   6,
+   7
+  ],
+  "p": [
+   19,
+   10
+  ],
+  "q": [
+   "**In both cases the real principle is that there has to be a distending force across the lung. The pressure from inside to outside has to change; that's what expands the lungs. How you generate it doesn't much matter: lower it outside or raise it inside. Physiologically, we lower the pressure outside.**",
+   "**The principle is the same: you need a gradient to have flow. How you create it can vary. Physiologically we always create it by lowering intrathoracic pressure; clinically we can do it either way.**"
+  ]
+ },
+ "phys_rmb_d2_04b": {
+  "s": [
+   6,
+   7
+  ],
+  "p": [
+   19,
+   17
+  ],
+  "q": [
+   "**In both cases the real principle is that there has to be a distending force across the lung. The pressure from inside to outside has to change; that's what expands the lungs. How you generate it doesn't much matter: lower it outside or raise it inside. Physiologically, we lower the pressure outside.**",
+   "We change the volume exactly the same way; we just start at a higher place and stop at a higher place."
+  ]
+ },
+ "phys_rmb_d2_05a": {
+  "s": [
+   9
+  ],
+  "p": [
+   21,
+   22
+  ],
+  "q": [
+   "**it goes below the starting point and then above it, exactly like normal breathing. We just start at a higher pressure.**"
+  ]
+ },
+ "phys_rmb_d2_05b": {
+  "s": [
+   5,
+   9
+  ],
+  "p": [
+   16,
+   22
+  ],
+  "q": [
+   "we just **start from a higher resting pressure, and that keeps the lungs distended**",
+   "**The person is breathing on their own; it's spontaneous breathing that starts from a higher initial pressure**, through a pressurized circuit."
+  ]
+ },
+ "phys_rmb_d2_06a": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   15,
+   16,
+   17
+  ],
+  "q": [
+   "In the old days they put the expiratory tube into a glass of water; the depth of the tube below the surface was the amount of PEEP, because the air had to overcome that hydrostatic column to get out.",
+   "Collapse of the alveoli is called **atelectasis**."
+  ]
+ },
+ "phys_rmb_d2_06b": {
+  "s": [
+   6
+  ],
+  "p": [
+   17,
+   16
+  ],
+  "q": [
+   "which prevents them from getting too small and collapsing"
+  ]
+ },
+ "phys_rmb_d2_06c": {
+  "s": [
+   5
+  ],
+  "p": [
+   16
+  ],
+  "q": [
+   "Either you're bored, or you're getting all those alveoli back open with a big deep breath."
+  ]
+ },
+ "phys_rmb_d2_07a": {
+  "s": [
+   8
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "**With restricted airflow on expiration, not all the air is out at the end of the expiratory phase, so the next breath starts at an expanded volume. That's called air trapping.**"
+  ]
+ },
+ "phys_rmb_d2_07b": {
+  "s": [
+   8
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "**If there isn't enough time between breaths, not all the air gets out. So any airway obstruction is a problem.**",
+   "every now and then they **pause the ventilator to make sure all the air can escape**"
+  ]
+ },
+ "phys_rmb_d2_08a": {
+  "s": [
+   5
+  ],
+  "p": [
+   13,
+   14
+  ],
+  "q": [
+   "The ventilator is like a big syringe pushing air into the lungs; turn it off, or open the valve to the atmosphere, and pressure comes back down.",
+   "That dip is the signal the machine uses to start an inspiration. [This is assisted control mode ventilation, ACMV, on the slide.]"
+  ]
+ },
+ "phys_rmb_d2_08b": {
+  "s": [
+   5
+  ],
+  "p": [
+   14,
+   15
+  ],
+  "q": [
+   "That dip is the signal the machine uses to start an inspiration. [This is assisted control mode ventilation, ACMV, on the slide.]",
+   "**Intra-alveolar pressure is always in the positive range.** Modern machines just hold it there."
+  ]
+ },
+ "phys_rmb_d2_08c": {
+  "s": [
+   5
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "They contract the inspiratory muscles and lower the pressure, **the machine detects that, turns on and forces air in**."
+  ]
+ },
+ "phys_rmb_d2_09a": {
+  "s": [
+   9
+  ],
+  "p": [
+   22,
+   23
+  ],
+  "q": [
+   "With CPAP therapy one wears a mask over the nose and mouth; **the pressure in the mask is always higher than atmospheric**, and the subject breathes in.",
+   "**the airways are distended and airway resistance is lowered**."
+  ]
+ },
+ "phys_rmb_d2_09b": {
+  "s": [
+   9
+  ],
+  "p": [
+   22
+  ],
+  "q": [
+   "That makes it easier to get air in: **the airways are distended and airway resistance is lowered**."
+  ]
+ },
+ "phys_rmb_d2_09c": {
+  "s": [
+   12,
+   9
+  ],
+  "p": [
+   30
+  ],
+  "q": [
+   "sleeping with a mask connected to a long tube, and because the pressure is higher, **they feel like they're always fighting to get air out against the higher pressure**."
+  ]
+ },
+ "phys_rmb_d2_10a": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "**The primary event is the critical negative pressure during inspiration.** When you inspire, the negative pressure in the lungs is transmitted all the way up the airway, so even near the top the pressure is a little negative."
+  ]
+ },
+ "phys_rmb_d2_10b": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "**Normally the palate area is anchored to the surrounding tissues, particularly muscle, which keeps it open.** But anything that raises the pressure outside that airway a little means that when you breathe in and lower the pressure inside, **the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**",
+   "**the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**"
+  ]
+ },
+ "phys_rmb_d2_11a": {
+  "s": [
+   11
+  ],
+  "p": [
+   26,
+   27,
+   28
+  ],
+  "q": [
+   "**Obesity**, particularly adipose tissue in the neck, can compress the area.",
+   "**Alcohol** also relaxes skeletal muscle."
+  ]
+ },
+ "phys_rmb_d2_11b": {
+  "s": [
+   11
+  ],
+  "p": [
+   26,
+   25
+  ],
+  "q": [
+   "They often don't notice a problem during the day, but as soon as they sleep, that compressive force plus the lowered pressure on inspiration collapses it."
+  ]
+ },
+ "phys_rmb_d2_11c": {
+  "s": [
+   11
+  ],
+  "p": [
+   27,
+   25
+  ],
+  "q": [
+   "**Alcohol** also relaxes skeletal muscle."
+  ]
+ },
+ "phys_rmb_d2_12a": {
+  "s": [
+   9,
+   12
+  ],
+  "p": [
+   23,
+   29,
+   30
+  ],
+  "q": [
+   "With CPAP therapy one wears a mask over the nose and mouth; **the pressure in the mask is always higher than atmospheric**, and the subject breathes in.",
+   "**You implant a stimulator whose electrodes go to the nerves supplying that area. When it turns on, it contracts the muscles around the airway, which reverses the effect on the airway.**"
+  ]
+ },
+ "phys_rmb_d2_12b": {
+  "s": [
+   9,
+   12
+  ],
+  "p": [
+   23,
+   24,
+   29
+  ],
+  "q": [
+   "**You implant a stimulator whose electrodes go to the nerves supplying that area. When it turns on, it contracts the muscles around the airway, which reverses the effect on the airway.**"
+  ]
+ },
+ "phys_rmb_d2_13a": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   37,
+   38
+  ],
+  "q": [
+   "halfway along you've lost about half: **38 becomes about 19**"
+  ]
+ },
+ "phys_rmb_d2_13b": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   38,
+   39
+  ],
+  "q": [
+   "Now **30 outside and only 19 inside: a compressive force that would occlude the airway**."
+  ]
+ },
+ "phys_rmb_d2_14a": {
+  "s": [
+   14,
+   38
+  ],
+  "p": [
+   40,
+   85
+  ],
+  "q": [
+   "**Once you reach a certain level and collapse these airways, you can't get any more flow, no matter how hard you try**, because pushing harder just collapses them again.",
+   "A reminder that **we have an effort-independent driving force, and the effort independence comes from the fact that raising intrathoracic pressure collapses the airways**."
+  ]
+ },
+ "phys_rmb_d2_14b": {
+  "s": [
+   14
+  ],
+  "p": [
+   39
+  ],
+  "q": [
+   "**If you could see it, the airway would be fluttering, open and closed.**",
+   "If the airway is occluded, airflow goes to zero, and with no flow there's no pressure drop along the resistance, so the pressure inside rises back toward 38."
+  ]
+ },
+ "phys_rmb_d2_15a": {
+  "s": [
+   14
+  ],
+  "p": [
+   40,
+   41
+  ],
+  "q": [
+   "So **there's a maximum gradient and it's fixed**",
+   "Changing the properties of the airway walls, stiffer or more compliant, would make them collapse at a different level."
+  ]
+ },
+ "phys_rmb_d2_15b": {
+  "s": [
+   14
+  ],
+  "p": [
+   41
+  ],
+  "q": [
+   "**The gradient is fixed at its maximum, so any change in flow has to be due to resistance.** With an **obstructive disease** constricting the airways, you'd expect less airflow, and we can measure that."
+  ]
+ },
+ "phys_rmb_d2_15c": {
+  "s": [
+   13
+  ],
+  "p": [
+   31,
+   44
+  ],
+  "q": [
+   "How do we decide whether lung function is normal? **We normally use a forced expiration.** We don't look much at inspiration, because **when you breathe in you lower the thoracic pressure, which holds the airways open, so they don't change much**."
+  ]
+ },
+ "phys_rmb_d2_16a": {
+  "s": [
+   16,
+   39
+  ],
+  "p": [
+   44,
+   88
+  ],
+  "q": [
+   "**initially the maximum rate changes with effort, but over the later part there's an envelope, a maximum flow for each volume that you hit whether you tried a little or a lot.** That's where the term effort independence comes from, and **we make our measurements there**.",
+   "**Notice how straight the middle portion is: that's the part independent of effort. If you try harder you'll just collapse it sooner.**"
+  ]
+ },
+ "phys_rmb_d2_16b": {
+  "s": [
+   39,
+   34
+  ],
+  "p": [
+   88,
+   81
+  ],
+  "q": [
+   "**Notice how straight the middle portion is: that's the part independent of effort. If you try harder you'll just collapse it sooner.**",
+   "try harder and you can reach a higher rate; **it's measured near total lung capacity**, the initial value."
+  ]
+ },
+ "phys_rmb_d2_17a": {
+  "s": [
+   18,
+   17
+  ],
+  "p": [
+   48,
+   47
+  ],
+  "q": [
+   "**At the apex, already partly distended, the same change in distending force gives a much smaller volume change.** Elastance is the reciprocal of compliance; elastance is really the recoil force."
+  ]
+ },
+ "phys_rmb_d2_17b": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   46,
+   47,
+   48
+  ],
+  "q": [
+   "**The lungs are more distended at the apex than at the base**, even at rest",
+   "Remember, **it's the volume change that matters**."
+  ]
+ },
+ "phys_rmb_d2_18a": {
+  "s": [
+   19
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "**Gravity affects blood flow more than it affects ventilation.** Both fall toward the apex, but blood flow falls more."
+  ]
+ },
+ "phys_rmb_d2_18b": {
+  "s": [
+   18,
+   19
+  ],
+  "p": [
+   49,
+   50
+  ],
+  "q": [
+   "**So there's less ventilation at the top. Ventilation is much better at the base**",
+   "**The V/Q ratio increases going up toward the apex.** [He said the ratio \"is actually improved up here near the apex\"; the slide says it increases toward the apex.]"
+  ]
+ },
+ "phys_rmb_d2_19a": {
+  "s": [
+   17
+  ],
+  "p": [
+   46,
+   49
+  ],
+  "q": [
+   "**If you lie down, that goes away.** That's why sitting up in bed can change your breathing pattern a little.",
+   "All of this is in the upright lung; lie down and the effect goes away."
+  ]
+ },
+ "phys_rmb_d2_19b": {
+  "s": [
+   17
+  ],
+  "p": [
+   46,
+   49
+  ],
+  "q": [
+   "**If you lie down, that goes away.** That's why sitting up in bed can change your breathing pattern a little."
+  ]
+ },
+ "phys_rmb_d2_19c": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   46,
+   47
+  ],
+  "q": [
+   "**The lungs are more distended at the apex than at the base**, even at rest"
+  ]
+ },
+ "phys_rmb_d2_20a": {
+  "s": [
+   20
+  ],
+  "p": [
+   53
+  ],
+  "q": [
+   "the lungs are pulling the chest wall in"
+  ]
+ },
+ "phys_rmb_d2_20b": {
+  "s": [
+   20
+  ],
+  "p": [
+   52,
+   53
+  ],
+  "q": [
+   "And since it's not attached, breathing in and out can't pull it open, so **that lung becomes essentially nonfunctional**.",
+   "the chest becomes **asymmetric, and that's one of the giveaways: if one side of the chest is expanded relative to the other**"
+  ]
+ },
+ "phys_rmb_d2_21a": {
+  "s": [
+   22,
+   17
+  ],
+  "p": [
+   55,
+   46
+  ],
+  "q": [
+   "**It occurs most commonly at the apex, not surprisingly, because that's where gravity is trying to pull the lung away from the chest wall, so it's under greater tension all the time.** Normally the ruptured alveolus forms **flaps that reseal**."
+  ]
+ },
+ "phys_rmb_d2_21b": {
+  "s": [
+   22
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**Spontaneous pneumothorax** is the **spontaneous rupture of an alveolus**.",
+   "people with an **elongated chest: tall, with a relatively narrow chest wall**"
+  ]
+ },
+ "phys_rmb_d2_22a": {
+  "s": [
+   23,
+   24
+  ],
+  "p": [
+   59,
+   60
+  ],
+  "q": [
+   "**The work per breath is the pressure times the change in volume.** With deep breaths it takes a huge change in pressure to get the same change in volume. **The tradeoff: more efficient for getting air into the alveoli, but a huge amount of work.** You can feel that if you take a really deep breath."
+  ]
+ },
+ "phys_rmb_d2_22b": {
+  "s": [
+   23,
+   24
+  ],
+  "p": [
+   56,
+   60
+  ],
+  "q": [
+   "**but not linearly. As you stretch the lungs more, their elastance goes up.**",
+   "**Up high, the slope flattens, so the same change in pressure causes much less change in volume, or the same volume change needs a much greater pressure change. At the top of the elastance curve that costs a huge pressure difference, and that's work.**"
+  ]
+ },
+ "phys_rmb_d2_23a": {
+  "s": [
+   30,
+   32
+  ],
+  "p": [
+   74,
+   76
+  ],
+  "q": [
+   "**The elastic properties of the lungs and the chest wall determine the FRC.**",
+   "**In emphysema, to develop enough force to counteract the chest wall you have to stretch the lungs a lot, so lung volume at FRC is really high. In a fibrotic patient it's really low.**"
+  ]
+ },
+ "phys_rmb_d2_23b": {
+  "s": [
+   25,
+   32
+  ],
+  "p": [
+   64,
+   76
+  ],
+  "q": [
+   "**In emphysema, to develop enough force to counteract the chest wall you have to stretch the lungs a lot, so lung volume at FRC is really high. In a fibrotic patient it's really low.**"
+  ]
+ },
+ "phys_rmb_d2_23c": {
+  "s": [
+   25,
+   32
+  ],
+  "p": [
+   62,
+   76
+  ],
+  "q": [
+   "**In emphysema, to develop enough force to counteract the chest wall you have to stretch the lungs a lot, so lung volume at FRC is really high. In a fibrotic patient it's really low.**"
+  ]
+ },
+ "phys_rmb_d2_24a": {
+  "s": [
+   25
+  ],
+  "p": [
+   63,
+   64
+  ],
+  "q": [
+   "**In emphysema even a small change in pressure causes a big change in volume.** You might think that's good, less work.",
+   "**With very low elastance, you have to stretch the lungs a lot to develop a force that counterbalances the chest wall. So emphysema patients are often called barrel-chested**"
+  ]
+ },
+ "phys_rmb_d2_24b": {
+  "s": [
+   25
+  ],
+  "p": [
+   64
+  ],
+  "q": [
+   "**With very low elastance, you have to stretch the lungs a lot to develop a force that counterbalances the chest wall. So emphysema patients are often called barrel-chested**"
+  ]
+ },
+ "phys_rmb_d2_24c": {
+  "s": [
+   25
+  ],
+  "p": [
+   63
+  ],
+  "q": [
+   "**it changes the elastance of the airways too, so the airways collapse more easily. So emphysema really becomes an obstructive disease, a resistance problem.**"
+  ]
+ },
+ "phys_rmb_d2_25a": {
+  "s": [
+   27
+  ],
+  "p": [
+   67,
+   69
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**.",
+   "**normalizes the surface tension for the radius: as the radius gets smaller, the surface tension gets smaller in the presence of surfactant**"
+  ]
+ },
+ "phys_rmb_d2_25b": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   69
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**."
+  ]
+ },
+ "phys_rmb_d2_25c": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   69,
+   72
+  ],
+  "q": [
+   "**normalizes the surface tension for the radius: as the radius gets smaller, the surface tension gets smaller in the presence of surfactant**"
+  ]
+ },
+ "phys_rmb_d2_26a": {
+  "s": [
+   27,
+   26
+  ],
+  "p": [
+   71,
+   66
+  ],
+  "q": [
+   "**If you fill the lungs with saline, it takes less force to inflate them, because there's no water-air interface and so no surface tension to overcome.**"
+  ]
+ },
+ "phys_rmb_d2_26b": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   65,
+   72
+  ],
+  "q": [
+   "**So in the presence of surfactant, lung compliance is increased, or elastance is decreased.**"
+  ]
+ },
+ "phys_rmb_d2_27a": {
+  "s": [
+   29,
+   27
+  ],
+  "p": [
+   70,
+   72,
+   73
+  ],
+  "q": [
+   "they literally **drip artificial surfactant into the lungs**"
+  ]
+ },
+ "phys_rmb_d2_27b": {
+  "s": [
+   29,
+   26
+  ],
+  "p": [
+   73,
+   72,
+   70
+  ],
+  "q": [
+   "**aren't producing surfactant**, so they drip a little in to normalize it"
+  ]
+ },
+ "phys_rmb_d2_27c": {
+  "s": [
+   29,
+   27
+  ],
+  "p": [
+   70,
+   72
+  ],
+  "q": [
+   "This is a big problem in **premature babies**",
+   "so **the smaller alveolus has less surface tension and doesn't generate a higher pressure**"
+  ]
+ },
+ "phys_rmb_d2_28a": {
+  "s": [
+   34,
+   36
+  ],
+  "p": [
+   80,
+   83
+  ],
+  "q": [
+   "**You're bigger than she is and your vital capacity is larger, which has nothing to do with lung function; the ratio normalizes for those differences in vital capacity.**"
+  ]
+ },
+ "phys_rmb_d2_28b": {
+  "s": [
+   40,
+   37
+  ],
+  "p": [
+   93,
+   84
+  ],
+  "q": [
+   "**the big one to look at is the ratio. FEV1 itself is reduced for that sex, size and age, but then you have to know all of those, so it's easier to look at the ratio, which is reduced.**"
+  ]
+ },
+ "phys_rmb_d2_29a": {
+  "s": [
+   36
+  ],
+  "p": [
+   83
+  ],
+  "q": [
+   "**Each box is one second.** In one second this subject gets out about four liters of a total of five, so **four-fifths, about 80%, in one second**."
+  ]
+ },
+ "phys_rmb_d2_29b": {
+  "s": [
+   42,
+   50
+  ],
+  "p": [
+   92,
+   100
+  ],
+  "q": [
+   "with obstruction, after one second **only about half** is out",
+   "**The big thing in obstructive disease is a decrease in FEV1 relative to forced vital capacity. That's the hallmark. In restrictive disease that ratio can actually be elevated.**"
+  ]
+ },
+ "phys_rmb_d2_30a": {
+  "s": [
+   39
+  ],
+  "p": [
+   87
+  ],
+  "q": [
+   "**Why not real volumes? To get real volumes you'd have to know residual volume, which spirometry can't measure; it would take some other technique.** If a book shows absolute numbers, that's how."
+  ]
+ },
+ "phys_rmb_d2_30b": {
+  "s": [
+   35,
+   32
+  ],
+  "p": [
+   82,
+   74,
+   76
+  ],
+  "q": [
+   "**The spirometer can only measure changes in volume.** We can tell when we're at total lung capacity but not what that value is, **so anything that contains the residual volume can't be measured by spirometry.** We look at how fast you can get the air out, what fraction in a period of time."
+  ]
+ },
+ "phys_rmb_d2_31a": {
+  "s": [
+   37
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**So the three things you need for spirometry are sex, height and age, because they all change the predicted value.**"
+  ]
+ },
+ "phys_rmb_d2_31b": {
+  "s": [
+   37
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**So the three things you need for spirometry are sex, height and age, because they all change the predicted value.**"
+  ]
+ },
+ "phys_rmb_d2_31c": {
+  "s": [
+   37
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "Modern spirometers have it programmed in and give the predicted value"
+  ]
+ },
+ "phys_rmb_d2_32a": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   90,
+   96,
+   97
+  ],
+  "q": [
+   "The maximum volume is less, because the lungs are hard to inflate.",
+   "**Here it's essentially 100%: FEV1/FVC is essentially one. These are stiff lungs; there's not a lot of air in them to begin with because you can't inflate them, but you can get it all out quickly, because the airways don't collapse.**"
+  ]
+ },
+ "phys_rmb_d2_32b": {
+  "s": [
+   40,
+   46
+  ],
+  "p": [
+   90
+  ],
+  "q": [
+   "**Not only are the lungs stiff, so are the airways, so they don't collapse as much and a higher flow rate is maintained longer.**"
+  ]
+ },
+ "phys_rmb_d2_32c": {
+  "s": [
+   47,
+   46
+  ],
+  "p": [
+   97
+  ],
+  "q": [
+   "**Here it's essentially 100%: FEV1/FVC is essentially one. These are stiff lungs; there's not a lot of air in them to begin with because you can't inflate them, but you can get it all out quickly, because the airways don't collapse.**"
+  ]
+ },
+ "phys_rmb_d2_33a": {
+  "s": [
+   41,
+   42
+  ],
+  "p": [
+   91,
+   92,
+   100
+  ],
+  "q": [
+   "**Obstructive disease is characterized by an increase in airway resistance**: chronic bronchitis, asthma, emphysema all affect airway resistance.",
+   "**In obstructive disease you get a normal amount of air in or out; it just takes a long time. In restrictive disease you can get it all out quickly; there's just not much in it to start with.**"
+  ]
+ },
+ "phys_rmb_d2_33b": {
+  "s": [
+   41,
+   50
+  ],
+  "p": [
+   92,
+   100
+  ],
+  "q": [
+   "**So FEV1/FVC is really low.** Makes sense: greater resistance, less flow.",
+   "**In obstructive disease you get a normal amount of air in or out; it just takes a long time. In restrictive disease you can get it all out quickly; there's just not much in it to start with.**"
+  ]
+ },
+ "phys_rmb_d2_33c": {
+  "s": [
+   40,
+   48
+  ],
+  "p": [
+   98,
+   89
+  ],
+  "q": [
+   "**The lung volumes are all decreased in restrictive disease. That's one of the distinctions.**"
+  ]
+ },
+ "phys_rmb_d2_34a": {
+  "s": [
+   45
+  ],
+  "p": [
+   95,
+   91
+  ],
+  "q": [
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**"
+  ]
+ },
+ "phys_rmb_d2_34b": {
+  "s": [
+   41
+  ],
+  "p": [
+   91,
+   62
+  ],
+  "q": [
+   "chronic bronchitis, asthma, emphysema all affect airway resistance"
+  ]
+ },
+ "phys_rmb_d2_35a": {
+  "s": [
+   49,
+   50,
+   46
+  ],
+  "p": [
+   99,
+   100,
+   96
+  ],
+  "q": [
+   "**Restrictive: all the volumes decreased.**",
+   "**The big thing in obstructive disease is a decrease in FEV1 relative to forced vital capacity. That's the hallmark. In restrictive disease that ratio can actually be elevated.**"
+  ]
+ },
+ "phys_rmb_d2_35b": {
+  "s": [
+   42,
+   43,
+   50
+  ],
+  "p": [
+   92,
+   93,
+   100
+  ],
+  "q": [
+   "**So FEV1/FVC is really low.** Makes sense: greater resistance, less flow.",
+   "**In obstructive disease you get a normal amount of air in or out; it just takes a long time. In restrictive disease you can get it all out quickly; there's just not much in it to start with.**"
+  ]
+ },
+ "phys_rmb_d3_01a": {
+  "s": [
+   3,
+   5
+  ],
+  "p": [
+   9,
+   13
+  ],
+  "q": [
+   "**Alveolar pressure also rises during inspiration**, because air flows in and increases the volume.",
+   "intra-alveolar pressure goes **positive** as air is pushed in"
+  ],
+  "x": [
+   {
+    "k": "respiratory-mechanics",
+    "n": "Respiratory Mechanics I and II",
+    "s": [
+     45,
+     43
+    ],
+    "p": [
+     93
+    ],
+    "q": [
+     "**Alveolar pressure**: starts at 0, goes **negative during inspiration**, **most negative about halfway through inspiration** (only about **1 cm H2O**), back to 0 at the end of inspiration; positive during expiration, then back to 0."
+    ]
+   }
+  ]
+ },
+ "phys_rmb_d3_01b": {
+  "s": [
+   9
+  ],
+  "p": [
+   21,
+   22
+  ],
+  "q": [
+   "**it goes below the starting point and then above it, exactly like normal breathing. We just start at a higher pressure.**"
+  ]
+ },
+ "phys_rmb_d3_01c": {
+  "s": [
+   4,
+   14
+  ],
+  "p": [
+   11,
+   12,
+   37
+  ],
+  "q": [
+   "**during active expiration**, because you're contracting the muscles"
+  ]
+ },
+ "phys_rmb_d3_01d": {
+  "s": [
+   4,
+   13
+  ],
+  "p": [
+   12,
+   36
+  ],
+  "q": [
+   "During a normal respiratory cycle, **intrapleural pressure starts negative, gets more negative, then goes back up, always within the negative range**."
+  ]
+ },
+ "phys_rmb_d3_02a": {
+  "s": [
+   4,
+   14
+  ],
+  "p": [
+   11,
+   37,
+   39
+  ],
+  "q": [
+   "When else can pleural pressure go positive? **Take a maximum inspiration and force it out.** You contract the expiratory muscles of the thorax, compress it, and can push the pressure above atmospheric. Normal quiet breathing is **passive expiration**: we contract muscles to get air in, then just stop contracting and let the energy stored in the wall (the elastance) bring it back."
+  ]
+ },
+ "phys_rmb_d3_02b": {
+  "s": [
+   3,
+   7
+  ],
+  "p": [
+   9,
+   18
+  ],
+  "q": [
+   "In the slide example intrapleural pressure only rises from negative to zero, but **with a higher tidal volume it could go positive**; there's nothing magic about ending at atmospheric.",
+   "In the slide example intrapleural pressure only rises from negative to zero, but **with a higher tidal volume it could go positive**; there's nothing magic about ending at atmospheric."
+  ]
+ },
+ "phys_rmb_d3_02c": {
+  "s": [
+   4
+  ],
+  "p": [
+   11,
+   12
+  ],
+  "q": [
+   "In heavy exercise you can force expiration with the expiratory muscles and raise intrathoracic pressure."
+  ]
+ },
+ "phys_rmb_d3_02d": {
+  "s": [
+   4
+  ],
+  "p": [
+   11,
+   12,
+   6
+  ],
+  "q": [
+   "Normal quiet breathing is **passive expiration**",
+   "It can become positive in two situations: **during inspiration with positive pressure ventilation**, and **during active expiration**, because you're contracting the muscles."
+  ]
+ },
+ "phys_rmb_d3_03a": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   37,
+   34,
+   36
+  ],
+  "q": [
+   "**+38: the +30 plus the 8 of elastic recoil**"
+  ]
+ },
+ "phys_rmb_d3_03b": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   36,
+   37,
+   38,
+   39
+  ],
+  "q": [
+   "Fully expanded, pleural pressure about **−8**",
+   "Now **30 outside and only 19 inside: a compressive force that would occlude the airway**"
+  ]
+ },
+ "phys_rmb_d3_03c": {
+  "s": [
+   14
+  ],
+  "p": [
+   37,
+   38,
+   39
+  ],
+  "q": [
+   "halfway along you've lost about half: **38 becomes about 19**"
+  ]
+ },
+ "phys_rmb_d3_03d": {
+  "s": [
+   14
+  ],
+  "p": [
+   37,
+   38,
+   39
+  ],
+  "q": [
+   "So **pressure falls along the airway from the maximum in the alveolus to the minimum at the mouth**; halfway along you've lost about half: **38 becomes about 19**."
+  ]
+ },
+ "phys_rmb_d3_04a": {
+  "s": [
+   14,
+   38
+  ],
+  "p": [
+   40,
+   41
+  ],
+  "q": [
+   "further effort does nothing"
+  ]
+ },
+ "phys_rmb_d3_04b": {
+  "s": [
+   15,
+   25
+  ],
+  "p": [
+   42,
+   63,
+   41
+  ],
+  "q": [
+   "The problem is **it changes the elastance of the airways too, so the airways collapse more easily. So emphysema really becomes an obstructive disease, a resistance problem.**",
+   "Changing the properties of the airway walls, stiffer or more compliant, would make them collapse at a different level."
+  ]
+ },
+ "phys_rmb_d3_04c": {
+  "s": [
+   16,
+   13
+  ],
+  "p": [
+   44,
+   31
+  ],
+  "q": [
+   "We don't do much with inspiration, because **trying harder on inspiration just pulls the airways open more**."
+  ]
+ },
+ "phys_rmb_d3_04d": {
+  "s": [
+   40,
+   46
+  ],
+  "p": [
+   90,
+   42
+  ],
+  "q": [
+   "**Not only are the lungs stiff, so are the airways, so they don't collapse as much and a higher flow rate is maintained longer.**"
+  ]
+ },
+ "phys_rmb_d3_05a": {
+  "s": [
+   16,
+   39
+  ],
+  "p": [
+   44,
+   81,
+   88
+  ],
+  "q": [
+   "**initially the maximum rate changes with effort, but over the later part there's an envelope, a maximum flow for each volume that you hit whether you tried a little or a lot.** That's where the term effort independence comes from, and **we make our measurements there**.",
+   "**This curve is where we make most of the measurements**, e.g. at 50% or 75% of the air out."
+  ]
+ },
+ "phys_rmb_d3_05b": {
+  "s": [
+   14,
+   16
+  ],
+  "p": [
+   40,
+   43
+  ],
+  "q": [
+   "it becomes effort independent **once you've tried hard enough to collapse the airways**",
+   "Some of us are wimps and don't try very hard, and the volume change is small; the pulmonologist says \"you didn't try very hard\" and has you try again, harder, from total lung capacity down to residual volume."
+  ]
+ },
+ "phys_rmb_d3_05c": {
+  "s": [
+   16,
+   32
+  ],
+  "p": [
+   43,
+   79,
+   40
+  ],
+  "q": [
+   "Why? Because part of the expiratory curve is **effort independent**, so we want a maximum effort to get onto that part."
+  ]
+ },
+ "phys_rmb_d3_06a": {
+  "s": [
+   8
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "**If there isn't enough time between breaths, not all the air gets out. So any airway obstruction is a problem.**"
+  ]
+ },
+ "phys_rmb_d3_06b": {
+  "s": [
+   8,
+   41
+  ],
+  "p": [
+   20,
+   91
+  ],
+  "q": [
+   "**If there isn't enough time between breaths, not all the air gets out. So any airway obstruction is a problem.**",
+   "**Asthma is the classic. What do you do to fix asthma? Take an inhaler, and it dilates the airways.**"
+  ]
+ },
+ "phys_rmb_d3_06c": {
+  "s": [
+   8
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "**If there isn't enough time between breaths, not all the air gets out. So any airway obstruction is a problem.**",
+   "every now and then they **pause the ventilator to make sure all the air can escape**"
+  ]
+ },
+ "phys_rmb_d3_06d": {
+  "s": [
+   8
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "every now and then they **pause the ventilator to make sure all the air can escape**"
+  ]
+ },
+ "phys_rmb_d3_07a": {
+  "s": [
+   5
+  ],
+  "p": [
+   14
+  ],
+  "q": [
+   "The **little dip before each breath is the patient trying to breathe on their own**."
+  ]
+ },
+ "phys_rmb_d3_07b": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   17,
+   16
+  ],
+  "q": [
+   "We change the volume exactly the same way; we just start at a higher place and stop at a higher place."
+  ]
+ },
+ "phys_rmb_d3_07c": {
+  "s": [
+   12,
+   9
+  ],
+  "p": [
+   30,
+   29
+  ],
+  "q": [
+   "The stimulator has no tube and no raised pressure; it just keeps more tension in those muscles."
+  ]
+ },
+ "phys_rmb_d3_08a": {
+  "s": [
+   11,
+   12
+  ],
+  "p": [
+   24,
+   26,
+   28
+  ],
+  "q": [
+   "**Normally the palate area is anchored to the surrounding tissues, particularly muscle, which keeps it open.** But anything that raises the pressure outside that airway a little means that when you breathe in and lower the pressure inside, **the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**"
+  ]
+ },
+ "phys_rmb_d3_08b": {
+  "s": [
+   11
+  ],
+  "p": [
+   27,
+   28,
+   24
+  ],
+  "q": [
+   "**Increased nasopharyngeal resistance**: swollen tissues or an infection, anything that raises the pressure outside."
+  ]
+ },
+ "phys_rmb_d3_08c": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "the negative pressure in the lungs is transmitted all the way up the airway"
+  ]
+ },
+ "phys_rmb_d3_08d": {
+  "s": [
+   11
+  ],
+  "p": [
+   26,
+   24
+  ],
+  "q": [
+   "They often don't notice a problem during the day, but as soon as they sleep, that compressive force plus the lowered pressure on inspiration collapses it."
+  ]
+ },
+ "phys_rmb_d3_09a": {
+  "s": [
+   9,
+   10
+  ],
+  "p": [
+   22,
+   23,
+   24
+  ],
+  "q": [
+   "With CPAP therapy one wears a mask over the nose and mouth; **the pressure in the mask is always higher than atmospheric**, and the subject breathes in.",
+   "**Normally the palate area is anchored to the surrounding tissues, particularly muscle, which keeps it open.** But anything that raises the pressure outside that airway a little means that when you breathe in and lower the pressure inside, **the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**"
+  ]
+ },
+ "phys_rmb_d3_09b": {
+  "s": [
+   12
+  ],
+  "p": [
+   29,
+   30,
+   25
+  ],
+  "q": [
+   "**You implant a stimulator whose electrodes go to the nerves supplying that area. When it turns on, it contracts the muscles around the airway, which reverses the effect on the airway.**"
+  ]
+ },
+ "phys_rmb_d3_09c": {
+  "s": [
+   10,
+   11
+  ],
+  "p": [
+   24
+  ],
+  "q": [
+   "**the outside pressure is higher and it collapses. So the problem is that during inspiration they can't get air in.**"
+  ]
+ },
+ "phys_rmb_d3_10a": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   46,
+   47,
+   48
+  ],
+  "q": [
+   "Remember, **it's the volume change that matters**.",
+   "**Gravity pulls down on the lungs, trying to pull them away from the chest wall at the top, which creates a bigger negative force at the apex than at the base.** At the base the lungs sit on the diaphragm, so there's much less force pulling them away."
+  ]
+ },
+ "phys_rmb_d3_10b": {
+  "s": [
+   18
+  ],
+  "p": [
+   48
+  ],
+  "q": [
+   "If the curve were a straight line, it wouldn't matter where you started."
+  ]
+ },
+ "phys_rmb_d3_10c": {
+  "s": [
+   18,
+   17
+  ],
+  "p": [
+   47
+  ],
+  "q": [
+   "Remember, **it's the volume change that matters**."
+  ]
+ },
+ "phys_rmb_d3_10d": {
+  "s": [
+   17,
+   18
+  ],
+  "p": [
+   46,
+   49
+  ],
+  "q": [
+   "**If you lie down, that goes away.** That's why sitting up in bed can change your breathing pattern a little."
+  ]
+ },
+ "phys_rmb_d3_11a": {
+  "s": [
+   19,
+   17
+  ],
+  "p": [
+   50,
+   49
+  ],
+  "q": [
+   "All of this is in the upright lung; lie down and the effect goes away."
+  ]
+ },
+ "phys_rmb_d3_11b": {
+  "s": [
+   19
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "Both fall toward the apex, but blood flow falls more."
+  ]
+ },
+ "phys_rmb_d3_11c": {
+  "s": [
+   19
+  ],
+  "p": [
+   50
+  ],
+  "q": [
+   "As I said the other day, ventilation without blood to carry the gases doesn't help, so **what matters is the ratio of ventilation to blood flow**.",
+   "**Gravity affects blood flow more than it affects ventilation.** Both fall toward the apex, but blood flow falls more."
+  ]
+ },
+ "phys_rmb_d3_12a": {
+  "s": [
+   20
+  ],
+  "p": [
+   52,
+   53
+  ],
+  "q": [
+   "And since it's not attached, breathing in and out can't pull it open, so **that lung becomes essentially nonfunctional**.",
+   "the chest becomes **asymmetric, and that's one of the giveaways: if one side of the chest is expanded relative to the other**"
+  ]
+ },
+ "phys_rmb_d3_12b": {
+  "s": [
+   20
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "And since it's not attached, breathing in and out can't pull it open, so **that lung becomes essentially nonfunctional**."
+  ]
+ },
+ "phys_rmb_d3_12c": {
+  "s": [
+   4,
+   20
+  ],
+  "p": [
+   5,
+   53
+  ],
+  "q": [
+   "If you took the lungs out of the chest, relaxed all the muscles and measured the chest's volume, it would be greater than the volume of the lungs. Put the lungs back and attach them to the thoracic wall: **the lungs pull in, the thorax pulls out, and that tension where they join creates a negative pressure. That keeps the lungs from collapsing.**"
+  ]
+ },
+ "phys_rmb_d3_12d": {
+  "s": [
+   20
+  ],
+  "p": [
+   52
+  ],
+  "q": [
+   "Even at rest, the negative tension in the chest is partially distending the lungs."
+  ]
+ },
+ "phys_rmb_d3_13a": {
+  "s": [
+   22
+  ],
+  "p": [
+   55
+  ],
+  "q": [
+   "**It occurs most commonly at the apex, not surprisingly, because that's where gravity is trying to pull the lung away from the chest wall, so it's under greater tension all the time.** Normally the ruptured alveolus forms **flaps that reseal**."
+  ]
+ },
+ "phys_rmb_d3_13b": {
+  "s": [
+   22,
+   20
+  ],
+  "p": [
+   55,
+   52
+  ],
+  "q": [
+   "they go in with a syringe and a tube and draw the air out, and if the wall reattaches you usually do fine."
+  ]
+ },
+ "phys_rmb_d3_13c": {
+  "s": [
+   20,
+   21
+  ],
+  "p": [
+   52,
+   54,
+   55
+  ],
+  "q": [
+   "any way of introducing air into the thorax between the lung and the chest wall."
+  ]
+ },
+ "phys_rmb_d3_14a": {
+  "s": [
+   23,
+   24
+  ],
+  "p": [
+   57,
+   59
+  ],
+  "q": [
+   "**slow, deep breathing is a more efficient way to get air into the alveoli, and the problem is the work**."
+  ],
+  "x": [
+   {
+    "k": "respiratory-mechanics",
+    "n": "Respiratory Mechanics I and II",
+    "s": [
+     38,
+     36
+    ],
+    "p": [
+     79
+    ],
+    "q": [
+     "**Rapid, shallow**: double the rate to **30/min**, halve tidal volume to **250 mL**: total ventilation the same, but dead space is still 150, so only 100 mL per breath reaches alveoli (100 × 30 = 3,000 mL/min)."
+    ]
+   }
+  ]
+ },
+ "phys_rmb_d3_14b": {
+  "s": [
+   23,
+   25
+  ],
+  "p": [
+   58,
+   59,
+   62
+  ],
+  "q": [
+   "**The work per breath is the pressure times the change in volume.** With deep breaths it takes a huge change in pressure to get the same change in volume.",
+   "Fibrosis is collagen and fibers building up in the lungs, **making them stiff**."
+  ]
+ },
+ "phys_rmb_d3_14c": {
+  "s": [
+   25
+  ],
+  "p": [
+   63
+  ],
+  "q": [
+   "You might think that's good, less work. The problem is **it changes the elastance of the airways too, so the airways collapse more easily. So emphysema really becomes an obstructive disease, a resistance problem.**"
+  ]
+ },
+ "phys_rmb_d3_15a": {
+  "s": [
+   25,
+   32
+  ],
+  "p": [
+   63,
+   64,
+   76
+  ],
+  "q": [
+   "**With very low elastance, you have to stretch the lungs a lot to develop a force that counterbalances the chest wall. So emphysema patients are often called barrel-chested**"
+  ]
+ },
+ "phys_rmb_d3_15b": {
+  "s": [
+   32,
+   46,
+   47
+  ],
+  "p": [
+   76,
+   96,
+   97
+  ],
+  "q": [
+   "**In emphysema, to develop enough force to counteract the chest wall you have to stretch the lungs a lot, so lung volume at FRC is really high. In a fibrotic patient it's really low.**",
+   "**Here it's essentially 100%: FEV1/FVC is essentially one. These are stiff lungs; there's not a lot of air in them to begin with because you can't inflate them, but you can get it all out quickly, because the airways don't collapse.**"
+  ]
+ },
+ "phys_rmb_d3_15c": {
+  "s": [
+   25,
+   32
+  ],
+  "p": [
+   64,
+   76
+  ],
+  "q": [
+   "**in an emphysema patient with low elasticity, FRC is high.**"
+  ]
+ },
+ "phys_rmb_d3_15d": {
+  "s": [
+   30,
+   31
+  ],
+  "p": [
+   74,
+   75
+  ],
+  "q": [
+   "**FRC is the volume of the lungs at the end of a passive expiration.** **If the lungs are very distensible, with low elasticity, that volume will be higher.** So the change in elasticity that affects inflation also affects the FRC.",
+   "**the chest wall pulls out, the lungs pull back in, and where the two forces balance is the FRC.**"
+  ]
+ },
+ "phys_rmb_d3_16a": {
+  "s": [
+   27,
+   29
+  ],
+  "p": [
+   69,
+   70,
+   73
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**.",
+   "**Newborns born before about 34 weeks** (\"I think it's like 34 weeks; I may have it on the slide somewhere\") **aren't producing surfactant**, so they drip a little in to normalize it."
+  ]
+ },
+ "phys_rmb_d3_16b": {
+  "s": [
+   27
+  ],
+  "p": [
+   67,
+   68,
+   69
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**."
+  ]
+ },
+ "phys_rmb_d3_16c": {
+  "s": [
+   27,
+   29
+  ],
+  "p": [
+   69,
+   70,
+   73
+  ],
+  "q": [
+   "**As the radius gets smaller, the pressure goes up.** Without anything else, **the pressure would be higher in a small alveolus than a large one, air would flow from the small to the big, and you'd end up with one giant alveolus**."
+  ]
+ },
+ "phys_rmb_d3_16d": {
+  "s": [
+   27
+  ],
+  "p": [
+   69,
+   72
+  ],
+  "q": [
+   "**normalizes the surface tension for the radius: as the radius gets smaller, the surface tension gets smaller in the presence of surfactant**"
+  ]
+ },
+ "phys_rmb_d3_17a": {
+  "s": [
+   27,
+   26
+  ],
+  "p": [
+   71,
+   72
+  ],
+  "q": [
+   "**If you fill the lungs with saline, it takes less force to inflate them, because there's no water-air interface and so no surface tension to overcome.**"
+  ]
+ },
+ "phys_rmb_d3_17b": {
+  "s": [
+   27,
+   26
+  ],
+  "p": [
+   71,
+   66
+  ],
+  "q": [
+   "**Surface tension arises any time you have a water-air interface.** Water isn't charged, but it's **polarized**, so the molecules attract their neighbors."
+  ]
+ },
+ "phys_rmb_d3_17c": {
+  "s": [
+   26,
+   27
+  ],
+  "p": [
+   65,
+   72
+  ],
+  "q": [
+   "**So in the presence of surfactant, lung compliance is increased, or elastance is decreased.**"
+  ]
+ },
+ "phys_rmb_d3_18a": {
+  "s": [
+   36
+  ],
+  "p": [
+   83,
+   80
+  ],
+  "q": [
+   "**Each box is one second.** In one second this subject gets out about four liters of a total of five, so **four-fifths, about 80%, in one second**."
+  ]
+ },
+ "phys_rmb_d3_18b": {
+  "s": [
+   36
+  ],
+  "p": [
+   83
+  ],
+  "q": [
+   "**Each box is one second.** In one second this subject gets out about four liters of a total of five, so **four-fifths, about 80%, in one second**."
+  ]
+ },
+ "phys_rmb_d3_18c": {
+  "s": [
+   45,
+   36
+  ],
+  "p": [
+   95,
+   83
+  ],
+  "q": [
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**"
+  ]
+ },
+ "phys_rmb_d3_19a": {
+  "s": [
+   35,
+   46
+  ],
+  "p": [
+   82,
+   96
+  ],
+  "q": [
+   "**Residual volume is lower** [he first said \"higher\", then corrected himself]; we don't measure it with spirometry, but it would be pulled back."
+  ],
+  "x": [
+   {
+    "k": "respiratory-mechanics",
+    "n": "Respiratory Mechanics I and II",
+    "s": [
+     14,
+     15
+    ],
+    "p": [
+     39
+    ],
+    "q": [
+     "**Total lung capacity (TLC)**: all the air the lungs can hold; contains all the other volumes."
+    ]
+   }
+  ]
+ },
+ "phys_rmb_d3_19b": {
+  "s": [
+   37
+  ],
+  "p": [
+   84
+  ],
+  "q": [
+   "**So the three things you need for spirometry are sex, height and age, because they all change the predicted value.**"
+  ]
+ },
+ "phys_rmb_d3_19c": {
+  "s": [
+   36,
+   46,
+   47
+  ],
+  "p": [
+   83,
+   96,
+   97
+  ],
+  "q": [
+   "Well-trained people with good chest muscles can get close to 100% out in one second."
+  ]
+ },
+ "phys_rmb_d3_20a": {
+  "s": [
+   45,
+   42
+  ],
+  "p": [
+   95,
+   92
+  ],
+  "q": [
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**"
+  ]
+ },
+ "phys_rmb_d3_20b": {
+  "s": [
+   25,
+   45
+  ],
+  "p": [
+   63,
+   64,
+   95
+  ],
+  "q": [
+   "**Emphysema is the classic low-elastance lung**, often found in smokers"
+  ]
+ },
+ "phys_rmb_d3_20c": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   90,
+   96,
+   97
+  ],
+  "q": [
+   "**In restrictive disease all the volumes are low. The lungs are stiff and you can't expand them much.** The one interesting thing: **at any given volume, the flow rate is higher in restrictive disease.** Why? **Not only are the lungs stiff, so are the airways, so they don't collapse as much and a higher flow rate is maintained longer.** But the volumes are all low."
+  ]
+ },
+ "phys_rmb_d3_20d": {
+  "s": [
+   45,
+   41
+  ],
+  "p": [
+   95,
+   91,
+   41
+  ],
+  "q": [
+   "**The gradient is fixed at its maximum, so any change in flow has to be due to resistance.** With an **obstructive disease** constricting the airways, you'd expect less airflow, and we can measure that."
+  ]
+ },
+ "phys_rmb_d3_21a": {
+  "s": [
+   45,
+   48
+  ],
+  "p": [
+   95,
+   89
+  ],
+  "q": [
+   "**asthma, and the way you diagnose it is with the inhaler: at any given volume the flow rate increases. Does lung function improve with an inhaler (bronchodilator)? That's really the definitive test, the hallmark of asthma.**"
+  ]
+ },
+ "phys_rmb_d3_21b": {
+  "s": [
+   47,
+   40,
+   50
+  ],
+  "p": [
+   97,
+   100
+  ],
+  "q": [
+   "**In obstructive disease you get a normal amount of air in or out; it just takes a long time. In restrictive disease you can get it all out quickly; there's just not much in it to start with.**"
+  ]
+ },
+ "phys_rmb_d3_21c": {
+  "s": [
+   42,
+   45
+  ],
+  "p": [
+   92,
+   95
+  ],
+  "q": [
+   "**So FEV1/FVC is really low.** Makes sense: greater resistance, less flow."
+  ]
+ }
+}

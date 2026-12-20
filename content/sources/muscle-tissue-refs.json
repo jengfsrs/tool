@@ -1,0 +1,1135 @@
+{
+"hist_mt1_01": {
+"s": [
+3
+],
+"p": [
+10,
+11
+],
+"q": [
+"The connective tissue layers matter because that's where the **blood vessels** (oxygen and nutrients) and the **nerve endings** that stimulate contraction run."
+]
+},
+"hist_mt1_02": {
+"s": [
+9,
+10
+],
+"p": [
+28,
+27,
+29
+],
+"q": [
+"**Z line to the next Z line is one sarcomere**, or edge of one A band to the corresponding edge of the next.",
+"The important concept: the **sarcomere is the repeating unit of the myofibril**.",
+"You can see the **thick filaments** running the full width of the A band, **tethered in the middle by M-line proteins**."
+]
+},
+"hist_mt1_03": {
+"s": [
+23
+],
+"p": [
+68,
+65,
+66,
+67
+],
+"q": [
+"Two things happen: **ADP and inorganic phosphate are released**, and myosin goes from the **high-energy to the low-energy state**, **pulling the actin filament**.",
+"**ATP binds myosin and dissociates it from actin.**",
+"The angle of the head relative to the tail changes while it isn't touching actin, like cocking the trigger on a gun."
+]
+},
+"hist_mt1_04": {
+"s": [
+15,
+16,
+17
+],
+"p": [
+46,
+47,
+48,
+51
+],
+"q": [
+"Each head has an **ATP-binding site** and can **cleave ATP to ADP and phosphate** (ATPase activity).",
+"They're important because they **change the rate at which the heads split ATP**, and they can underlie **fiber type differences**.",
+"Each myosin has **two subunits**, and the tails **wrap around each other**.",
+"Then you can make them **self-assemble in a test tube** just by lowering the salt to something more like the inside of a cell, from about **0.5 M potassium chloride down to about 0.1 M**."
+]
+},
+"hist_mt1_05": {
+"s": [
+62
+],
+"p": [
+169,
+176
+],
+"q": [
+"**Smooth: myosin-linked. There is no troponin in smooth muscle.**",
+"You have actin filaments and tropomyosin, but no troponin."
+]
+},
+"hist_mt1_06": {
+"s": [
+28,
+4,
+29
+],
+"p": [
+78,
+16
+],
+"q": [
+"When the nerve depolarizes, the vesicles **fuse with the presynaptic (nerve) membrane** and release acetylcholine into the space with all the clefts.",
+"Binding opens channels, **sodium comes in**, and the fiber depolarizes.",
+"The terminal of the nerve that excites the fiber, usually **one per fiber** (occasionally more).",
+"The nerve's coating comes off here and it interacts closely with junctional clefts."
+]
+},
+"hist_mt1_07": {
+"s": [
+42
+],
+"p": [
+134,
+132
+],
+"q": [
+"In H&E you see **striations** (a lot of these are supercontracted sarcomeres) and, at the ends of the cells, **very darkly staining intercalated discs**.",
+"The individual cells are connected by **intercalated discs**, the dark structures, which contain **adherens junctions** and, importantly, **gap junctions**."
+]
+},
+"hist_mt1_08": {
+"s": [
+11
+],
+"p": [
+31,
+28,
+33
+],
+"q": [
+"Under normal ranges of contraction, **the filaments themselves do not shorten. The overlap changes.**",
+"Going from relaxed to contracted, there's more overlap of the thin filament array into the thick filament array.",
+"The key takeaway is that when muscle shortens, **the sarcomere shortens because the thin filaments overlap more into the thick filament array.**"
+]
+},
+"hist_mt1_09": {
+"s": [
+36
+],
+"p": [
+119,
+118,
+117
+],
+"q": [
+"When there's a stimulus for growth, satellite cells may **proliferate**, but the important thing is they **fuse with the underlying fiber and add myonuclei**.",
+"So when a fiber grows in diameter with weightlifting, the **ratio of nuclei to cytoplasm stays the same**.",
+"They sit **outside the sarcolemma** but **wedged under the basement membrane (basal lamina, BL)**.",
+"**It's the fibers that get bigger; in general you're not making more fibers.**"
+]
+},
+"hist_mt1_10": {
+"s": [
+31
+],
+"p": [
+97,
+98
+],
+"q": [
+"People can carry **mutations in the ryanodine receptor** (and maybe sometimes in the T-tubule voltage sensor).",
+"But certain **volatile anesthetics**, for reasons not completely understood, make the defect show: **the channel stays open**, releases all the calcium, and the muscles **heat up and go into contracture**, which can be deadly.",
+"A drug called **dantrolene** should be given quickly to block the channel from staying open."
+]
+},
+"hist_mt1_11": {
+"s": [
+35,
+34
+],
+"p": [
+108,
+104,
+115,
+116,
+112
+],
+"q": [
+"Stimulate an isolated muscle once and it may have a **rapid rise and fall in tension, or a slow one**.",
+"You can mimic that by **cutting the nerve and electrically stimulating** with the other pattern, and the properties switch too.",
+"It's not the complete story, but as a first approximation it's a powerful demonstration that **the activity pattern is a major determinant of fiber type**.",
+"A **fast glycolytic** muscle may be stimulated in **bursts of about 50 per second** when needed, and hardly at all otherwise."
+]
+},
+"hist_mt1_12": {
+"s": [],
+"p": [
+59,
+60
+],
+"q": [
+"**Specific antibodies recognize only the cardiac forms**, which makes them very good markers for **myocardial infarction**.",
+"In cardiac muscle the sarcomeres and filaments look the same, but the **genes are different**, so cardiac troponin T and I have different sequences from skeletal.",
+"For skeletal muscle damage or pathology like **muscular dystrophy**, proteins leak out too, but **creatine kinase** is the marker you usually hear about.",
+"When muscle cells are damaged and die (necrosis), their contents get into the blood, and **troponin T and I** are useful markers of muscle cell death."
+]
+},
+"hist_mt1_13": {
+"s": [
+44,
+43
+],
+"p": [
+138,
+149,
+135
+],
+"q": [
+"**When the heart beats, all the cells beat and relax.**",
+"One isolated cell on a plate **contracts spontaneously** as long as there's **calcium in the medium**."
+]
+},
+"hist_mt1_14": {
+"s": [
+31,
+30
+],
+"p": [
+91,
+92,
+90,
+95
+],
+"q": [
+"The change in membrane potential travels down the T-tubule.",
+"A **voltage sensor in the T-tubule**, the **dihydropyridine receptor (DHPR)**, named for the drug it binds, changes conformation.",
+"At rest, calcium is **sequestered inside the SR sacs**, with binding proteins and a lot of machinery I won't go into.",
+"By mass action, calcium binds **troponin C**, tropomyosin-troponin moves, the myosin binding sites on actin are exposed, and you get **cross-bridge cycling**."
+]
+},
+"hist_mt1_15": {
+"s": [],
+"p": [
+87,
+82,
+81,
+83
+],
+"q": [
+"So when you see the Botox commercial and the side effects at the end, it says **don't use Botox if you have myasthenia gravis**.",
+"Eat too much and you **paralyze your skeletal muscles**, including the **diaphragm**, and stop breathing.",
+"The result is **muscle weakness**.",
+"**Wrinkles**, by preventing the muscles under the skin from contracting."
+]
+},
+"hist_mt1_16": {
+"s": [
+54,
+57,
+52
+],
+"p": [
+159,
+160,
+163,
+161
+],
+"q": [
+"**Spindle-shaped** cells with a **single nucleus**.",
+"Can be **electrically coupled by gap junctions**, depending on location.",
+"When we cover the cardiovascular system we'll talk about how many smooth muscle cells **make connective tissue proteins like a fibroblast**, and the vesicles may be involved."
+]
+},
+"hist_mt1_17": {
+"s": [],
+"p": [
+70
+],
+"q": [
+"With severe exhaustion or death, after a certain time (depending on temperature) **all the ATP is broken down**.",
+"The cross-bridges **freeze in the state where myosin is bound to actin**, because there's no ATP to dissociate them.",
+"After a long time, **proteases** start chopping everything up and the muscle softens."
+]
+},
+"hist_mt1_18": {
+"s": [
+5,
+7,
+4
+],
+"p": [
+20,
+21,
+23,
+14
+],
+"q": [
+"In embryonic development, precursor cells called **myoblasts**, just a little larger than a nucleus, **fuse together like soap bubbles** to form a tube, the **myotube**.",
+"The **speckling inside the fibers is myofibrils in cross section**; each speckle is a myofibril.",
+"The muscle stains darker and the tendon lighter, and they **interdigitate**, creating a large area of overlap.",
+"Indentations of the sarcolemma at **regular positions**."
+]
+},
+"hist_mt1_19": {
+"s": [
+13
+],
+"p": [
+37,
+35,
+38,
+39
+],
+"q": [
+"It's drawn like a **spring** and works like one: it creates **passive tension** when muscle is extended, in addition to the **active tension** from myosin-actin interaction.",
+"They're **scaffolding proteins**, very large and thin, and they were only visualized once antibodies were made against them.",
+"Some of the **ubiquitin-proteasome** machinery binds titin **differently depending on how stretched it is**, which is a way to sense workload and tell the muscle to make more or destroy more protein.",
+"**Mutations** in titin and nebulin can cause skeletal muscle weakness, and in the heart (which has different isoforms but very similar myofibrils) titin mutations have been linked to cardiac malfunction and even heart failure."
+]
+},
+"hist_mt1_20": {
+"s": [
+38
+],
+"p": [
+123,
+125,
+122
+],
+"q": [
+"They're caused by **missing or defective dystrophin**.",
+"**Dystrophin** sits **inside the sarcolemma**.",
+"The important concept: in Duchenne, with **no functional dystrophin**, the other proteins **disassemble**, so you **lose the continuous structural link from dystrophin, through the membrane proteins, to the extracellular matrix**."
+]
+},
+"hist_mt1_21": {
+"s": [
+39,
+41
+],
+"p": [
+131,
+129,
+130
+],
+"q": [
+"People often forget: **the conducting system is not nerves. It's specialized cardiac muscle cells.**",
+"The conducting system is **specialized cardiac muscle cells** in nodes that **pace** the heart: from the **sinoatrial (SA) node** to the **atrioventricular (AV) node** to the **bundle fibers** running down to the bottom of the ventricles.",
+"Instead of about 20 beats per minute, the heart beats at 60, 70, 80, whatever it should be.",
+"The terminal **bundle (Purkinje) fibers** look a bit like working cells but are **larger** and have **a lot of glycogen around the nucleus**.",
+"The heart **beats spontaneously**; it doesn't need the CNS. But it beats at a **very slow rate** unless the **conducting system** works."
+]
+},
+"hist_mt1_22": {
+"s": [],
+"p": [
+99,
+100,
+101
+],
+"q": [
+"Very quickly, a structure you should be aware of in the **perimysium**, the connective tissue layer that defines the fascicles: the **muscle spindle**, an **encapsulated** structure.",
+"The important point is that these fibers are **activated by passive stretch**: stretching them signals them to depolarize.",
+"It supports **proprioception**."
+]
+},
+"hist_mt1_23": {
+"s": [
+62
+],
+"p": [
+173,
+174,
+171
+],
+"q": [
+"Calcium-calmodulin activates **myosin light chain kinase (MLCK)**, which **adds a phosphate to the myosin light chains** on the heads.",
+"Phosphorylation does two things: the **tail swings out**, so the head can bind actin, and the **tails aggregate to form a thick filament**.",
+"Myosin molecules sit in the cytoplasm with the **tail folded around the heads**, which **prevents the heads from binding actin**."
+]
+},
+"hist_mt1_24": {
+"s": [
+24
+],
+"p": [
+73,
+74,
+71
+],
+"q": [
+"**Resting (low calcium):** tropomyosin-troponin **blocks the myosin head from binding actin**, so there's no cross-bridge cycling.",
+"**Active:** free calcium goes up (to maybe tens to hundreds of nanomolar, even micromolar), binds troponin C, and **rotates the troponin-tropomyosin complex into the groove of the helix**."
+]
+},
+"hist_mt1_25": {
+"s": [
+2
+],
+"p": [
+6,
+163,
+146
+],
+"q": [
+"For all intents and purposes the cardiac sarcomere **looks the same** as skeletal, in the EM and everywhere."
+]
+},
+"hist_mt2_01": {
+"s": [
+2
+],
+"p": [
+6
+],
+"q": []
+},
+"hist_mt2_02": {
+"s": [
+3
+],
+"p": [
+10,
+9,
+99
+],
+"q": [
+"The sarcolemma is surrounded by a **basement membrane (basal lamina)** that touches it and merges with the connective tissue layers:",
+"Very quickly, a structure you should be aware of in the **perimysium**, the connective tissue layer that defines the fascicles: the **muscle spindle**, an **encapsulated** structure."
+]
+},
+"hist_mt2_03": {
+"s": [
+21,
+20
+],
+"p": [
+62,
+61,
+53
+],
+"q": [
+"Decoration also shows **unipolarity**: on the left the filaments are decorated, on the right they're naked, and along any one decorated filament **the arrowheads always point the same direction.**",
+"That's called **decoration**, and it gives the **arrowhead pattern**.",
+"That contrasts with thin filaments, which assemble in a **unipolar** way."
+]
+},
+"hist_mt2_04": {
+"s": [
+38
+],
+"p": [
+122,
+125,
+126,
+127
+],
+"q": [
+"They're caused by **missing or defective dystrophin**.",
+"During contraction and relaxation the fibers are thought to be **prone to sarcolemmal rupture**.",
+"The problem is the new fibers **also lack dystrophin**, so they work for a while and then **degenerate too**.",
+"But it's not free of problems: a person whose immune system has **never been exposed to dystrophin** often mounts an **immune reaction** to the new protein."
+]
+},
+"hist_mt2_05": {
+"s": [
+11
+],
+"p": [
+30,
+31,
+33,
+32
+],
+"q": [
+"Comparing muscles fixed at different lengths revealed the **sliding filament model**:",
+"The basic concept to know: with normal contraction and relaxation, **filament length is constant and overlap changes.**",
+"Going from relaxed to contracted, there's more overlap of the thin filament array into the thick filament array.",
+"Sometimes you get **supercontracted** states, where filaments cross over in the center of the A band and the ends of the thick filaments can even crunch down."
+]
+},
+"hist_mt2_06": {
+"s": [],
+"p": [
+81,
+87
+],
+"q": [
+"In some people **autoantibodies** develop against the **acetylcholine receptors**.",
+"One of the first signs is **droopy eyelids**, but it can spread to other skeletal muscles and become very serious.",
+"The result is **muscle weakness**.",
+"So when you see the Botox commercial and the side effects at the end, it says **don't use Botox if you have myasthenia gravis**."
+]
+},
+"hist_mt2_07": {
+"s": [
+9
+],
+"p": [
+28,
+27
+],
+"q": [
+"**Z line to the next Z line is one sarcomere**, or edge of one A band to the corresponding edge of the next.",
+"The important concept: the **sarcomere is the repeating unit of the myofibril**."
+]
+},
+"hist_mt2_08": {
+"s": [
+14,
+9
+],
+"p": [
+34,
+42,
+27
+],
+"q": [
+"Thin filaments, in muscle and elsewhere in cells, insert into dense bodies, here the Z lines.",
+"**Alpha-actinin** is a very important component: an intracellular glue that keeps thin filaments from pulling away from their anchors when muscle develops tension.",
+"**Intermediate filament proteins** (**desmin and vimentin** on the slide) circle the Z lines and **tether neighboring myofibrils** together."
+]
+},
+"hist_mt2_09": {
+"s": [
+18
+],
+"p": [
+56,
+59,
+147
+],
+"q": [
+"Sits **piggyback on tropomyosin**.",
+"In cardiac muscle the sarcomeres and filaments look the same, but the **genes are different**, so cardiac troponin T and I have different sequences from skeletal.",
+"**Specific antibodies recognize only the cardiac forms**, which makes them very good markers for **myocardial infarction**.",
+"**Troponins** have **more phosphorylation sites**, which can change **troponin C's sensitivity to calcium**."
+]
+},
+"hist_mt2_10": {
+"s": [],
+"p": [
+70
+],
+"q": [
+"The cross-bridges **freeze in the state where myosin is bound to actin**, because there's no ATP to dissociate them.",
+"With severe exhaustion or death, after a certain time (depending on temperature) **all the ATP is broken down**."
+]
+},
+"hist_mt2_11": {
+"s": [
+31
+],
+"p": [
+97
+],
+"q": [
+"But certain **volatile anesthetics**, for reasons not completely understood, make the defect show: **the channel stays open**, releases all the calcium, and the muscles **heat up and go into contracture**, which can be deadly.",
+"People can carry **mutations in the ryanodine receptor** (and maybe sometimes in the T-tubule voltage sensor).",
+"A drug called **dantrolene** should be given quickly to block the channel from staying open."
+]
+},
+"hist_mt2_12": {
+"s": [
+40,
+52
+],
+"p": [
+132,
+138,
+159
+],
+"q": [
+"The individual cells are connected by **intercalated discs**, the dark structures, which contain **adherens junctions** and, importantly, **gap junctions**."
+]
+},
+"hist_mt2_13": {
+"s": [
+22,
+23
+],
+"p": [
+63,
+66,
+64
+],
+"q": [
+"**Significant sarcomere and muscle shortening requires cycling.**",
+"With a little shortening, the angle between the myosin head and the hinge into the tail goes from slightly **obtuse to more acute**.",
+"The angle of the head relative to the tail changes while it isn't touching actin, like cocking the trigger on a gun.",
+"It's a cycle, so you can start anywhere, and as long as the muscle is activated it can go around hundreds or thousands of times per second."
+]
+},
+"hist_mt2_14": {
+"s": [
+30,
+26,
+31
+],
+"p": [
+88,
+14,
+92
+],
+"q": [
+"Indentations of the sarcolemma at **regular positions**.",
+"They sit at the **same position in every sarcomere**, depending on the muscle; here, around the **Z-line** area.",
+"The key is that T-tubules come in **close contact with (some would say touch) the sacs of the sarcoplasmic reticulum**, which in muscle is very specialized to **sequester and release calcium**.",
+"A **voltage sensor in the T-tubule**, the **dihydropyridine receptor (DHPR)**, named for the drug it binds, changes conformation."
+]
+},
+"hist_mt2_15": {
+"s": [
+24
+],
+"p": [
+74,
+73,
+56
+],
+"q": [
+"**Active:** free calcium goes up (to maybe tens to hundreds of nanomolar, even micromolar), binds troponin C, and **rotates the troponin-tropomyosin complex into the groove of the helix**.",
+"**Resting (low calcium):** tropomyosin-troponin **blocks the myosin head from binding actin**, so there's no cross-bridge cycling."
+]
+},
+"hist_mt2_16": {
+"s": [
+35
+],
+"p": [
+108,
+105
+],
+"q": [
+"That shows up as **red vs white**: red reflects more perfusion, red blood cells, mitochondria and **heme proteins**."
+]
+},
+"hist_mt2_17": {
+"s": [],
+"p": [
+114,
+116,
+112,
+113
+],
+"q": [
+"**Cross-innervation:** surgically swap the nerves, and after a month or so **the muscles' properties switch**.",
+"It's not the complete story, but as a first approximation it's a powerful demonstration that **the activity pattern is a major determinant of fiber type**.",
+"A **fast glycolytic** muscle may be stimulated in **bursts of about 50 per second** when needed, and hardly at all otherwise.",
+"**Postural muscles** may be stimulated **constantly at a lower rate, about 5 per second**, as long as you're standing, and stop when you lie down."
+]
+},
+"hist_mt2_18": {
+"s": [
+36,
+37
+],
+"p": [
+117,
+118,
+120
+],
+"q": [
+"**It's the fibers that get bigger; in general you're not making more fibers.**",
+"They sit **outside the sarcolemma** but **wedged under the basement membrane (basal lamina, BL)**.",
+"But the small satellite cells are unlikely to be cut, so they **survive**.",
+"This **recapitulates embryonic development**."
+]
+},
+"hist_mt2_19": {
+"s": [
+62
+],
+"p": [
+169,
+167,
+168
+],
+"q": [
+"**Smooth: myosin-linked. There is no troponin in smooth muscle.**",
+"Smooth muscle contraction is **calcium dependent**, but **very different** from striated muscle.",
+"Calcium works through **troponin on the thin filaments**."
+]
+},
+"hist_mt2_20": {
+"s": [
+46,
+48,
+45
+],
+"p": [
+141,
+143,
+145,
+132,
+136
+],
+"q": [
+"Structurally very important because **the thin filaments insert into them**, so the cells don't pull apart with each beat.",
+"That can be **signaling molecules like cyclic AMP, cyclic GMP or calcium**, small molecules.",
+"That's why it's a *functional* syncytium.",
+"Where you'd expect another Z line, you see the **intercalated disc**: it sits **just where a Z line would be**",
+"They're usually on the **lateral surfaces** between cells and **don't resist pulling** the way adherens junctions do."
+]
+},
+"hist_mt2_21": {
+"s": [
+53
+],
+"p": [
+156
+],
+"q": [
+"In the intestine there's an **inner circular and outer longitudinal** layer, and you see that throughout the GI tract."
+]
+},
+"hist_mt2_22": {
+"s": [
+29
+],
+"p": [
+80,
+78
+],
+"q": [
+"In the EM (slide 29) you can tell the **nerve side** because of all the **acetylcholine vesicles**, and the **muscle side** because you see **sarcomeres**.",
+"When the nerve depolarizes, the vesicles **fuse with the presynaptic (nerve) membrane** and release acetylcholine into the space with all the clefts.",
+"On the muscle side, the **postsynaptic membrane** has **acetylcholine receptors** specific for acetylcholine."
+]
+},
+"hist_mt2_23": {
+"s": [
+50,
+51
+],
+"p": [
+151,
+152,
+155,
+148
+],
+"q": [
+"**T-tubules are large**; the **SR sacs tend to be smaller** than in skeletal muscle.",
+"Depolarization of the T-tubule signals through a **calcium channel**, and that calcium (different from the calcium that turns the fibrils on and off) **triggers calcium release from the SR**.",
+"**You don't see these granules in the ventricles.**",
+"**Myosin light chains** can be **phosphorylated differently**, changing the **rate of ATP hydrolysis**, in response to kinases turned on by circulating factors like **epinephrine (adrenaline)**."
+]
+},
+"hist_mt2_24": {
+"s": [
+58,
+57,
+56
+],
+"p": [
+165,
+163,
+166
+],
+"q": [
+"It turns out **the thick filaments disassemble during relaxation**.",
+"In this image they happened to capture both, and you can see **thin filaments inserting into dense bodies**.",
+"That led to the model of a **network of dense bodies connected by intermediate filaments**: going from relaxed to contracted pulls on the dense bodies and makes the **sarcolemma bulge**."
+]
+},
+"hist_mt2_25": {
+"s": [
+6,
+5,
+4
+],
+"p": [
+20,
+8,
+19,
+16
+],
+"q": [
+"Fibers are a **multinucleated syncytium**, meaning joined together.",
+"The fiber's plasma membrane is the **sarcolemma**, and the little black dots under it are mostly **peripherally located nuclei**, a very important defining feature of healthy skeletal muscle.",
+"**Tension is graded in skeletal muscle by motor unit recruitment.**",
+"The terminal of the nerve that excites the fiber, usually **one per fiber** (occasionally more)."
+]
+},
+"hist_mt3_01": {
+"s": [
+2,
+52
+],
+"p": [
+6,
+157
+],
+"q": [
+"**Single cells**, so in a way a bit like cardiac muscle, but **no striations**."
+]
+},
+"hist_mt3_02": {
+"s": [
+3
+],
+"p": [
+11,
+10
+],
+"q": [
+"If you're eating a piece of chicken, the tiny threads you can tease out are **fascicles**, so you can actually see them."
+]
+},
+"hist_mt3_03": {
+"s": [
+17,
+10,
+15
+],
+"p": [
+45,
+53,
+51,
+29
+],
+"q": [
+"The thick filaments across the A band are mostly **myosin** (there are a couple of minor proteins I won't talk about).",
+"The important thing in the middle drawing is that myosin molecules assemble in a **bipolar** structure.",
+"Then you can make them **self-assemble in a test tube** just by lowering the salt to something more like the inside of a cell, from about **0.5 M potassium chloride down to about 0.1 M**.",
+"At the highest magnification you see **cross-bridges**, extensions of the **myosin** thick filaments that reach out and grab the thin filaments.",
+"just by lowering the salt to something more like the inside of a cell"
+]
+},
+"hist_mt3_04": {
+"s": [
+9,
+11
+],
+"p": [
+27,
+31,
+29
+],
+"q": [
+"Under normal ranges of contraction, **the filaments themselves do not shorten. The overlap changes.**",
+"You can see the **thick filaments** running the full width of the A band, **tethered in the middle by M-line proteins**."
+]
+},
+"hist_mt3_05": {
+"s": [
+31
+],
+"p": [
+92,
+93
+],
+"q": [
+"A **voltage sensor in the T-tubule**, the **dihydropyridine receptor (DHPR)**, named for the drug it binds, changes conformation.",
+"That change is transmitted to the **ryanodine receptor (RyR)** on the SR, named for the drug ryanodine.",
+"It's a **gate** that opens."
+]
+},
+"hist_mt3_06": {
+"s": [],
+"p": [
+82,
+83,
+84,
+87
+],
+"q": [
+"Eat too much and you **paralyze your skeletal muscles**, including the **diaphragm**, and stop breathing.",
+"**Wrinkles**, by preventing the muscles under the skin from contracting.",
+"**Strabismus** (cross-eyed), by treating the imbalance of the muscles that move the eye.",
+"So when you see the Botox commercial and the side effects at the end, it says **don't use Botox if you have myasthenia gravis**."
+]
+},
+"hist_mt3_07": {
+"s": [
+7
+],
+"p": [
+23
+],
+"q": [
+"The muscle stains darker and the tendon lighter, and they **interdigitate**, creating a large area of overlap.",
+"The terminal regions of the fibers connect to the dense regular connective tissue of the **tendon**, which inserts into bone."
+]
+},
+"hist_mt3_08": {
+"s": [
+50,
+44
+],
+"p": [
+152,
+153,
+149,
+136
+],
+"q": [
+"Depolarization of the T-tubule signals through a **calcium channel**, and that calcium (different from the calcium that turns the fibrils on and off) **triggers calcium release from the SR**.",
+"So SR calcium is still important, but **calcium also comes in directly through sarcolemmal calcium channels**, and even **mitochondria** store some calcium in the heart.",
+"So strength and rate are modulated by these **post-translational modifications** instead.",
+"Myofibrils tend to be a bit **more branched** than in skeletal muscle."
+]
+},
+"hist_mt3_09": {
+"s": [
+23
+],
+"p": [
+65,
+70
+],
+"q": [
+"**ATP binds myosin and dissociates it from actin.**",
+"The cross-bridges **freeze in the state where myosin is bound to actin**, because there's no ATP to dissociate them."
+]
+},
+"hist_mt3_10": {
+"s": [
+35,
+34
+],
+"p": [
+106
+],
+"q": [
+"But **most muscles are a mosaic**: stain for myosin ATPase or mitochondria and you see light, dark and intermediate fibers, even within one fascicle."
+]
+},
+"hist_mt3_11": {
+"s": [
+14,
+13
+],
+"p": [
+34,
+37,
+36,
+42
+],
+"q": [
+"**Alpha-actinin** is a very important component: an intracellular glue that keeps thin filaments from pulling away from their anchors when muscle develops tension.",
+"It's drawn like a **spring** and works like one: it creates **passive tension** when muscle is extended, in addition to the **active tension** from myosin-actin interaction.",
+"**Titin** is supposedly the **largest protein in the body**, several million daltons, and very linear rather than globular.",
+"**Intermediate filament proteins** (**desmin and vimentin** on the slide) circle the Z lines and **tether neighboring myofibrils** together."
+]
+},
+"hist_mt3_12": {
+"s": [
+62
+],
+"p": [
+173,
+174,
+171,
+166
+],
+"q": [
+"Calcium-calmodulin activates **myosin light chain kinase (MLCK)**, which **adds a phosphate to the myosin light chains** on the heads.",
+"Phosphorylation does two things: the **tail swings out**, so the head can bind actin, and the **tails aggregate to form a thick filament**.",
+"Myosin molecules sit in the cytoplasm with the **tail folded around the heads**, which **prevents the heads from binding actin**.",
+"A living smooth muscle cell in a dish can be triggered to contract many ways: hormones, lipids, stimulation, depending on where it's from, all of which **elevate cytosolic free calcium**."
+]
+},
+"hist_mt3_13": {
+"s": [
+4,
+3
+],
+"p": [
+8,
+9,
+14
+],
+"q": [
+"The fiber's plasma membrane is the **sarcolemma**, and the little black dots under it are mostly **peripherally located nuclei**, a very important defining feature of healthy skeletal muscle.",
+"The sarcolemma is surrounded by a **basement membrane (basal lamina)** that touches it and merges with the connective tissue layers:",
+"Very important: by bringing the sarcolemma inside, changes in membrane potential are delivered quickly to the interior of the fiber."
+]
+},
+"hist_mt3_14": {
+"s": [
+46
+],
+"p": [
+141,
+143,
+142
+],
+"q": [
+"Sheet-like **adherens junctions**, the dense plaques.",
+"Structurally very important because **the thin filaments insert into them**, so the cells don't pull apart with each beat.",
+"They're usually on the **lateral surfaces** between cells and **don't resist pulling** the way adherens junctions do."
+]
+},
+"hist_mt3_15": {
+"s": [
+24
+],
+"p": [
+71,
+74,
+56
+],
+"q": [
+"Normally free calcium in any cell is very low, down to **nanomolar** levels.",
+"When muscle is activated, free calcium rises and binds **troponin C**.",
+"**Active:** free calcium goes up (to maybe tens to hundreds of nanomolar, even micromolar), binds troponin C, and **rotates the troponin-tropomyosin complex into the groove of the helix**."
+]
+},
+"hist_mt3_16": {
+"s": [
+38
+],
+"p": [
+125,
+122,
+60,
+123
+],
+"q": [
+"It's a family of dystrophies, and **Duchenne and Becker** are the major forms that cause muscle weakness.",
+"For skeletal muscle damage or pathology like **muscular dystrophy**, proteins leak out too, but **creatine kinase** is the marker you usually hear about.",
+"The important concept: in Duchenne, with **no functional dystrophin**, the other proteins **disassemble**, so you **lose the continuous structural link from dystrophin, through the membrane proteins, to the extracellular matrix**.",
+"Things leak out, serum components leak in and kill the cells, the **fibers die**, and the muscle goes through the **regeneration cycle**."
+]
+},
+"hist_mt3_17": {
+"s": [
+28
+],
+"p": [
+78,
+76
+],
+"q": [
+"When the nerve depolarizes, the vesicles **fuse with the presynaptic (nerve) membrane** and release acetylcholine into the space with all the clefts.",
+"Binding opens channels, **sodium comes in**, and the fiber depolarizes."
+]
+},
+"hist_mt3_18": {
+"s": [
+58,
+57,
+54
+],
+"p": [
+165,
+166,
+161
+],
+"q": [
+"**Dense bodies are thought to be analogous to Z lines** in striated muscle.",
+"In this image they happened to capture both, and you can see **thin filaments inserting into dense bodies**.",
+"That led to the model of a **network of dense bodies connected by intermediate filaments**: going from relaxed to contracted pulls on the dense bodies and makes the **sarcolemma bulge**.",
+"In the cytoplasm you can see **filaments** going in and out of the section, and **dense bodies**, both **in the cytosol** and **attached to the inner surface of the sarcolemma**."
+]
+},
+"hist_mt3_19": {
+"s": [
+23
+],
+"p": [
+66,
+68,
+69
+],
+"q": [
+"The angle of the head relative to the tail changes while it isn't touching actin, like cocking the trigger on a gun.",
+"**ATP hydrolysis** happens here; its energy is converted into an **activated state** of myosin.",
+"Two things happen: **ADP and inorganic phosphate are released**, and myosin goes from the **high-energy to the low-energy state**, **pulling the actin filament**.",
+"Then you're back where you started, and it keeps going as long as the nerve keeps the muscle activated and cytosolic calcium stays up."
+]
+},
+"hist_mt3_20": {
+"s": [
+37
+],
+"p": [
+120,
+20
+],
+"q": [
+"Signals in the environment trigger them to undergo **mitosis**, redifferentiate into **myoblasts**, and form new **myotubes** that mature into fibers.",
+"In embryonic development, precursor cells called **myoblasts**, just a little larger than a nucleus, **fuse together like soap bubbles** to form a tube, the **myotube**."
+]
+},
+"hist_mt3_21": {
+"s": [
+11
+],
+"p": [
+32,
+22
+],
+"q": [
+"Sometimes you get **supercontracted** states, where filaments cross over in the center of the A band and the ends of the thick filaments can even crunch down.",
+"That's why H&E sections, even the digital slides or what a pathologist looks at, often don't show the classic I band, A band and Z line pattern, and the light-dark patterns can be confusing."
+]
+},
+"hist_mt3_22": {
+"s": [],
+"p": [
+100,
+101,
+113,
+115,
+112
+],
+"q": [
+"The important point is that these fibers are **activated by passive stretch**: stretching them signals them to depolarize.",
+"It supports **proprioception**.",
+"**Postural muscles** may be stimulated **constantly at a lower rate, about 5 per second**, as long as you're standing, and stop when you lie down.",
+"You can mimic that by **cutting the nerve and electrically stimulating** with the other pattern, and the properties switch too.",
+"A **fast glycolytic** muscle may be stimulated in **bursts of about 50 per second** when needed, and hardly at all otherwise."
+]
+},
+"hist_mt3_23": {
+"s": [
+30,
+14
+],
+"p": [
+88,
+43
+],
+"q": [
+"The key is that T-tubules come in **close contact with (some would say touch) the sacs of the sarcoplasmic reticulum**, which in muscle is very specialized to **sequester and release calcium**.",
+"The **sarcoplasmic reticulum (SR)**, the smooth ER of muscle, surrounds each myofibril and also helps tether them."
+]
+},
+"hist_mt3_24": {
+"s": [
+41,
+39
+],
+"p": [
+131
+],
+"q": [
+"The terminal **bundle (Purkinje) fibers** look a bit like working cells but are **larger** and have **a lot of glycogen around the nucleus**.",
+"People often forget: **the conducting system is not nerves. It's specialized cardiac muscle cells.**"
+]
+},
+"hist_mt3_25": {
+"s": [
+62
+],
+"p": [
+169,
+168,
+147
+],
+"q": [
+"**Smooth: myosin-linked. There is no troponin in smooth muscle.**",
+"Calcium works through **troponin on the thin filaments**."
+]
+}
+}

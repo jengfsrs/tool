@@ -1,0 +1,3188 @@
+{
+"phys_ge1_01": {
+"s": [
+26,
+27,
+28
+],
+"p": [
+47,
+48,
+49
+],
+"q": [
+"**most of it is in the form of bicarbonate**",
+"**happens on a millisecond time course because of this enzyme**",
+"**About 20% of the carbon dioxide is attached to hemoglobin, at a different binding site than oxygen, so it's not competing with oxygen**",
+"**to keep the red cell from becoming too acidic, most of the hydrogen ion is buffered by hemoglobin inside the red cell, and bicarbonate is released**"
+]
+},
+"phys_ge1_02": {
+"s": [
+39,
+35,
+18
+],
+"p": [
+67,
+68,
+61,
+37
+],
+"q": [
+"**What I want you to understand is that alveolar oxygen can be estimated as the oxygen that comes in minus what is used to produce CO2.**",
+"**You don't need to memorize these, but you should have a feel for the magnitude, and you should be able to do this simple calculation**"
+]
+},
+"phys_ge1_03": {
+"s": [
+13
+],
+"p": [
+21,
+20
+],
+"q": [
+"**they've used up all of that reserve; they're right on the edge**",
+"**even at rest the blood doesn't reach equilibrium with alveolar gas**"
+]
+},
+"phys_ge1_04": {
+"s": [
+13
+],
+"p": [
+23
+],
+"q": [
+"**Oxygen and carbon dioxide are normally perfusion limited**",
+"**the amount of oxygen I can take out of the lungs and the amount of CO2 I can bring in depend on how much blood flow goes through**"
+]
+},
+"phys_ge1_05": {
+"s": [
+22,
+24,
+25
+],
+"p": [
+43,
+44
+],
+"q": [
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**",
+"**With mild exercise, production goes from 250 to 750 mL/min, threefold, and to keep the normal PCO2 of 40 we have to increase ventilation threefold.**"
+]
+},
+"phys_ge1_06": {
+"s": [
+43
+],
+"p": [
+76,
+77,
+78
+],
+"q": [
+"**Percent saturation has nothing to do with how much hemoglobin is there.**",
+"**The curve is not linear, it's sigmoidal. Much above 90 mmHg it's 97.5 to 99% saturated, so increasing PO2 from 90 to 100 doesn't do much, and 100 to 130 doesn't do much. It's already saturated.**",
+"**So normally we only take out 25 to 30% of the oxygen in blood.**",
+"**you're on the really steep portion of the curve, where even small changes in PO2 cause a big drop in content. So in peripheral tissues consuming oxygen, a small reduction in PO2 gives up a lot of oxygen.**"
+]
+},
+"phys_ge1_07": {
+"s": [
+54,
+53
+],
+"p": [
+101,
+100
+],
+"q": [
+"**With a 50% shunt, the effect of supplemental oxygen on arterial PO2 is really minimal. With very little shunt you can improve it, but when the shunt is significant, it's there.**",
+"**Unlike a V/Q mismatch, a right-to-left shunt does not benefit from supplemental oxygen. Why? Because ventilation is zero. It doesn't matter how much oxygen you put in; it's not getting into the alveolus, which is occluded.**"
+]
+},
+"phys_ge1_08": {
+"s": [
+17,
+27
+],
+"p": [
+34,
+49
+],
+"q": [
+"**Because we turn the CO2 into bicarbonate; most of it is transported as bicarbonate, not as CO2.**",
+"**by far the biggest fraction is bicarbonate. That's why the PCO2 only went up by six in the veins while the content went up a lot.**"
+]
+},
+"phys_ge1_09": {
+"s": [
+35,
+37,
+39,
+38
+],
+"p": [
+61,
+62,
+69,
+65
+],
+"q": [
+"If you increase CO2, what happens to alveolar oxygen?",
+"**The respiratory quotient is mL of CO2 per mL of oxygen. Whether liters or milliliters doesn't matter; it's a ratio, so it's unitless.**",
+"**Breathing 100% oxygen at sea level, it could go up to about 660:**",
+"**0.21 × (TBP − 47)**"
+]
+},
+"phys_ge1_10": {
+"s": [
+24,
+23
+],
+"p": [
+44,
+43
+],
+"q": [
+"**as ventilation increases, CO2 goes down: we blow off CO2 by hyperventilating**",
+"**Double ventilation and PCO2 halves; double production and it doubles.**"
+]
+},
+"phys_ge1_11": {
+"s": [
+22,
+31
+],
+"p": [
+43,
+53
+],
+"q": [
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**",
+"**If the entire lung is hypoventilated, it always leads to CO2 retention**",
+"**Myasthenia gravis**"
+]
+},
+"phys_ge1_12": {
+"s": [
+30
+],
+"p": [
+52
+],
+"q": [
+"**We can get normal CO2. The poorly ventilated part leaves with high CO2, but I can hyperventilate the healthy part and get a low CO2, mix low with high, and get normal.**",
+"**even when part of the lung is hypoventilating, as long as it's not too much of the lung, the healthy lung can make up for it**"
+]
+},
+"phys_ge1_13": {
+"s": [
+44,
+45
+],
+"p": [
+79,
+80,
+81
+],
+"q": [
+"**When I said content, what we're really measuring on that curve is percent saturation. To get content, we have to know how much hemoglobin there is. With very little hemoglobin, 100% saturation would still be very little oxygen.**",
+"**depends on the hemoglobin concentration**"
+]
+},
+"phys_ge1_14": {
+"s": [
+47
+],
+"p": [
+85
+],
+"q": [
+"**Exercise, in the leg muscles. Then the curve shifts to the right, which means that at any given PO2 the content is less.**",
+"**it's good in the muscle: less on hemoglobin means it's been given up to the tissue.**"
+]
+},
+"phys_ge1_15": {
+"s": [
+11,
+12,
+14
+],
+"p": [
+11,
+24,
+25,
+16
+],
+"q": [
+"**A difference in partial pressure between blood and alveolus is a concentration gradient, and that is the driving force.**",
+"**the surface available: if you had a pulmonary embolus with no blood flow to half the lung, half the surface area is immediately lost**",
+"**fibrotic disease, where fibrotic tissue invades the lungs and increases the distance**",
+"**Temperature is a homeostatic variable**"
+]
+},
+"phys_ge1_16": {
+"s": [
+17
+],
+"p": [
+32,
+6
+],
+"q": [
+"**that small drop from the alveoli is the gradient I mentioned, due to shunt flow**",
+"**a little perfuses the tissue of the lung, the nutritional flow**"
+]
+},
+"phys_ge1_17": {
+"s": [
+48
+],
+"p": [
+90
+],
+"q": [
+"**You put them on 100% oxygen, not to supplement (you'd only get the little bit that's dissolved) but so the oxygen begins to compete with the carbon monoxide on the hemoglobin. It takes a long time because carbon monoxide binds with very high affinity, so it's not easy to reverse.**",
+"**You put them on 100% oxygen, not to supplement (you'd only get the little bit that's dissolved) but so the oxygen begins to compete with the carbon monoxide on the hemoglobin. It takes a long time because carbon monoxide binds with very high affinity, so it's not easy to reverse.**"
+]
+},
+"phys_ge1_18": {
+"s": [
+17,
+18
+],
+"p": [
+32,
+35,
+37
+],
+"q": [
+"**once air is in the trachea it's essentially 100% humidified**",
+"**We subtract water vapor because in the trachea the air is completely saturated, and it's typically 47 mmHg.**",
+"**From the trachea to the alveoli it drops to about 100, because gas exchange takes oxygen out.**"
+]
+},
+"phys_ge1_19": {
+"s": [
+21
+],
+"p": [
+40
+],
+"q": [
+"**So the pulmonary veins carry about 100 for oxygen and only 40 for CO2. It's the only place in the body where the veins have more oxygen than the arteries.**"
+]
+},
+"phys_ge1_20": {
+"s": [
+36,
+35
+],
+"p": [
+63,
+61
+],
+"q": [
+"**R is one if you're consuming only glucose: every molecule of oxygen taken in produces one molecule of CO2. It goes down to about 0.7 if you're consuming fatty acids**",
+"**R is one if you're consuming only glucose: every molecule of oxygen taken in produces one molecule of CO2. It goes down to about 0.7 if you're consuming fatty acids**"
+]
+},
+"phys_ge1_21": {
+"s": [
+57,
+58
+],
+"p": [
+113,
+109
+],
+"q": [
+"**in exercise the transfer sometimes improves, because the sink gets bigger: more hemoglobin comes through and capillary PO2 stays lower longer, so we transfer more oxygen. The problem is that in exercise we need a lot more of it, so it doesn't really solve the problem.**",
+"**in exercise the transfer sometimes improves, because the sink gets bigger: more hemoglobin comes through and capillary PO2 stays lower longer, so we transfer more oxygen. The problem is that in exercise we need a lot more of it, so it doesn't really solve the problem.**"
+]
+},
+"phys_ge1_22": {
+"s": [
+47
+],
+"p": [
+86
+],
+"q": [
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**",
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**"
+]
+},
+"phys_ge1_23": {
+"s": [
+50
+],
+"p": [
+96,
+98,
+92
+],
+"q": [
+"**In a V/Q mismatch, the V/Q of the diseased units is less than ideal. One thing pathologies do is lower that ratio.**",
+"**raise that fraction and you raise inspired and alveolar O2. As long as there's some ventilation, I can improve it**",
+"**Here the arterial PO2 is less than expected from the alveolar gas equation, and that difference, the A-a gradient, increases: we predict the alveolar level, and what we measure in arterial blood is lower.**",
+"**the classic example is COPD, chronic obstructive pulmonary disease.**"
+]
+},
+"phys_ge1_24": {
+"s": [
+50,
+51
+],
+"p": [
+97
+],
+"q": [
+"**You're mixing low-V/Q hypoxic blood from diseased units with normal blood, and the result is still a reduced oxygen content. You might increase the PO2 a little, but it won't get back to normal.**"
+]
+},
+"phys_ge1_25": {
+"s": [
+15
+],
+"p": [
+28
+],
+"q": [
+"**oxygen flow is increased in exercise, largely because cardiac output increases**",
+"**More hemoglobin acts as a sink; it keeps capillary PO2 lower longer and keeps the gradient higher**"
+]
+},
+"phys_ge2_01": {
+"s": [
+40,
+41,
+42
+],
+"p": [
+75,
+73,
+74,
+79
+],
+"q": [
+"**Typically about 0.3 volumes percent is dissolved and about 19.7 is combined with hemoglobin, so by far the biggest transport is on hemoglobin.**",
+"**Content is measured as volumes percent: mL of oxygen per 100 mL of blood.**",
+"**On the dissolved line, as the oxygen concentration increases, the content increases. At a typical 100 mmHg, dissolved oxygen accounts for about 0.3 volumes percent, 0.3 out of 20.**",
+"**When I said content, what we're really measuring on that curve is percent saturation. To get content, we have to know how much hemoglobin there is. With very little hemoglobin, 100% saturation would still be very little oxygen.**"
+]
+},
+"phys_ge2_02": {
+"s": [
+39,
+38
+],
+"p": [
+69,
+61,
+65
+],
+"q": [
+"**Breathing 100% oxygen at sea level, it could go up to about 660:**",
+"If you increase inspired O2 and keep CO2 constant"
+]
+},
+"phys_ge2_03": {
+"s": [
+13
+],
+"p": [
+22
+],
+"q": [
+"**It takes longer and uses up more of the capillary length, but it gets there.**",
+"**they don't equilibrate at all, because at low PO2 the gradient for diffusion is low, so it takes longer**"
+]
+},
+"phys_ge2_04": {
+"s": [
+29,
+28
+],
+"p": [
+51,
+50
+],
+"q": [
+"**At any given PCO2, deoxygenated hemoglobin has a slightly higher CO2 content. That is the Haldane effect.**",
+"**What happens to O2 in the peripheral tissues during exercise? It goes down; we take up oxygen to meet the increased metabolism, and then the CO2 content goes up a little. So we pick up a little additional CO2 in the periphery, carry it to the lungs, and all of this reverses.**"
+]
+},
+"phys_ge2_05": {
+"s": [
+22
+],
+"p": [
+8,
+43
+],
+"q": [
+"If it's 150 mL and you breathe in 500, the other 350 go to the alveoli",
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**"
+]
+},
+"phys_ge2_06": {
+"s": [
+47
+],
+"p": [
+85,
+87
+],
+"q": [
+"**An increase in temperature, an increase in CO2, an increase in 2,3-DPG**",
+"**Fetal hemoglobin doesn't have binding sites for 2,3-DPG, so its affinity is quite high.**"
+]
+},
+"phys_ge2_07": {
+"s": [
+48
+],
+"p": [
+88,
+89
+],
+"q": [
+"**The shape of the curve is really the same; the content of oxygen is reduced because you don't have much hemoglobin.**",
+"**when the first binds it increases the affinity for the next, called cooperativity. Carbon monoxide binding shifts hemoglobin into a high-affinity state, even for oxygen, so it's 50% occupied at a much lower PO2.**"
+]
+},
+"phys_ge2_08": {
+"s": [
+18
+],
+"p": [
+35,
+36
+],
+"q": [
+"**We subtract water vapor because in the trachea the air is completely saturated, and it's typically 47 mmHg.**"
+]
+},
+"phys_ge2_09": {
+"s": [
+53
+],
+"p": [
+100,
+93
+],
+"q": [
+"**A shunt is a region of the lung that receives no ventilation but is perfused with blood, essentially a V/Q of zero. It's described as an intrapulmonary right-to-left shunt because blood moves from the right side to the left without undergoing gas exchange.**",
+"**Shunt is really the extreme case of a V/Q mismatch: blood that has no contact with gas exchange.**",
+"**I can't do that for oxygen, because even if I hyperventilate the healthy lung, its oxygen was already saturated. So if blood leaving an abnormal part of the lung has low oxygen, I can't make up for it by overventilating the healthy parts; mixing saturated hemoglobin with unsaturated always gives something in between, still less than saturated, so you'll be hypoxic.**"
+]
+},
+"phys_ge2_10": {
+"s": [
+22
+],
+"p": [
+43
+],
+"q": [
+"**If I double production and double ventilation, what happens to alveolar PCO2? Nothing.**"
+]
+},
+"phys_ge2_11": {
+"s": [
+14,
+15
+],
+"p": [
+25
+],
+"q": [
+"**left heart failure**",
+"**congestive heart failure is often associated with gas exchange problems**"
+]
+},
+"phys_ge2_12": {
+"s": [
+46,
+41,
+44
+],
+"p": [
+74,
+75,
+81
+],
+"q": [
+"**On the dissolved line, as the oxygen concentration increases, the content increases. At a typical 100 mmHg, dissolved oxygen accounts for about 0.3 volumes percent, 0.3 out of 20.**"
+]
+},
+"phys_ge2_13": {
+"s": [
+52,
+51
+],
+"p": [
+99,
+97
+],
+"q": [
+"**Mix normal with low and the result is low: not as low as the blocked unit, but still below normal.**"
+]
+},
+"phys_ge2_14": {
+"s": [
+36,
+37
+],
+"p": [
+63,
+64,
+62
+],
+"q": [
+"**R is one if you're consuming only glucose: every molecule of oxygen taken in produces one molecule of CO2. It goes down to about 0.7 if you're consuming fatty acids**",
+"**Under most resting conditions we burn a mixture of glucose and fatty acids, so 0.8 is typical.**",
+"**In the steady state they should be essentially the same**",
+"that's why we divide by it"
+]
+},
+"phys_ge2_15": {
+"s": [
+44
+],
+"p": [
+84
+],
+"q": [
+"**with a lot of red cells, blood viscosity goes up and resistance goes up, so there's a sweet spot: over-inject and the increased resistance keeps you from increasing cardiac output.**"
+]
+},
+"phys_ge2_16": {
+"s": [
+31,
+55
+],
+"p": [
+112,
+53
+],
+"q": [
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**",
+"**If the entire lung is hypoventilated, it always leads to CO2 retention**"
+]
+},
+"phys_ge2_17": {
+"s": [
+27,
+28
+],
+"p": [
+48
+],
+"q": [
+"**happens on a millisecond time course because of this enzyme**"
+]
+},
+"phys_ge2_18": {
+"s": [
+24
+],
+"p": [
+44
+],
+"q": [
+"**With mild exercise, production goes from 250 to 750 mL/min, threefold, and to keep the normal PCO2 of 40 we have to increase ventilation threefold.**"
+]
+},
+"phys_ge2_19": {
+"s": [
+14,
+15
+],
+"p": [
+24,
+28,
+27
+],
+"q": [
+"**we lump them together as the diffusing capacity**",
+"**Diffusing capacity is decreased by emphysema, fibrotic lung disease and pulmonary edema.**",
+"**it also has to enter the red blood cell, because most oxygen is transported on hemoglobin inside the red cells**",
+"**Because of this hematocrit effect, the measured oxygen uptake is corrected for hematocrit.**"
+]
+},
+"phys_ge2_20": {
+"s": [
+9
+],
+"p": [
+11
+],
+"q": [
+"**The higher the pressure of a gas over a liquid, the more of it is forced into solution**"
+]
+},
+"phys_ge2_21": {
+"s": [
+47
+],
+"p": [
+87
+],
+"q": [
+"**Fetal hemoglobin doesn't have binding sites for 2,3-DPG, so its affinity is quite high.**"
+]
+},
+"phys_ge2_22": {
+"s": [
+50,
+53,
+55,
+56
+],
+"p": [
+98,
+100,
+112,
+108
+],
+"q": [
+"**raise that fraction and you raise inspired and alveolar O2. As long as there's some ventilation, I can improve it**",
+"**Unlike a V/Q mismatch, a right-to-left shunt does not benefit from supplemental oxygen. Why? Because ventilation is zero. It doesn't matter how much oxygen you put in; it's not getting into the alveolus, which is occluded.**",
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**"
+]
+},
+"phys_ge2_23": {
+"s": [
+40,
+26
+],
+"p": [
+54,
+71
+],
+"q": [
+"**it's transported in the blood dissolved, an almost linear relationship. Double the amount you put in and you double the amount there, so the CO2 content is directly dependent on the partial pressure.**",
+"**The reason is that most oxygen is carried on hemoglobin, and it's essentially saturated at a normal oxygen concentration. Once it's saturated you can't oversaturate it, so the only difference is the little bit that dissolves in the blood, a small number.**"
+]
+},
+"phys_ge2_24": {
+"s": [
+41,
+46
+],
+"p": [
+74
+],
+"q": [
+"**With maximum hyperventilation you blow off CO2, and with lower PCO2, oxygen is higher, up to a maximum of about 130 to 135 mmHg. Then dissolved oxygen goes only from 0.3 to 0.4 volumes percent. Hyperventilation does very little to improve oxygen content.**"
+]
+},
+"phys_ge2_25": {
+"s": [
+39,
+23
+],
+"p": [
+61,
+43
+],
+"q": [
+"If you increase CO2, what happens to alveolar oxygen?",
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**"
+]
+},
+"phys_ge3_01": {
+"s": [
+28,
+29
+],
+"p": [
+50,
+51,
+54
+],
+"q": [
+"**a higher PCO2, a higher concentration, forces the reaction forward**",
+"**At any given PCO2, deoxygenated hemoglobin has a slightly higher CO2 content. That is the Haldane effect.**",
+"**it's transported in the blood dissolved, an almost linear relationship. Double the amount you put in and you double the amount there, so the CO2 content is directly dependent on the partial pressure.**"
+]
+},
+"phys_ge3_02": {
+"s": [
+39,
+38
+],
+"p": [
+61,
+65,
+66
+],
+"q": [
+"So I can give you supplemental oxygen from a bottle"
+]
+},
+"phys_ge3_03": {
+"s": [
+47
+],
+"p": [
+86
+],
+"q": [
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**",
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**"
+]
+},
+"phys_ge3_04": {
+"s": [
+54
+],
+"p": [
+101
+],
+"q": [
+"**With a 50% shunt, the effect of supplemental oxygen on arterial PO2 is really minimal. With very little shunt you can improve it, but when the shunt is significant, it's there.**"
+]
+},
+"phys_ge3_05": {
+"s": [
+43,
+44
+],
+"p": [
+78,
+81
+],
+"q": [
+"**So normally we only take out 25 to 30% of the oxygen in blood.**"
+]
+},
+"phys_ge3_06": {
+"s": [
+24
+],
+"p": [
+44
+],
+"q": [
+"**With mild exercise, production goes from 250 to 750 mL/min, threefold, and to keep the normal PCO2 of 40 we have to increase ventilation threefold.**"
+]
+},
+"phys_ge3_07": {
+"s": [
+16,
+17,
+18
+],
+"p": [
+31,
+33,
+34,
+13
+],
+"q": [
+"multiply them and you get **159 mmHg**",
+"it goes down to **40**",
+"**In the alveoli it's 40**",
+"it's only about 20%"
+]
+},
+"phys_ge3_08": {
+"s": [
+11,
+12
+],
+"p": [
+15,
+18
+],
+"q": [
+"**CO2 is a little more soluble**",
+"**CO2 diffuses a little faster, mostly because it's more soluble**"
+]
+},
+"phys_ge3_09": {
+"s": [
+12,
+14,
+15
+],
+"p": [
+25,
+24,
+28,
+22
+],
+"q": [
+"**fibrotic disease, where fibrotic tissue invades the lungs and increases the distance**",
+"**the surface available: if you had a pulmonary embolus with no blood flow to half the lung, half the surface area is immediately lost**",
+"**More hemoglobin acts as a sink; it keeps capillary PO2 lower longer and keeps the gradient higher**",
+"**they don't equilibrate at all, because at low PO2 the gradient for diffusion is low, so it takes longer**"
+]
+},
+"phys_ge3_10": {
+"s": [
+13
+],
+"p": [
+20
+],
+"q": [
+"**blood oxygen reaches the alveolar level when it has gone about a third of the way along the capillary**",
+"**That gives quite a bit of buffer: we can increase cardiac output three- or fourfold, maybe more, with exercise, and the oxygen levels still equilibrate.**"
+]
+},
+"phys_ge3_11": {
+"s": [
+23,
+24
+],
+"p": [
+43,
+44
+],
+"q": [
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**"
+]
+},
+"phys_ge3_12": {
+"s": [
+30,
+31
+],
+"p": [
+52,
+53
+],
+"q": [
+"**even when part of the lung is hypoventilating, as long as it's not too much of the lung, the healthy lung can make up for it**",
+"**If the entire lung is hypoventilated, it always leads to CO2 retention**",
+"**that's not the case with oxygen, because the transport is different. Healthy lung can't make up for an oxygen deficit, but for CO2 it can.**"
+]
+},
+"phys_ge3_13": {
+"s": [
+48
+],
+"p": [
+89
+],
+"q": [
+"**Carbon monoxide binds hemoglobin with very high affinity, so fewer sites are left for oxygen. It looks pretty much like an anemia, and the more carbon monoxide, the less binding.**",
+"**That's a detail. The key thing is that carbon monoxide lowers the oxygen content: at any given blood oxygen level, with carbon monoxide poisoning you have a smaller content.**"
+]
+},
+"phys_ge3_14": {
+"s": [
+44
+],
+"p": [
+80,
+76
+],
+"q": [
+"**higher is polycythemia, poly meaning many, cythemia meaning cells: excess red cells.**",
+"**Percent saturation has nothing to do with how much hemoglobin is there.**"
+]
+},
+"phys_ge3_15": {
+"s": [
+39,
+41
+],
+"p": [
+71
+],
+"q": [
+"**in a normal lung you get very little additional oxygen by giving supplemental oxygen**",
+"**The reason is that most oxygen is carried on hemoglobin, and it's essentially saturated at a normal oxygen concentration. Once it's saturated you can't oversaturate it, so the only difference is the little bit that dissolves in the blood, a small number.**"
+]
+},
+"phys_ge3_16": {
+"s": [
+47
+],
+"p": [
+85,
+86
+],
+"q": [
+"**Exercise, in the leg muscles. Then the curve shifts to the right, which means that at any given PO2 the content is less.**",
+"**The shape stays the same; only the position changes.**"
+]
+},
+"phys_ge3_17": {
+"s": [
+13,
+43
+],
+"p": [
+22
+],
+"q": [
+"**even at a PO2 of 50 we probably have about 70 or 80% of the oxygen content**"
+]
+},
+"phys_ge3_18": {
+"s": [
+29
+],
+"p": [
+54,
+51
+],
+"q": [
+"**it's transported in the blood dissolved, an almost linear relationship. Double the amount you put in and you double the amount there, so the CO2 content is directly dependent on the partial pressure.**"
+]
+},
+"phys_ge3_19": {
+"s": [
+53,
+50
+],
+"p": [
+100,
+98
+],
+"q": [
+"**Unlike a V/Q mismatch, a right-to-left shunt does not benefit from supplemental oxygen. Why? Because ventilation is zero. It doesn't matter how much oxygen you put in; it's not getting into the alveolus, which is occluded.**",
+"**raise that fraction and you raise inspired and alveolar O2. As long as there's some ventilation, I can improve it**"
+]
+},
+"phys_ge3_20": {
+"s": [
+55
+],
+"p": [
+112
+],
+"q": [
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**",
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**"
+]
+},
+"phys_ge3_21": {
+"s": [
+7
+],
+"p": [
+9
+],
+"q": [
+"**what ends up in the alveoli is the result of mixing the two**"
+]
+},
+"phys_ge3_22": {
+"s": [
+39,
+41
+],
+"p": [
+61,
+74
+],
+"q": [
+"If you increase CO2, what happens to alveolar oxygen?",
+"**With maximum hyperventilation you blow off CO2, and with lower PCO2, oxygen is higher, up to a maximum of about 130 to 135 mmHg. Then dissolved oxygen goes only from 0.3 to 0.4 volumes percent. Hyperventilation does very little to improve oxygen content.**"
+]
+},
+"phys_ge3_23": {
+"s": [
+34,
+40
+],
+"p": [
+57,
+73
+],
+"q": [
+"**Oxygen partial pressure in the alveolus is the concentration, the same as PCO2. Oxygen content in blood is mostly what's bound to hemoglobin.**",
+"**Understand the difference between the concentration of oxygen, the PO2, and its content, the mL of oxygen per mL of blood. Related, but not the same thing.**"
+]
+},
+"phys_ge3_24": {
+"s": [
+53
+],
+"p": [
+100
+],
+"q": [
+"**A shunt is a region of the lung that receives no ventilation but is perfused with blood, essentially a V/Q of zero. It's described as an intrapulmonary right-to-left shunt because blood moves from the right side to the left without undergoing gas exchange.**"
+]
+},
+"phys_ge3_25": {
+"s": [
+22,
+23,
+25
+],
+"p": [
+43,
+44,
+45,
+2
+],
+"q": [
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**",
+"**as ventilation increases, CO2 goes down: we blow off CO2 by hyperventilating**",
+"**Under normal conditions that gives our PCO2 of 40.**",
+"**There is an ideal balance between blood flow and ventilation, and it's not total ventilation, it's alveolar ventilation**"
+]
+},
+"phys_ge_d1_01": {
+"s": [
+9
+],
+"p": [
+11
+],
+"q": [
+"**The higher the pressure of a gas over a liquid, the more of it is forced into solution**, so the partial pressure in mmHg is a measure of the concentration of the gas in the liquid."
+]
+},
+"phys_ge_d1_02": {
+"s": [
+16
+],
+"p": [
+29,
+31
+],
+"q": [
+"In ambient air, about 21% oxygen at an atmospheric pressure of 760: multiply them and you get **159 mmHg**, assuming dry air."
+]
+},
+"phys_ge_d1_03": {
+"s": [
+18
+],
+"p": [
+35,
+37
+],
+"q": [
+"For oxygen, 21% of 760 minus 47 gives **149**."
+]
+},
+"phys_ge_d1_04": {
+"s": [
+17,
+18
+],
+"p": [
+32,
+35
+],
+"q": [
+"**In the trachea it's down to 150 because it's humidified.** When you breathe out in the winter, the white cloud is water vapor condensing, so **once air is in the trachea it's essentially 100% humidified**."
+]
+},
+"phys_ge_d1_05": {
+"s": [
+21
+],
+"p": [
+40
+],
+"q": [
+"**So the pulmonary veins carry about 100 for oxygen and only 40 for CO2. It's the only place in the body where the veins have more oxygen than the arteries.**"
+]
+},
+"phys_ge_d1_06": {
+"s": [
+11,
+12
+],
+"p": [
+12,
+16,
+18
+],
+"q": [
+"**So the surface area and the pressure gradient are the major factors that physiologically affect this flow.**",
+"**rolled into the barrier term is its thickness**."
+]
+},
+"phys_ge_d1_07": {
+"s": [
+11,
+12
+],
+"p": [
+15,
+18
+],
+"q": [
+"**CO2 diffuses a little faster, mostly because it's more soluble**: its D is greater, but it's fixed."
+]
+},
+"phys_ge_d1_08": {
+"s": [
+8
+],
+"p": [
+10
+],
+"q": [
+"Out around the 15th branching point, in this tree-like arrangement, **the cross-sectional area is so great that the velocity is really, really low**, so low that **diffusion takes over as the main mechanism**."
+]
+},
+"phys_ge_d1_09": {
+"s": [
+13
+],
+"p": [
+20
+],
+"q": [
+"The dotted line is the alveolar oxygen level, and under normal conditions **blood oxygen reaches the alveolar level when it has gone about a third of the way along the capillary**."
+]
+},
+"phys_ge_d1_10": {
+"s": [
+13
+],
+"p": [
+23
+],
+"q": [
+"**Oxygen and carbon dioxide are normally perfusion limited**: because they reach equilibrium, **the amount of oxygen I can take out of the lungs and the amount of CO2 I can bring in depend on how much blood flow goes through**."
+]
+},
+"phys_ge_d1_11": {
+"s": [
+14,
+15
+],
+"p": [
+24,
+28
+],
+"q": [
+"**Diffusing capacity is decreased by emphysema, fibrotic lung disease and pulmonary edema.** [He said emphysema \"because they get fluid build up\"; emphysema is listed with fibrotic disease and edema on the slide.] Interestingly, **oxygen flow is increased in exercise, largely because cardiac output increases** and all of it goes through the lungs."
+]
+},
+"phys_ge_d1_12": {
+"s": [
+14,
+15
+],
+"p": [
+25
+],
+"q": [
+"If the left heart can't pump the blood out but blood keeps coming back to it, **its pressure goes up, the pulmonary venous pressure rises, and that raises capillary hydrostatic pressure, which increases fluid filtration into the interstitial space and greatly increases the distance for diffusion**."
+]
+},
+"phys_ge_d1_13": {
+"s": [
+22
+],
+"p": [
+41,
+43
+],
+"q": [
+"What matters is that **alveolar PCO2 is CO2 production divided by alveolar ventilation**."
+]
+},
+"phys_ge_d1_14": {
+"s": [
+25
+],
+"p": [
+45,
+46
+],
+"q": [
+"**Under normal conditions that gives our PCO2 of 40.**"
+]
+},
+"phys_ge_d1_15": {
+"s": [
+22,
+24
+],
+"p": [
+43,
+44
+],
+"q": [
+"**Double ventilation and PCO2 halves; double production and it doubles.** [Slides 23–24 add that the curve is hyperbolic, so the same fall in VA raises PaCO2 much more when VA is already low: at 250 mL/min, VA from 5 to 4 L/min raises PaCO2 by 11 mmHg, 4 to 3 L/min by 18 mmHg."
+]
+},
+"phys_ge_d1_16": {
+"s": [
+31,
+55
+],
+"p": [
+53,
+112
+],
+"q": [
+"**Coma**, where total respiration is affected. **Myasthenia gravis**",
+"**When the entire lung is hypoventilated (slide 55): CNS depression, neuropathies, skeletal and muscle disorders (you need your diaphragm to breathe; a muscle disorder like myasthenia gravis), morbid obesity.**"
+]
+},
+"phys_ge_d1_17": {
+"s": [
+24
+],
+"p": [
+56,
+44
+],
+"q": [
+"if you panic and hyperventilate, your CO2 gets really low and you'd be given a brown bag to breathe into to bring it back up.]"
+]
+},
+"phys_ge_d1_18": {
+"s": [
+26,
+27
+],
+"p": [
+47,
+49,
+54
+],
+"q": [
+"But **most of it is in the form of bicarbonate**.",
+"**About 20% of the carbon dioxide is attached to hemoglobin, at a different binding site than oxygen, so it's not competing with oxygen**, but it's carried inside the red cell."
+]
+},
+"phys_ge_d1_19": {
+"s": [
+26
+],
+"p": [
+48
+],
+"q": [
+"In your body this reaction, which is reversible, **happens on a millisecond time course because of this enzyme**."
+]
+},
+"phys_ge_d1_20": {
+"s": [
+26,
+27
+],
+"p": [
+47,
+50
+],
+"q": [
+"**The biggest fraction, 63% on this figure (you'll see 60 to 70% in the literature), is CO2 combining with water in the red cell to produce carbonic acid.** It dissociates, and **to keep the red cell from becoming too acidic, most of the hydrogen ion is buffered by hemoglobin inside the red cell, and bicarbonate is released**."
+]
+},
+"phys_ge_d1_21": {
+"s": [
+29
+],
+"p": [
+51
+],
+"q": [
+"**At any given PCO2, deoxygenated hemoglobin has a slightly higher CO2 content. That is the Haldane effect.** Is that good or bad? Good."
+]
+},
+"phys_ge_d1_22": {
+"s": [
+17
+],
+"p": [
+34,
+49
+],
+"q": [
+"How can that be? **Because we turn the CO2 into bicarbonate; most of it is transported as bicarbonate, not as CO2.** Just get a feel for these numbers."
+]
+},
+"phys_ge_d1_23": {
+"s": [
+35,
+36
+],
+"p": [
+60,
+61,
+62
+],
+"q": [
+"**What I want you to understand is that alveolar oxygen can be estimated as the oxygen that comes in minus what is used to produce CO2.** If you increase CO2, what happens to alveolar oxygen? **Decreases.** If you increase inspired O2 and keep CO2 constant? **PO2 increases.** So I can give you supplemental oxygen from a bottle and improve it in certain cases."
+]
+},
+"phys_ge_d1_24": {
+"s": [
+39
+],
+"p": [
+67,
+68
+],
+"q": [
+"**breathing room air at sea level, alveolar PO2 is about 100**"
+]
+},
+"phys_ge_d1_25": {
+"s": [
+35,
+37
+],
+"p": [
+61,
+65
+],
+"q": [
+"If you increase CO2, what happens to alveolar oxygen? **Decreases.**",
+"If you increase inspired O2 and keep CO2 constant? **PO2 increases.**"
+]
+},
+"phys_ge_d1_26": {
+"s": [
+36
+],
+"p": [
+63
+],
+"q": [
+"**Under most resting conditions we burn a mixture of glucose and fatty acids, so 0.8 is typical.** They can measure CO2 produced and oxygen consumed to get R and use it to estimate which substrates you're burning."
+]
+},
+"phys_ge_d1_27": {
+"s": [
+36
+],
+"p": [
+62
+],
+"q": [
+"**The respiratory quotient is mL of CO2 per mL of oxygen. Whether liters or milliliters doesn't matter; it's a ratio, so it's unitless.** It tells us, for a given amount of CO2, how much oxygen we needed; that's why we divide by it."
+]
+},
+"phys_ge_d1_28": {
+"s": [
+40,
+41
+],
+"p": [
+73
+],
+"q": [
+"**Content is measured as volumes percent: mL of oxygen per 100 mL of blood.**"
+]
+},
+"phys_ge_d1_29": {
+"s": [
+40,
+42
+],
+"p": [
+74,
+75
+],
+"q": [
+"**Typically about 0.3 volumes percent is dissolved and about 19.7 is combined with hemoglobin, so by far the biggest transport is on hemoglobin.**"
+]
+},
+"phys_ge_d1_30": {
+"s": [
+44
+],
+"p": [
+80,
+81,
+82
+],
+"q": [
+"**Nothing is wrong with the hemoglobin that's there; it's still saturated at 100, there's just not much of it to carry oxygen.** **Normal hemoglobin is about 15 g per 100 mL of blood.** Significantly less is anemia; **higher is polycythemia, poly meaning many, cythemia meaning cells: excess red cells.**"
+]
+},
+"phys_ge_d1_31": {
+"s": [
+44,
+48
+],
+"p": [
+80,
+76,
+105
+],
+"q": [
+"**People with anemia have normal PO2s, but the content may be low because they don't have as much hemoglobin.** We don't generally worry about too much oxygen; we worry about hypoxia."
+]
+},
+"phys_ge_d1_32": {
+"s": [
+43
+],
+"p": [
+77
+],
+"q": [
+"**The curve is not linear, it's sigmoidal. Much above 90 mmHg it's 97.5 to 99% saturated, so increasing PO2 from 90 to 100 doesn't do much, and 100 to 130 doesn't do much. It's already saturated.**"
+]
+},
+"phys_ge_d1_33": {
+"s": [
+39,
+40
+],
+"p": [
+71,
+72
+],
+"q": [
+"**The reason is that most oxygen is carried on hemoglobin, and it's essentially saturated at a normal oxygen concentration. Once it's saturated you can't oversaturate it, so the only difference is the little bit that dissolves in the blood, a small number.**"
+]
+},
+"phys_ge_d1_34": {
+"s": [
+48
+],
+"p": [
+88,
+89
+],
+"q": [
+"**The shape of the curve is really the same; the content of oxygen is reduced because you don't have much hemoglobin.**"
+]
+},
+"phys_ge_d1_35": {
+"s": [
+48
+],
+"p": [
+90
+],
+"q": [
+"How do you reverse it? **You put them on 100% oxygen, not to supplement (you'd only get the little bit that's dissolved) but so the oxygen begins to compete with the carbon monoxide on the hemoglobin. It takes a long time because carbon monoxide binds with very high affinity, so it's not easy to reverse.**"
+]
+},
+"phys_ge_d1_36": {
+"s": [
+47
+],
+"p": [
+85,
+86
+],
+"q": [
+"**An increase in temperature, an increase in CO2, an increase in 2,3-DPG** (a compound I won't talk about a lot, but it's produced and can affect it), **and a decrease in pH, which I like to think of as an increase in hydrogen ion.** When would you have increased hydrogen ion, increased CO2 and increased temperature? **Exercise, in the leg muscles. Then the curve shifts to the right, which means that at any given PO2 the content is less.**"
+]
+},
+"phys_ge_d1_37": {
+"s": [
+47
+],
+"p": [
+85,
+86
+],
+"q": [
+"**The shape stays the same; only the position changes.** These are all associated with an increase in metabolism."
+]
+},
+"phys_ge_d1_38": {
+"s": [
+47
+],
+"p": [
+85
+],
+"q": [
+"**it's good in the muscle: less on hemoglobin means it's been given up to the tissue.**"
+]
+},
+"phys_ge_d1_39": {
+"s": [
+49
+],
+"p": [
+91,
+92,
+93,
+94
+],
+"q": [
+"**There are five general causes of hypoxia. Hypoxia is anything that causes a low oxygen content in arterial blood**, and by low I mean **below about 90 to 100 mmHg partial pressure of oxygen**."
+]
+},
+"phys_ge_d1_40": {
+"s": [
+53
+],
+"p": [
+100
+],
+"q": [
+"**A shunt is a region of the lung that receives no ventilation but is perfused with blood, essentially a V/Q of zero. It's described as an intrapulmonary right-to-left shunt because blood moves from the right side to the left without undergoing gas exchange.** **Unlike a V/Q mismatch, a right-to-left shunt does not benefit from supplemental oxygen. Why? Because ventilation is zero. It doesn't matter how much oxygen you put in; it's not getting into the alveolus, which is occluded.**"
+]
+},
+"phys_ge_d1_41": {
+"s": [
+50
+],
+"p": [
+96,
+106
+],
+"q": [
+"**the classic example is COPD, chronic obstructive pulmonary disease.**"
+]
+},
+"phys_ge_d1_42": {
+"s": [
+6,
+50
+],
+"p": [
+6,
+96
+],
+"q": [
+"capital A for alveolar and small a for arterial."
+]
+},
+"phys_ge_d1_43": {
+"s": [
+57,
+58
+],
+"p": [
+109,
+113
+],
+"q": [
+"**The last one is where everything about the lungs works except the diffusion barrier. The classic is fibrotic disease, where the interstitial compartment has gotten much thicker**"
+]
+},
+"phys_ge_d1_44": {
+"s": [
+49,
+56
+],
+"p": [
+94,
+108
+],
+"q": [
+"**Non-pulmonary origins: it's not a problem with the lungs.** You decided to go to Mount Everest yesterday."
+]
+},
+"phys_ge_d2_01a": {
+"s": [
+16,
+18
+],
+"p": [
+29,
+35,
+37
+],
+"q": [
+"The difference from 159 is the humidification in the trachea. **You don't need to memorize these, but you should have a feel for the magnitude, and you should be able to do this simple calculation**: take about 20% of the difference."
+]
+},
+"phys_ge_d2_01b": {
+"s": [
+16,
+18
+],
+"p": [
+29,
+35,
+37
+],
+"q": [
+"take about 20% of the difference."
+]
+},
+"phys_ge_d2_02a": {
+"s": [
+21
+],
+"p": [
+40
+],
+"q": [
+"**So the pulmonary veins carry about 100 for oxygen and only 40 for CO2. It's the only place in the body where the veins have more oxygen than the arteries.** Not saying I would ask that on a test question, but I might."
+]
+},
+"phys_ge_d2_02b": {
+"s": [
+13,
+17
+],
+"p": [
+6,
+32
+],
+"q": [
+"The main circulation is the pulmonary artery, but there is also the **bronchial artery**",
+"These are normal shunt flows; they mix with blood coming back from the lungs, and **it's sort of that 10% number, not huge. It does change with age.**"
+]
+},
+"phys_ge_d2_03a": {
+"s": [
+13,
+15
+],
+"p": [
+20,
+23,
+28
+],
+"q": [
+"**That gives quite a bit of buffer: we can increase cardiac output three- or fourfold, maybe more, with exercise, and the oxygen levels still equilibrate.**"
+]
+},
+"phys_ge_d2_03b": {
+"s": [
+13
+],
+"p": [
+20
+],
+"q": [
+"Why does that matter? I could put a lot more blood flow through, make it go much faster, and it would equilibrate further along but still equilibrate."
+]
+},
+"phys_ge_d2_03c": {
+"s": [
+13
+],
+"p": [
+21
+],
+"q": [
+"This person is probably fine at rest, but **they've used up all of that reserve; they're right on the edge**."
+]
+},
+"phys_ge_d2_04a": {
+"s": [
+13
+],
+"p": [
+22
+],
+"q": [
+"**It takes longer and uses up more of the capillary length, but it gets there.** You'd say a PO2 of 50 is only half of normal, but that's not true for content, because most of the oxygen is on hemoglobin; **even at a PO2 of 50 we probably have about 70 or 80% of the oxygen content**, so you're fine walking around on top of Mount Whitney."
+]
+},
+"phys_ge_d2_04b": {
+"s": [
+13
+],
+"p": [
+22
+],
+"q": [
+"What could cause that? **The top of Mount Whitney, the tallest peak in the lower 48, where the PO2 is about 50.** Even at a PO2 of 50, the normal lung reaches equilibrium. **It takes longer and uses up more of the capillary length, but it gets there.** You'd say a PO2 of 50 is only half of normal, but that's not true for content, because most of the oxygen is on hemoglobin; **even at a PO2 of 50 we probably have about 70 or 80% of the oxygen content**, so you're fine walking around on top of Mount Whitney."
+]
+},
+"phys_ge_d2_04c": {
+"s": [
+13
+],
+"p": [
+22
+],
+"q": [
+"**they don't equilibrate at all, because at low PO2 the gradient for diffusion is low, so it takes longer**."
+]
+},
+"phys_ge_d2_05a": {
+"s": [
+13
+],
+"p": [
+23
+],
+"q": [
+"Triple the blood flow at the same concentrations and you triple the amount of oxygen or CO2. **Only with gross abnormalities do they become diffusion limited.**"
+]
+},
+"phys_ge_d2_05b": {
+"s": [
+13,
+57
+],
+"p": [
+21,
+23,
+109
+],
+"q": [
+"**Only with gross abnormalities do they become diffusion limited.**",
+"**fluid backs up into the lungs, goes into the extracellular space and makes the distance between capillary and alveolus larger. So we're ventilating, but diffusion becomes limiting. Any time the air in the alveolus is not equilibrating with the blood going through the capillary, we generally have a diffusion problem.**"
+]
+},
+"phys_ge_d2_06a": {
+"s": [
+14
+],
+"p": [
+24
+],
+"q": [
+"**the surface available: if you had a pulmonary embolus with no blood flow to half the lung, half the surface area is immediately lost**"
+]
+},
+"phys_ge_d2_06b": {
+"s": [
+15,
+58
+],
+"p": [
+28,
+113
+],
+"q": [
+"**in exercise the transfer sometimes improves, because the sink gets bigger: more hemoglobin comes through and capillary PO2 stays lower longer, so we transfer more oxygen. The problem is that in exercise we need a lot more of it, so it doesn't really solve the problem.**"
+]
+},
+"phys_ge_d2_06c": {
+"s": [
+14,
+15
+],
+"p": [
+24,
+25,
+28
+],
+"q": [
+"**Diffusing capacity is decreased by emphysema, fibrotic lung disease and pulmonary edema.** [He said emphysema \"because they get fluid build up\"; emphysema is listed with fibrotic disease and edema on the slide.] Interestingly, **oxygen flow is increased in exercise, largely because cardiac output increases** and all of it goes through the lungs."
+]
+},
+"phys_ge_d2_07a": {
+"s": [
+22,
+24
+],
+"p": [
+43,
+44
+],
+"q": [
+"**With mild exercise, production goes from 250 to 750 mL/min, threefold, and to keep the normal PCO2 of 40 we have to increase ventilation threefold.** It all comes from the equation."
+]
+},
+"phys_ge_d2_07b": {
+"s": [
+22,
+25
+],
+"p": [
+43,
+46,
+104
+],
+"q": [
+"**If you lower ventilation, you increase the concentration of CO2.** The other key thing is that **it equilibrates from the alveolus into the blood leaving the alveolus**; a little shunt flow gets mixed in, so the systemic circulation is a little different, but within the lung it's at equilibrium."
+]
+},
+"phys_ge_d2_08a": {
+"s": [
+22,
+24
+],
+"p": [
+43,
+44
+],
+"q": [
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**"
+]
+},
+"phys_ge_d2_08b": {
+"s": [
+24
+],
+"p": [
+44
+],
+"q": [
+"**With mild exercise, production goes from 250 to 750 mL/min, threefold, and to keep the normal PCO2 of 40 we have to increase ventilation threefold.** It all comes from the equation."
+]
+},
+"phys_ge_d2_08c": {
+"s": [
+24
+],
+"p": [
+44
+],
+"q": [
+"**Double ventilation and PCO2 halves; double production and it doubles.** [Slides 23–24 add that the curve is hyperbolic, so the same fall in VA raises PaCO2 much more when VA is already low: at 250 mL/min, VA from 5 to 4 L/min raises PaCO2 by 11 mmHg, 4 to 3 L/min by 18 mmHg."
+]
+},
+"phys_ge_d2_09a": {
+"s": [
+31,
+55
+],
+"p": [
+53,
+112
+],
+"q": [
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**"
+]
+},
+"phys_ge_d2_09b": {
+"s": [
+31,
+55
+],
+"p": [
+53,
+112
+],
+"q": [
+"**If the entire lung is hypoventilated, it always leads to CO2 retention** [he said \"CO2 reduction\"; the slide says retention].",
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**"
+]
+},
+"phys_ge_d2_10a": {
+"s": [
+30
+],
+"p": [
+52
+],
+"q": [
+"**We can get normal CO2. The poorly ventilated part leaves with high CO2, but I can hyperventilate the healthy part and get a low CO2, mix low with high, and get normal.**"
+]
+},
+"phys_ge_d2_10b": {
+"s": [
+30
+],
+"p": [
+52
+],
+"q": [
+"**We can get normal CO2. The poorly ventilated part leaves with high CO2, but I can hyperventilate the healthy part and get a low CO2, mix low with high, and get normal.**"
+]
+},
+"phys_ge_d2_10c": {
+"s": [
+30
+],
+"p": [
+52,
+107
+],
+"q": [
+"**even when part of the lung is hypoventilating, as long as it's not too much of the lung, the healthy lung can make up for it**, and under many conditions with pulmonary problems CO2 levels are pretty good"
+]
+},
+"phys_ge_d2_11a": {
+"s": [
+29
+],
+"p": [
+51
+],
+"q": [
+"**What happens to O2 in the peripheral tissues during exercise? It goes down; we take up oxygen to meet the increased metabolism, and then the CO2 content goes up a little. So we pick up a little additional CO2 in the periphery, carry it to the lungs, and all of this reverses.**"
+]
+},
+"phys_ge_d2_11b": {
+"s": [
+27,
+29
+],
+"p": [
+49,
+50,
+51
+],
+"q": [
+"**About 20% of the carbon dioxide is attached to hemoglobin, at a different binding site than oxygen, so it's not competing with oxygen**, but it's carried inside the red cell."
+]
+},
+"phys_ge_d2_12a": {
+"s": [
+29,
+33
+],
+"p": [
+51,
+54
+],
+"q": [
+"**it's transported in the blood dissolved, an almost linear relationship. Double the amount you put in and you double the amount there, so the CO2 content is directly dependent on the partial pressure.**"
+]
+},
+"phys_ge_d2_12b": {
+"s": [
+29,
+40
+],
+"p": [
+54,
+74,
+105
+],
+"q": [
+"**With maximum hyperventilation you blow off CO2, and with lower PCO2, oxygen is higher, up to a maximum of about 130 to 135 mmHg. Then dissolved oxygen goes only from 0.3 to 0.4 volumes percent. Hyperventilation does very little to improve oxygen content.**",
+"**The bulk of oxygen is transported on hemoglobin, so the sigmoidal curve determines a lot of what you see. Even at rest, sitting here with light breathing, your hemoglobin is essentially saturated, so hyperventilating does almost nothing for oxygen content. Hyperventilating can raise your PO2, the concentration, but it doesn't change the content.**"
+]
+},
+"phys_ge_d2_13a": {
+"s": [
+26,
+27
+],
+"p": [
+47,
+48,
+50
+],
+"q": [
+"**we take in CO2 and release bicarbonate to the solution.**"
+]
+},
+"phys_ge_d2_13b": {
+"s": [
+26
+],
+"p": [
+48
+],
+"q": [
+"**That happens very fast because of the enzyme carbonic anhydrase.** A Coke stays carbonated for many minutes before going flat. In your body this reaction, which is reversible, **happens on a millisecond time course because of this enzyme**."
+]
+},
+"phys_ge_d2_14a": {
+"s": [
+37,
+39
+],
+"p": [
+37,
+65,
+68
+],
+"q": [
+"For oxygen, 21% of 760 minus 47 gives **149**."
+]
+},
+"phys_ge_d2_14b": {
+"s": [
+39
+],
+"p": [
+69,
+70
+],
+"q": [
+"**Breathing 100% oxygen at sea level, it could go up to about 660:**"
+]
+},
+"phys_ge_d2_15a": {
+"s": [
+39,
+40
+],
+"p": [
+70,
+71
+],
+"q": [
+"I'm going to try to convince you that **in a normal lung you get very little additional oxygen by giving supplemental oxygen**."
+]
+},
+"phys_ge_d2_15b": {
+"s": [
+39,
+40,
+51
+],
+"p": [
+70,
+71,
+98
+],
+"q": [
+"it's a 2 to 5% issue; I think it makes them feel good.",
+"supplemental oxygen raises the content of the poorly ventilated areas, making up for the low ventilation."
+]
+},
+"phys_ge_d2_16a": {
+"s": [
+35,
+36
+],
+"p": [
+60,
+61,
+62
+],
+"q": [
+"just **remember the two components: what comes in, and the oxygen equivalent of the CO2, how much it lowers it**"
+]
+},
+"phys_ge_d2_16b": {
+"s": [
+35,
+36
+],
+"p": [
+60,
+61
+],
+"q": [
+"If R were one, it would be one for one, and alveolar O2 would fall by the same amount. **The F at the end is black, a correction factor of typically about 2 mmHg, so we ignore it.**"
+]
+},
+"phys_ge_d2_16c": {
+"s": [
+36
+],
+"p": [
+62,
+63
+],
+"q": [
+"Dividing the CO2 by R gives the volume of oxygen consumed, and that oxygen has to come out of the alveolus."
+]
+},
+"phys_ge_d2_17a": {
+"s": [
+44,
+43
+],
+"p": [
+81,
+82,
+78
+],
+"q": [
+"**So normally we only take out 25 to 30% of the oxygen in blood.** That means **when you start to exercise, one of the first things you can do is take out more of the oxygen that's already there**: lower the PO2 a little more [he said CO2] and **you're on the really steep portion of the curve, where even small changes in PO2 cause a big drop in content. So in peripheral tissues consuming oxygen, a small reduction in PO2 gives up a lot of oxygen.**"
+]
+},
+"phys_ge_d2_17b": {
+"s": [
+44
+],
+"p": [
+80,
+81,
+82
+],
+"q": [
+"**Nothing is wrong with the hemoglobin that's there; it's still saturated at 100, there's just not much of it to carry oxygen.** **Normal hemoglobin is about 15 g per 100 mL of blood.** Significantly less is anemia; **higher is polycythemia, poly meaning many, cythemia meaning cells: excess red cells.**"
+]
+},
+"phys_ge_d2_18a": {
+"s": [
+43
+],
+"p": [
+78
+],
+"q": [
+"lower the PO2 a little more [he said CO2] and **you're on the really steep portion of the curve, where even small changes in PO2 cause a big drop in content. So in peripheral tissues consuming oxygen, a small reduction in PO2 gives up a lot of oxygen.**"
+]
+},
+"phys_ge_d2_18b": {
+"s": [
+43
+],
+"p": [
+76,
+77,
+78
+],
+"q": [
+"**Percent saturation has nothing to do with how much hemoglobin is there.** With 100 molecules of hemoglobin or 1,000, at a PO2 of around 35 or 40 it's going to be the same percent saturated [he said \"50 percent saturated\" here; the curve and slide give about 75% at 40 mmHg].",
+"Mother Nature is very clever."
+]
+},
+"phys_ge_d2_19a": {
+"s": [
+48
+],
+"p": [
+89
+],
+"q": [
+"**when the first binds it increases the affinity for the next, called cooperativity. Carbon monoxide binding shifts hemoglobin into a high-affinity state, even for oxygen, so it's 50% occupied at a much lower PO2.**"
+]
+},
+"phys_ge_d2_19b": {
+"s": [
+48
+],
+"p": [
+89
+],
+"q": [
+"**That's a detail. The key thing is that carbon monoxide lowers the oxygen content: at any given blood oxygen level, with carbon monoxide poisoning you have a smaller content.**"
+]
+},
+"phys_ge_d2_19c": {
+"s": [
+48
+],
+"p": [
+88,
+89,
+105
+],
+"q": [
+"**People with anemia have normal PO2s, but the content may be low because they don't have as much hemoglobin.** We don't generally worry about too much oxygen; we worry about hypoxia."
+]
+},
+"phys_ge_d2_20a": {
+"s": [
+41
+],
+"p": [
+74
+],
+"q": [
+"**With maximum hyperventilation you blow off CO2, and with lower PCO2, oxygen is higher, up to a maximum of about 130 to 135 mmHg. Then dissolved oxygen goes only from 0.3 to 0.4 volumes percent. Hyperventilation does very little to improve oxygen content.**"
+]
+},
+"phys_ge_d2_20b": {
+"s": [
+41
+],
+"p": [
+74
+],
+"q": [
+"**With maximum hyperventilation you blow off CO2, and with lower PCO2, oxygen is higher, up to a maximum of about 130 to 135 mmHg. Then dissolved oxygen goes only from 0.3 to 0.4 volumes percent. Hyperventilation does very little to improve oxygen content.**"
+]
+},
+"phys_ge_d2_20c": {
+"s": [
+40,
+41
+],
+"p": [
+73,
+105
+],
+"q": [
+"The big thing to understand is the difference between PO2 and content"
+]
+},
+"phys_ge_d2_21a": {
+"s": [
+47
+],
+"p": [
+85
+],
+"q": [
+"**Exercise, in the leg muscles. Then the curve shifts to the right, which means that at any given PO2 the content is less.**"
+]
+},
+"phys_ge_d2_21b": {
+"s": [
+47
+],
+"p": [
+86
+],
+"q": [
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**, which is good because we're taking up oxygen in the lung."
+]
+},
+"phys_ge_d2_21c": {
+"s": [
+47
+],
+"p": [
+85,
+86
+],
+"q": [
+"We take it up in the lung and give it up in the periphery just because of this shift."
+]
+},
+"phys_ge_d2_22a": {
+"s": [
+47
+],
+"p": [
+85,
+86
+],
+"q": [
+"**The shape stays the same; only the position changes.** These are all associated with an increase in metabolism."
+]
+},
+"phys_ge_d2_22b": {
+"s": [
+47
+],
+"p": [
+85
+],
+"q": [
+"When would you have increased hydrogen ion, increased CO2 and increased temperature? **Exercise, in the leg muscles. Then the curve shifts to the right, which means that at any given PO2 the content is less.**"
+]
+},
+"phys_ge_d2_22c": {
+"s": [
+47
+],
+"p": [
+85
+],
+"q": [
+"That sounds bad, but **it's good in the muscle: less on hemoglobin means it's been given up to the tissue.**"
+]
+},
+"phys_ge_d2_23a": {
+"s": [
+53,
+54
+],
+"p": [
+100,
+107
+],
+"q": [
+"**Unlike a V/Q mismatch, a right-to-left shunt does not benefit from supplemental oxygen. Why? Because ventilation is zero. It doesn't matter how much oxygen you put in; it's not getting into the alveolus, which is occluded.**"
+]
+},
+"phys_ge_d2_23b": {
+"s": [
+54
+],
+"p": [
+101
+],
+"q": [
+"**With a 50% shunt, the effect of supplemental oxygen on arterial PO2 is really minimal. With very little shunt you can improve it, but when the shunt is significant, it's there.** [He said \"arterial CO2\"; the graph plots arterial PO2.]"
+]
+},
+"phys_ge_d2_23c": {
+"s": [
+51,
+53
+],
+"p": [
+98,
+100
+],
+"q": [
+"**The only way to improve the oxygen content is to increase alveolar O2, and we do that by giving supplemental oxygen. This is the case where there is some ventilation, just not sufficient.**",
+"**Unlike a V/Q mismatch, a right-to-left shunt does not benefit from supplemental oxygen. Why? Because ventilation is zero. It doesn't matter how much oxygen you put in; it's not getting into the alveolus, which is occluded.**"
+]
+},
+"phys_ge_d2_24a": {
+"s": [
+52,
+51
+],
+"p": [
+99,
+97
+],
+"q": [
+"**Mix normal with low and the result is low: not as low as the blocked unit, but still below normal.**"
+]
+},
+"phys_ge_d2_24b": {
+"s": [
+50,
+51
+],
+"p": [
+96,
+97
+],
+"q": [
+"**Hyperventilation of healthy lung does not add significant quantities of oxygen, because of the oxyhemoglobin curve.** If an area with low V/Q is producing hypoxic blood and you mix it with normally functioning lung, even if you hyperventilate the normal lung you can't make up for it; it was already saturated.",
+"**Here the arterial PO2 is less than expected from the alveolar gas equation, and that difference, the A-a gradient, increases: we predict the alveolar level, and what we measure in arterial blood is lower.**"
+]
+},
+"phys_ge_d2_25a": {
+"s": [
+6,
+50
+],
+"p": [
+6,
+96
+],
+"q": [
+"If the gradient enlarges, so the oxygen in the systemic blood is way different from the alveoli (usually with hypoxia), **that indicates some type of pulmonary dysfunction**."
+]
+},
+"phys_ge_d2_25b": {
+"s": [
+6,
+50
+],
+"p": [
+6,
+96
+],
+"q": [
+"there's always a little difference because **a little of the blood flow escapes the gas exchange areas. We call it shunt flow.**"
+]
+},
+"phys_ge_d2_26a": {
+"s": [
+49,
+56
+],
+"p": [
+94,
+108
+],
+"q": [
+"**Non-pulmonary origins: it's not a problem with the lungs.** You decided to go to Mount Everest yesterday."
+]
+},
+"phys_ge_d2_26b": {
+"s": [
+55,
+56
+],
+"p": [
+94,
+108,
+112
+],
+"q": [
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**"
+]
+},
+"phys_ge_d2_26c": {
+"s": [
+49,
+56
+],
+"p": [
+94,
+108
+],
+"q": [
+"These two kind of go together: **you're hypoventilating due to something outside the lungs.**"
+]
+},
+"phys_ge_d2_27a": {
+"s": [
+57,
+58
+],
+"p": [
+113
+],
+"q": [
+"**in exercise the transfer sometimes improves, because the sink gets bigger: more hemoglobin comes through and capillary PO2 stays lower longer, so we transfer more oxygen. The problem is that in exercise we need a lot more of it, so it doesn't really solve the problem.**"
+]
+},
+"phys_ge_d2_27b": {
+"s": [
+57,
+58,
+15
+],
+"p": [
+109,
+113,
+25
+],
+"q": [
+"**fluid backs up into the lungs, goes into the extracellular space and makes the distance between capillary and alveolus larger. So we're ventilating, but diffusion becomes limiting. Any time the air in the alveolus is not equilibrating with the blood going through the capillary, we generally have a diffusion problem.**",
+"you don't get fibrotic disease of half a lobe"
+]
+},
+"phys_ge_d3_01a": {
+"s": [
+37,
+39
+],
+"p": [
+61,
+66,
+68
+],
+"q": [
+"**What I want you to understand is that alveolar oxygen can be estimated as the oxygen that comes in minus what is used to produce CO2.** If you increase CO2, what happens to alveolar oxygen? **Decreases.** If you increase inspired O2 and keep CO2 constant? **PO2 increases.** So I can give you supplemental oxygen from a bottle and improve it in certain cases. Do you have to know the equation? **You certainly need to be able to work with it.** You could try to remember every combination of this going up and that staying the same, or you could just **remember the two components: what comes in, and the oxygen equivalent of the CO2, how much it lowers it**."
+]
+},
+"phys_ge_d3_01b": {
+"s": [
+37,
+39
+],
+"p": [
+37,
+65,
+66,
+68
+],
+"q": [
+"**You don't need to memorize these, but you should have a feel for the magnitude, and you should be able to do this simple calculation**: take about 20% of the difference."
+]
+},
+"phys_ge_d3_01c": {
+"s": [
+22,
+37,
+39
+],
+"p": [
+45,
+46,
+68
+],
+"q": [
+"**Under normal conditions that gives our PCO2 of 40.**"
+]
+},
+"phys_ge_d3_01d": {
+"s": [
+37,
+39
+],
+"p": [
+61,
+62,
+68
+],
+"q": [
+"Dividing the CO2 by R gives the volume of oxygen consumed, and that oxygen has to come out of the alveolus."
+]
+},
+"phys_ge_d3_02a": {
+"s": [
+35,
+39
+],
+"p": [
+61,
+71
+],
+"q": [
+"Besides the inspired fraction, **the other thing we can change is ventilation**."
+]
+},
+"phys_ge_d3_02b": {
+"s": [
+35,
+55
+],
+"p": [
+60,
+61,
+112
+],
+"q": [
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**"
+]
+},
+"phys_ge_d3_02c": {
+"s": [
+39
+],
+"p": [
+69,
+70
+],
+"q": [
+"**Breathing 100% oxygen at sea level, it could go up to about 660:**"
+]
+},
+"phys_ge_d3_03a": {
+"s": [
+24
+],
+"p": [
+43,
+44
+],
+"q": [
+"**With mild exercise, production goes from 250 to 750 mL/min, threefold, and to keep the normal PCO2 of 40 we have to increase ventilation threefold.** It all comes from the equation."
+]
+},
+"phys_ge_d3_03b": {
+"s": [
+25
+],
+"p": [
+45,
+46
+],
+"q": [
+"Under typical values **we produce about 250 mL of CO2 per minute with an alveolar ventilation of about 5 L/min**."
+]
+},
+"phys_ge_d3_03c": {
+"s": [
+22
+],
+"p": [
+43
+],
+"q": [
+"**The concentration of CO2 is the ratio of production over ventilation. If I double production without changing ventilation, the CO2 level doubles. So CO2 is inversely proportional to ventilation and directly related to production.**"
+]
+},
+"phys_ge_d3_04a": {
+"s": [
+30,
+31
+],
+"p": [
+52,
+53
+],
+"q": [
+"**even when part of the lung is hypoventilating, as long as it's not too much of the lung, the healthy lung can make up for it**"
+]
+},
+"phys_ge_d3_04b": {
+"s": [
+30,
+51
+],
+"p": [
+52,
+97
+],
+"q": [
+"**But for CO2 we probably can correct it, depending on how much of the lung is involved: hyperventilating healthy lung lowers CO2 and compensates for increased CO2 from diseased lung.**"
+]
+},
+"phys_ge_d3_04c": {
+"s": [
+30,
+31
+],
+"p": [
+52,
+53,
+112
+],
+"q": [
+"**If the whole lung is the problem you can't make up for it, but if it's only part of the lung you can hyperventilate the normal part.** When would the entire lung be hypoventilated? **Coma**, where total respiration is affected."
+]
+},
+"phys_ge_d3_05a": {
+"s": [
+29,
+41
+],
+"p": [
+54,
+74,
+56
+],
+"q": [
+"**With maximum hyperventilation you blow off CO2, and with lower PCO2, oxygen is higher, up to a maximum of about 130 to 135 mmHg. Then dissolved oxygen goes only from 0.3 to 0.4 volumes percent. Hyperventilation does very little to improve oxygen content.**"
+]
+},
+"phys_ge_d3_05b": {
+"s": [
+24,
+39
+],
+"p": [
+44,
+68
+],
+"q": [
+"**Double ventilation and PCO2 halves; double production and it doubles.** [Slides 23–24 add that the curve is hyperbolic, so the same fall in VA raises PaCO2 much more when VA is already low: at 250 mL/min, VA from 5 to 4 L/min raises PaCO2 by 11 mmHg, 4 to 3 L/min by 18 mmHg."
+]
+},
+"phys_ge_d3_05c": {
+"s": [
+24
+],
+"p": [
+56,
+61
+],
+"q": [
+"if you panic and hyperventilate, your CO2 gets really low and you'd be given a brown bag to breathe into to bring it back up.]"
+]
+},
+"phys_ge_d3_06a": {
+"s": [
+17,
+26
+],
+"p": [
+34,
+48,
+49
+],
+"q": [
+"**by far the biggest fraction is bicarbonate. That's why the PCO2 only went up by six in the veins while the content went up a lot.**"
+]
+},
+"phys_ge_d3_06b": {
+"s": [
+17,
+27
+],
+"p": [
+34,
+49
+],
+"q": [
+"How can that be? **Because we turn the CO2 into bicarbonate; most of it is transported as bicarbonate, not as CO2.**"
+]
+},
+"phys_ge_d3_06c": {
+"s": [
+28,
+33
+],
+"p": [
+50,
+54
+],
+"q": [
+"**the binding of oxygen, while it doesn't compete for the binding sites, alters the hemoglobin molecule and affects how much CO2 it carries.** [He said \"its amount of oxygen is affected\".] **PCO2 determines the volume of CO2 carried**: even though most isn't in the form of CO2, it's a chemical reaction, and **a higher PCO2, a higher concentration, forces the reaction forward**."
+]
+},
+"phys_ge_d3_07a": {
+"s": [
+29
+],
+"p": [
+51
+],
+"q": [
+"**What happens to O2 in the peripheral tissues during exercise? It goes down; we take up oxygen to meet the increased metabolism, and then the CO2 content goes up a little. So we pick up a little additional CO2 in the periphery, carry it to the lungs, and all of this reverses.**"
+]
+},
+"phys_ge_d3_07b": {
+"s": [
+29,
+47
+],
+"p": [
+51,
+86,
+48
+],
+"q": [
+"**What happens to O2 in the peripheral tissues during exercise? It goes down; we take up oxygen to meet the increased metabolism, and then the CO2 content goes up a little. So we pick up a little additional CO2 in the periphery, carry it to the lungs, and all of this reverses.**",
+"We take it up in the lung and give it up in the periphery just because of this shift. **The shape stays the same; only the position changes.** These are all associated with an increase in metabolism."
+]
+},
+"phys_ge_d3_07c": {
+"s": [
+22,
+24
+],
+"p": [
+43,
+104
+],
+"q": [
+"**CO2 is carried in the blood dissolved in solution, so it's essentially directly proportional to the rate of ventilation.** You produce a certain amount of CO2 and you have to eliminate it, and **what you eliminate is the concentration in the expired air times how much expired air**."
+]
+},
+"phys_ge_d3_08a": {
+"s": [
+13
+],
+"p": [
+21,
+22
+],
+"q": [
+"Now take the abnormal lungs at altitude: **they don't equilibrate at all, because at low PO2 the gradient for diffusion is low, so it takes longer**"
+]
+},
+"phys_ge_d3_08b": {
+"s": [
+15,
+13
+],
+"p": [
+25,
+21
+],
+"q": [
+"So **congestive heart failure is often associated with gas exchange problems**."
+]
+},
+"phys_ge_d3_08c": {
+"s": [
+13,
+14
+],
+"p": [
+20,
+24
+],
+"q": [
+"**the surface available: if you had a pulmonary embolus with no blood flow to half the lung, half the surface area is immediately lost**"
+]
+},
+"phys_ge_d3_08d": {
+"s": [
+13
+],
+"p": [
+20,
+21
+],
+"q": [
+"This person is probably fine at rest, but **they've used up all of that reserve; they're right on the edge**"
+]
+},
+"phys_ge_d3_09a": {
+"s": [
+15
+],
+"p": [
+28
+],
+"q": [
+"**Because of this hematocrit effect, the measured oxygen uptake is corrected for hematocrit.**"
+]
+},
+"phys_ge_d3_09b": {
+"s": [
+14,
+15
+],
+"p": [
+24,
+28
+],
+"q": [
+"The **distance it has to travel** is the thickness part, and with oxygen in particular **it also has to enter the red blood cell, because most oxygen is transported on hemoglobin inside the red cells**."
+]
+},
+"phys_ge_d3_09c": {
+"s": [
+13
+],
+"p": [
+20,
+23
+],
+"q": [
+"because they reach equilibrium, **the amount of oxygen I can take out of the lungs and the amount of CO2 I can bring in depend on how much blood flow goes through**."
+]
+},
+"phys_ge_d3_10a": {
+"s": [
+44
+],
+"p": [
+80,
+81
+],
+"q": [
+"**Nothing is wrong with the hemoglobin that's there; it's still saturated at 100, there's just not much of it to carry oxygen.** **Normal hemoglobin is about 15 g per 100 mL of blood.** Significantly less is anemia; **higher is polycythemia, poly meaning many, cythemia meaning cells: excess red cells.**"
+]
+},
+"phys_ge_d3_10b": {
+"s": [
+44,
+43
+],
+"p": [
+79,
+81
+],
+"q": [
+"**When I said content, what we're really measuring on that curve is percent saturation. To get content, we have to know how much hemoglobin there is. With very little hemoglobin, 100% saturation would still be very little oxygen.**"
+]
+},
+"phys_ge_d3_10c": {
+"s": [
+44
+],
+"p": [
+79,
+81
+],
+"q": [
+"**When I said content, what we're really measuring on that curve is percent saturation. To get content, we have to know how much hemoglobin there is. With very little hemoglobin, 100% saturation would still be very little oxygen.**"
+]
+},
+"phys_ge_d3_11a": {
+"s": [
+43,
+44
+],
+"p": [
+73,
+76,
+80
+],
+"q": [
+"**Percent saturation has nothing to do with how much hemoglobin is there.** With 100 molecules of hemoglobin or 1,000, at a PO2 of around 35 or 40 it's going to be the same percent saturated [he said \"50 percent saturated\" here; the curve and slide give about 75% at 40 mmHg]."
+]
+},
+"phys_ge_d3_11b": {
+"s": [
+40,
+44
+],
+"p": [
+72,
+80,
+105
+],
+"q": [
+"**Nothing is wrong with the hemoglobin that's there; it's still saturated at 100, there's just not much of it to carry oxygen.** **Normal hemoglobin is about 15 g per 100 mL of blood.** Significantly less is anemia; **higher is polycythemia, poly meaning many, cythemia meaning cells: excess red cells.**"
+]
+},
+"phys_ge_d3_11c": {
+"s": [
+40,
+48
+],
+"p": [
+73,
+105,
+89
+],
+"q": [
+"**Understand the difference between the concentration of oxygen, the PO2, and its content, the mL of oxygen per mL of blood. Related, but not the same thing.**"
+]
+},
+"phys_ge_d3_11d": {
+"s": [
+48,
+41
+],
+"p": [
+89,
+90,
+74
+],
+"q": [
+"**You put them on 100% oxygen, not to supplement (you'd only get the little bit that's dissolved) but so the oxygen begins to compete with the carbon monoxide on the hemoglobin. It takes a long time because carbon monoxide binds with very high affinity, so it's not easy to reverse.**"
+]
+},
+"phys_ge_d3_12a": {
+"s": [
+43,
+44
+],
+"p": [
+78,
+80
+],
+"q": [
+"**So normally we only take out 25 to 30% of the oxygen in blood.** That means **when you start to exercise, one of the first things you can do is take out more of the oxygen that's already there**: lower the PO2 a little more [he said CO2] and **you're on the really steep portion of the curve, where even small changes in PO2 cause a big drop in content. So in peripheral tissues consuming oxygen, a small reduction in PO2 gives up a lot of oxygen.**"
+]
+},
+"phys_ge_d3_12b": {
+"s": [
+43
+],
+"p": [
+78
+],
+"q": [
+"lower the PO2 a little more [he said CO2] and **you're on the really steep portion of the curve, where even small changes in PO2 cause a big drop in content. So in peripheral tissues consuming oxygen, a small reduction in PO2 gives up a lot of oxygen.**"
+]
+},
+"phys_ge_d3_12c": {
+"s": [
+43
+],
+"p": [
+78
+],
+"q": [
+"**So normally we only take out 25 to 30% of the oxygen in blood.** That means **when you start to exercise, one of the first things you can do is take out more of the oxygen that's already there**: lower the PO2 a little more [he said CO2] and **you're on the really steep portion of the curve, where even small changes in PO2 cause a big drop in content. So in peripheral tissues consuming oxygen, a small reduction in PO2 gives up a lot of oxygen.**"
+]
+},
+"phys_ge_d3_13a": {
+"s": [
+47
+],
+"p": [
+85
+],
+"q": [
+"**An increase in temperature, an increase in CO2, an increase in 2,3-DPG** (a compound I won't talk about a lot, but it's produced and can affect it), **and a decrease in pH, which I like to think of as an increase in hydrogen ion.** When would you have increased hydrogen ion, increased CO2 and increased temperature? **Exercise, in the leg muscles. Then the curve shifts to the right, which means that at any given PO2 the content is less.**"
+]
+},
+"phys_ge_d3_13b": {
+"s": [
+47
+],
+"p": [
+86
+],
+"q": [
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**"
+]
+},
+"phys_ge_d3_13c": {
+"s": [
+47
+],
+"p": [
+85
+],
+"q": [
+"**it's good in the muscle: less on hemoglobin means it's been given up to the tissue.**"
+]
+},
+"phys_ge_d3_13d": {
+"s": [
+47
+],
+"p": [
+86
+],
+"q": [
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**"
+]
+},
+"phys_ge_d3_14a": {
+"s": [
+47,
+29,
+43
+],
+"p": [
+85,
+51,
+78
+],
+"q": [
+"**What happens to O2 in the peripheral tissues during exercise? It goes down; we take up oxygen to meet the increased metabolism, and then the CO2 content goes up a little. So we pick up a little additional CO2 in the periphery, carry it to the lungs, and all of this reverses.**"
+]
+},
+"phys_ge_d3_14b": {
+"s": [
+47
+],
+"p": [
+85,
+86
+],
+"q": [
+"**The shape stays the same; only the position changes.** These are all associated with an increase in metabolism."
+]
+},
+"phys_ge_d3_14c": {
+"s": [
+47
+],
+"p": [
+86
+],
+"q": [
+"**If all of these are reduced (lower temperature, lower PCO2, lower 2,3-DPG and lower hydrogen ion), affinity is increased. That's the lung: we blow off CO2, which lowers the hydrogen ion, and if anything it's a bit cooler because we're taking in environmental air. So at any given PO2 we have a higher content**"
+]
+},
+"phys_ge_d3_15a": {
+"s": [
+18
+],
+"p": [
+35,
+36
+],
+"q": [
+"**We subtract water vapor because in the trachea the air is completely saturated, and it's typically 47 mmHg.** Humidity varies a little with temperature, but since we regulate temperature, 47 is a good number."
+]
+},
+"phys_ge_d3_15b": {
+"s": [
+17,
+18
+],
+"p": [
+32,
+35
+],
+"q": [
+"**We subtract water vapor because in the trachea the air is completely saturated, and it's typically 47 mmHg.** Humidity varies a little with temperature, but since we regulate temperature, 47 is a good number."
+]
+},
+"phys_ge_d3_15c": {
+"s": [
+17,
+13
+],
+"p": [
+32,
+6,
+19
+],
+"q": [
+"In coronary blood flow, **a little blood doesn't drain into the coronary sinus but goes directly across the ventricular wall into the lumen** [thebesian drainage], and **a little perfuses the tissue of the lung, the nutritional flow**."
+]
+},
+"phys_ge_d3_16a": {
+"s": [
+13
+],
+"p": [
+22
+],
+"q": [
+"**It takes longer and uses up more of the capillary length, but it gets there.** You'd say a PO2 of 50 is only half of normal, but that's not true for content, because most of the oxygen is on hemoglobin; **even at a PO2 of 50 we probably have about 70 or 80% of the oxygen content**, so you're fine walking around on top of Mount Whitney."
+]
+},
+"phys_ge_d3_16b": {
+"s": [
+40,
+43,
+44
+],
+"p": [
+74,
+76,
+80,
+57
+],
+"q": [
+"It's like little boxes you put the oxygen into: if you put more boxes in the blood, you can carry more oxygen."
+]
+},
+"phys_ge_d3_16c": {
+"s": [
+9
+],
+"p": [
+11
+],
+"q": [
+"**A difference in partial pressure between blood and alveolus is a concentration gradient, and that is the driving force.**"
+]
+},
+"phys_ge_d3_17a": {
+"s": [
+53,
+54
+],
+"p": [
+100,
+101,
+107
+],
+"q": [
+"**even at rest the hemoglobin is saturated, so hyperventilating healthy units really doesn't help at all with fixing a shunt. And a shunt is not amenable to supplemental oxygen, because with no ventilation there's no way to get it in.**"
+]
+},
+"phys_ge_d3_17b": {
+"s": [
+50,
+51
+],
+"p": [
+96,
+98,
+106
+],
+"q": [
+"**This is by far the most common cause in lung pathology, and usually it's not the whole lung that's low but some section of it.**"
+]
+},
+"phys_ge_d3_17c": {
+"s": [
+55,
+56
+],
+"p": [
+94,
+108,
+112
+],
+"q": [
+"**You can also simply not be ventilating: a drug overdose that suppresses ventilation, or a coma.**"
+]
+},
+"phys_ge_d3_17d": {
+"s": [
+57,
+58
+],
+"p": [
+109,
+113
+],
+"q": [
+"**it usually involves the entire lung**"
+]
+},
+"phys_ge_d3_18a": {
+"s": [
+55
+],
+"p": [
+112
+],
+"q": [
+"**You're still producing CO2 at the same rate, particularly at rest, so with low ventilation you need a high concentration in the air leaving the lungs to get rid of it. You tend to be hypercapnic, the term for high CO2, as well as hypoxic. But we can really help by giving supplemental oxygen: even though ventilation is reduced, if each unit of air carries more oxygen, delivery improves.**"
+]
+},
+"phys_ge_d3_18b": {
+"s": [
+54
+],
+"p": [
+101,
+111
+],
+"q": [
+"With **a 50% shunt, the arterial PO2s are really quite limited, because half of the blood is not getting its hemoglobin saturated; mixed with blood leaving healthy units, what reaches the periphery is still not saturated and has a low PO2.**"
+]
+},
+"phys_ge_d3_18c": {
+"s": [
+51
+],
+"p": [
+97,
+98
+],
+"q": [
+"**The only way to improve the oxygen content is to increase alveolar O2, and we do that by giving supplemental oxygen. This is the case where there is some ventilation, just not sufficient.**"
+]
+},
+"phys_ge_d3_18d": {
+"s": [
+51,
+52
+],
+"p": [
+98,
+99
+],
+"q": [
+"supplemental oxygen raises the content of the poorly ventilated areas, making up for the low ventilation."
+]
+},
+"phys_ge_d1_45": {
+"s": [
+47
+],
+"p": [
+87
+],
+"q": [
+"**Fetal hemoglobin doesn't have binding sites for 2,3-DPG, so its affinity is quite high.**"
+]
+}
+}

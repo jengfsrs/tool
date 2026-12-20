@@ -1,0 +1,1047 @@
+{
+ "hist_en1_01": {
+  "s": [
+   4
+  ],
+  "p": [
+   4,
+   5
+  ],
+  "q": [
+   "**Endocrine glands are ductless glands, and they secrete their product, hormones, into the interstitial space**, the connective tissue the gland sits within.",
+   "That's where the hormones **enter the blood through the endothelial lining, and typically the endothelium is a fenestrated endothelium**.",
+   "In physiology you'll do reproduction, and you'll realize the **ovaries and testes are both endocrine and exocrine organs**.",
+   "Zemin will talk about this), the **GI tract**, which has a lot of endocrine cells, and the **kidney, adipose tissue and the heart**."
+  ]
+ },
+ "hist_en1_02": {
+  "s": [
+   15,
+   16
+  ],
+  "p": [
+   24,
+   25
+  ],
+  "q": [
+   "the **paraventricular nucleus** and the **supraoptic nucleus**.",
+   "Notice these axons, these long projections, going all the way down and **ending within the pars nervosa of the posterior pituitary. These axons are called the hypothalamic-pituitary tract**"
+  ]
+ },
+ "hist_en1_03": {
+  "s": [
+   6
+  ],
+  "p": [
+   12,
+   13
+  ],
+  "q": [
+   "**T3 and T4, your thyroid hormones. Although they are amino acid derivatives and hydrophilic, they act like a steroid hormone.**",
+   "**T3 and T4, your thyroid hormones. Although they are amino acid derivatives and hydrophilic, they act like a steroid hormone.** They're transported across the membrane going out of the thyroid, and they're **transported into the target tissue, where they interact with intracellular receptors**."
+  ]
+ },
+ "hist_en1_04": {
+  "s": [
+   28,
+   25
+  ],
+  "p": [
+   34,
+   39
+  ],
+  "q": [
+   "**The basophils secrete FSH, follicle-stimulating hormone; LH, luteinizing hormone; ACTH, important for cortisol release; or TSH, thyroid-stimulating hormone, for thyroid hormone release.**",
+   "**cells where you see nuclei, but we had to draw in the plasma membrane because they don't pick up the stain. Those are your chromophobes.**"
+  ]
+ },
+ "hist_en1_05": {
+  "s": [
+   46,
+   47
+  ],
+  "p": [
+   54,
+   56
+  ],
+  "q": [
+   "**three components. You have smaller, basophilically stained cells called chief or principal cells. Those are the functional cells of the parathyroid gland, and they secrete parathyroid hormone. You have cells that increase with age, called oxyphils, which stain very eosinophilic because they have lots of mitochondria. And as one ages, you get an increase of adipose tissue within the gland.**",
+   "**Chief cells are the most numerous, and they secrete parathyroid hormone.** **They have a calcium sensor, so this is also not under the hypothalamic-pituitary axis; it's regulated by sensing calcium.** **When calcium is high, that inhibits parathyroid hormone release. When calcium drops, parathyroid hormone is released and increases blood calcium by a number of mechanisms: it can increase reabsorption from the kidney tubules, it can increase absorption from the gut into the blood, and, as Dr. Newman already talked about, it can indirectly stimulate osteoclast activity.**",
+   "**Chief cells are the most numerous, and they secrete parathyroid hormone.** **They have a calcium sensor, so this is also not under the hypothalamic-pituitary axis; it's regulated by sensing calcium.**"
+  ]
+ },
+ "hist_en1_06": {
+  "s": [
+   55
+  ],
+  "p": [
+   62,
+   63,
+   64
+  ],
+  "q": [
+   "**Region one, the outer region of the cortex underneath the capsule, is called the zona glomerulosa. It secretes mineralocorticoids, and the major mineralocorticoid is aldosterone. Aldosterone responds to angiotensin II. It is not under the hypothalamic-pituitary axis.**",
+   "**Its principal secretion is androgens, with a little bit of glucocorticoid, and it's also under the control of ACTH.**"
+  ]
+ },
+ "hist_en1_07": {
+  "s": [
+   12,
+   13
+  ],
+  "p": [
+   20
+  ],
+  "q": [
+   "The gland also **sits in a bony process called the sella turcica of the sphenoid bone**.",
+   "**It grows up, because it's surrounded by the bony walls of the cavity.**"
+  ]
+ },
+ "hist_en1_08": {
+  "s": [
+   6
+  ],
+  "p": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "q": [
+   "That's important because when we think of **steroid hormones, which are cholesterol-based and hydrophobic, there are no plasma membrane receptors**.",
+   "**Steroid hormones are typically made when you need them and just released. There are no storage granules.**",
+   "**most of the hydrophilic hormones signal through GPCR-coupled mechanisms, maybe some receptor tyrosine kinases. The hydrophobic ones interact with cytosolic or nuclear receptors and act as transcription factors, so they regulate gene expression.**",
+   "**oxytocin, insulin, FSH, TSH, and the catecholamines, epinephrine and norepinephrine. These are all hydrophilic examples.** For the hydrophobic ones we have **estradiol, testosterone, and cortisol**, which we're going to introduce today."
+  ]
+ },
+ "hist_en1_09": {
+  "s": [
+   38,
+   34
+  ],
+  "p": [
+   45,
+   46
+  ],
+  "q": [
+   "**The enzyme that oxidizes iodide to iodine and carries out the iodination is called thyroid peroxidase**, a really important enzyme.",
+   "**It's an enzyme on the plasma membrane surface with its active site facing outside the cell, so these processes occur extracellularly, in the colloid itself.**"
+  ]
+ },
+ "hist_en1_10": {
+  "s": [
+   26
+  ],
+  "p": [
+   36,
+   37
+  ],
+  "q": [
+   "**These releasing hormones are released into this capillary bed, travel down the portal vein, and tickle receptors on their respective target cells.** So **TRH tickles receptors on thyrotropes and TSH is released, and TSH goes to the thyroid gland. CRH tickles receptors on corticotropes, releasing ACTH, which goes to the adrenal gland. Gonadotropin-releasing hormone tickles receptors that lead to the release of LH or FSH from gonadotropes, and growth hormone-releasing hormone causes growth hormone release from somatotropes.**",
+   "It turns out that **the major regulator of the lactotropes is dopamine, which is a negative regulator. If dopamine is present, no prolactin is released. But suckling by the newborn causes a decrease of dopamine, and then you get prolactin coming out.**"
+  ]
+ },
+ "hist_en1_11": {
+  "s": [
+   11,
+   14,
+   16,
+   20
+  ],
+  "p": [
+   18,
+   23,
+   25,
+   29
+  ],
+  "q": [
+   "**In contrast, there's a downward push of the neuroectoderm, and as it goes, it forms the posterior pituitary.**",
+   "**The posterior pituitary has two portions: the pars nervosa, where you have the storage of a lot of the ADH and oxytocin, and the stalk, which is called the infundibulum.**",
+   "**ending within the pars nervosa of the posterior pituitary. These axons are called the hypothalamic-pituitary tract**, or here it's called the supraopticohypophyseal tract.",
+   "**They're the nuclei of a glial-type supporting cell called a pituicyte.**"
+  ]
+ },
+ "hist_en1_12": {
+  "s": [
+   53,
+   62
+  ],
+  "p": [
+   70,
+   63
+  ],
+  "q": [
+   "**the difference between norepinephrine and epinephrine is simply a methyl group. When norepinephrine is methylated, it becomes epinephrine, and the enzyme is phenylethanolamine N-methyltransferase, PNMT. This enzyme is upregulated and becomes more active in the presence of cortisol. Where does the cortisol come from? The zona fasciculata of the cortex. So in high-stress situations, cortisol goes up, it can drive the conversion of norepinephrine to epinephrine, and you get more epinephrine released.**",
+   "**the difference between norepinephrine and epinephrine is simply a methyl group. When norepinephrine is methylated, it becomes epinephrine, and the enzyme is phenylethanolamine N-methyltransferase, PNMT. This enzyme is upregulated and becomes more active in the presence of cortisol. Where does the cortisol come from? The zona fasciculata of the cortex. So in high-stress situations, cortisol goes up, it can drive the conversion of norepinephrine to epinephrine, and you get more epinephrine released.**"
+  ]
+ },
+ "hist_en1_13": {
+  "s": [
+   32,
+   33
+  ],
+  "p": [
+   41,
+   42
+  ],
+  "q": [
+   "**surrounding epithelial tissue and a central core of pink material, known as colloid. The major component of colloid is thyroglobulin, which contains the precursor forms of your thyroid hormones.**",
+   "**surrounding epithelial tissue and a central core of pink material, known as colloid. The major component of colloid is thyroglobulin, which contains the precursor forms of your thyroid hormones.** **Think of the colloid as a lumen filled with a viscous material.** That means **the follicular cells have an apical side facing that lumen and a basal side facing the connective tissue where all the vasculature is.**",
+   "**a lot of vasculature on the outside. Endocrine glands are very vascularized, again with a fenestrated endothelial lining.**"
+  ]
+ },
+ "hist_en1_14": {
+  "s": [
+   24,
+   25,
+   26
+  ],
+  "p": [
+   34,
+   35,
+   36
+  ],
+  "q": [
+   "**The basophils secrete FSH, follicle-stimulating hormone; LH, luteinizing hormone; ACTH, important for cortisol release; or TSH, thyroid-stimulating hormone, for thyroid hormone release.**",
+   "**The mnemonic could be B-FLAT: B for basophils, then FSH, LH, ACTH, TSH.**",
+   "**Growth hormone, important for growth, is produced by somatotropes. Prolactin is produced by lactotropes, for lactation. Gonadotropes produce luteinizing hormone or FSH. Corticotropes make ACTH, thyrotropes make TSH, and the chromophobes are not thought to be producing a hormone, and they don't pick up the stain very well.**"
+  ]
+ },
+ "hist_en1_15": {
+  "s": [
+   46
+  ],
+  "p": [
+   55,
+   51
+  ],
+  "q": [
+   "**it's essential for regulation of blood calcium and phosphate levels. It's essential for life.** **If you remove the thyroid gland without taking the parathyroid glands into consideration, it can be lethal**; you would have to take supplements.",
+   "**Previously, thyroid surgeries would lead to hypoparathyroidism, so you need to measure calcium after surgery.**"
+  ]
+ },
+ "hist_en1_16": {
+  "s": [
+   56
+  ],
+  "p": [
+   66
+  ],
+  "q": [
+   "**Do you see all those open circles? That's because all these hormones, aldosterone, cortisol and the androgens, are steroid hormones. They're cholesterol-based. So these cells contain a lot of lipid droplets and look foamy, which is the classic histological feature of a steroid-secreting cell.**"
+  ]
+ },
+ "hist_en1_17": {
+  "s": [
+   6
+  ],
+  "p": [
+   10,
+   12
+  ],
+  "q": [
+   "**Steroid hormones are typically made when you need them and just released. There are no storage granules.**",
+   "**insulin is a classic example. It's made, it's stored, and when you eat a meal, it's released.**"
+  ]
+ },
+ "hist_en1_18": {
+  "s": [
+   22,
+   26
+  ],
+  "p": [
+   31,
+   37
+  ],
+  "q": [
+   "**They drop their product into a capillary bed at the base of the hypothalamus, and that capillary bed is connected to a second capillary bed within the anterior pituitary by a vein. This is called a portal system.**",
+   "**the major regulator of the lactotropes is dopamine, which is a negative regulator. If dopamine is present, no prolactin is released. But suckling by the newborn causes a decrease of dopamine, and then you get prolactin coming out.**"
+  ]
+ },
+ "hist_en1_19": {
+  "s": [
+   34,
+   36,
+   38
+  ],
+  "p": [
+   44,
+   45,
+   46
+  ],
+  "q": [
+   "Notice we also have what's called **NIS, the sodium-iodide symporter, and pendrin, an anion transporter. The thyroid is a sink for iodide, and you need iodide to make your thyroid hormones.**",
+   "**It's an enzyme on the plasma membrane surface with its active site facing outside the cell, so these processes occur extracellularly, in the colloid itself.**",
+   "**If the coupled side chains carry four iodines, it's T4, or thyroxine. If you end up with three iodines, it's T3. These are your two thyroid hormones.**",
+   "**If the coupled side chains carry four iodines, it's T4, or thyroxine. If you end up with three iodines, it's T3. These are your two thyroid hormones.** **The ones that are only mono- or diiodotyrosines just get recycled.**"
+  ]
+ },
+ "hist_en1_20": {
+  "s": [
+   48,
+   47
+  ],
+  "p": [
+   56
+  ],
+  "q": [
+   "Remember, **PTH stimulates osteoblasts to release RANK ligand, which binds to receptors on osteoclasts and causes bone resorption.**"
+  ]
+ },
+ "hist_en1_21": {
+  "s": [
+   58,
+   60,
+   59
+  ],
+  "p": [
+   67,
+   68
+  ],
+  "q": [
+   "**Dark circular granules, because epinephrine and a little norepinephrine are made and stored in those granules**, and that plus some other components pick up the electron-dense material.",
+   "**Here in the adrenal gland, the splanchnic nerve secretes acetylcholine that stimulates the chromaffin cells, which don't have an axon, and they release epinephrine and a little norepinephrine.**",
+   "**That's why the chromaffin cells are called modified post-sympathetic neurons, or sympathetic cells: modified because they don't have an axon.**",
+   "**These are amino acid derivatives, and they're stored in granules, unlike the hormones of the cortex.** **The granules of the adrenal medulla contain a little norepinephrine, 20%, and mostly epinephrine. This is your major source of epinephrine in the body.**"
+  ]
+ },
+ "hist_en1_22": {
+  "s": [
+   28,
+   25
+  ],
+  "p": [
+   33,
+   35,
+   39
+  ],
+  "q": [
+   "The green ones on the cartoon don't pick up the stain; they're afraid of stain, and **they're called chromophobes**, because they're afraid of color.",
+   "**Growth hormone, important for growth, is produced by somatotropes. Prolactin is produced by lactotropes, for lactation. Gonadotropes produce luteinizing hormone or FSH. Corticotropes make ACTH, thyrotropes make TSH, and the chromophobes are not thought to be producing a hormone, and they don't pick up the stain very well.**"
+  ]
+ },
+ "hist_en1_23": {
+  "s": [
+   39
+  ],
+  "p": [
+   49
+  ],
+  "q": [
+   "**when T3 and T4 are released, there's negative feedback to the hypothalamus to decrease TRH release, since TRH controls the release of TSH, and there's negative feedback to the anterior pituitary.**"
+  ]
+ },
+ "hist_en1_24": {
+  "s": [
+   18,
+   19
+  ],
+  "p": [
+   27,
+   28
+  ],
+  "q": [
+   "**you'll have granules stored in regions along the axons, which are these little pale peach-colored areas. They're called Herring bodies, and sometimes you can have Herring bodies at the dilated ends as well.**",
+   "**you'll have granules stored in regions along the axons, which are these little pale peach-colored areas. They're called Herring bodies, and sometimes you can have Herring bodies at the dilated ends as well.** If you hear the term Herring bodies, especially for this coming exam (I think liver is in the next exam, and that's a different spelling), **you immediately think posterior pituitary. Use that as a word association. It's just a site of storing these granules.**"
+  ]
+ },
+ "hist_en1_25": {
+  "s": [
+   10,
+   11,
+   13
+  ],
+  "p": [
+   17,
+   18,
+   21
+  ],
+  "q": [
+   "**The anterior pituitary is really the glandular tissue.**",
+   "**There's an upward growth of the oral ectoderm, and that's going to be your anterior pituitary.**",
+   "**the cells of the anterior pituitary make their hormones, and the release of these hormones is controlled by factors made in and released from the hypothalamus.**"
+  ]
+ },
+ "hist_en2_01": {
+  "s": [
+   6
+  ],
+  "p": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "q": [
+   "**Hydrophilic hormones can't penetrate the plasma membrane, so you typically have receptors at the plasma membrane**; they tickle the receptor and you get a biological response.",
+   "**hydrophilic hormones are stored in granules**, so histologically you'll see different colors based on the granules, and **hydrophobic hormones are released when made, so they're not stored**.",
+   "**oxytocin, insulin, FSH, TSH, and the catecholamines, epinephrine and norepinephrine. These are all hydrophilic examples.**"
+  ]
+ },
+ "hist_en2_02": {
+  "s": [
+   27,
+   11
+  ],
+  "p": [
+   38,
+   18,
+   19
+  ],
+  "q": [
+   "**Posterior; in particular the infundibulum and pars nervosa.**",
+   "So whenever you see cartoons, **if you see a continuation from the brain into the pituitary, that portion is the posterior pituitary. If you don't see the continuation, it's the anterior pituitary.**"
+  ]
+ },
+ "hist_en2_03": {
+  "s": [
+   26
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "It turns out that **the major regulator of the lactotropes is dopamine, which is a negative regulator. If dopamine is present, no prolactin is released. But suckling by the newborn causes a decrease of dopamine, and then you get prolactin coming out.**",
+   "**the major regulator of the lactotropes is dopamine, which is a negative regulator. If dopamine is present, no prolactin is released. But suckling by the newborn causes a decrease of dopamine, and then you get prolactin coming out.** **That's the only one under negative regulation.**"
+  ]
+ },
+ "hist_en2_04": {
+  "s": [
+   39
+  ],
+  "p": [
+   49
+  ],
+  "q": [
+   "**If you don't have iodine, what happens? You won't produce T3 and T4, so the thyroid keeps trying to make more thyroglobulin, thinking something's wrong, and you can get growth of the thyroid gland, which can lead to goiter formation.**"
+  ]
+ },
+ "hist_en2_05": {
+  "s": [
+   46,
+   63
+  ],
+  "p": [
+   54,
+   58
+  ],
+  "q": [
+   "**three components. You have smaller, basophilically stained cells called chief or principal cells. Those are the functional cells of the parathyroid gland, and they secrete parathyroid hormone. You have cells that increase with age, called oxyphils, which stain very eosinophilic because they have lots of mitochondria. And as one ages, you get an increase of adipose tissue within the gland.**",
+   "**They can be found singly or in clusters, they're very eosinophilic and very large, and they're highly enriched in mitochondria. Their function is really not clear.**"
+  ]
+ },
+ "hist_en2_06": {
+  "s": [
+   55,
+   54
+  ],
+  "p": [
+   63,
+   61
+  ],
+  "q": [
+   "**Region two, the zona fasciculata, is the largest region. Its principal secretion is glucocorticoids; cortisol is the major glucocorticoid, and it responds to ACTH.**",
+   "**Region two, the larger region of the cortex, is important for the metabolism of carbohydrates, proteins and fats, and the major hormone is cortisol.**"
+  ]
+ },
+ "hist_en2_07": {
+  "s": [
+   15,
+   17,
+   18
+  ],
+  "p": [
+   24,
+   25,
+   26
+  ],
+  "q": [
+   "**there are cells within the supraoptic nucleus producing ADH, and cells in that same nucleus producing oxytocin. Similarly, in the paraventricular nucleus there are cells producing ADH and cells producing oxytocin.**",
+   "**oxytocin** is one of them, and you'll hear about **oxytocin regulating contraction of smooth muscle in the mammary gland and the uterus**.",
+   "antidiuretic hormone **allows the reabsorption of water from the kidney tubules.**"
+  ]
+ },
+ "hist_en2_08": {
+  "s": [
+   40
+  ],
+  "p": [
+   50,
+   51
+  ],
+  "q": [
+   "**If it is released, it targets osteoclasts.** **Calcitonin is not under the hypothalamic-pituitary axis; it's induced by high calcium levels. Calcitonin binds to receptors on osteoclasts and shuts them down**",
+   "**However, its physiological function in humans is unknown. Why? Because if you remove the thyroid gland, you do not have to give calcitonin supplements to maintain calcium homeostasis.**"
+  ]
+ },
+ "hist_en2_09": {
+  "s": [
+   19,
+   18
+  ],
+  "p": [
+   27,
+   28
+  ],
+  "q": [
+   "This is a trichrome; you see these **amorphously stained regions, which have been identified as the Herring bodies, where hormones are stored.**",
+   "**you'll have granules stored in regions along the axons, which are these little pale peach-colored areas. They're called Herring bodies, and sometimes you can have Herring bodies at the dilated ends as well.** If you hear the term Herring bodies, especially for this coming exam (I think liver is in the next exam, and that's a different spelling), **you immediately think posterior pituitary. Use that as a word association. It's just a site of storing these granules.**"
+  ]
+ },
+ "hist_en2_10": {
+  "s": [
+   25,
+   24
+  ],
+  "p": [
+   34,
+   35
+  ],
+  "q": [
+   "**The basophils secrete FSH, follicle-stimulating hormone; LH, luteinizing hormone; ACTH, important for cortisol release; or TSH, thyroid-stimulating hormone, for thyroid hormone release.**",
+   "**Growth hormone, important for growth, is produced by somatotropes. Prolactin is produced by lactotropes, for lactation. Gonadotropes produce luteinizing hormone or FSH. Corticotropes make ACTH, thyrotropes make TSH, and the chromophobes are not thought to be producing a hormone, and they don't pick up the stain very well.**"
+  ]
+ },
+ "hist_en2_11": {
+  "s": [
+   4
+  ],
+  "p": [
+   4,
+   5
+  ],
+  "q": [
+   "**Endocrine glands are ductless glands, and they secrete their product, hormones, into the interstitial space**, the connective tissue the gland sits within.",
+   "We've talked a lot about exocrine glands, and how **exocrine glands secrete their product to the external environment through ducts**."
+  ]
+ },
+ "hist_en2_12": {
+  "s": [
+   58,
+   60
+  ],
+  "p": [
+   67,
+   68
+  ],
+  "q": [
+   "**Dark circular granules, because epinephrine and a little norepinephrine are made and stored in those granules**, and that plus some other components pick up the electron-dense material.",
+   "**That's why the chromaffin cells are called modified post-sympathetic neurons, or sympathetic cells: modified because they don't have an axon.** **Acetylcholine causes the release of the catecholamines, norepinephrine about 20% and epinephrine about 80%, into the vasculature.** **They also contain other components such as chromogranin, which is found in a lot of neurosecretory cells and is important for packaging the granules. So among these endocrine glands, if you hear that term, think of the adrenal gland, because the chromaffin cells are neurosecretory cells.**"
+  ]
+ },
+ "hist_en2_13": {
+  "s": [
+   37,
+   38
+  ],
+  "p": [
+   45,
+   47
+  ],
+  "q": [
+   "**If I tickle the receptor with TSH, I get the production of thyroglobulin, TG.**",
+   "**If I tickle the receptor with TSH, I get the production of thyroglobulin, TG.** **Thyroglobulin is a very large protein with over 100 tyrosine residues, and tyrosines are the target for iodination.**",
+   "**When TSH tickles the receptor, you also get uptake of the thyroglobulin that now contains those T3 and T4 molecules. It goes into an endolysosome, where proteolysis breaks it into individual amino acids, and T3 and T4 are released.**"
+  ]
+ },
+ "hist_en2_14": {
+  "s": [
+   50
+  ],
+  "p": [
+   58,
+   54
+  ],
+  "q": [
+   "**They can be found singly or in clusters, they're very eosinophilic and very large, and they're highly enriched in mitochondria. Their function is really not clear.**",
+   "**if you're in the lab looking at the parathyroid gland and you see these very eosinophilic cells, you say these are the oxyphils, diagnostic of the parathyroid.**"
+  ]
+ },
+ "hist_en2_15": {
+  "s": [
+   22
+  ],
+  "p": [
+   30,
+   31
+  ],
+  "q": [
+   "**They drop their product into a capillary bed at the base of the hypothalamus, and that capillary bed is connected to a second capillary bed within the anterior pituitary by a vein. This is called a portal system.**"
+  ]
+ },
+ "hist_en2_16": {
+  "s": [
+   62,
+   61
+  ],
+  "p": [
+   70,
+   69
+  ],
+  "q": [
+   "**the difference between norepinephrine and epinephrine is simply a methyl group. When norepinephrine is methylated, it becomes epinephrine, and the enzyme is phenylethanolamine N-methyltransferase, PNMT. This enzyme is upregulated and becomes more active in the presence of cortisol. Where does the cortisol come from? The zona fasciculata of the cortex. So in high-stress situations, cortisol goes up, it can drive the conversion of norepinephrine to epinephrine, and you get more epinephrine released.**",
+   "**the difference between norepinephrine and epinephrine is simply a methyl group. When norepinephrine is methylated, it becomes epinephrine, and the enzyme is phenylethanolamine N-methyltransferase, PNMT. This enzyme is upregulated and becomes more active in the presence of cortisol. Where does the cortisol come from? The zona fasciculata of the cortex. So in high-stress situations, cortisol goes up, it can drive the conversion of norepinephrine to epinephrine, and you get more epinephrine released.**"
+  ]
+ },
+ "hist_en2_17": {
+  "s": [
+   6
+  ],
+  "p": [
+   12,
+   47
+  ],
+  "q": [
+   "**T3 and T4, your thyroid hormones. Although they are amino acid derivatives and hydrophilic, they act like a steroid hormone.**",
+   "**When TSH tickles the receptor, you also get uptake of the thyroglobulin that now contains those T3 and T4 molecules. It goes into an endolysosome, where proteolysis breaks it into individual amino acids, and T3 and T4 are released.** **About 80% of what's released is T4, but the biologically active form is T3. So a lot of that T4, when it gets to the target tissue, gets deiodinated at one site and becomes T3.**"
+  ]
+ },
+ "hist_en2_18": {
+  "s": [
+   28,
+   25
+  ],
+  "p": [
+   34,
+   39
+  ],
+  "q": [
+   "**the acidophils contain growth hormone or prolactin**.",
+   "In the anterior pituitary you'll see slides like this, where you have **cells staining very eosinophilic, which have growth hormone or prolactin**, and cells staining more basophilic."
+  ]
+ },
+ "hist_en2_19": {
+  "s": [
+   33,
+   34
+  ],
+  "p": [
+   44
+  ],
+  "q": [
+   "Notice we also have what's called **NIS, the sodium-iodide symporter, and pendrin, an anion transporter. The thyroid is a sink for iodide, and you need iodide to make your thyroid hormones.**",
+   "**It gets transported in through the basal portion, out through the apical portion, and enters the colloid, where a process called iodination occurs.**"
+  ]
+ },
+ "hist_en2_20": {
+  "s": [
+   20,
+   21
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**They're the nuclei of a glial-type supporting cell called a pituicyte.**",
+   "The cartoons in the latest literature still support the concept that **pituicytes act as a clamp, preventing leakage of material into the vasculature. When oxytocin or ADH is released, other components allow the retraction of those processes, and the hormones get easy access into the vasculature.**"
+  ]
+ },
+ "hist_en2_21": {
+  "s": [
+   61,
+   62
+  ],
+  "p": [
+   69,
+   70
+  ],
+  "q": [
+   "**you have a capsular artery, and a branch of that artery, an arteriole, goes all the way down right into the medulla. The advantage is that you bring oxygenated blood and nutrients directly to the chromaffin cells.**",
+   "**you have a capsular artery, and a branch of that artery, an arteriole, goes all the way down right into the medulla. The advantage is that you bring oxygenated blood and nutrients directly to the chromaffin cells.** But notice **there's also a capillary plexus all throughout the cortex, and that capillary plexus extends into the capillary plexus of the medulla. That means the medulla can be picking up goodies from the cortex that could influence its cells.**"
+  ]
+ },
+ "hist_en2_22": {
+  "s": [
+   47
+  ],
+  "p": [
+   56
+  ],
+  "q": [
+   "**When calcium is high, that inhibits parathyroid hormone release. When calcium drops, parathyroid hormone is released and increases blood calcium by a number of mechanisms: it can increase reabsorption from the kidney tubules, it can increase absorption from the gut into the blood, and, as Dr. Newman already talked about, it can indirectly stimulate osteoclast activity.**"
+  ]
+ },
+ "hist_en2_23": {
+  "s": [
+   25,
+   26
+  ],
+  "p": [
+   35,
+   36
+  ],
+  "q": [
+   "**Growth hormone, important for growth, is produced by somatotropes. Prolactin is produced by lactotropes, for lactation. Gonadotropes produce luteinizing hormone or FSH. Corticotropes make ACTH, thyrotropes make TSH, and the chromophobes are not thought to be producing a hormone, and they don't pick up the stain very well.**",
+   "**TRH tickles receptors on thyrotropes and TSH is released, and TSH goes to the thyroid gland. CRH tickles receptors on corticotropes, releasing ACTH, which goes to the adrenal gland. Gonadotropin-releasing hormone tickles receptors that lead to the release of LH or FSH from gonadotropes, and growth hormone-releasing hormone causes growth hormone release from somatotropes.**"
+  ]
+ },
+ "hist_en2_24": {
+  "s": [
+   14,
+   11
+  ],
+  "p": [
+   19,
+   23
+  ],
+  "q": [
+   "So whenever you see cartoons, **if you see a continuation from the brain into the pituitary, that portion is the posterior pituitary. If you don't see the continuation, it's the anterior pituitary.**",
+   "**direct link from the pars nervosa to the hypothalamus? The infundibulum is a bunch of axons; that's your hypothalamic-pituitary tract.**"
+  ]
+ },
+ "hist_en2_25": {
+  "s": [
+   40,
+   42
+  ],
+  "p": [
+   50,
+   52
+  ],
+  "q": [
+   "**other cells that are also present, called parafollicular cells. They're also called C cells, C for clear staining**, because they give this clear staining profile.",
+   "**The number of calcitonin-secreting cells is very low.**"
+  ]
+ },
+ "hist_en3_01": {
+  "s": [
+   5,
+   6
+  ],
+  "p": [
+   6,
+   8,
+   13
+  ],
+  "q": [
+   "First, **hormonal signaling can be stimulatory or inhibitory**.",
+   "**negative and positive feedback, mostly negative feedback** when we think of the endocrine system.",
+   "**most of the hydrophilic hormones signal through GPCR-coupled mechanisms, maybe some receptor tyrosine kinases. The hydrophobic ones interact with cytosolic or nuclear receptors and act as transcription factors, so they regulate gene expression.**"
+  ]
+ },
+ "hist_en3_02": {
+  "s": [
+   20,
+   21
+  ],
+  "p": [
+   29
+  ],
+  "q": [
+   "**No. Why? Because those proteins are made in the hypothalamus and travel down.**",
+   "**They're the nuclei of a glial-type supporting cell called a pituicyte.**"
+  ]
+ },
+ "hist_en3_03": {
+  "s": [
+   24,
+   25
+  ],
+  "p": [
+   34
+  ],
+  "q": [
+   "**the acidophils contain growth hormone or prolactin**."
+  ]
+ },
+ "hist_en3_04": {
+  "s": [
+   38
+  ],
+  "p": [
+   45,
+   47
+  ],
+  "q": [
+   "**It's an enzyme on the plasma membrane surface with its active site facing outside the cell, so these processes occur extracellularly, in the colloid itself.**",
+   "**When TSH tickles the receptor, you also get uptake of the thyroglobulin that now contains those T3 and T4 molecules. It goes into an endolysosome, where proteolysis breaks it into individual amino acids, and T3 and T4 are released.**"
+  ]
+ },
+ "hist_en3_05": {
+  "s": [
+   22
+  ],
+  "p": [
+   31,
+   36
+  ],
+  "q": [
+   "**They drop their product into a capillary bed at the base of the hypothalamus, and that capillary bed is connected to a second capillary bed within the anterior pituitary by a vein. This is called a portal system.**",
+   "here's the first capillary bed."
+  ]
+ },
+ "hist_en3_06": {
+  "s": [
+   61,
+   62
+  ],
+  "p": [
+   69,
+   70
+  ],
+  "q": [
+   "**you have a capsular artery, and a branch of that artery, an arteriole, goes all the way down right into the medulla. The advantage is that you bring oxygenated blood and nutrients directly to the chromaffin cells.** But notice **there's also a capillary plexus all throughout the cortex, and that capillary plexus extends into the capillary plexus of the medulla. That means the medulla can be picking up goodies from the cortex that could influence its cells.**",
+   "**the difference between norepinephrine and epinephrine is simply a methyl group. When norepinephrine is methylated, it becomes epinephrine, and the enzyme is phenylethanolamine N-methyltransferase, PNMT. This enzyme is upregulated and becomes more active in the presence of cortisol. Where does the cortisol come from? The zona fasciculata of the cortex. So in high-stress situations, cortisol goes up, it can drive the conversion of norepinephrine to epinephrine, and you get more epinephrine released.**"
+  ]
+ },
+ "hist_en3_07": {
+  "s": [
+   45,
+   46
+  ],
+  "p": [
+   53,
+   54,
+   55
+  ],
+  "q": [
+   "Here's your thyroid, and when we look at a posterior view, you have **typically four glands attached to the back, the posterior portion, of the thyroid. Those are your parathyroid glands.**",
+   "**three components. You have smaller, basophilically stained cells called chief or principal cells. Those are the functional cells of the parathyroid gland, and they secrete parathyroid hormone. You have cells that increase with age, called oxyphils, which stain very eosinophilic because they have lots of mitochondria. And as one ages, you get an increase of adipose tissue within the gland.**",
+   "**it's essential for regulation of blood calcium and phosphate levels. It's essential for life.**"
+  ]
+ },
+ "hist_en3_08": {
+  "s": [
+   6
+  ],
+  "p": [
+   12,
+   66
+  ],
+  "q": [
+   "**oxytocin, insulin, FSH, TSH, and the catecholamines, epinephrine and norepinephrine. These are all hydrophilic examples.**",
+   "**Do you see all those open circles? That's because all these hormones, aldosterone, cortisol and the androgens, are steroid hormones. They're cholesterol-based. So these cells contain a lot of lipid droplets and look foamy, which is the classic histological feature of a steroid-secreting cell.**"
+  ]
+ },
+ "hist_en3_09": {
+  "s": [
+   55
+  ],
+  "p": [
+   62
+  ],
+  "q": [
+   "**Region one, the outer region of the cortex underneath the capsule, is called the zona glomerulosa. It secretes mineralocorticoids, and the major mineralocorticoid is aldosterone. Aldosterone responds to angiotensin II. It is not under the hypothalamic-pituitary axis.**"
+  ]
+ },
+ "hist_en3_10": {
+  "s": [
+   16,
+   14
+  ],
+  "p": [
+   23,
+   25
+  ],
+  "q": [
+   "**ending within the pars nervosa of the posterior pituitary. These axons are called the hypothalamic-pituitary tract**, or here it's called the supraopticohypophyseal tract.",
+   "**direct link from the pars nervosa to the hypothalamus? The infundibulum is a bunch of axons; that's your hypothalamic-pituitary tract.**"
+  ]
+ },
+ "hist_en3_11": {
+  "s": [
+   36,
+   39
+  ],
+  "p": [
+   46,
+   47,
+   49
+  ],
+  "q": [
+   "**If the coupled side chains carry four iodines, it's T4, or thyroxine. If you end up with three iodines, it's T3. These are your two thyroid hormones.**",
+   "**When TSH tickles the receptor, you also get uptake of the thyroglobulin that now contains those T3 and T4 molecules. It goes into an endolysosome, where proteolysis breaks it into individual amino acids, and T3 and T4 are released.** **About 80% of what's released is T4, but the biologically active form is T3. So a lot of that T4, when it gets to the target tissue, gets deiodinated at one site and becomes T3.**",
+   "**when T3 and T4 are released, there's negative feedback to the hypothalamus to decrease TRH release, since TRH controls the release of TSH, and there's negative feedback to the anterior pituitary.**"
+  ]
+ },
+ "hist_en3_12": {
+  "s": [
+   26
+  ],
+  "p": [
+   37
+  ],
+  "q": [
+   "**the major regulator of the lactotropes is dopamine, which is a negative regulator. If dopamine is present, no prolactin is released. But suckling by the newborn causes a decrease of dopamine, and then you get prolactin coming out.**"
+  ]
+ },
+ "hist_en3_13": {
+  "s": [
+   25,
+   26
+  ],
+  "p": [
+   34,
+   35,
+   36
+  ],
+  "q": [
+   "**Growth hormone, important for growth, is produced by somatotropes. Prolactin is produced by lactotropes, for lactation. Gonadotropes produce luteinizing hormone or FSH. Corticotropes make ACTH, thyrotropes make TSH, and the chromophobes are not thought to be producing a hormone, and they don't pick up the stain very well.**",
+   "**TRH tickles receptors on thyrotropes and TSH is released, and TSH goes to the thyroid gland. CRH tickles receptors on corticotropes, releasing ACTH, which goes to the adrenal gland. Gonadotropin-releasing hormone tickles receptors that lead to the release of LH or FSH from gonadotropes, and growth hormone-releasing hormone causes growth hormone release from somatotropes.**"
+  ]
+ },
+ "hist_en3_14": {
+  "s": [
+   49,
+   48
+  ],
+  "p": [
+   57,
+   56,
+   3
+  ],
+  "q": [
+   "**If you have a patient with hyperparathyroidism and you're going to try to place dental implants, they may take measurements of the mandible to see if there's enough bone to secure the implant.**",
+   "We'll get into **hyperparathyroidism**, because that really affects **bone density**, especially if you're going to do procedures like implants and you're looking at the thickness of bone in the mandible; we'll come back to this."
+  ]
+ },
+ "hist_en3_15": {
+  "s": [
+   6,
+   56
+  ],
+  "p": [
+   9,
+   10,
+   66
+  ],
+  "q": [
+   "It means **they can diffuse right through the plasma membrane**.",
+   "**Steroid hormones are typically made when you need them and just released. There are no storage granules.**"
+  ]
+ },
+ "hist_en3_16": {
+  "s": [
+   53,
+   58,
+   59
+  ],
+  "p": [
+   60,
+   67,
+   68
+  ],
+  "q": [
+   "**cortex is the outer rim, medulla the central core.**",
+   "**The granules of the adrenal medulla contain a little norepinephrine, 20%, and mostly epinephrine. This is your major source of epinephrine in the body.**",
+   "**That's why the chromaffin cells are called modified post-sympathetic neurons, or sympathetic cells: modified because they don't have an axon.** **Acetylcholine causes the release of the catecholamines, norepinephrine about 20% and epinephrine about 80%, into the vasculature.** **They also contain other components such as chromogranin, which is found in a lot of neurosecretory cells and is important for packaging the granules. So among these endocrine glands, if you hear that term, think of the adrenal gland, because the chromaffin cells are neurosecretory cells.**"
+  ]
+ },
+ "hist_en3_17": {
+  "s": [
+   11,
+   14
+  ],
+  "p": [
+   18,
+   19
+  ],
+  "q": [
+   "**In contrast, there's a downward push of the neuroectoderm, and as it goes, it forms the posterior pituitary.**",
+   "So whenever you see cartoons, **if you see a continuation from the brain into the pituitary, that portion is the posterior pituitary. If you don't see the continuation, it's the anterior pituitary.**"
+  ]
+ },
+ "hist_en3_18": {
+  "s": [
+   33,
+   34
+  ],
+  "p": [
+   43,
+   42
+  ],
+  "q": [
+   "**TSH is released from the anterior pituitary, gets into the blood, comes down here, and tickles receptors on the basal portion of the follicular cells.**"
+  ]
+ },
+ "hist_en3_19": {
+  "s": [
+   63,
+   46
+  ],
+  "p": [
+   71,
+   54
+  ],
+  "q": [
+   "**And what gland is this, where you have adipose tissue, oxyphils and your principal (chief) cells? The parathyroid.**"
+  ]
+ },
+ "hist_en3_20": {
+  "s": [
+   55,
+   54
+  ],
+  "p": [
+   64,
+   61
+  ],
+  "q": [
+   "**Its principal secretion is androgens, with a little bit of glucocorticoid, and it's also under the control of ACTH.**",
+   "**Region two, the larger region of the cortex, is important for the metabolism of carbohydrates, proteins and fats, and the major hormone is cortisol.** **Region three, the deep cortex, is for secondary sex characteristics: your androgens are primarily in region three, with a little bit of glucocorticoid released as well.**"
+  ]
+ },
+ "hist_en3_21": {
+  "s": [
+   40
+  ],
+  "p": [
+   51
+  ],
+  "q": [
+   "**However, its physiological function in humans is unknown. Why? Because if you remove the thyroid gland, you do not have to give calcitonin supplements to maintain calcium homeostasis.**"
+  ]
+ },
+ "hist_en3_22": {
+  "s": [
+   13,
+   16
+  ],
+  "p": [
+   21,
+   25
+  ],
+  "q": [
+   "**the cells of the anterior pituitary make their hormones, and the release of these hormones is controlled by factors made in and released from the hypothalamus.** Whereas **oxytocin and vasopressin (ADH) are made by cells in the hypothalamus**, and since those are neuronal cells, the hormones are **transported down, and the vesicles sit at the terminal ends of the axons in the posterior pituitary.**"
+  ]
+ },
+ "hist_en3_23": {
+  "s": [
+   26
+  ],
+  "p": [
+   36
+  ],
+  "q": [
+   "**These releasing hormones are released into this capillary bed, travel down the portal vein, and tickle receptors on their respective target cells.** So **TRH tickles receptors on thyrotropes and TSH is released, and TSH goes to the thyroid gland. CRH tickles receptors on corticotropes, releasing ACTH, which goes to the adrenal gland. Gonadotropin-releasing hormone tickles receptors that lead to the release of LH or FSH from gonadotropes, and growth hormone-releasing hormone causes growth hormone release from somatotropes.**"
+  ]
+ },
+ "hist_en3_24": {
+  "s": [
+   36
+  ],
+  "p": [
+   46,
+   47
+  ],
+  "q": [
+   "**If the coupled side chains carry four iodines, it's T4, or thyroxine. If you end up with three iodines, it's T3. These are your two thyroid hormones.**",
+   "**When TSH tickles the receptor, you also get uptake of the thyroglobulin that now contains those T3 and T4 molecules. It goes into an endolysosome, where proteolysis breaks it into individual amino acids, and T3 and T4 are released.** **About 80% of what's released is T4, but the biologically active form is T3. So a lot of that T4, when it gets to the target tissue, gets deiodinated at one site and becomes T3.**"
+  ]
+ },
+ "hist_en3_25": {
+  "s": [
+   22,
+   11
+  ],
+  "p": [
+   30,
+   18
+  ],
+  "q": [
+   "We already agree that **the anterior pituitary doesn't have a direct neuronal connection to the hypothalamus.**",
+   "**It's a vascular link.**"
+  ]
+ }
+}

@@ -1,0 +1,3360 @@
+{
+"phys_bk1_01": {
+"s": [
+5
+],
+"p": [
+6,
+8,
+9,
+10
+],
+"q": [
+"**metabolic processes, 300 mL**",
+"**Transepidermal water loss through the skin and respiratory tract water loss are termed insensible water loss.**",
+"**But your body needs to generate at least 500 mL per day. Remember that number, 500 mL per day. That's the obligatory urine volume**",
+"**Add these together and it's 2.5 liters. So fluid intake equals fluid output: we have water balance.**"
+]
+},
+"phys_bk1_02": {
+"s": [
+11
+],
+"p": [
+25,
+27
+],
+"q": [
+"**Take their body weight in kilograms and multiply it by the percent in each compartment. For total body water, multiply body weight by 0.6. For intracellular volume, multiply by 0.4. For extracellular volume, 20%, multiply by 0.2. For plasma volume, multiply by 0.05.**"
+]
+},
+"phys_bk1_03": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"**With a small increase, just a little extra sodium per day, you're probably not going to have much of an increase in blood pressure. Why? Because systemic resistance drops due to increased vasodilation.**",
+"**blood pressure equals cardiac output times resistance**"
+]
+},
+"phys_bk1_04": {
+"s": [
+7
+],
+"p": [
+14,
+16
+],
+"q": [
+"**but it takes about three days for sodium excretion to catch up with sodium intake, so during that period we have some sodium retention.**",
+"**Now, water follows sodium, and it's of significant importance that you understand this.**"
+]
+},
+"phys_bk1_05": {
+"s": [
+9,
+10
+],
+"p": [
+18,
+19,
+20,
+24
+],
+"q": [
+"**60%. Total body water is 60% of our body weight. Or if we stripped away all of our fat, since fat doesn't contain much water, 70% to 80% of our lean body mass is water.**",
+"**Older adults have lower total body water, because as you get older you lose muscle mass and gain more fat, and fat doesn't contain much water; muscle does.**",
+"So two-thirds is inside cells and one-third outside.",
+"**These are not in addition to the 60%; they're part of it.**"
+]
+},
+"phys_bk1_06": {
+"s": [
+13
+],
+"p": [
+22,
+36,
+37,
+38
+],
+"q": [
+"**15% of it is in the arteries and arterioles, and that is our effective arterial blood volume. Very significant, because that's what signals to our brain the appropriate central nervous system reaction**",
+"**15% is in the arteries, while 64%, most of our blood, is in the veins**",
+"**This is important because the effective arterial blood volume is what's detected by our baroreceptors, in the aortic arch and the carotid sinus in our neck. Baroreceptors detect blood pressure, the hydrostatic pressure, and send that information to the central nervous system, to our brainstem, for the appropriate response.**",
+"**Orthostatic hypotension occurs when there's a loss of about 15 to 20% or more of our effective arterial blood volume, and upon standing systolic pressure decreases by 20 mmHg and diastolic by 10 mmHg.**"
+]
+},
+"phys_bk1_07": {
+"s": [
+11
+],
+"p": [
+30,
+32
+],
+"q": [
+"**If we know our plasma volume, we can calculate total blood volume, and if you know total blood volume you can switch it around and calculate plasma volume, as long as you know the hematocrit.**",
+"**Total blood volume is about 5 liters. Of that 5 liters, 40% is hematocrit, while 60% is plasma: 3 liters of plasma and 5 liters of total blood volume**"
+]
+},
+"phys_bk1_08": {
+"s": [
+6,
+12
+],
+"p": [
+11,
+12,
+34
+],
+"q": [
+"**1,500 minus 300: the person is losing about 1,200 mL, or 1.2 kilograms of water, per day. Over two days they've lost 2,400 mL, 2.4 kilograms. That comes out to a body weight loss of 3.4%, or 5.7% of their total body water.**",
+"**they lost 2.4 liters of water over the two days, and one liter of water is equal to one kilogram of body weight, so they lost 2.4 kg. They weighed 70 kg: 2.4 divided by 70 is 3.4% of their body weight. For total body water, the 70 kg person contains 42 liters, because 60% of their body weight is water. Take the water they lost, 2.4, divided by their total body water, 42, and that's 5.7% of total body water.**"
+]
+},
+"phys_bk1_09": {
+"s": [
+16
+],
+"p": [
+40
+],
+"q": [
+"**the major intracellular cation is potassium.**",
+"**The major intracellular anion is hydrogen phosphate.**"
+]
+},
+"phys_bk1_10": {
+"s": [
+16
+],
+"p": [
+40
+],
+"q": [
+"**Our body wants to keep our plasma and interstitial potassium down. It can be dangerous when potassium rises: it can have devastating effects on the heart, causing cardiac arrhythmia leading to cardiac arrest. So when we have potassium in our blood after eating, it quickly gets moved inside cells to keep extracellular potassium low.**"
+]
+},
+"phys_bk1_11": {
+"s": [
+21
+],
+"p": [
+49
+],
+"q": [
+"**In phase two the fluid shift goes the opposite way from the hypertonic case: now the solute concentration is higher inside the cell, so fluid shifts into the cells, away from the extracellular compartment. That expands intracellular volume, but dilutes the solutes inside the cell, so intracellular osmolarity goes down.**"
+]
+},
+"phys_bk1_12": {
+"s": [
+21
+],
+"p": [
+47
+],
+"q": [
+"**Hypertonic: the person gets one liter of a high-salt solution. Their extracellular volume expands, because they just got one liter of solution, and because it's very concentrated, the concentration of the extracellular compartment goes up. That's phase one.**",
+"**Phase two deals with the intracellular compartment. If you increase the osmolarity of the extracellular compartment, you've increased the osmotic pressure across the membranes, and water goes from an area of low to high solute concentration, so water flows from inside cells to the outside. The cells lose volume, so intracellular volume decreases.**",
+"**The membranes are semipermeable, and solutes don't follow; water is the only thing that flows unless there are specific transporters. Since the solutes are left behind as the cells lose volume, the concentration inside the cell goes up**"
+]
+},
+"phys_bk1_13": {
+"s": [
+29,
+30
+],
+"p": [
+55,
+56
+],
+"q": [
+"**In all of these you lose extracellular fluid, but you look at the sodium levels to determine whether it was hypo, iso or hyper. His sodium level is normal, so he had isosmotic volume contraction. He lost fluid, but his sodium concentration stayed the same, because he lost sodium and water in proportion. That is volume depletion, which is not dehydration; dehydration is a totally separate term.**",
+"**Diarrhea in this case caused isotonic fluid loss, so there was no change in extracellular osmolarity, no driving force for fluid to move from inside to outside the cells, and no fluid movement between the intracellular and extracellular compartments. This is referred to as volume depletion, not dehydration.**"
+]
+},
+"phys_bk1_14": {
+"s": [
+26
+],
+"p": [
+51,
+52,
+53
+],
+"q": [
+"**His heart rate and respiratory rate went up: he was tachycardic and tachypneic. The heart pumps faster to compensate for the decreased blood pressure. Cardiac output equals stroke volume times heart rate; his stroke volume is going down because he's volume contracted, so to maintain cardiac output he has to increase his heart rate.**",
+"**Skin turgor is skin elasticity. If you pinch the skin of your forearm and let it go, it recoils because of skin elasticity. If you become volume contracted, the skin stays pinched up and then slowly recoils. That's skin turgor, it becomes more severe as you become more volume contracted, and it's a sign of volume contraction.**",
+"**Elevated RBCs: a decrease in extracellular fluid causes the RBCs to become more concentrated. The RBC numbers are not going to change**"
+]
+},
+"phys_bk1_15": {
+"s": [
+39,
+40
+],
+"p": [
+64,
+65
+],
+"q": [
+"**Two reasons. The first is the obvious one: Rick's volume loss was not as severe as Mr. Krank's. But the big physiological one is that they had different types of volume contraction, which affected fluid shifts very differently.**",
+"**Rick had hyperosmotic volume contraction: he was dehydrated and lost mainly water through his sweat, so his extracellular osmotic pressure increased. That pulled fluid out from inside the cells into the plasma, so his effective arterial blood volume was maintained to a certain extent because it was replaced by intracellular fluid. He lost a lot of intracellular fluid, but his effective arterial blood volume didn't drop much, so his blood pressure remained fairly normal. That's the importance of understanding body fluid shifts.**"
+]
+},
+"phys_bk1_16": {
+"s": [
+56
+],
+"p": [
+72
+],
+"q": [
+"**this is the only place you'll hear about it, but it's still important that you understand it. The kidney releases erythropoietin, which goes to the bone marrow and triggers hematopoietic stem cells, hemocytoblasts, to make red blood cells.**",
+"**Someone with chronic kidney disease, whose kidneys aren't working like they should, can experience a drop in erythropoiesis and become anemic. That's why people with chronic kidney disease can have anemia.**"
+]
+},
+"phys_bk1_17": {
+"s": [
+58
+],
+"p": [
+76,
+78
+],
+"q": [
+"**Stuff then gets filtered across the filtration barrier, which has three layers: the inside layer of the vessels, the endothelium; then the glomerular basement membrane; then the epithelial cells on the outside that wrap around the vessels, the podocytes.**",
+"**and the glomerular basement membrane is negatively charged. So the filtration barrier is very selective in what's being filtered.**",
+"**The filtration barrier is size and charge selective, because of the different size pores and because it is negatively charged. What gets through is the small stuff, especially positively charged molecules, sodium, potassium, calcium, magnesium. Even glucose and amino acids are small enough to get through, but large proteins should not, and RBCs should not.**"
+]
+},
+"phys_bk1_18": {
+"s": [
+59
+],
+"p": [
+81,
+82
+],
+"q": [
+"**Put this together and you get the net filtration force: the force that favors filtration minus the forces that oppose it. Stick in the numbers, 60, 18 and 32, and we have a force of about 10 mmHg that favors filtration.**"
+]
+},
+"phys_bk1_19": {
+"s": [
+59,
+82,
+83
+],
+"p": [
+121
+],
+"q": [
+"**Which change is most likely in Lucy's left kidney? A decrease in GFR due to increased tubular hydrostatic pressure. The obstruction blocks filtrate from moving down to the bladder, so you get pushback all through the nephrons, which increases tubular hydrostatic pressure, and tubular hydrostatic pressure opposes filtration, so GFR falls.**"
+]
+},
+"phys_bk1_20": {
+"s": [
+60
+],
+"p": [
+90,
+91
+],
+"q": [
+"**Water is zero, because water filters across the glomerular filtration barrier very easily. The lower the reflection coefficient, the more easily it is filtered. If a solute has a reflection coefficient of one, it's not going to get filtered: it gets reflected from the filtration barrier.**",
+"**The equation makes sense: for a very large molecule with a reflection coefficient of one, one minus one is zero, so regardless of everything else, solvent drag for that solute is zero: no filtering of that solute.**"
+]
+},
+"phys_bk1_21": {
+"s": [
+62
+],
+"p": [
+95,
+96
+],
+"q": [
+"**Clearance of a solute is a measure of the hypothetical volume of plasma that is cleared of that substance per unit of time. It's a volume, so the units are volume over time. We take the excretion rate and divide it by the plasma concentration of substance X: UV over P.**"
+]
+},
+"phys_bk1_22": {
+"s": [
+63,
+65
+],
+"p": [
+99,
+106
+],
+"q": [
+"**For the clearance of a solute to be used to measure GFR, the solute must meet two criteria. It must have a low reflection coefficient, so it's easily filtered across the glomerular filtration barrier. And it must be neither reabsorbed nor secreted by the nephron.**",
+"**Why does the criteria include that these molecules can't be reabsorbed or secreted? Because the equation takes the amount of the solute appearing in the urine and uses it to back-calculate how much was initially filtered. If the molecule was reabsorbed or secreted along the way, that alters how much appears in the urine, and the result would be skewed: if it got reabsorbed, it would say there was less filtration than actually occurred; if it got secreted, it would say there was greater filtration than actually occurred.**"
+]
+},
+"phys_bk1_23": {
+"s": [
+66
+],
+"p": [
+107,
+109,
+110
+],
+"q": [
+"**Filtered load is the amount of solute filtered across the glomerular capillaries into the tubules per unit of time, so the units are mass per time. Filtered load equals GFR, calculated using the clearance of creatinine or inulin, times the plasma concentration of X.**",
+"**The catch: filtered load is calculated for small molecules with a small reflection coefficient. Small molecules are freely filtered, so an increase in their plasma concentration increases their filtration. This is not true for large molecules: they're not easily filtered, so we can't calculate the filtered load for large molecules such as large proteins.**",
+"**For freely filtered substances that are neither reabsorbed nor secreted, inulin and creatinine, the excretion rate is equal to the filtered load: the same amount that was filtered ends up in the urine.**"
+]
+},
+"phys_bk1_24": {
+"s": [
+68
+],
+"p": [
+112
+],
+"q": [
+"**Clinicians might call a GFR of 100 normal, and it is, clinically: as long as the GFR is above 90 and there are no other pathological manifestations, a GFR above 90 is considered normal. Physiologically we say 120.**"
+]
+},
+"phys_bk1_25": {
+"s": [
+68
+],
+"p": [
+113
+],
+"q": [
+"**There are other markers. Serum creatinine: we use creatinine to determine GFR, but we can also look at plasma creatinine levels to see if the kidneys are working. Creatinine is a byproduct of muscle metabolism, and our body is constantly making it, but our kidneys are constantly removing it from the blood, which keeps creatinine levels really low: normal levels are 0.6 to 1.2 mg/dL. Know that, because if there's impairment in kidney function, these levels go up.**",
+"**If it goes up, the kidneys are not functioning like they should, and BUN goes up much higher than serum creatinine.**"
+]
+},
+"phys_bk2_01": {
+"s": [
+5
+],
+"p": [
+10,
+51
+],
+"q": [
+"**But your body needs to generate at least 500 mL per day. Remember that number, 500 mL per day. That's the obligatory urine volume**",
+"**The acute weight loss is a sign that his total body water went down, especially with diarrhea, and his low urinary output: we should make 1.5 liters of urine a day, and he was down to 250 mL, even below the obligatory urine volume of 500, so his kidneys are not even adequately disposing of waste.**"
+]
+},
+"phys_bk2_02": {
+"s": [
+10,
+11
+],
+"p": [
+20,
+25
+],
+"q": [
+"**40% of that 60% is inside cells: intracellular water in the intracellular compartment. The other 20% is extracellular, broken into two compartments: interstitial fluid makes up 15%, the fluid that surrounds the organs and fills spaces, not in the blood and not inside cells, and 5% is plasma, our blood. Interstitial fluid along with plasma makes up the extracellular compartment.**",
+"**Take their body weight in kilograms and multiply it by the percent in each compartment. For total body water, multiply body weight by 0.6. For intracellular volume, multiply by 0.4. For extracellular volume, 20%, multiply by 0.2. For plasma volume, multiply by 0.05.**"
+]
+},
+"phys_bk2_03": {
+"s": [
+7
+],
+"p": [
+14,
+16,
+17
+],
+"q": [
+"**We excrete pretty much all the sodium we take in: sodium excretion is right there with sodium intake, maybe slightly lower; over 99% of the sodium we take in is excreted.**",
+"**but it takes about three days for sodium excretion to catch up with sodium intake, so during that period we have some sodium retention.**",
+"**As you take in more sodium, you retain more sodium, water follows, it expands your blood volume, and that can increase your blood pressure.**",
+"**The catch is that it doesn't happen with everybody. Some people are genetically predisposed to high blood pressure, and in them even a small incremental increase in sodium increases blood pressure. Those are salt-sensitive people.**"
+]
+},
+"phys_bk2_04": {
+"s": [
+10,
+11
+],
+"p": [
+21,
+27
+],
+"q": [
+"**1/12 of total body water is plasma. How do I get that number? 5% out of 60% is 1/12.**",
+"**For our 70 kg person, 60% of body weight is water, so that's 42 liters of total body water. 28 liters of that is inside cells, 11 liters is interstitial fluid, and 3 liters is plasma.**"
+]
+},
+"phys_bk2_05": {
+"s": [
+11
+],
+"p": [
+30,
+32
+],
+"q": [
+"**If we know our plasma volume, we can calculate total blood volume, and if you know total blood volume you can switch it around and calculate plasma volume, as long as you know the hematocrit.**",
+"**Total blood volume is about 5 liters. Of that 5 liters, 40% is hematocrit, while 60% is plasma: 3 liters of plasma and 5 liters of total blood volume**"
+]
+},
+"phys_bk2_06": {
+"s": [
+13
+],
+"p": [
+38
+],
+"q": [
+"**With orthostatic hypotension, blood pressure is normal lying down, in the supine position, but drops when you stand up, because gravity pulls the blood down into your legs.**",
+"**So when someone first becomes volume contracted, they experience orthostatic hypotension: lying down their blood pressure is fine, and when they stand up it drops. With more severe volume contraction you get general hypotension, whether lying down or standing up.**"
+]
+},
+"phys_bk2_07": {
+"s": [
+16,
+17
+],
+"p": [
+40,
+42,
+43
+],
+"q": [
+"**But all these bars are in osmotic equilibrium. They're all at the same concentration, the same osmolality. Even though the composition of the fluids is completely different, each of them is in osmotic equilibrium, and the normal osmotic equilibrium is 275 to around 295. This occurs because water flows freely between each of these compartments.**",
+"**Plasma and interstitial fluid have pretty similar compositions**",
+"**The major cation in the extracellular fluid is sodium, and the major anion is chloride.**"
+]
+},
+"phys_bk2_08": {
+"s": [
+21
+],
+"p": [
+47
+],
+"q": [
+"**Phase two deals with the intracellular compartment. If you increase the osmolarity of the extracellular compartment, you've increased the osmotic pressure across the membranes, and water goes from an area of low to high solute concentration, so water flows from inside cells to the outside. The cells lose volume, so intracellular volume decreases.**",
+"**The membranes are semipermeable, and solutes don't follow; water is the only thing that flows unless there are specific transporters. Since the solutes are left behind as the cells lose volume, the concentration inside the cell goes up**"
+]
+},
+"phys_bk2_09": {
+"s": [
+21
+],
+"p": [
+48
+],
+"q": [
+"**Is there a fluid shift? No, because you didn't increase or decrease the osmotic gradient, so there's no driving force to push water out of the cells or into them. All of the fluid stays in the extracellular space, in the plasma and interstitial fluid.**",
+"**Is there a fluid shift? No, because you didn't increase or decrease the osmotic gradient, so there's no driving force to push water out of the cells or into them. All of the fluid stays in the extracellular space, in the plasma and interstitial fluid.**"
+]
+},
+"phys_bk2_10": {
+"s": [
+36
+],
+"p": [
+60
+],
+"q": [
+"**How severe was Rick's volume contraction? He lost 10 pounds: 10 divided by his initial weight, 155, is 6.4% of his body weight, so he goes from mild to moderate volume contraction.**"
+]
+},
+"phys_bk2_11": {
+"s": [
+37,
+38
+],
+"p": [
+61,
+62
+],
+"q": [
+"**Sweat is hypotonic: mostly water is lost. You do lose some electrolytes in sweat, but not in proportion to the water; you lose a lot more water than electrolytes. So he lost hypotonic fluid.**",
+"**Mr. Krank lost fluid and electrolytes, leading to isosmotic volume contraction, because he lost isosmotic fluid. Rick lost hypotonic fluid, leading to hyperosmotic volume contraction. That's what students get confused on. The fluid he lost was very dilute, mainly water, so it was hypotonic; he didn't lose much sodium. He has hyperosmotic volume contraction because of what was left behind: his extracellular fluid went down, but since he mainly lost water, his sodium levels went up.**"
+]
+},
+"phys_bk2_12": {
+"s": [
+42
+],
+"p": [
+69
+],
+"q": [
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**"
+]
+},
+"phys_bk2_13": {
+"s": [
+41,
+42
+],
+"p": [
+68,
+69
+],
+"q": [
+"**Hyposmotic volume contraction: you lose extracellular fluid and you lose a lot of sodium. I'll be honest: there's nowhere in our body where we lose more sodium than fluid. It doesn't happen. So how would you have hyposmotic volume contraction? It usually occurs if you have one of these losses but then take in a lot of extra water, just drinking free water: too much hypotonic fluid intake.**",
+"**Hyposmotic volume contraction: you lose extracellular fluid and you lose a lot of sodium. I'll be honest: there's nowhere in our body where we lose more sodium than fluid. It doesn't happen. So how would you have hyposmotic volume contraction? It usually occurs if you have one of these losses but then take in a lot of extra water, just drinking free water: too much hypotonic fluid intake.**",
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**"
+]
+},
+"phys_bk2_14": {
+"s": [
+10
+],
+"p": [
+19
+],
+"q": [
+"**Older adults have lower total body water, because as you get older you lose muscle mass and gain more fat, and fat doesn't contain much water; muscle does.**"
+]
+},
+"phys_bk2_15": {
+"s": [
+59
+],
+"p": [
+80,
+83,
+85
+],
+"q": [
+"**Another force that opposes filtration is oncotic pressure, also called colloid osmotic pressure. That's just proteins: proteins have charged side chains that want to hang on to water, and the main one in the plasma is albumin. The proteins don't want the water to get filtered, so oncotic pressure opposes filtration.**",
+"**What is the main driving force for filtration in the glomerulus? It's hydrostatic pressure, which is basically blood pressure. So changes in systemic blood pressure can change filtration in the kidneys: if blood pressure goes down you get less filtration, and if systemic blood pressure goes up, it's transmitted to the kidneys and filtration goes up.**"
+]
+},
+"phys_bk2_16": {
+"s": [
+59
+],
+"p": [
+85,
+86
+],
+"q": [
+"**To finish the SNGFR equation we add the filtration coefficient, Kf. That's basically how permeable the glomerular filtration barrier is: how easily molecules can get through. That gives us the SNGFR, the single nephron glomerular filtration rate.**"
+]
+},
+"phys_bk2_17": {
+"s": [
+59
+],
+"p": [
+83,
+84,
+85
+],
+"q": [
+"**What is the main driving force for filtration in the glomerulus? It's hydrostatic pressure, which is basically blood pressure. So changes in systemic blood pressure can change filtration in the kidneys: if blood pressure goes down you get less filtration, and if systemic blood pressure goes up, it's transmitted to the kidneys and filtration goes up.**",
+"**Notice that oncotic pressure is only in the vascular side. We don't include an oncotic pressure in the tubule, because proteins are not getting filtered, or only a very small amount; they're too big.**",
+"**To finish the SNGFR equation we add the filtration coefficient, Kf. That's basically how permeable the glomerular filtration barrier is: how easily molecules can get through. That gives us the SNGFR, the single nephron glomerular filtration rate.**"
+]
+},
+"phys_bk2_18": {
+"s": [
+60
+],
+"p": [
+88,
+90,
+91
+],
+"q": [
+"**Solute filtration occurs by solvent drag, Js. Where the SNGFR equation looks at fluid, in volume per time, this one looks at solutes, so it's mass per time.**",
+"**We bring back SNGFR, so fluid filtration plays a big role in solute filtration. We multiply it by the log mean concentration across the membrane, which is just the solute concentration across the glomerular filtration barrier: for molecules that get filtered, if we increase their concentration in the plasma, we increase how much is filtered.**",
+"**The equation makes sense: for a very large molecule with a reflection coefficient of one, one minus one is zero, so regardless of everything else, solvent drag for that solute is zero: no filtering of that solute.**"
+]
+},
+"phys_bk2_19": {
+"s": [
+65
+],
+"p": [
+100,
+106,
+119
+],
+"q": [
+"**Are we producing 180 liters of urine a day? No. Along the way, the bulk of the filtrate gets reabsorbed: over 99% of the water and solutes that get filtered are reabsorbed by transporters**",
+"**Why does the criteria include that these molecules can't be reabsorbed or secreted? Because the equation takes the amount of the solute appearing in the urine and uses it to back-calculate how much was initially filtered. If the molecule was reabsorbed or secreted along the way, that alters how much appears in the urine, and the result would be skewed: if it got reabsorbed, it would say there was less filtration than actually occurred; if it got secreted, it would say there was greater filtration than actually occurred.**",
+"**Are there any other solutes whose clearance is used to assess GFR? Yes, inulin. We don't use sodium or urea.**"
+]
+},
+"phys_bk2_20": {
+"s": [
+65
+],
+"p": [
+105,
+106
+],
+"q": [
+"**Creatinine is in our body: it's an endogenous byproduct of muscle metabolism. Our bodies are constantly making it, our kidneys are constantly filtering it, and it doesn't undergo reabsorption or secretion.**",
+"**Since inulin and creatinine are not reabsorbed or secreted, the amount initially filtered stays the same into the urine. The amount, not the concentration: the concentration changes, because water is getting reabsorbed, so those molecules get more concentrated, but the overall amount stays the same.**"
+]
+},
+"phys_bk2_21": {
+"s": [
+66
+],
+"p": [
+107,
+108
+],
+"q": [
+"**Filtered load is the amount of solute filtered across the glomerular capillaries into the tubules per unit of time, so the units are mass per time. Filtered load equals GFR, calculated using the clearance of creatinine or inulin, times the plasma concentration of X.**"
+]
+},
+"phys_bk2_22": {
+"s": [
+64
+],
+"p": [
+102,
+103,
+104
+],
+"q": [
+"**Then there's secretion. The kidney is unique in having two capillary networks in series. The first is the glomerular capillaries, where filtration occurs. The second comes after the efferent arteriole: it breaks into a capillary network that surrounds the nephron, hanging tightly onto its walls, so stuff can be reabsorbed into the circulation and also secreted from that second capillary network straight into the tubules. Some things, like potassium and especially drugs, get secreted into the tubule without going through filtration.**"
+]
+},
+"phys_bk2_23": {
+"s": [
+64
+],
+"p": [
+100,
+103
+],
+"q": [
+"**We reabsorb about 178.5 liters of water.**",
+"**If we filter 180 liters of plasma and reabsorb 178.5 liters of water, that leaves 1.5 liters to be excreted in the urine. That's where the 1.5 liters of urine per day from my first lecture comes from.**"
+]
+},
+"phys_bk2_24": {
+"s": [
+80,
+81,
+68
+],
+"p": [
+114,
+120
+],
+"q": [
+"**We shouldn't really have any protein in our urine, just a very small amount, because small proteins might squeeze through the filtration barrier but large proteins cannot. If large proteins are getting through, that's proteinuria. And we definitely should not have any blood in the urine; if we do, that's hematuria.**"
+]
+},
+"phys_bk2_25": {
+"s": [
+68
+],
+"p": [
+111
+],
+"q": [
+"**GFR is the gold standard. A normal GFR, physiologically, is 120 mL per minute or more. Between 90 and 120 is stage 1 CKD, chronic kidney disease, with a catch I'll come to. Between 60 and 90 is stage 2. Stage 3 is between 30 and 60. Between 15 and 30 is stage 4. Stage 5 is below 15: end-stage renal disease, where the kidneys are completely failing.**"
+]
+},
+"phys_bk3_01": {
+"s": [
+5
+],
+"p": [
+7,
+8
+],
+"q": [
+"**Sweat: at minimum about 100 mL per day.**",
+"**You lose water through the skin by what's called transepidermal water loss. Don't get confused: this is not sweat.**"
+]
+},
+"phys_bk3_02": {
+"s": [
+10,
+11
+],
+"p": [
+20,
+25
+],
+"q": [
+"So two-thirds is inside cells and one-third outside.",
+"**Take their body weight in kilograms and multiply it by the percent in each compartment. For total body water, multiply body weight by 0.6. For intracellular volume, multiply by 0.4. For extracellular volume, 20%, multiply by 0.2. For plasma volume, multiply by 0.05.**"
+]
+},
+"phys_bk3_03": {
+"s": [
+5
+],
+"p": [
+6,
+7,
+8,
+10
+],
+"q": [
+"**drinking, about 1.2 liters of fluid per day**",
+"and with severe cholera you can lose 10, 11, 12 liters per day",
+"If you're taking in a lot more water, you'll excrete a lot more; if you're under-hydrated, it's reduced.",
+"**You lose water through the skin by what's called transepidermal water loss. Don't get confused: this is not sweat.**"
+]
+},
+"phys_bk3_04": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"**And as we get into our 50s and 60s our vessels can't release as much of the vasodilator nitric oxide as when we were 20**"
+]
+},
+"phys_bk3_05": {
+"s": [
+10
+],
+"p": [
+24
+],
+"q": [
+"**The catch with these subcompartments is that they are not in osmotic equilibrium. Water does not equilibrate rapidly between these subcompartments. It does in the major compartments, but not in the subcompartments.**",
+"**These are not in addition to the 60%; they're part of it.**"
+]
+},
+"phys_bk3_06": {
+"s": [
+11
+],
+"p": [
+29,
+30
+],
+"q": [
+"**The red blood cell volume is called hematocrit. Our normal hematocrit is about 40%**",
+"**If we know our plasma volume, we can calculate total blood volume, and if you know total blood volume you can switch it around and calculate plasma volume, as long as you know the hematocrit.**"
+]
+},
+"phys_bk3_07": {
+"s": [
+13,
+42
+],
+"p": [
+36,
+35,
+69
+],
+"q": [
+"**Plasma volume is the fluid circulating in the arteries, capillaries, veins, heart and lungs, but effective arterial blood volume is only the arterial blood, the arterial filling, that effectively perfuses tissue. 15% of plasma is effective arterial blood volume.**",
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**",
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**",
+"**He had hypovolemic shock: he lost over 20% of his blood or body fluid. Shock in this regard is a decrease in blood volume flow that causes decreased oxygen delivery to tissues.**"
+]
+},
+"phys_bk3_08": {
+"s": [
+16
+],
+"p": [
+41
+],
+"q": [
+"**Sodium is really high outside and low inside, and it's the opposite for potassium: really low in the plasma and high inside cells. Chloride is also high in the extracellular compartment and low inside. But the main ones to know are sodium and potassium.**"
+]
+},
+"phys_bk3_09": {
+"s": [
+19,
+21
+],
+"p": [
+44,
+49
+],
+"q": [
+"**Isotonic: the solute concentration is approximately the same as blood, about 290; 285 or 295 is still an equilibrium. If the solute concentration, and we're mainly referring to sodium chloride, especially sodium, is higher than that, say 330 or 350, that's a hypertonic solution. If it's lower than 290, say 240 or 250, that's a hypotonic solution, a low-solute-concentration solution.**",
+"Some fluid stays in the extracellular compartment, but a lot goes inside the cells."
+]
+},
+"phys_bk3_10": {
+"s": [
+21
+],
+"p": [
+48
+],
+"q": [
+"**Isotonic: the person gets one liter of a solution with the same concentration as blood, around 290. You've expanded their extracellular fluid, and their effective arterial blood volume, so blood pressure goes up. But the solution was isotonic, so you don't change the concentration of the extracellular fluid: extracellular volume went up, with no change in osmolarity.**",
+"**Is there a fluid shift? No, because you didn't increase or decrease the osmotic gradient, so there's no driving force to push water out of the cells or into them. All of the fluid stays in the extracellular space, in the plasma and interstitial fluid.**"
+]
+},
+"phys_bk3_11": {
+"s": [
+21
+],
+"p": [
+47,
+48,
+49
+],
+"q": [
+"**Phase two deals with the intracellular compartment. If you increase the osmolarity of the extracellular compartment, you've increased the osmotic pressure across the membranes, and water goes from an area of low to high solute concentration, so water flows from inside cells to the outside. The cells lose volume, so intracellular volume decreases.**",
+"**Is there a fluid shift? No, because you didn't increase or decrease the osmotic gradient, so there's no driving force to push water out of the cells or into them. All of the fluid stays in the extracellular space, in the plasma and interstitial fluid.**",
+"**In phase two the fluid shift goes the opposite way from the hypertonic case: now the solute concentration is higher inside the cell, so fluid shifts into the cells, away from the extracellular compartment. That expands intracellular volume, but dilutes the solutes inside the cell, so intracellular osmolarity goes down.**",
+"**The membranes are semipermeable, and solutes don't follow; water is the only thing that flows unless there are specific transporters. Since the solutes are left behind as the cells lose volume, the concentration inside the cell goes up**"
+]
+},
+"phys_bk3_12": {
+"s": [
+31,
+32
+],
+"p": [
+57,
+54
+],
+"q": [
+"**What intravenous solution would be most appropriate to give Mr. Krank? Give him what he lost: isotonic solution.**",
+"**Diarrhea in this case caused isotonic volume depletion: isotonic means its osmolarity was about the same as plasma, meaning he lost both water and electrolytes. That is volume depletion.**"
+]
+},
+"phys_bk3_13": {
+"s": [
+42
+],
+"p": [
+69
+],
+"q": [
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**"
+]
+},
+"phys_bk3_14": {
+"s": [
+12
+],
+"p": [
+34
+],
+"q": [
+"**they lost 2.4 liters of water over the two days, and one liter of water is equal to one kilogram of body weight, so they lost 2.4 kg. They weighed 70 kg: 2.4 divided by 70 is 3.4% of their body weight. For total body water, the 70 kg person contains 42 liters, because 60% of their body weight is water. Take the water they lost, 2.4, divided by their total body water, 42, and that's 5.7% of total body water.**"
+]
+},
+"phys_bk3_15": {
+"s": [
+30,
+41
+],
+"p": [
+56,
+67
+],
+"q": [
+"**Diarrhea in this case caused isotonic fluid loss, so there was no change in extracellular osmolarity, no driving force for fluid to move from inside to outside the cells, and no fluid movement between the intracellular and extracellular compartments. This is referred to as volume depletion, not dehydration.**",
+"**All the fluid he lost was from his extracellular compartment, so his effective arterial blood volume drops, and his blood pressure drops.**",
+"**Isosmotic volume contraction is volume depletion. It's caused by water and sodium loss in proportion: isotonic fluid loss.**"
+]
+},
+"phys_bk3_16": {
+"s": [
+64
+],
+"p": [
+102
+],
+"q": [
+"**Then there's secretion. The kidney is unique in having two capillary networks in series. The first is the glomerular capillaries, where filtration occurs. The second comes after the efferent arteriole: it breaks into a capillary network that surrounds the nephron, hanging tightly onto its walls, so stuff can be reabsorbed into the circulation and also secreted from that second capillary network straight into the tubules. Some things, like potassium and especially drugs, get secreted into the tubule without going through filtration.**"
+]
+},
+"phys_bk3_17": {
+"s": [
+60,
+68
+],
+"p": [
+92,
+114
+],
+"q": [
+"**So there should be very little protein in the urine; only the really small ones that can get filtered should end up there. If you have a lot of protein in the urine, it's a sign that something is wrong with the filtration barrier. You should not have RBCs, blood, in the urine; if you do, something is wrong with the filtration barrier and RBCs are leaking out.**",
+"**We shouldn't really have any protein in our urine, just a very small amount, because small proteins might squeeze through the filtration barrier but large proteins cannot. If large proteins are getting through, that's proteinuria. And we definitely should not have any blood in the urine; if we do, that's hematuria.**"
+]
+},
+"phys_bk3_18": {
+"s": [
+59
+],
+"p": [
+83
+],
+"q": [
+"**What is the main driving force for filtration in the glomerulus? It's hydrostatic pressure, which is basically blood pressure. So changes in systemic blood pressure can change filtration in the kidneys: if blood pressure goes down you get less filtration, and if systemic blood pressure goes up, it's transmitted to the kidneys and filtration goes up.**",
+"**The catch, which you'll learn next week, is that the kidneys have a remarkable ability to maintain a constant GFR in the face of changes in systemic blood pressure, by manipulating the blood vessels. That's autoregulation.**"
+]
+},
+"phys_bk3_19": {
+"s": [
+59,
+82,
+83
+],
+"p": [
+81,
+121
+],
+"q": [
+"**Put this together and you get the net filtration force: the force that favors filtration minus the forces that oppose it. Stick in the numbers, 60, 18 and 32, and we have a force of about 10 mmHg that favors filtration.**",
+"**Which change is most likely in Lucy's left kidney? A decrease in GFR due to increased tubular hydrostatic pressure. The obstruction blocks filtrate from moving down to the bladder, so you get pushback all through the nephrons, which increases tubular hydrostatic pressure, and tubular hydrostatic pressure opposes filtration, so GFR falls.**"
+]
+},
+"phys_bk3_20": {
+"s": [
+60
+],
+"p": [
+91
+],
+"q": [
+"**Small molecules, sodium, chloride, electrolytes, even glucose and urea, have small reflection coefficients, as does water, so they pass through and get filtered. Larger molecules, such as proteins and red blood cells, have large reflection coefficients; if they're large enough it will be one, and they won't be filtered.**"
+]
+},
+"phys_bk3_21": {
+"s": [
+62
+],
+"p": [
+95,
+97
+],
+"q": [
+"**Clearance of a solute is a measure of the hypothetical volume of plasma that is cleared of that substance per unit of time. It's a volume, so the units are volume over time. We take the excretion rate and divide it by the plasma concentration of substance X: UV over P.**",
+"**You can measure the clearance of any solute in our circulation**",
+"**But once the kidneys clear, say, one liter of plasma, they don't stick it in a shoebox and hide it away; they put it back into the circulation, where it mixes with the other two liters. That's why we say hypothetical volume. Don't let the term throw you off.**"
+]
+},
+"phys_bk3_22": {
+"s": [
+63,
+65
+],
+"p": [
+99,
+105
+],
+"q": [
+"**The equation for GFR is the exact same as the clearance equation: GFR equals clearance, UV over P. But here's the catch: while clearance can be calculated for any solute, the clearance of only a select few solutes can be used to calculate GFR.**",
+"**When can we use clearance to represent GFR? Just about every solute in our body that gets filtered is either reabsorbed or secreted. There are two that are not: creatinine and inulin. So the excretion of these two molecules is used to back-calculate GFR.**"
+]
+},
+"phys_bk3_23": {
+"s": [
+76,
+77
+],
+"p": [
+118,
+106
+],
+"q": [
+"**Why does the criteria include that these molecules can't be reabsorbed or secreted? Because the equation takes the amount of the solute appearing in the urine and uses it to back-calculate how much was initially filtered. If the molecule was reabsorbed or secreted along the way, that alters how much appears in the urine, and the result would be skewed: if it got reabsorbed, it would say there was less filtration than actually occurred; if it got secreted, it would say there was greater filtration than actually occurred.**"
+]
+},
+"phys_bk3_24": {
+"s": [
+68
+],
+"p": [
+111,
+113,
+114
+],
+"q": [
+"**GFR is the gold standard. A normal GFR, physiologically, is 120 mL per minute or more. Between 90 and 120 is stage 1 CKD, chronic kidney disease, with a catch I'll come to. Between 60 and 90 is stage 2. Stage 3 is between 30 and 60. Between 15 and 30 is stage 4. Stage 5 is below 15: end-stage renal disease, where the kidneys are completely failing.**",
+"**There are other markers. Serum creatinine: we use creatinine to determine GFR, but we can also look at plasma creatinine levels to see if the kidneys are working. Creatinine is a byproduct of muscle metabolism, and our body is constantly making it, but our kidneys are constantly removing it from the blood, which keeps creatinine levels really low: normal levels are 0.6 to 1.2 mg/dL. Know that, because if there's impairment in kidney function, these levels go up.**",
+"**If it goes up, the kidneys are not functioning like they should, and BUN goes up much higher than serum creatinine.**",
+"**We shouldn't really have any protein in our urine, just a very small amount, because small proteins might squeeze through the filtration barrier but large proteins cannot. If large proteins are getting through, that's proteinuria. And we definitely should not have any blood in the urine; if we do, that's hematuria.**"
+]
+},
+"phys_bk3_25": {
+"s": [
+68
+],
+"p": [
+112
+],
+"q": [
+"**The catch: a GFR between 90 and 120 is normal unless there are other manifestations, which include protein or blood in the urine, a sign that something's wrong with the filtration barrier; structural or histological abnormalities on imaging or biopsy showing considerable kidney damage; or a recent kidney transplant. Then a GFR of, say, 95 is no longer considered normal; that's considered chronic kidney disease.**"
+]
+},
+"phys_bk_d1_01": {
+"s": [
+5
+],
+"p": [
+6,
+10
+],
+"q": [
+"**In total we take in about 2.5 liters, or 2,500 mL, of fluid per day.**"
+]
+},
+"phys_bk_d1_02": {
+"s": [
+5
+],
+"p": [
+8,
+9
+],
+"q": [
+"**Transepidermal water loss through the skin and respiratory tract water loss are termed insensible water loss.** We call it insensible because you can't feel it; you don't know it's going on."
+]
+},
+"phys_bk_d1_03": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"that's how much urine the kidneys need to produce to adequately remove all the waste products from the body"
+]
+},
+"phys_bk_d1_04": {
+"s": [
+6
+],
+"p": [
+11,
+12
+],
+"q": [
+"**1,500 minus 300: the person is losing about 1,200 mL, or 1.2 kilograms of water, per day. Over two days they've lost 2,400 mL, 2.4 kilograms. That comes out to a body weight loss of 3.4%, or 5.7% of their total body water.**"
+]
+},
+"phys_bk_d1_05": {
+"s": [
+7
+],
+"p": [
+14
+],
+"q": [
+"**but it takes about three days for sodium excretion to catch up with sodium intake, so during that period we have some sodium retention.**"
+]
+},
+"phys_bk_d1_06": {
+"s": [
+7
+],
+"p": [
+16
+],
+"q": [
+"**Now, water follows sodium, and it's of significant importance that you understand this.** Sodium adds osmotic pressure, and water wants to go where there's a greater concentration of sodium, so as water follows, it expands the volume of that compartment: the blood, the plasma, the extracellular compartment."
+]
+},
+"phys_bk_d1_07": {
+"s": [
+11
+],
+"p": [
+25
+],
+"q": [
+"**Take their body weight in kilograms and multiply it by the percent in each compartment. For total body water, multiply body weight by 0.6. For intracellular volume, multiply by 0.4. For extracellular volume, 20%, multiply by 0.2. For plasma volume, multiply by 0.05.**"
+]
+},
+"phys_bk_d1_08": {
+"s": [
+11
+],
+"p": [
+25
+],
+"q": [
+"**Take their body weight in kilograms and multiply it by the percent in each compartment. For total body water, multiply body weight by 0.6. For intracellular volume, multiply by 0.4. For extracellular volume, 20%, multiply by 0.2. For plasma volume, multiply by 0.05.**"
+]
+},
+"phys_bk_d1_09": {
+"s": [
+9,
+10
+],
+"p": [
+20
+],
+"q": [
+"So two-thirds is inside cells and one-third outside."
+]
+},
+"phys_bk_d1_10": {
+"s": [
+11
+],
+"p": [
+20,
+27
+],
+"q": [
+"**For our 70 kg person, 60% of body weight is water, so that's 42 liters of total body water. 28 liters of that is inside cells, 11 liters is interstitial fluid, and 3 liters is plasma.**"
+]
+},
+"phys_bk_d1_11": {
+"s": [
+9,
+10
+],
+"p": [
+19
+],
+"q": [
+"**Older adults have lower total body water, because as you get older you lose muscle mass and gain more fat, and fat doesn't contain much water; muscle does.** Newborn babies have even more: they retain a lot of water, more interstitial water and a different type of fat, so newborns have a higher percent of water."
+]
+},
+"phys_bk_d1_12": {
+"s": [
+11
+],
+"p": [
+30,
+31,
+32
+],
+"q": [
+"**Total blood volume is about 5 liters. Of that 5 liters, 40% is hematocrit, while 60% is plasma: 3 liters of plasma and 5 liters of total blood volume**, and the math makes sense because 60% of 5 liters is 3 liters; the other 2 liters is red blood cell volume."
+]
+},
+"phys_bk_d1_13": {
+"s": [
+11
+],
+"p": [
+29
+],
+"q": [
+"**The red blood cell volume is called hematocrit. Our normal hematocrit is about 40%**, a little higher for males, 42%, a little lower for females, 38%."
+]
+},
+"phys_bk_d1_14": {
+"s": [
+9,
+10
+],
+"p": [
+24
+],
+"q": [
+"**The catch with these subcompartments is that they are not in osmotic equilibrium. Water does not equilibrate rapidly between these subcompartments. It does in the major compartments, but not in the subcompartments.**"
+]
+},
+"phys_bk_d1_15": {
+"s": [
+9,
+10
+],
+"p": [
+20,
+24
+],
+"q": [
+"**40% of that 60% is inside cells: intracellular water in the intracellular compartment. The other 20% is extracellular, broken into two compartments: interstitial fluid makes up 15%, the fluid that surrounds the organs and fills spaces, not in the blood and not inside cells, and 5% is plasma, our blood. Interstitial fluid along with plasma makes up the extracellular compartment.**"
+]
+},
+"phys_bk_d1_16": {
+"s": [
+13
+],
+"p": [
+36,
+37,
+38
+],
+"q": [
+"**Plasma volume is the fluid circulating in the arteries, capillaries, veins, heart and lungs, but effective arterial blood volume is only the arterial blood, the arterial filling, that effectively perfuses tissue. 15% of plasma is effective arterial blood volume.**"
+]
+},
+"phys_bk_d1_17": {
+"s": [
+9,
+10,
+13
+],
+"p": [
+22,
+36
+],
+"q": [
+"And **only 15% of plasma volume is in the arteries and arterioles. This is called the effective arterial blood volume. Make sure you're familiar with that term, EABV.**"
+]
+},
+"phys_bk_d1_18": {
+"s": [
+13
+],
+"p": [
+37
+],
+"q": [
+"**This is important because the effective arterial blood volume is what's detected by our baroreceptors, in the aortic arch and the carotid sinus in our neck. Baroreceptors detect blood pressure, the hydrostatic pressure, and send that information to the central nervous system, to our brainstem, for the appropriate response.**"
+]
+},
+"phys_bk_d1_19": {
+"s": [
+13
+],
+"p": [
+38
+],
+"q": [
+"**With orthostatic hypotension, blood pressure is normal lying down, in the supine position, but drops when you stand up, because gravity pulls the blood down into your legs.** **Orthostatic hypotension occurs when there's a loss of about 15 to 20% or more of our effective arterial blood volume, and upon standing systolic pressure decreases by 20 mmHg and diastolic by 10 mmHg.** **So when someone first becomes volume contracted, they experience orthostatic hypotension: lying down their blood pressure is fine, and when they stand up it drops. With more severe volume contraction you get general hypotension, whether lying down or standing up.**"
+]
+},
+"phys_bk_d1_20": {
+"s": [
+16
+],
+"p": [
+40
+],
+"q": [
+"**The major cation in the extracellular fluid is sodium, and the major anion is chloride.** It's a totally different story for the fluid inside cells: **the major intracellular cation is potassium.** **Our body wants to keep our plasma and interstitial potassium down. It can be dangerous when potassium rises: it can have devastating effects on the heart, causing cardiac arrhythmia leading to cardiac arrest. So when we have potassium in our blood after eating, it quickly gets moved inside cells to keep extracellular potassium low.**"
+]
+},
+"phys_bk_d1_21": {
+"s": [
+16
+],
+"p": [
+40
+],
+"q": [
+"**Our body wants to keep our plasma and interstitial potassium down. It can be dangerous when potassium rises: it can have devastating effects on the heart, causing cardiac arrhythmia leading to cardiac arrest. So when we have potassium in our blood after eating, it quickly gets moved inside cells to keep extracellular potassium low.**"
+]
+},
+"phys_bk_d1_22": {
+"s": [
+17
+],
+"p": [
+43
+],
+"q": [
+"**Know this range, but really stick this in your head, because this is the number I'm going to refer to: osmotic equilibrium at 290 milliosmoles per kilogram. That's osmolality.**"
+]
+},
+"phys_bk_d1_23": {
+"s": [
+19
+],
+"p": [
+44
+],
+"q": [
+"**Isotonic: the solute concentration is approximately the same as blood, about 290; 285 or 295 is still an equilibrium. If the solute concentration, and we're mainly referring to sodium chloride, especially sodium, is higher than that, say 330 or 350, that's a hypertonic solution. If it's lower than 290, say 240 or 250, that's a hypotonic solution, a low-solute-concentration solution.**"
+]
+},
+"phys_bk_d1_24": {
+"s": [
+20,
+21
+],
+"p": [
+48
+],
+"q": [
+"**Is there a fluid shift? No, because you didn't increase or decrease the osmotic gradient, so there's no driving force to push water out of the cells or into them. All of the fluid stays in the extracellular space, in the plasma and interstitial fluid.**"
+]
+},
+"phys_bk_d1_25": {
+"s": [
+20,
+21
+],
+"p": [
+47
+],
+"q": [
+"**Phase two deals with the intracellular compartment. If you increase the osmolarity of the extracellular compartment, you've increased the osmotic pressure across the membranes, and water goes from an area of low to high solute concentration, so water flows from inside cells to the outside. The cells lose volume, so intracellular volume decreases.**"
+]
+},
+"phys_bk_d1_26": {
+"s": [
+20,
+21
+],
+"p": [
+49
+],
+"q": [
+"**In phase two the fluid shift goes the opposite way from the hypertonic case: now the solute concentration is higher inside the cell, so fluid shifts into the cells, away from the extracellular compartment. That expands intracellular volume, but dilutes the solutes inside the cell, so intracellular osmolarity goes down.**"
+]
+},
+"phys_bk_d1_27": {
+"s": [
+2,
+3
+],
+"p": [
+2,
+4
+],
+"q": [
+"**Dehydration and volume depletion are actually two different types of volume contraction. Volume contraction is the umbrella term.**"
+]
+},
+"phys_bk_d1_28": {
+"s": [
+29,
+30,
+41
+],
+"p": [
+55,
+67
+],
+"q": [
+"**Isosmotic volume contraction is volume depletion. It's caused by water and sodium loss in proportion: isotonic fluid loss.** It gets a little confusing because diarrhea is listed under both; there are different types of diarrhea, which you'll learn about in the GI system."
+]
+},
+"phys_bk_d1_29": {
+"s": [
+36,
+37,
+41
+],
+"p": [
+61,
+62,
+66
+],
+"q": [
+"**Hyperosmotic volume contraction is dehydration: extracellular fluid decreases and extracellular sodium concentration goes up, because you lost water. It's caused mainly by water loss; you might lose a little sodium, but way out of proportion to the volume you're losing: hypotonic fluid loss.**"
+]
+},
+"phys_bk_d1_30": {
+"s": [
+36
+],
+"p": [
+60
+],
+"q": [
+"**How severe was Rick's volume contraction? He lost 10 pounds: 10 divided by his initial weight, 155, is 6.4% of his body weight, so he goes from mild to moderate volume contraction.**"
+]
+},
+"phys_bk_d1_31": {
+"s": [
+31
+],
+"p": [
+57
+],
+"q": [
+"**What intravenous solution would be most appropriate to give Mr. Krank? Give him what he lost: isotonic solution.**"
+]
+},
+"phys_bk_d1_32": {
+"s": [
+41,
+42
+],
+"p": [
+67,
+69
+],
+"q": [
+"**Isosmotic volume contraction is volume depletion. It's caused by water and sodium loss in proportion: isotonic fluid loss.**"
+]
+},
+"phys_bk_d1_33": {
+"s": [
+56
+],
+"p": [
+72
+],
+"q": [
+"**Someone with chronic kidney disease, whose kidneys aren't working like they should, can experience a drop in erythropoiesis and become anemic. That's why people with chronic kidney disease can have anemia.**"
+]
+},
+"phys_bk_d1_34": {
+"s": [
+58
+],
+"p": [
+74
+],
+"q": [
+"**The glomerulus is where filtration occurs.** Blood enters the renal corpuscle through the afferent arteriole into the glomerular capillaries, woven together like a ball of yarn inside Bowman's capsule, and exits through the efferent arteriole."
+]
+},
+"phys_bk_d1_35": {
+"s": [
+63,
+64
+],
+"p": [
+102
+],
+"q": [
+"**Then there's secretion. The kidney is unique in having two capillary networks in series. The first is the glomerular capillaries, where filtration occurs. The second comes after the efferent arteriole: it breaks into a capillary network that surrounds the nephron, hanging tightly onto its walls, so stuff can be reabsorbed into the circulation and also secreted from that second capillary network straight into the tubules. Some things, like potassium and especially drugs, get secreted into the tubule without going through filtration.**"
+]
+},
+"phys_bk_d1_36": {
+"s": [
+58
+],
+"p": [
+76
+],
+"q": [
+"**Stuff then gets filtered across the filtration barrier, which has three layers: the inside layer of the vessels, the endothelium; then the glomerular basement membrane; then the epithelial cells on the outside that wrap around the vessels, the podocytes.**"
+]
+},
+"phys_bk_d1_37": {
+"s": [
+58
+],
+"p": [
+78
+],
+"q": [
+"**The filtration barrier is size and charge selective, because of the different size pores and because it is negatively charged. What gets through is the small stuff, especially positively charged molecules, sodium, potassium, calcium, magnesium. Even glucose and amino acids are small enough to get through, but large proteins should not, and RBCs should not.**"
+]
+},
+"phys_bk_d1_38": {
+"s": [
+58
+],
+"p": [
+76,
+78
+],
+"q": [
+"**and the glomerular basement membrane is negatively charged. So the filtration barrier is very selective in what's being filtered.**"
+]
+},
+"phys_bk_d1_39": {
+"s": [
+59
+],
+"p": [
+81,
+82
+],
+"q": [
+"**Put this together and you get the net filtration force: the force that favors filtration minus the forces that oppose it. Stick in the numbers, 60, 18 and 32, and we have a force of about 10 mmHg that favors filtration.**"
+]
+},
+"phys_bk_d1_40": {
+"s": [
+59
+],
+"p": [
+83
+],
+"q": [
+"**What is the main driving force for filtration in the glomerulus? It's hydrostatic pressure, which is basically blood pressure. So changes in systemic blood pressure can change filtration in the kidneys: if blood pressure goes down you get less filtration, and if systemic blood pressure goes up, it's transmitted to the kidneys and filtration goes up.** That relates to the previous lecture: if we're retaining sodium and volume and blood pressure rises, we potentially get more filtration, and if we're volume contracted with reduced systemic blood pressure, filtration falls."
+]
+},
+"phys_bk_d1_41": {
+"s": [
+59
+],
+"p": [
+84
+],
+"q": [
+"**Notice that oncotic pressure is only in the vascular side. We don't include an oncotic pressure in the tubule, because proteins are not getting filtered, or only a very small amount; they're too big.**"
+]
+},
+"phys_bk_d1_42": {
+"s": [
+59
+],
+"p": [
+85,
+86
+],
+"q": [
+"**To finish the SNGFR equation we add the filtration coefficient, Kf. That's basically how permeable the glomerular filtration barrier is: how easily molecules can get through. That gives us the SNGFR, the single nephron glomerular filtration rate.**"
+]
+},
+"phys_bk_d1_43": {
+"s": [
+60
+],
+"p": [
+90,
+91
+],
+"q": [
+"**Water is zero, because water filters across the glomerular filtration barrier very easily. The lower the reflection coefficient, the more easily it is filtered. If a solute has a reflection coefficient of one, it's not going to get filtered: it gets reflected from the filtration barrier.**"
+]
+},
+"phys_bk_d1_44": {
+"s": [
+60
+],
+"p": [
+88,
+92
+],
+"q": [
+"**Water passes through, with a low reflection coefficient, and as it flows by bulk flow it pulls small stuff with it, just like in the kidneys: as the plasma gets filtered, it pulls small solutes with it by solvent drag.**"
+]
+},
+"phys_bk_d1_45": {
+"s": [
+62
+],
+"p": [
+95,
+96
+],
+"q": [
+"**Clearance of a solute is a measure of the hypothetical volume of plasma that is cleared of that substance per unit of time. It's a volume, so the units are volume over time. We take the excretion rate and divide it by the plasma concentration of substance X: UV over P.**"
+]
+},
+"phys_bk_d1_46": {
+"s": [
+62
+],
+"p": [
+95
+],
+"q": [
+"**Clearance of a solute is a measure of the hypothetical volume of plasma that is cleared of that substance per unit of time. It's a volume, so the units are volume over time. We take the excretion rate and divide it by the plasma concentration of substance X: UV over P.**"
+]
+},
+"phys_bk_d1_47": {
+"s": [
+63,
+65
+],
+"p": [
+99,
+105
+],
+"q": [
+"**For the clearance of a solute to be used to measure GFR, the solute must meet two criteria. It must have a low reflection coefficient, so it's easily filtered across the glomerular filtration barrier. And it must be neither reabsorbed nor secreted by the nephron.**"
+]
+},
+"phys_bk_d1_48": {
+"s": [
+58
+],
+"p": [
+77
+],
+"q": [
+"**About 20% of the plasma coming through the glomerulus gets filtered. So the kidney receives about 600 mL, and 20% of that gets filtered: about 120, 125 mL per minute. That's a normal filtration rate.**"
+]
+},
+"phys_bk_d1_49": {
+"s": [
+66
+],
+"p": [
+107,
+108
+],
+"q": [
+"**Filtered load is the amount of solute filtered across the glomerular capillaries into the tubules per unit of time, so the units are mass per time. Filtered load equals GFR, calculated using the clearance of creatinine or inulin, times the plasma concentration of X.**"
+]
+},
+"phys_bk_d1_50": {
+"s": [
+63,
+64
+],
+"p": [
+103,
+104
+],
+"q": [
+"**About 1% of what gets filtered actually gets excreted. Don't confuse secretion with excretion: secretion is stuff moving directly from the capillaries around the nephron into the tubule, while excretion is what actually makes it into the urine.**"
+]
+},
+"phys_bk_d1_51": {
+"s": [
+63,
+64
+],
+"p": [
+100,
+103
+],
+"q": [
+"**We reabsorb about 178.5 liters of water.**"
+]
+},
+"phys_bk_d1_52": {
+"s": [
+63,
+64
+],
+"p": [
+102,
+103
+],
+"q": [
+"**About 1% of what gets filtered actually gets excreted. Don't confuse secretion with excretion: secretion is stuff moving directly from the capillaries around the nephron into the tubule, while excretion is what actually makes it into the urine.**"
+]
+},
+"phys_bk_d1_53": {
+"s": [
+68,
+82
+],
+"p": [
+113,
+120
+],
+"q": [
+"**Which patient has impaired kidney function? Patient A has a GFR of 45, serum creatinine 4.3, BUN 47 and urine protein 1.5 g/day; patient B has a GFR of 125, serum creatinine 1.2, BUN 10 and urine protein 0.1. Patient A has impaired kidney function.**"
+]
+},
+"phys_bk_d1_54": {
+"s": [
+68
+],
+"p": [
+113
+],
+"q": [
+"**There are other markers. Serum creatinine: we use creatinine to determine GFR, but we can also look at plasma creatinine levels to see if the kidneys are working. Creatinine is a byproduct of muscle metabolism, and our body is constantly making it, but our kidneys are constantly removing it from the blood, which keeps creatinine levels really low: normal levels are 0.6 to 1.2 mg/dL. Know that, because if there's impairment in kidney function, these levels go up.**"
+]
+},
+"phys_bk_d1_55": {
+"s": [
+68
+],
+"p": [
+112,
+114
+],
+"q": [
+"**We shouldn't really have any protein in our urine, just a very small amount, because small proteins might squeeze through the filtration barrier but large proteins cannot. If large proteins are getting through, that's proteinuria. And we definitely should not have any blood in the urine; if we do, that's hematuria.**"
+]
+},
+"phys_bk_d1_56": {
+"s": [
+68
+],
+"p": [
+111,
+112
+],
+"q": [
+"**Clinicians might call a GFR of 100 normal, and it is, clinically: as long as the GFR is above 90 and there are no other pathological manifestations, a GFR above 90 is considered normal. Physiologically we say 120.**"
+]
+},
+"phys_bk_d2_01a": {
+"s": [
+6,
+12
+],
+"p": [
+12,
+34
+],
+"q": [
+"**they lost 2.4 liters of water over the two days, and one liter of water is equal to one kilogram of body weight, so they lost 2.4 kg. They weighed 70 kg: 2.4 divided by 70 is 3.4% of their body weight. For total body water, the 70 kg person contains 42 liters, because 60% of their body weight is water. Take the water they lost, 2.4, divided by their total body water, 42, and that's 5.7% of total body water.**"
+]
+},
+"phys_bk_d2_01b": {
+"s": [
+6,
+12
+],
+"p": [
+12,
+34
+],
+"q": [
+"**they lost 2.4 liters of water over the two days, and one liter of water is equal to one kilogram of body weight, so they lost 2.4 kg. They weighed 70 kg: 2.4 divided by 70 is 3.4% of their body weight. For total body water, the 70 kg person contains 42 liters, because 60% of their body weight is water. Take the water they lost, 2.4, divided by their total body water, 42, and that's 5.7% of total body water.**"
+]
+},
+"phys_bk_d2_02a": {
+"s": [
+7
+],
+"p": [
+14,
+16
+],
+"q": [
+"**but it takes about three days for sodium excretion to catch up with sodium intake, so during that period we have some sodium retention.**"
+]
+},
+"phys_bk_d2_02b": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"you get release of vasodilator factors, particularly nitric oxide"
+]
+},
+"phys_bk_d2_02c": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"**The catch is that it doesn't happen with everybody. Some people are genetically predisposed to high blood pressure, and in them even a small incremental increase in sodium increases blood pressure. Those are salt-sensitive people.**"
+]
+},
+"phys_bk_d2_03a": {
+"s": [
+9,
+10,
+11
+],
+"p": [
+20,
+21,
+25
+],
+"q": [
+"**1/12 of total body water is plasma. How do I get that number? 5% out of 60% is 1/12.**"
+]
+},
+"phys_bk_d2_03b": {
+"s": [
+11
+],
+"p": [
+25,
+30,
+32
+],
+"q": [
+"**If we know our plasma volume, we can calculate total blood volume, and if you know total blood volume you can switch it around and calculate plasma volume, as long as you know the hematocrit.**"
+]
+},
+"phys_bk_d2_04a": {
+"s": [
+11
+],
+"p": [
+32
+],
+"q": [
+"the other 2 liters is red blood cell volume"
+]
+},
+"phys_bk_d2_04b": {
+"s": [
+11
+],
+"p": [
+30,
+31
+],
+"q": [
+"**If we know our plasma volume, we can calculate total blood volume, and if you know total blood volume you can switch it around and calculate plasma volume, as long as you know the hematocrit.**"
+]
+},
+"phys_bk_d2_04c": {
+"s": [
+28
+],
+"p": [
+53
+],
+"q": [
+"**Elevated RBCs: a decrease in extracellular fluid causes the RBCs to become more concentrated. The RBC numbers are not going to change**"
+]
+},
+"phys_bk_d2_05a": {
+"s": [
+13
+],
+"p": [
+22,
+36,
+37
+],
+"q": [
+"It's the arterial blood that is perfusing our organs."
+]
+},
+"phys_bk_d2_05b": {
+"s": [
+13
+],
+"p": [
+37,
+38
+],
+"q": [
+"**With orthostatic hypotension, blood pressure is normal lying down, in the supine position, but drops when you stand up, because gravity pulls the blood down into your legs.** **Orthostatic hypotension occurs when there's a loss of about 15 to 20% or more of our effective arterial blood volume, and upon standing systolic pressure decreases by 20 mmHg and diastolic by 10 mmHg.** **So when someone first becomes volume contracted, they experience orthostatic hypotension: lying down their blood pressure is fine, and when they stand up it drops. With more severe volume contraction you get general hypotension, whether lying down or standing up.**"
+]
+},
+"phys_bk_d2_06a": {
+"s": [
+12,
+13
+],
+"p": [
+35,
+36
+],
+"q": [
+"**Blood volume loss affects blood pressure and tissue perfusion because it reduces effective arterial blood volume.** It's not total body fluid, and it's not total plasma volume; it's a portion of the plasma volume."
+]
+},
+"phys_bk_d2_06b": {
+"s": [
+13,
+26
+],
+"p": [
+38,
+51
+],
+"q": [
+"**So when someone first becomes volume contracted, they experience orthostatic hypotension: lying down their blood pressure is fine, and when they stand up it drops. With more severe volume contraction you get general hypotension, whether lying down or standing up.**"
+]
+},
+"phys_bk_d2_06c": {
+"s": [
+12
+],
+"p": [
+35
+],
+"q": [
+"**He had hypovolemic shock: he lost over 20% of his blood or body fluid. Shock in this regard is a decrease in blood volume flow that causes decreased oxygen delivery to tissues.**"
+]
+},
+"phys_bk_d2_07a": {
+"s": [
+16,
+17
+],
+"p": [
+42,
+43
+],
+"q": [
+"**But all these bars are in osmotic equilibrium. They're all at the same concentration, the same osmolality. Even though the composition of the fluids is completely different, each of them is in osmotic equilibrium, and the normal osmotic equilibrium is 275 to around 295. This occurs because water flows freely between each of these compartments.**"
+]
+},
+"phys_bk_d2_07b": {
+"s": [
+16,
+17
+],
+"p": [
+41,
+43
+],
+"q": [
+"**The units we use for electrolytes are milliequivalents per liter.** **Sodium is really high outside and low inside, and it's the opposite for potassium: really low in the plasma and high inside cells. Chloride is also high in the extracellular compartment and low inside. But the main ones to know are sodium and potassium.**"
+]
+},
+"phys_bk_d2_08a": {
+"s": [
+9,
+10,
+17
+],
+"p": [
+23,
+43
+],
+"q": [
+"**But all these bars are in osmotic equilibrium. They're all at the same concentration, the same osmolality. Even though the composition of the fluids is completely different, each of them is in osmotic equilibrium, and the normal osmotic equilibrium is 275 to around 295. This occurs because water flows freely between each of these compartments.**"
+]
+},
+"phys_bk_d2_08b": {
+"s": [
+17
+],
+"p": [
+43
+],
+"q": [
+"Each of us individually might be a little off, 288 or 291."
+]
+},
+"phys_bk_d2_08c": {
+"s": [
+9,
+10
+],
+"p": [
+23
+],
+"q": [
+"**Cell water, interstitial fluid and plasma are in osmotic equilibrium, meaning fluid can freely move between these compartments based on osmotic gradients, and that's really dependent on solute concentration, especially sodium. Wherever sodium goes, water's going to follow because of osmosis.**"
+]
+},
+"phys_bk_d2_09a": {
+"s": [
+20,
+21
+],
+"p": [
+47
+],
+"q": [
+"**Phase two deals with the intracellular compartment. If you increase the osmolarity of the extracellular compartment, you've increased the osmotic pressure across the membranes, and water goes from an area of low to high solute concentration, so water flows from inside cells to the outside. The cells lose volume, so intracellular volume decreases.**"
+]
+},
+"phys_bk_d2_09b": {
+"s": [
+20,
+21
+],
+"p": [
+48,
+49
+],
+"q": [
+"**In phase two the fluid shift goes the opposite way from the hypertonic case: now the solute concentration is higher inside the cell, so fluid shifts into the cells, away from the extracellular compartment. That expands intracellular volume, but dilutes the solutes inside the cell, so intracellular osmolarity goes down.**"
+]
+},
+"phys_bk_d2_09c": {
+"s": [
+20,
+21
+],
+"p": [
+49
+],
+"q": [
+"Some fluid stays in the extracellular compartment, but a lot goes inside the cells."
+]
+},
+"phys_bk_d2_10a": {
+"s": [
+20,
+21
+],
+"p": [
+48,
+49
+],
+"q": [
+"**Isotonic: the person gets one liter of a solution with the same concentration as blood, around 290. You've expanded their extracellular fluid, and their effective arterial blood volume, so blood pressure goes up. But the solution was isotonic, so you don't change the concentration of the extracellular fluid: extracellular volume went up, with no change in osmolarity.**"
+]
+},
+"phys_bk_d2_10b": {
+"s": [
+20,
+21
+],
+"p": [
+47
+],
+"q": [
+"**The membranes are semipermeable, and solutes don't follow; water is the only thing that flows unless there are specific transporters. Since the solutes are left behind as the cells lose volume, the concentration inside the cell goes up**"
+]
+},
+"phys_bk_d2_11a": {
+"s": [
+36,
+37
+],
+"p": [
+55,
+62
+],
+"q": [
+"hyposmotic, isosmotic or hyperosmotic? **In all of these you lose extracellular fluid, but you look at the sodium levels to determine whether it was hypo, iso or hyper. His sodium level is normal, so he had isosmotic volume contraction. He lost fluid, but his sodium concentration stayed the same, because he lost sodium and water in proportion. That is volume depletion, which is not dehydration; dehydration is a totally separate term.**"
+]
+},
+"phys_bk_d2_11b": {
+"s": [
+36,
+37
+],
+"p": [
+55,
+61,
+62
+],
+"q": [
+"**This is what students get confused on: don't confuse what is lost with what is left behind.**"
+]
+},
+"phys_bk_d2_11c": {
+"s": [
+26,
+27
+],
+"p": [
+51,
+53
+],
+"q": [
+"**Skin turgor is skin elasticity. If you pinch the skin of your forearm and let it go, it recoils because of skin elasticity. If you become volume contracted, the skin stays pinched up and then slowly recoils. That's skin turgor, it becomes more severe as you become more volume contracted, and it's a sign of volume contraction.**"
+]
+},
+"phys_bk_d2_12a": {
+"s": [
+28,
+36
+],
+"p": [
+54,
+60
+],
+"q": [
+"**How severe was Rick's volume contraction? He lost 10 pounds: 10 divided by his initial weight, 155, is 6.4% of his body weight, so he goes from mild to moderate volume contraction.**"
+]
+},
+"phys_bk_d2_12b": {
+"s": [
+12
+],
+"p": [
+33,
+34
+],
+"q": [
+"**A total body weight loss of 15% can be fatal. We can lose up to 15 to 25% of our total body water before it becomes fatal. We can lose around 30% to 40% of our blood before it becomes fatal.**"
+]
+},
+"phys_bk_d2_13a": {
+"s": [
+41,
+42
+],
+"p": [
+69
+],
+"q": [
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**"
+]
+},
+"phys_bk_d2_13b": {
+"s": [
+41,
+42
+],
+"p": [
+68
+],
+"q": [
+"**Hyposmotic volume contraction: you lose extracellular fluid and you lose a lot of sodium. I'll be honest: there's nowhere in our body where we lose more sodium than fluid. It doesn't happen. So how would you have hyposmotic volume contraction? It usually occurs if you have one of these losses but then take in a lot of extra water, just drinking free water: too much hypotonic fluid intake.**"
+]
+},
+"phys_bk_d2_14a": {
+"s": [
+54,
+55,
+56
+],
+"p": [
+71,
+72
+],
+"q": [
+"**It regulates pH; it plays a big role in acid-base regulation along with the lungs.** **It serves as an endocrine organ, releasing hormones such as calcitriol, which is active vitamin D, renin and prostaglandins**; calcitriol affects calcium absorption."
+]
+},
+"phys_bk_d2_14b": {
+"s": [
+56
+],
+"p": [
+72
+],
+"q": [
+"**this is the only place you'll hear about it, but it's still important that you understand it. The kidney releases erythropoietin, which goes to the bone marrow and triggers hematopoietic stem cells, hemocytoblasts, to make red blood cells.**"
+]
+},
+"phys_bk_d2_15a": {
+"s": [
+58
+],
+"p": [
+75,
+77
+],
+"q": [
+"**About 20% of the plasma coming through the glomerulus gets filtered. So the kidney receives about 600 mL, and 20% of that gets filtered: about 120, 125 mL per minute. That's a normal filtration rate.**"
+]
+},
+"phys_bk_d2_15b": {
+"s": [
+63,
+64
+],
+"p": [
+100
+],
+"q": [
+"**About 20% of the plasma gets filtered, so over the course of a day 180 liters of plasma gets filtered.** **We only have three liters of plasma, so those three liters get filtered, cleansed, 60 times per day.** **Are we producing 180 liters of urine a day? No. Along the way, the bulk of the filtrate gets reabsorbed: over 99% of the water and solutes that get filtered are reabsorbed by transporters**"
+]
+},
+"phys_bk_d2_16a": {
+"s": [
+58
+],
+"p": [
+78
+],
+"q": [
+"**Positively charged molecules have an easier time getting filtered, but that's not to say negatively charged molecules don't get filtered. They do; it's just harder for them to get through, especially as those negatively charged molecules get bigger and bigger.**"
+]
+},
+"phys_bk_d2_16b": {
+"s": [
+58
+],
+"p": [
+76,
+78
+],
+"q": [
+"**The filtration barrier is size and charge selective, because of the different size pores and because it is negatively charged. What gets through is the small stuff, especially positively charged molecules, sodium, potassium, calcium, magnesium. Even glucose and amino acids are small enough to get through, but large proteins should not, and RBCs should not.**"
+]
+},
+"phys_bk_d2_17a": {
+"s": [
+60,
+68
+],
+"p": [
+92,
+114
+],
+"q": [
+"**So there should be very little protein in the urine; only the really small ones that can get filtered should end up there. If you have a lot of protein in the urine, it's a sign that something is wrong with the filtration barrier. You should not have RBCs, blood, in the urine; if you do, something is wrong with the filtration barrier and RBCs are leaking out.**"
+]
+},
+"phys_bk_d2_17b": {
+"s": [
+58
+],
+"p": [
+78
+],
+"q": [
+"**The filtration barrier is size and charge selective, because of the different size pores and because it is negatively charged. What gets through is the small stuff, especially positively charged molecules, sodium, potassium, calcium, magnesium. Even glucose and amino acids are small enough to get through, but large proteins should not, and RBCs should not.**"
+]
+},
+"phys_bk_d2_18a": {
+"s": [
+59
+],
+"p": [
+82,
+87
+],
+"q": [
+"**But we will use this equation, because it illustrates beautifully what happens to filtration when we alter hydrostatic or oncotic pressure. Critical to your understanding. This one is on the list of equations to know.**"
+]
+},
+"phys_bk_d2_18b": {
+"s": [
+59,
+82,
+83
+],
+"p": [
+81,
+121
+],
+"q": [
+"**Which change is most likely in Lucy's left kidney? A decrease in GFR due to increased tubular hydrostatic pressure. The obstruction blocks filtrate from moving down to the bladder, so you get pushback all through the nephrons, which increases tubular hydrostatic pressure, and tubular hydrostatic pressure opposes filtration, so GFR falls.**"
+]
+},
+"phys_bk_d2_19a": {
+"s": [
+59
+],
+"p": [
+80,
+81
+],
+"q": [
+"**Another force that opposes filtration is oncotic pressure, also called colloid osmotic pressure. That's just proteins: proteins have charged side chains that want to hang on to water, and the main one in the plasma is albumin. The proteins don't want the water to get filtered, so oncotic pressure opposes filtration.**"
+]
+},
+"phys_bk_d2_19b": {
+"s": [
+59
+],
+"p": [
+83,
+85
+],
+"q": [
+"**To finish the SNGFR equation we add the filtration coefficient, Kf. That's basically how permeable the glomerular filtration barrier is: how easily molecules can get through. That gives us the SNGFR, the single nephron glomerular filtration rate.**"
+]
+},
+"phys_bk_d2_20a": {
+"s": [
+60
+],
+"p": [
+88,
+90,
+91
+],
+"q": [
+"**The equation makes sense: for a very large molecule with a reflection coefficient of one, one minus one is zero, so regardless of everything else, solvent drag for that solute is zero: no filtering of that solute.**"
+]
+},
+"phys_bk_d2_20b": {
+"s": [
+60
+],
+"p": [
+89,
+90
+],
+"q": [
+"**Water is zero, because water filters across the glomerular filtration barrier very easily. The lower the reflection coefficient, the more easily it is filtered. If a solute has a reflection coefficient of one, it's not going to get filtered: it gets reflected from the filtration barrier.**"
+]
+},
+"phys_bk_d2_20c": {
+"s": [
+60
+],
+"p": [
+89,
+90
+],
+"q": [
+"**We bring back SNGFR, so fluid filtration plays a big role in solute filtration. We multiply it by the log mean concentration across the membrane, which is just the solute concentration across the glomerular filtration barrier: for molecules that get filtered, if we increase their concentration in the plasma, we increase how much is filtered.** **Then one minus sigma. Sigma is the reflection coefficient for solutes, something else critical to know. Each solute has its own reflection coefficient, and the value ranges from zero to one.**"
+]
+},
+"phys_bk_d2_21a": {
+"s": [
+60
+],
+"p": [
+90,
+91
+],
+"q": [
+"**Water is zero, because water filters across the glomerular filtration barrier very easily. The lower the reflection coefficient, the more easily it is filtered. If a solute has a reflection coefficient of one, it's not going to get filtered: it gets reflected from the filtration barrier.**"
+]
+},
+"phys_bk_d2_21b": {
+"s": [
+60
+],
+"p": [
+91,
+92
+],
+"q": [
+"Paper cups and leaves get pulled through, but tires or a refrigerator are too big and get hung up in the net."
+]
+},
+"phys_bk_d2_22a": {
+"s": [
+63,
+65
+],
+"p": [
+96,
+99,
+105
+],
+"q": [
+"**The equation for GFR is the exact same as the clearance equation: GFR equals clearance, UV over P. But here's the catch: while clearance can be calculated for any solute, the clearance of only a select few solutes can be used to calculate GFR.**"
+]
+},
+"phys_bk_d2_22b": {
+"s": [
+62
+],
+"p": [
+95,
+96
+],
+"q": [
+"**Clearance of a solute is a measure of the hypothetical volume of plasma that is cleared of that substance per unit of time. It's a volume, so the units are volume over time. We take the excretion rate and divide it by the plasma concentration of substance X: UV over P.**"
+]
+},
+"phys_bk_d2_23a": {
+"s": [
+65,
+79
+],
+"p": [
+105,
+119
+],
+"q": [
+"**Are there any other solutes whose clearance is used to assess GFR? Yes, inulin. We don't use sodium or urea.**"
+]
+},
+"phys_bk_d2_23b": {
+"s": [
+65,
+79
+],
+"p": [
+106,
+118
+],
+"q": [
+"**Substance Y has a reflection coefficient equal to creatinine, so it's filtered to the same degree, but it has a clearance value less than creatinine. Creatinine doesn't get reabsorbed or secreted, so a clearance less than creatinine's tells us substance Y underwent reabsorption.**"
+]
+},
+"phys_bk_d2_23c": {
+"s": [
+65
+],
+"p": [
+106
+],
+"q": [
+"**Why does the criteria include that these molecules can't be reabsorbed or secreted? Because the equation takes the amount of the solute appearing in the urine and uses it to back-calculate how much was initially filtered. If the molecule was reabsorbed or secreted along the way, that alters how much appears in the urine, and the result would be skewed: if it got reabsorbed, it would say there was less filtration than actually occurred; if it got secreted, it would say there was greater filtration than actually occurred.**"
+]
+},
+"phys_bk_d2_23d": {
+"s": [
+65
+],
+"p": [
+106
+],
+"q": [
+"**Since inulin and creatinine are not reabsorbed or secreted, the amount initially filtered stays the same into the urine. The amount, not the concentration: the concentration changes, because water is getting reabsorbed, so those molecules get more concentrated, but the overall amount stays the same.**"
+]
+},
+"phys_bk_d2_24a": {
+"s": [
+66
+],
+"p": [
+107,
+108,
+110
+],
+"q": [
+"**As the plasma concentration goes up, more of that molecule is filtered.**"
+]
+},
+"phys_bk_d2_24b": {
+"s": [
+63,
+66
+],
+"p": [
+104,
+107
+],
+"q": [
+"**Filtered load is the amount of solute filtered across the glomerular capillaries into the tubules per unit of time, so the units are mass per time. Filtered load equals GFR, calculated using the clearance of creatinine or inulin, times the plasma concentration of X.**"
+]
+},
+"phys_bk_d2_25a": {
+"s": [
+66
+],
+"p": [
+109
+],
+"q": [
+"**The catch: filtered load is calculated for small molecules with a small reflection coefficient. Small molecules are freely filtered, so an increase in their plasma concentration increases their filtration. This is not true for large molecules: they're not easily filtered, so we can't calculate the filtered load for large molecules such as large proteins.**"
+]
+},
+"phys_bk_d2_25b": {
+"s": [
+66
+],
+"p": [
+110
+],
+"q": [
+"**For freely filtered substances that are neither reabsorbed nor secreted, inulin and creatinine, the excretion rate is equal to the filtered load: the same amount that was filtered ends up in the urine.** That's why the clearance of inulin and creatinine represents GFR."
+]
+},
+"phys_bk_d2_25c": {
+"s": [
+63,
+64
+],
+"p": [
+100,
+101,
+102
+],
+"q": [
+"**and constantly fine-tune: if electrolytes get out of whack, the kidneys can excrete more or reabsorb more. It lets them make small adjustments minute to minute.**"
+]
+},
+"phys_bk_d2_26a": {
+"s": [
+68
+],
+"p": [
+112
+],
+"q": [
+"**The catch: a GFR between 90 and 120 is normal unless there are other manifestations, which include protein or blood in the urine, a sign that something's wrong with the filtration barrier; structural or histological abnormalities on imaging or biopsy showing considerable kidney damage; or a recent kidney transplant. Then a GFR of, say, 95 is no longer considered normal; that's considered chronic kidney disease.**"
+]
+},
+"phys_bk_d2_26b": {
+"s": [
+68
+],
+"p": [
+111,
+112
+],
+"q": [
+"**The catch: a GFR between 90 and 120 is normal unless there are other manifestations, which include protein or blood in the urine, a sign that something's wrong with the filtration barrier; structural or histological abnormalities on imaging or biopsy showing considerable kidney damage; or a recent kidney transplant. Then a GFR of, say, 95 is no longer considered normal; that's considered chronic kidney disease.**"
+]
+},
+"phys_bk_d2_26c": {
+"s": [
+68
+],
+"p": [
+111
+],
+"q": [
+"Around stage 4 the person needs dialysis"
+]
+},
+"phys_bk_d2_27a": {
+"s": [
+68,
+82
+],
+"p": [
+114,
+120
+],
+"q": [
+"**We shouldn't really have any protein in our urine, just a very small amount, because small proteins might squeeze through the filtration barrier but large proteins cannot. If large proteins are getting through, that's proteinuria. And we definitely should not have any blood in the urine; if we do, that's hematuria.**"
+]
+},
+"phys_bk_d2_27b": {
+"s": [
+68
+],
+"p": [
+113
+],
+"q": [
+"**There are other markers. Serum creatinine: we use creatinine to determine GFR, but we can also look at plasma creatinine levels to see if the kidneys are working. Creatinine is a byproduct of muscle metabolism, and our body is constantly making it, but our kidneys are constantly removing it from the blood, which keeps creatinine levels really low: normal levels are 0.6 to 1.2 mg/dL. Know that, because if there's impairment in kidney function, these levels go up.**"
+]
+},
+"phys_bk_d3_01a": {
+"s": [
+6,
+12
+],
+"p": [
+12,
+34
+],
+"q": [
+"**they lost 2.4 liters of water over the two days, and one liter of water is equal to one kilogram of body weight, so they lost 2.4 kg. They weighed 70 kg: 2.4 divided by 70 is 3.4% of their body weight. For total body water, the 70 kg person contains 42 liters, because 60% of their body weight is water. Take the water they lost, 2.4, divided by their total body water, 42, and that's 5.7% of total body water.**"
+]
+},
+"phys_bk_d3_01b": {
+"s": [
+36
+],
+"p": [
+60
+],
+"q": [
+"**How severe was Rick's volume contraction? He lost 10 pounds: 10 divided by his initial weight, 155, is 6.4% of his body weight, so he goes from mild to moderate volume contraction.**"
+]
+},
+"phys_bk_d3_01c": {
+"s": [
+6,
+12
+],
+"p": [
+12,
+34
+],
+"q": [
+"**1,500 minus 300: the person is losing about 1,200 mL, or 1.2 kilograms of water, per day. Over two days they've lost 2,400 mL, 2.4 kilograms. That comes out to a body weight loss of 3.4%, or 5.7% of their total body water.**"
+]
+},
+"phys_bk_d3_02a": {
+"s": [
+7
+],
+"p": [
+14,
+16
+],
+"q": [
+"so you lose the sodium you retained initially"
+]
+},
+"phys_bk_d3_02b": {
+"s": [
+7
+],
+"p": [
+16,
+17
+],
+"q": [
+"**And as we get into our 50s and 60s our vessels can't release as much of the vasodilator nitric oxide as when we were 20**, which is why we tend to increase blood pressure as we age, particularly on a high sodium diet, and why physicians tell older patients to watch their sodium intake."
+]
+},
+"phys_bk_d3_02c": {
+"s": [
+7
+],
+"p": [
+16,
+17
+],
+"q": [
+"If you take in a lot of sodium, everybody's volume expands and blood pressure goes up."
+]
+},
+"phys_bk_d3_03a": {
+"s": [
+11
+],
+"p": [
+25,
+31
+],
+"q": [
+"**Take their body weight in kilograms and multiply it by the percent in each compartment. For total body water, multiply body weight by 0.6. For intracellular volume, multiply by 0.4. For extracellular volume, 20%, multiply by 0.2. For plasma volume, multiply by 0.05.**"
+]
+},
+"phys_bk_d3_03b": {
+"s": [
+9,
+10,
+11
+],
+"p": [
+20,
+25
+],
+"q": [
+"So two-thirds is inside cells and one-third outside."
+]
+},
+"phys_bk_d3_03c": {
+"s": [
+9,
+10,
+11
+],
+"p": [
+20,
+21
+],
+"q": [
+"**40% of that 60% is inside cells: intracellular water in the intracellular compartment. The other 20% is extracellular, broken into two compartments: interstitial fluid makes up 15%, the fluid that surrounds the organs and fills spaces, not in the blood and not inside cells, and 5% is plasma, our blood. Interstitial fluid along with plasma makes up the extracellular compartment.**"
+]
+},
+"phys_bk_d3_04a": {
+"s": [
+9,
+10
+],
+"p": [
+19,
+34
+],
+"q": [
+"**Older adults have lower total body water, because as you get older you lose muscle mass and gain more fat, and fat doesn't contain much water; muscle does.** Newborn babies have even more: they retain a lot of water, more interstitial water and a different type of fat, so newborns have a higher percent of water."
+]
+},
+"phys_bk_d3_04b": {
+"s": [
+9,
+10
+],
+"p": [
+24
+],
+"q": [
+"**The catch with these subcompartments is that they are not in osmotic equilibrium. Water does not equilibrate rapidly between these subcompartments. It does in the major compartments, but not in the subcompartments.**"
+]
+},
+"phys_bk_d3_04c": {
+"s": [
+11,
+28
+],
+"p": [
+29,
+53
+],
+"q": [
+"**You just reduced how much blood was in the vascular system, so the RBCs are more concentrated, and that's another sign of volume contraction.**"
+]
+},
+"phys_bk_d3_05a": {
+"s": [
+13
+],
+"p": [
+36,
+37
+],
+"q": [
+"**This is important because the effective arterial blood volume is what's detected by our baroreceptors, in the aortic arch and the carotid sinus in our neck. Baroreceptors detect blood pressure, the hydrostatic pressure, and send that information to the central nervous system, to our brainstem, for the appropriate response.**"
+]
+},
+"phys_bk_d3_05b": {
+"s": [
+26
+],
+"p": [
+52
+],
+"q": [
+"**His heart rate and respiratory rate went up: he was tachycardic and tachypneic. The heart pumps faster to compensate for the decreased blood pressure. Cardiac output equals stroke volume times heart rate; his stroke volume is going down because he's volume contracted, so to maintain cardiac output he has to increase his heart rate.**"
+]
+},
+"phys_bk_d3_05c": {
+"s": [
+13,
+26
+],
+"p": [
+38,
+52
+],
+"q": [
+"**So when someone first becomes volume contracted, they experience orthostatic hypotension: lying down their blood pressure is fine, and when they stand up it drops. With more severe volume contraction you get general hypotension, whether lying down or standing up.**"
+]
+},
+"phys_bk_d3_06a": {
+"s": [
+39,
+40
+],
+"p": [
+63,
+65
+],
+"q": [
+"**Rick had hyperosmotic volume contraction: he was dehydrated and lost mainly water through his sweat, so his extracellular osmotic pressure increased. That pulled fluid out from inside the cells into the plasma, so his effective arterial blood volume was maintained to a certain extent because it was replaced by intracellular fluid. He lost a lot of intracellular fluid, but his effective arterial blood volume didn't drop much, so his blood pressure remained fairly normal. That's the importance of understanding body fluid shifts.**"
+]
+},
+"phys_bk_d3_06b": {
+"s": [
+39,
+40,
+42
+],
+"p": [
+65,
+69
+],
+"q": [
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**"
+]
+},
+"phys_bk_d3_06c": {
+"s": [
+41,
+42
+],
+"p": [
+64,
+69
+],
+"q": [
+"**What about fluid shifts for each? With hyperosmotic volume contraction, fluid moves from inside the cells to outside, so there's minimal change in effective arterial blood volume. With isosmotic, there's no fluid movement, so a substantial drop in effective arterial blood volume. And with hyposmotic volume contraction, fluid moves from the extracellular compartment into cells, so the effective arterial blood volume can drop substantially.**"
+]
+},
+"phys_bk_d3_07a": {
+"s": [
+20,
+21,
+31
+],
+"p": [
+48,
+49,
+57
+],
+"q": [
+"Some fluid stays in the extracellular compartment, but a lot goes inside the cells."
+]
+},
+"phys_bk_d3_07b": {
+"s": [
+20,
+21
+],
+"p": [
+47,
+65
+],
+"q": [
+"**Phase two deals with the intracellular compartment. If you increase the osmolarity of the extracellular compartment, you've increased the osmotic pressure across the membranes, and water goes from an area of low to high solute concentration, so water flows from inside cells to the outside. The cells lose volume, so intracellular volume decreases.**"
+]
+},
+"phys_bk_d3_07c": {
+"s": [
+20,
+21
+],
+"p": [
+47
+],
+"q": [
+"until the osmolarity across the membrane is back in equilibrium"
+]
+},
+"phys_bk_d3_08a": {
+"s": [
+20,
+21
+],
+"p": [
+45,
+49
+],
+"q": [
+"**This slide is critically important.** What happens to the intracellular and extracellular compartments when a person takes in a hypertonic, isotonic or hypotonic solution? This includes drinking fluid or getting an IV."
+]
+},
+"phys_bk_d3_08b": {
+"s": [
+20,
+21
+],
+"p": [
+48
+],
+"q": [
+"**Is there a fluid shift? No, because you didn't increase or decrease the osmotic gradient, so there's no driving force to push water out of the cells or into them. All of the fluid stays in the extracellular space, in the plasma and interstitial fluid.**"
+]
+},
+"phys_bk_d3_08c": {
+"s": [
+20,
+21
+],
+"p": [
+47
+],
+"q": [
+"**The membranes are semipermeable, and solutes don't follow; water is the only thing that flows unless there are specific transporters. Since the solutes are left behind as the cells lose volume, the concentration inside the cell goes up**"
+]
+},
+"phys_bk_d3_09a": {
+"s": [
+39,
+40
+],
+"p": [
+64,
+65
+],
+"q": [
+"**Two reasons. The first is the obvious one: Rick's volume loss was not as severe as Mr. Krank's. But the big physiological one is that they had different types of volume contraction, which affected fluid shifts very differently.**"
+]
+},
+"phys_bk_d3_09b": {
+"s": [
+41,
+42
+],
+"p": [
+68,
+69
+],
+"q": [
+"you should drink some water but also get some electrolytes in there"
+]
+},
+"phys_bk_d3_09c": {
+"s": [
+41,
+42
+],
+"p": [
+68
+],
+"q": [
+"**Hyposmotic volume contraction: you lose extracellular fluid and you lose a lot of sodium. I'll be honest: there's nowhere in our body where we lose more sodium than fluid. It doesn't happen. So how would you have hyposmotic volume contraction? It usually occurs if you have one of these losses but then take in a lot of extra water, just drinking free water: too much hypotonic fluid intake.**"
+]
+},
+"phys_bk_d3_10a": {
+"s": [
+29,
+30,
+31
+],
+"p": [
+55,
+57
+],
+"q": [
+"**What intravenous solution would be most appropriate to give Mr. Krank? Give him what he lost: isotonic solution.**"
+]
+},
+"phys_bk_d3_10b": {
+"s": [
+41,
+42
+],
+"p": [
+66,
+67,
+68
+],
+"q": [
+"**Hyperosmotic volume contraction is dehydration: extracellular fluid decreases and extracellular sodium concentration goes up, because you lost water. It's caused mainly by water loss; you might lose a little sodium, but way out of proportion to the volume you're losing: hypotonic fluid loss.**"
+]
+},
+"phys_bk_d3_10c": {
+"s": [
+39,
+40,
+41
+],
+"p": [
+63,
+65,
+66
+],
+"q": [
+"**Volume depletion is when you lose isotonic fluid; hypotonic fluid loss is dehydration. Make sure you identify those two terms separately.**"
+]
+},
+"phys_bk_d3_11a": {
+"s": [
+26,
+28
+],
+"p": [
+51,
+54
+],
+"q": [
+"**The acute weight loss is a sign that his total body water went down, especially with diarrhea, and his low urinary output: we should make 1.5 liters of urine a day, and he was down to 250 mL, even below the obligatory urine volume of 500, so his kidneys are not even adequately disposing of waste.**"
+]
+},
+"phys_bk_d3_11b": {
+"s": [
+6,
+12
+],
+"p": [
+33,
+34
+],
+"q": [
+"Are they in danger of dying? Compared with what is fatal, no"
+]
+},
+"phys_bk_d3_11c": {
+"s": [
+5,
+34
+],
+"p": [
+10,
+58
+],
+"q": [
+"**His blood pressure was fairly normal standing. His urine output was down, 500 mL, around the obligatory urine volume**, so not producing much urine, but enough to get rid of his metabolic waste"
+]
+},
+"phys_bk_d3_12a": {
+"s": [
+59
+],
+"p": [
+86,
+87
+],
+"q": [
+"**But we will use this equation, because it illustrates beautifully what happens to filtration when we alter hydrostatic or oncotic pressure. Critical to your understanding. This one is on the list of equations to know.**"
+]
+},
+"phys_bk_d3_12b": {
+"s": [
+59
+],
+"p": [
+85,
+86
+],
+"q": [
+"**To finish the SNGFR equation we add the filtration coefficient, Kf. That's basically how permeable the glomerular filtration barrier is: how easily molecules can get through. That gives us the SNGFR, the single nephron glomerular filtration rate.**"
+]
+},
+"phys_bk_d3_12c": {
+"s": [
+59,
+82,
+83
+],
+"p": [
+81,
+121
+],
+"q": [
+"**Which change is most likely in Lucy's left kidney? A decrease in GFR due to increased tubular hydrostatic pressure. The obstruction blocks filtrate from moving down to the bladder, so you get pushback all through the nephrons, which increases tubular hydrostatic pressure, and tubular hydrostatic pressure opposes filtration, so GFR falls.**"
+]
+},
+"phys_bk_d3_13a": {
+"s": [
+59
+],
+"p": [
+83
+],
+"q": [
+"if we're retaining sodium and volume and blood pressure rises, we potentially get more filtration, and if we're volume contracted with reduced systemic blood pressure, filtration falls."
+]
+},
+"phys_bk_d3_13b": {
+"s": [
+59
+],
+"p": [
+80,
+82
+],
+"q": [
+"**Another force that opposes filtration is oncotic pressure, also called colloid osmotic pressure. That's just proteins: proteins have charged side chains that want to hang on to water, and the main one in the plasma is albumin. The proteins don't want the water to get filtered, so oncotic pressure opposes filtration.**"
+]
+},
+"phys_bk_d3_13c": {
+"s": [
+82,
+83
+],
+"p": [
+121
+],
+"q": [
+"**Which change is most likely in Lucy's left kidney? A decrease in GFR due to increased tubular hydrostatic pressure. The obstruction blocks filtrate from moving down to the bladder, so you get pushback all through the nephrons, which increases tubular hydrostatic pressure, and tubular hydrostatic pressure opposes filtration, so GFR falls.**"
+]
+},
+"phys_bk_d3_14a": {
+"s": [
+58
+],
+"p": [
+76,
+78
+],
+"q": [
+"**Positively charged molecules have an easier time getting filtered, but that's not to say negatively charged molecules don't get filtered. They do; it's just harder for them to get through, especially as those negatively charged molecules get bigger and bigger.**"
+]
+},
+"phys_bk_d3_14b": {
+"s": [
+60,
+68
+],
+"p": [
+92,
+112,
+114
+],
+"q": [
+"**The catch: a GFR between 90 and 120 is normal unless there are other manifestations, which include protein or blood in the urine, a sign that something's wrong with the filtration barrier; structural or histological abnormalities on imaging or biopsy showing considerable kidney damage; or a recent kidney transplant. Then a GFR of, say, 95 is no longer considered normal; that's considered chronic kidney disease.**"
+]
+},
+"phys_bk_d3_14c": {
+"s": [
+60
+],
+"p": [
+91,
+92
+],
+"q": [
+"**So there should be very little protein in the urine; only the really small ones that can get filtered should end up there. If you have a lot of protein in the urine, it's a sign that something is wrong with the filtration barrier. You should not have RBCs, blood, in the urine; if you do, something is wrong with the filtration barrier and RBCs are leaking out.**"
+]
+},
+"phys_bk_d3_15a": {
+"s": [
+58
+],
+"p": [
+76,
+78
+],
+"q": [
+"**Positively charged molecules have an easier time getting filtered, but that's not to say negatively charged molecules don't get filtered. They do; it's just harder for them to get through, especially as those negatively charged molecules get bigger and bigger.**"
+]
+},
+"phys_bk_d3_15b": {
+"s": [
+58
+],
+"p": [
+76,
+78
+],
+"q": [
+"**and the glomerular basement membrane is negatively charged. So the filtration barrier is very selective in what's being filtered.**"
+]
+},
+"phys_bk_d3_15c": {
+"s": [
+58
+],
+"p": [
+78
+],
+"q": [
+"**The filtration barrier is size and charge selective, because of the different size pores and because it is negatively charged. What gets through is the small stuff, especially positively charged molecules, sodium, potassium, calcium, magnesium. Even glucose and amino acids are small enough to get through, but large proteins should not, and RBCs should not.**"
+]
+},
+"phys_bk_d3_16a": {
+"s": [
+60,
+66
+],
+"p": [
+90,
+107
+],
+"q": [
+"**We bring back SNGFR, so fluid filtration plays a big role in solute filtration. We multiply it by the log mean concentration across the membrane, which is just the solute concentration across the glomerular filtration barrier: for molecules that get filtered, if we increase their concentration in the plasma, we increase how much is filtered.**"
+]
+},
+"phys_bk_d3_16b": {
+"s": [
+60,
+68
+],
+"p": [
+90,
+91,
+114
+],
+"q": [
+"**We shouldn't really have any protein in our urine, just a very small amount, because small proteins might squeeze through the filtration barrier but large proteins cannot. If large proteins are getting through, that's proteinuria. And we definitely should not have any blood in the urine; if we do, that's hematuria.**"
+]
+},
+"phys_bk_d3_16c": {
+"s": [
+59,
+60
+],
+"p": [
+83,
+90
+],
+"q": [
+"**We bring back SNGFR, so fluid filtration plays a big role in solute filtration. We multiply it by the log mean concentration across the membrane, which is just the solute concentration across the glomerular filtration barrier: for molecules that get filtered, if we increase their concentration in the plasma, we increase how much is filtered.** **Then one minus sigma. Sigma is the reflection coefficient for solutes, something else critical to know. Each solute has its own reflection coefficient, and the value ranges from zero to one.**"
+]
+},
+"phys_bk_d3_17a": {
+"s": [
+60
+],
+"p": [
+90
+],
+"q": [
+"**Then one minus sigma. Sigma is the reflection coefficient for solutes, something else critical to know. Each solute has its own reflection coefficient, and the value ranges from zero to one.**"
+]
+},
+"phys_bk_d3_17b": {
+"s": [
+60
+],
+"p": [
+92
+],
+"q": [
+"**So there should be very little protein in the urine; only the really small ones that can get filtered should end up there. If you have a lot of protein in the urine, it's a sign that something is wrong with the filtration barrier. You should not have RBCs, blood, in the urine; if you do, something is wrong with the filtration barrier and RBCs are leaking out.**"
+]
+},
+"phys_bk_d3_17c": {
+"s": [
+60,
+66
+],
+"p": [
+91,
+109
+],
+"q": [
+"**The equation makes sense: for a very large molecule with a reflection coefficient of one, one minus one is zero, so regardless of everything else, solvent drag for that solute is zero: no filtering of that solute.**"
+]
+},
+"phys_bk_d3_18a": {
+"s": [
+63,
+65
+],
+"p": [
+99,
+105
+],
+"q": [
+"**The equation for GFR is the exact same as the clearance equation: GFR equals clearance, UV over P. But here's the catch: while clearance can be calculated for any solute, the clearance of only a select few solutes can be used to calculate GFR.**"
+]
+},
+"phys_bk_d3_18b": {
+"s": [
+65,
+79
+],
+"p": [
+106,
+118
+],
+"q": [
+"**Why does the criteria include that these molecules can't be reabsorbed or secreted? Because the equation takes the amount of the solute appearing in the urine and uses it to back-calculate how much was initially filtered. If the molecule was reabsorbed or secreted along the way, that alters how much appears in the urine, and the result would be skewed: if it got reabsorbed, it would say there was less filtration than actually occurred; if it got secreted, it would say there was greater filtration than actually occurred.**"
+]
+},
+"phys_bk_d3_18c": {
+"s": [
+63,
+64,
+65
+],
+"p": [
+102,
+104,
+106
+],
+"q": [
+"**Then there's secretion. The kidney is unique in having two capillary networks in series. The first is the glomerular capillaries, where filtration occurs. The second comes after the efferent arteriole: it breaks into a capillary network that surrounds the nephron, hanging tightly onto its walls, so stuff can be reabsorbed into the circulation and also secreted from that second capillary network straight into the tubules. Some things, like potassium and especially drugs, get secreted into the tubule without going through filtration.**"
+]
+},
+"phys_bk_d3_19a": {
+"s": [
+65
+],
+"p": [
+106
+],
+"q": [
+"**Why does the criteria include that these molecules can't be reabsorbed or secreted? Because the equation takes the amount of the solute appearing in the urine and uses it to back-calculate how much was initially filtered. If the molecule was reabsorbed or secreted along the way, that alters how much appears in the urine, and the result would be skewed: if it got reabsorbed, it would say there was less filtration than actually occurred; if it got secreted, it would say there was greater filtration than actually occurred.**"
+]
+},
+"phys_bk_d3_19b": {
+"s": [
+65,
+68
+],
+"p": [
+105,
+112
+],
+"q": [
+"**Inulin is another good one, but it's not naturally in our body: it's a plant polysaccharide, so we have to give it to people. So usually we use creatinine.**"
+]
+},
+"phys_bk_d3_19c": {
+"s": [
+65,
+79
+],
+"p": [
+106,
+118
+],
+"q": [
+"**Substance Y has a reflection coefficient equal to creatinine, so it's filtered to the same degree, but it has a clearance value less than creatinine. Creatinine doesn't get reabsorbed or secreted, so a clearance less than creatinine's tells us substance Y underwent reabsorption.**"
+]
+},
+"phys_bk_d3_20a": {
+"s": [
+63,
+66
+],
+"p": [
+104,
+107,
+108
+],
+"q": [
+"**Filtered load is the amount of solute filtered across the glomerular capillaries into the tubules per unit of time, so the units are mass per time. Filtered load equals GFR, calculated using the clearance of creatinine or inulin, times the plasma concentration of X.**"
+]
+},
+"phys_bk_d3_20b": {
+"s": [
+63,
+64
+],
+"p": [
+100,
+103
+],
+"q": [
+"**If we filter 180 liters of plasma and reabsorb 178.5 liters of water, that leaves 1.5 liters to be excreted in the urine. That's where the 1.5 liters of urine per day from my first lecture comes from.**"
+]
+},
+"phys_bk_d3_20c": {
+"s": [
+62,
+63,
+66
+],
+"p": [
+93,
+104,
+108
+],
+"q": [
+"**Excretion rate is the rate at which a solute or substance, X, is excreted into the urine. Since it's a solute, the units are mass per time. It's the urine concentration of that substance multiplied by the urine flow rate**"
+]
+},
+"phys_bk_d3_21a": {
+"s": [
+63,
+64
+],
+"p": [
+101
+],
+"q": [
+"**Why do we filter so much and then put it all back? It seems inefficient. It allows the kidneys to monitor, in real time, what's going on in the body**"
+]
+},
+"phys_bk_d3_21b": {
+"s": [
+63,
+64
+],
+"p": [
+102
+],
+"q": [
+"**Then there's secretion. The kidney is unique in having two capillary networks in series. The first is the glomerular capillaries, where filtration occurs. The second comes after the efferent arteriole: it breaks into a capillary network that surrounds the nephron, hanging tightly onto its walls, so stuff can be reabsorbed into the circulation and also secreted from that second capillary network straight into the tubules. Some things, like potassium and especially drugs, get secreted into the tubule without going through filtration.**"
+]
+},
+"phys_bk_d3_21c": {
+"s": [
+65,
+66
+],
+"p": [
+106,
+110
+],
+"q": [
+"**For freely filtered substances that are neither reabsorbed nor secreted, inulin and creatinine, the excretion rate is equal to the filtered load: the same amount that was filtered ends up in the urine.** That's why the clearance of inulin and creatinine represents GFR."
+]
+},
+"phys_bk_d3_22a": {
+"s": [
+68
+],
+"p": [
+113,
+115
+],
+"q": [
+"**After the age of 40 we lose about 1% of our nephrons every year**, so older individuals are much more susceptible to chronic kidney disease."
+]
+},
+"phys_bk_d3_22b": {
+"s": [
+68,
+82
+],
+"p": [
+111,
+120
+],
+"q": [
+"**Which patient has impaired kidney function? Patient A has a GFR of 45, serum creatinine 4.3, BUN 47 and urine protein 1.5 g/day; patient B has a GFR of 125, serum creatinine 1.2, BUN 10 and urine protein 0.1. Patient A has impaired kidney function.**"
+]
+},
+"phys_bk_d3_22c": {
+"s": [
+68
+],
+"p": [
+113
+],
+"q": [
+"**If it goes up, the kidneys are not functioning like they should, and BUN goes up much higher than serum creatinine.** A serum creatinine of 2 mg/dL doesn't sound like much, but it's a pretty big increase."
+]
+},
+"phys_bk_d3_23a": {
+"s": [
+68
+],
+"p": [
+112
+],
+"q": [
+"**The catch: a GFR between 90 and 120 is normal unless there are other manifestations, which include protein or blood in the urine, a sign that something's wrong with the filtration barrier; structural or histological abnormalities on imaging or biopsy showing considerable kidney damage; or a recent kidney transplant. Then a GFR of, say, 95 is no longer considered normal; that's considered chronic kidney disease.**"
+]
+},
+"phys_bk_d3_23b": {
+"s": [
+68
+],
+"p": [
+111
+],
+"q": [
+"at stage 5 they really need a kidney transplant"
+]
+},
+"phys_bk_d3_23c": {
+"s": [
+63,
+68
+],
+"p": [
+98,
+116
+],
+"q": [
+"**GFR is the volume of plasma filtered across the glomerular capillaries into the tubules per unit of time, so its units are volume over time. GFR is the ultimate measurement of kidney function. If there's impairment, GFR goes down.**"
+]
+},
+"phys_bk_d1_57": {
+"s": [
+73
+],
+"p": [
+116
+],
+"q": [
+"**Which clinical markers are used to evaluate kidney function? We use all of these: GFR, serum creatinine, BUN, proteinuria and hematuria, although GFR is the gold standard.**"
+]
+},
+"phys_bk_d1_58": {
+"s": [
+77
+],
+"p": [
+118
+],
+"q": [
+"**Substance Y has a reflection coefficient equal to creatinine, so it's filtered to the same degree, but it has a clearance value less than creatinine. Creatinine doesn't get reabsorbed or secreted, so a clearance less than creatinine's tells us substance Y underwent reabsorption.**"
+]
+}
+}

@@ -1,0 +1,224 @@
+{
+"lecture": "Nervous Tissue (Lab)",
+"paras": [
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Objectives: discuss the cellular components of nerve tissue. Distinguish structural components present in the Central Nervous System (CNS) and Peripheral Nervous System (PNS)."
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Use these images (1-4) to study the structure of neurons and the architecture of the spinal cord. Image 1 (VH, ventral horn; DH, dorsal horn; GC, gray commissure; BV, blood vessel; VF, ventral fissure; silver stain). Image 2 (N, nucleus; NP, neuropil; NB, Nissl body; NN, nuclei of neuroglial cells; silver stain). Image 3 is an H&E-stained preparation of the spinal cord. Image 4 is an H&E-stained preparation of region D in image 3."
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Point to regions of gray matter and white matter in images 1 and 3.",
+"li": true
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Explain where cell bodies of neurons are present. Explain where axons and supporting cells would be present.",
+"li": true
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Using image 2, both panels, discuss the architecture of motor neurons.",
+"li": true
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "At higher magnification you will see the prominent nucleolus within the large nucleus. Indicate the region of the nucleus and point to the nucleolus.",
+"li": true
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "The granular nature of the cytoplasm, reflecting Nissl bodies, should be evident. Define Nissl bodies also known as Nissl substance. Define neuropil.",
+"li": true
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Point to the nuclei of the neuroglia, and define neuroglia.",
+"li": true
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Note the ependymal cells (a type of glial cell) lining the central canal. Point to these cells. C (in image 3) is pointing to connective tissue septa from the pia-arachnoid (meninges) into the cord.",
+"li": true
+},
+{
+"h": "Spinal cord (images 1 to 4)",
+"t": "Plate labels: Image 1 is a silver-stained transverse section of the spinal cord marking the dorsal horn, ventral horn, gray commissure, ventral fissure, blood vessels and the pia. Image 2 has two panels of ventral horn motor neurons marking the nucleus, Nissl bodies, nuclei of neuroglial cells and neuropil. Image 3 is an H&E section of the cord marking region A (white matter), region B (gray matter), C (connective tissue septa from the pia-arachnoid) and region D (around the central canal). Image 4 enlarges region D, showing the ependymal cells lining the central canal."
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "Image 5 is an H&E tissue section of the cerebellum. Image 6 is an illustration of the different layers of the cerebellum."
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "Define gray and white matter.",
+"li": true
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "How does the orientation of the gray and white matter (relative to the outer surface of the brain) of the cerebellum compare to that of the gray and white matter of the spinal cord?",
+"li": true
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "Where would you expect to find the cell bodies of neurons?",
+"li": true
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "Images 7 and 8 are additional sections of the cerebellum; image 7 (zinc chromate impregnation), image 8 (Cajal's gold sublimate)."
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "The zinc chromate stain reveals the spidery processes of neurons. Point out the thorny-like processes (dendritic spines) of the Purkinje cells. Where are these spines located, on the dendrite or axon? What are the functions of the spines?",
+"li": true
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "The Cajal's gold stain is used to highlight astrocytes. Point out these cells. Where are these glial cells located, in the white matter or gray matter?",
+"li": true
+},
+{
+"h": "Cerebellum (images 5 to 8)",
+"t": "Plate labels: Image 5 marks gray matter on the outside of the folia and white matter in their core. Image 6 is a drawing of the cerebellar layers from the surface inward: pia mater, molecular layer, Purkinje cells, granular layer and white matter. Image 7 marks a Purkinje cell dendrite with dendritic spines, the molecular layer and the granular layer. Image 8 marks astrocytes, the molecular layer, the granular layer and the white matter."
+},
+{
+"h": "Sympathetic ganglion (image 9, Romanes' silver stain)",
+"t": "Many of the neuronal cell bodies in the sympathetic ganglion (section on right of slide) contain lipofuscin granules. These neurons are multipolar."
+},
+{
+"h": "Sympathetic ganglion (image 9, Romanes' silver stain)",
+"t": "Are you convinced that these neurons are multipolar? Explain.",
+"li": true
+},
+{
+"h": "Sympathetic ganglion (image 9, Romanes' silver stain)",
+"t": "Define multipolar.",
+"li": true
+},
+{
+"h": "Sympathetic ganglion (image 9, Romanes' silver stain)",
+"t": "Present are lipofuscin granules. Define.",
+"li": true
+},
+{
+"h": "Sympathetic ganglion (image 9, Romanes' silver stain)",
+"t": "Plate labels: Image 9 marks the processes of a neuronal cell body, lipofuscin, the nucleus and the nucleolus."
+},
+{
+"h": "Dorsal root ganglion (image 10, Romanes' silver stain)",
+"t": "The large cell bodies of the dorsal root ganglion have shrunken away from surrounding structures during preparation. These are pseudo-unipolar sensory cells."
+},
+{
+"h": "Dorsal root ganglion (image 10, Romanes' silver stain)",
+"t": "Are you convinced that these neurons are pseudo-unipolar? Explain.",
+"li": true
+},
+{
+"h": "Dorsal root ganglion (image 10, Romanes' silver stain)",
+"t": "Define pseudo-unipolar.",
+"li": true
+},
+{
+"h": "Dorsal root ganglion (image 10, Romanes' silver stain)",
+"t": "Can you give an example of the function of these neurons?",
+"li": true
+},
+{
+"h": "Dorsal root ganglion (image 10, Romanes' silver stain)",
+"t": "Define the function of satellite cells.",
+"li": true
+},
+{
+"h": "Dorsal root ganglion (image 10, Romanes' silver stain)",
+"t": "Axons within this section are myelinated (not shown in this image). Would the cell responsible for myelination be Schwann cells or oligodendrocytes?",
+"li": true
+},
+{
+"h": "Dorsal root ganglion (image 10, Romanes' silver stain)",
+"t": "Plate labels: Image 10 marks satellite cells and the cell bodies of pseudo-unipolar neurons in dorsal root ganglia."
+},
+{
+"h": "Femoral nerve (image 11 trichrome, image 12 H&E)",
+"t": "Review the architecture of a nerve fascicle. Because of the wavy course of fiber bundles, oblique and even longitudinal sections of nerve fibers can be found, as well as cross sections."
+},
+{
+"h": "Femoral nerve (image 11 trichrome, image 12 H&E)",
+"t": "What is being highlighted using a trichrome stain?",
+"li": true
+},
+{
+"h": "Femoral nerve (image 11 trichrome, image 12 H&E)",
+"t": "Identify endoneurium, perineurium and epineurium.",
+"li": true
+},
+{
+"h": "Femoral nerve (image 11 trichrome, image 12 H&E)",
+"t": "What is being highlighted using H&E?",
+"li": true
+},
+{
+"h": "Femoral nerve (image 11 trichrome, image 12 H&E)",
+"t": "Why can't myelin sheaths be seen in these preparations?",
+"li": true
+},
+{
+"h": "Femoral nerve (image 11 trichrome, image 12 H&E)",
+"t": "Plate labels: Slide 11 (trichrome) marks an axon, endoneurium, perineurium and epineurium. Slide 12 (H&E) marks cross-sectional profiles of nerve, perineurium, epineurium and longitudinal profiles of nerve."
+},
+{
+"h": "Sciatic nerve (images 13 and 14, osmic acid)",
+"t": "In an osmic acid-stained preparation, the myelin surrounding the nerve fiber is preserved and stains black."
+},
+{
+"h": "Sciatic nerve (images 13 and 14, osmic acid)",
+"t": "In image 13, point out regions where the stain did not penetrate into the inner core. Indicate regions that will be viewed at higher magnification in image 14.",
+"li": true
+},
+{
+"h": "Sciatic nerve (images 13 and 14, osmic acid)",
+"t": "Note the extent of the myelin sheaths and compare with the preceding slides (slides 11 and 12).",
+"li": true
+},
+{
+"h": "Sciatic nerve (images 13 and 14, osmic acid)",
+"t": "Find nodes of Ranvier in areas where nerve fibers are seen in longitudinal sections.",
+"li": true
+},
+{
+"h": "Sciatic nerve (images 13 and 14, osmic acid)",
+"t": "Plate labels: Image 13 is a low-power view marking a poorly stained central region and a well-stained outer region. Image 14 is a higher magnification of osmic acid-stained nerve fibers."
+},
+{
+"h": "From the lab manual (same plates)",
+"t": "Spinal cord: the inner H-shaped region is gray matter and is surrounded by white matter. The cell bodies of neurons are restricted to gray matter. At low power they stand out due to their basophilia and their \"odd\" shapes; some are circular to oval, others triangular, and many may have several processes. At higher magnification you will see the prominent nucleolus within the large nucleus. The granular nature of the cytoplasm, reflecting Nissl substance, should be evident. The nuclei of the neuroglia are stained blue. The extent of their cytoplasm cannot be discerned. Note the ependymal cells lining the central canal. Follow connective tissue septa from the pia-arachnoid (meninges) into the cord. Find blood vessels within both gray and white matter."
+},
+{
+"h": "From the lab manual (same plates)",
+"t": "Cerebellum (H&E or Nissl): the large Purkinje neurons are located between the molecular and granular layers. Nuclei in the white matter belong to neuroglia. Darker staining regions are granular layers."
+},
+{
+"h": "From the lab manual (same plates)",
+"t": "Cerebellum (zinc chromate impregnation): the arborization of the nerve cell processes is dramatically revealed. Note the thorn-like array of processes (dendritic spines) of Purkinje cell branchlets. This metal treatment silhouettes only some of the neurons in the section."
+},
+{
+"h": "From the lab manual (same plates)",
+"t": "Cerebellum (Cajal's gold sublimate): this method reveals the delicate spidery processes of astrocytes, which become apparent at higher magnification. Blood vessels and some nerve cell bodies also appear black due to the staining method."
+},
+{
+"h": "From the lab manual (same plates)",
+"t": "Ganglia (Romanes's silver): the large cell bodies of the dorsal root ganglion have shrunken away from surrounding structures during preparation. The single process of the pseudo-unipolar sensory cell can rarely be seen attached to the perikaryon. Many of the neuronal cell bodies in the sympathetic ganglion contain lipofuscin granules. Ganglia (H&E): identify satellite cells in the dorsal root ganglion."
+},
+{
+"h": "From the lab manual (same plates)",
+"t": "Femoral nerve: because of the wavy course of fiber bundles, oblique and even longitudinal sections of nerve fibers can be found, as well as cross sections. Identify endoneurium, perineurium and epineurium. How would you distinguish nuclei of Schwann cells and connective tissue cells?"
+},
+{
+"h": "From the lab manual (same plates)",
+"t": "Sciatic nerve (osmic acid): the myelin surrounding the nerve fiber is preserved and stains black. Find nodes of Ranvier in areas where nerve fibers are seen in longitudinal sections. Avoid areas where the axon is cut at a curvature or cross section. Central cores of these sections are not fully penetrated by osmic acid. To see structural details concentrate on outer, black-staining areas."
+}
+]
+}

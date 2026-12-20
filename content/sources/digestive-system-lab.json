@@ -1,0 +1,142 @@
+{
+"lecture": "Digestive System (Lab)",
+"paras": [
+{
+"h": "Lab manual: objectives (p 58)",
+"t": "Recognize the distinguishing structural features of the three parts of the small intestine and the large intestine.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 58)",
+"t": "Identify, in cross and longitudinal sections, the characteristic tissue and cell types in the: a) mucosa, b) submucosa, c) muscularis externa, d) serosa.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 58)",
+"t": "Define and identify the regions of the mucosa and serosa.",
+"li": true
+},
+{
+"h": "Lab manual: objectives (p 58)",
+"t": "Identify gastric and pyloric glands, as well as the types of cells present in these glands and their functional significance.",
+"li": true
+},
+{
+"h": "Lab manual: esophagus, stomach and intestines (p 59)",
+"t": "In cross sections of the G.I. tract, identify: a) mucosa; b) submucosa; c) muscularis externa; d) serosa/adventitia. Remember that the mucosa contains 1) epithelium; 2) lamina propria; 3) muscularis mucosa."
+},
+{
+"h": "Lab manual: #41 Esophagus and trachea (p 59)",
+"t": "Attempt to identify and define the various layers. The esophagus is not covered by serosa but by a connective tissue covering called adventitia. Identify the type of muscle in the muscularis externa (skeletal, smooth or mixed?) and compare with the muscularis mucosa. Look for examples of the myenteric (Auerbach's) plexus."
+},
+{
+"h": "Lab manual: #42 Esophageal-gastric junction (p 59)",
+"t": "At this transition region, the stratified squamous epithelium of the esophagus abruptly becomes a mucous-secreting columnar epithelium of the cardiac portion of the stomach. Where do you see lymphoid cell aggregates?"
+},
+{
+"h": "Lab manual: #43 Stomach (p 59)",
+"t": "This preparation is from the body of the stomach. The luminal surface is covered by a mucous-secreting epithelium, which invaginates to form pits. The mucosa also contains gastric glands proper (also called fundic glands). Identify parietal cells in a gastric gland. Which cells are stained a deep purple at the bottom of the gland?"
+},
+{
+"h": "Lab manual: #44 Stomach (p 59)",
+"t": "In this specimen, find the point where the gastric glands proper change to pyloric glands. Based on their histological appearance, what do you think is the function of the pyloric glands? Note that the pyloric glands have deeper pits and contain mucous secreting cells. View an arteriole and a venule in the submucosa."
+},
+{
+"h": "Lab manual: #45 Gastro-duodenal junction (p 60)",
+"t": "Find the point where the gastric mucosa changes to the duodenal mucosa. There are several changes at this point: 1) Gastric surface epithelium and pits are substituted by the intestinal villi. 2) The gastric surface epithelium becomes a simple columnar epithelium with striated border and goblet cells. 3) Pyloric glands are substituted by intestinal glands (crypts) and Brunner's (submucosal) glands."
+},
+{
+"h": "Lab manual: #47a Jejunum (p 60)",
+"t": "Note the expansion of the mucosa into plicae and villi. At the bases of, and between, the villi are simple tubular invaginations that extend through the lamina propria as far as the muscularis mucosae. These are the intestinal glands or crypts of Lieberkuhn and are examples of simple tubular glands. At the base of these glands locate Paneth cells. The apical cytoplasm of these cells is characteristically filled with eosinophilic granules."
+},
+{
+"h": "Lab manual: #47a Jejunum (p 60)",
+"t": "The muscularis externa is neatly subdivided into the inner circular and the outer longitudinal layer. Look for the myenteric (Auerbach's) plexus between the muscular layers. What type of ganglia are they? The submucosal (Meissner's) plexus, between the submucosa and circular muscle layer, is not as prominent as the myenteric plexus."
+},
+{
+"h": "Lab manual: #23 Ileum (p 61)",
+"t": "The surface of the ileum is covered with villi, but they are not organized into plicae. The area close to the mesentery attachment contains lymphatic nodules forming Peyer's patches; these may obscure the villi. Locate an area of the mucosa where you can view longitudinally sectioned villi. Below the villi are the intestinal glands, which are surrounded by lamina propria. Mitotic figures should be apparent at the base of these glands."
+},
+{
+"h": "Lab manual: #49 Large intestine, colon (p 61)",
+"t": "This cross section of the distended colon should easily be identified as such since: 1) villi are missing (in contrast to small intestine) 2) crypts of Lieberkuhn are lined almost entirely by goblet cells 3) the outer longitudinal layer of the muscularis externa is concentrated generally into three rope-like structures known as teniae coli."
+},
+{
+"h": "Lab manual: #48 Appendix (p 61)",
+"t": "This is characterized generally by the same structures as those found in the large intestine, but the aggregation of lymphoid tissue may be more massive and the muscularis externa is not organized as teniae coli. Find myenteric and submucosal plexuses."
+},
+{
+"h": "Lab manual: #50 Rectum and anal canal (p 61)",
+"t": "Find the point where the rectal mucosa (similar to that of the large intestine) changes to stratified, non-keratinized squamous epithelium of the anus. Note: in the human this transition is more abrupt that seen here in monkey. Lymphoid nodules typically indicated the location of this transition. This in turn changes to a keratinized epithelium with hairs in the epidermal part of the circum-anal region. Locate in this section skeletal muscle of the external anal sphincter (the internal sphincter is smooth muscle) and a large plexus of the enteric nervous system."
+},
+{
+"h": "Lab manual: study questions, digestive system (p 62)",
+"t": "Describe the following: a) esophageal glands proper, b) esophageal muscularis externa, c) esophagogastric sphincter.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, digestive system (p 62)",
+"t": "Describe the cell morphology and the secretory product of the gastric surface epithelium.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, digestive system (p 62)",
+"t": "Describe the morphology and function of the following cells of the fundic glands: a) parietal cells, b) mucous neck cells, c) chief cells, d) enteroendocrine cells.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, digestive system (p 62)",
+"t": "Describe how the following enhance surface area of the small intestine: a) plicae circularis, b) villi, c) microvilli.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, digestive system (p 62)",
+"t": "Name the function(s) of the following intestinal hormones and enzymes: a) cholecystokinin, b) disaccharidase in the striated border, c) lipase from the pancreas, d) lysozyme from Paneth cells.",
+"li": true
+},
+{
+"h": "Lab manual: study questions, digestive system (p 62)",
+"t": "Describe at least one difference in structure between the small intestine and the following regions of the large intestine: a) rectum, b) appendix, c) colon, d) anal canal.",
+"li": true
+},
+{
+"h": "Lab presentation: esophagus (images 1-2)",
+"t": "Attempt to identify and define the various layers. Identify using the higher magnification of region E (image 2) the type of muscle in the muscularis externa (skeletal, smooth or mixed?).",
+"li": true
+},
+{
+"h": "Lab presentation: junction (image 3)",
+"t": "Throughout the digestive tract there are several sharp junctions that can be visualized at the level of the epithelium. Shown in Image 3 is one of these junctions. Point out the region of the junction. Morphologically, how would you classify the epithelium seen on both sides of the junction? This is a histological section of which junction within the digestive system?",
+"li": true
+},
+{
+"h": "Lab presentation: stomach (image 4)",
+"t": "Discuss the staining characteristics of parietal cells in a gastric gland. Discuss the staining characteristics of chief cells in a gastric gland. Explain what is being released by both parietal and chief cells and the directions of the secretions (apically or basally). Define enteroendocrine cells. Which direction are hormones of these cells being released, apically or basally?",
+"li": true
+},
+{
+"h": "Lab presentation: junction (image 5)",
+"t": "This is another junction within the digestive tract. Two obvious changes can be observed, one at the level of the epithelium and the other at the level of the submucosa. Describe the epithelial change. Describe the change at the level of the submucosa. In which regions would you use the terms pits, crypts, villi, Brunner's glands. Define the function of the Brunner's glands.",
+"li": true
+},
+{
+"h": "Lab presentation: jejunum (image 6)",
+"t": "Describe the function of Paneth cells. Are they located in other regions of the digestive tract? The muscularis externa is neatly subdivided into the inner circular and the outer longitudinal layer. Discuss the myenteric (Auerbach's) plexus between the muscular layers.",
+"li": true
+},
+{
+"h": "Lab presentation: colon (image 7)",
+"t": "This cross section of the distended colon should easily be identified as such since: villi are not present (in contrast to small intestine); crypts of Lieberkuhn are lined almost entirely by goblet cells; the outer longitudinal layer of the muscularis externa is concentrated generally into three rope-like structures known as teniae coli (or tenia coli). Discuss each bullet point using image 7.",
+"li": true
+},
+{
+"h": "Lab presentation: appendix (image 8)",
+"t": "The appendix is characterized generally by the same structures as those found in the large intestine, but the aggregation of lymphoid tissue may be more massive and the muscularis externa is not organized as teniae coli. Redefine each of the layers seen in the histological image of the appendix, indicating the major tissue found: mucosa, submucosa, muscularis externa, serosa.",
+"li": true
+},
+{
+"h": "Lab manual: nomenclature (p 62)",
+"t": "mucosa, submucosa, muscularis externa, serosa, adventitia, myenteric plexus, gastric glands, muscularis mucosa, fundic glands, parietal cells, chief cells, pits, pyloric glands, crypts, Paneth cells, Brunner's glands, submucosal plexus, Peyer's patches, teniae coli"
+}
+]
+}

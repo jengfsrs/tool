@@ -1,0 +1,1180 @@
+{
+"phys_cm1_01": {
+"s": [
+5
+],
+"p": [
+9,
+11
+],
+"q": [
+"**Intrinsic rhythmicity.** The heart is a rhythmically contracting organ, and its rate and contraction are controlled by the autonomic nervous system.",
+"The troponin system exists in cardiac muscle, the same as in skeletal muscle."
+]
+},
+"phys_cm1_02": {
+"s": [
+13,
+16
+],
+"p": [
+66,
+79
+],
+"q": [
+"Lower RAP reduces ventricular filling, so **EDV falls**, preload falls, the force developed during systole falls, cardiac output falls, and blood pressure falls.",
+"If preload falls, what happens to stroke volume and cardiac output? They fall."
+]
+},
+"phys_cm1_03": {
+"s": [
+7,
+8
+],
+"p": [
+27,
+29,
+32,
+35
+],
+"q": [
+"Depolarization of the T-tubule membrane activates a specific calcium channel, the **L-type calcium channel**.",
+"This incoming calcium quickly activates another calcium channel, the **ryanodine receptor**, on the terminal cisternae of the SR, increasing its conductance.",
+"The **activator pool**: calcium from the SR, about **70 to 75%** of the calcium transient.",
+"Normally, especially in cardiac tissue, **troponin C saturation is relatively low**."
+]
+},
+"phys_cm1_04": {
+"s": [
+30,
+31
+],
+"p": [
+118,
+120,
+121,
+122
+],
+"q": [
+"**L-type calcium channel (dihydropyridine receptor)**: phosphorylation increases Ca++ influx from the extracellular space, so the **trigger pool** increases, which activates more of the activator pool.",
+"When phospholamban is phosphorylated, that inhibition is reduced, so SERCA pumps more calcium back into the SR.",
+"per slide 37, TnI phosphorylation speeds Ca++ dissociation from TnC, which contributes to faster relaxation.",
+"Phosphorylation **increases the rate of cross-bridge cycling**, so contraction velocity increases."
+]
+},
+"phys_cm1_05": {
+"s": [
+7
+],
+"p": [
+37,
+38
+],
+"q": [
+"**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A).",
+"**Ca2+ extrusion, about 30%.** Calcium is pumped out by the **Na+-Ca2+ exchanger (NCX)** and by the ATP-dependent **sarcolemmal Ca2+ pump**."
+]
+},
+"phys_cm1_06": {
+"s": [
+7
+],
+"p": [
+20,
+37,
+120
+],
+"q": [
+"Normally it **inhibits** the SERCA pump.",
+"SERCA is normally inhibited by **phospholamban**, but phospholamban can be phosphorylated, which reduces its inhibition of SERCA.",
+"Intracellular calcium falls faster and **relaxation is faster**."
+]
+},
+"phys_cm1_07": {
+"s": [
+16,
+22
+],
+"p": [
+74,
+76,
+93,
+94
+],
+"q": [
+"**The Frank-Starling law of the heart is the heart's ability to increase its force of contraction when the cardiac muscle fibers are stretched by increased ventricular filling, increased preload.**",
+"So the left ventricular output becomes the venous return to the right side.",
+"In fact, **filament overlap contributes about 40%** of the length-tension relationship, and the **length-dependent increase in Ca2+ sensitivity contributes about 60%**.",
+"In cardiac muscle, the steeper ascending limb comes from two mechanisms, overlap and, contributing more, the length-dependent increase in calcium sensitivity."
+]
+},
+"phys_cm1_08": {
+"s": [
+17,
+13,
+24
+],
+"p": [
+64,
+60,
+62,
+99
+],
+"q": [
+"So for the whole heart we mentioned three indices: end-diastolic volume, end-diastolic pressure, and right atrial pressure.",
+"**In the whole heart or ventricle**: **ventricular end-diastolic volume (EDV)**.",
+"That's why right atrial pressure can be used as an index of preload.",
+"These are the ways to evaluate whether contractility has changed."
+]
+},
+"phys_cm1_09": {
+"s": [
+28
+],
+"p": [
+110,
+109
+],
+"q": [
+"slide 32 also states that **Vmax at zero load is not affected by changes in preload** (three preload levels share the same Vmax), while at a given afterload a greater preload gives a greater initial velocity.",
+"If Vmax increases, contractility increased."
+]
+},
+"phys_cm1_10": {
+"s": [
+10,
+9
+],
+"p": [
+51,
+50,
+9
+],
+"q": [
+"So there's **100% recruitment**, and as we said, **no tetanization**.",
+"Modulation of contractile strength in cardiac muscle is based on two mechanisms: it's **regulated by preload** and **regulated by contractility**.",
+"So because of the long action potential and the refractory period, **tetanization can't be initiated in cardiac muscle**.",
+"**Intrinsic rhythmicity.** The heart is a rhythmically contracting organ, and its rate and contraction are controlled by the autonomic nervous system."
+]
+},
+"phys_cm1_11": {
+"s": [
+15
+],
+"p": [
+71,
+72
+],
+"q": [
+"Cardiac output equals stroke volume times heart rate."
+]
+},
+"phys_cm1_12": {
+"s": [
+20
+],
+"p": [
+87,
+88,
+89
+],
+"q": [
+"And in cardiac muscle there's **no plateau**.",
+"Compared with skeletal muscle, how is cardiac muscle's ascending limb different? It's **much steeper**.",
+"the slide puts the maximum at 2.3 to 2.4 µm and says the curve is truncated because cardiac sarcomeres are hard to stretch beyond 2.4 µm.",
+"At that length, the thin and thick filament overlap is optimal, 100%, and the force generated is highest."
+]
+},
+"phys_cm1_13": {
+"s": [
+6,
+7
+],
+"p": [
+16,
+27,
+12
+],
+"q": [
+"They're an **invagination of the cell membrane**, so the inside of a T-tubule contains extracellular fluid.",
+"Calcium concentration inside the T-tubule is the same as in extracellular fluid, much higher than intracellular, in the millimolar range.",
+"Once the action potential starts, it spreads quickly along the cell membrane, through the intercalated discs from one cell to the next, and into the cell through the T-tubules.",
+"**T-tubules and the sarcoplasmic reticulum are two different membrane systems.**"
+]
+},
+"phys_cm1_14": {
+"s": [
+25
+],
+"p": [
+102
+],
+"q": [
+"If you increase the initial sarcomere length, the force developed by the heart muscle or the whole ventricle increases, so the point moves from **A to C**.",
+"So the summary is: **with preload, the point moves within the curve.**"
+]
+},
+"phys_cm1_15": {
+"s": [
+7,
+8
+],
+"p": [
+29,
+32,
+33
+],
+"q": [
+"This incoming calcium quickly activates another calcium channel, the **ryanodine receptor**, on the terminal cisternae of the SR, increasing its conductance.",
+"The **activator pool**: calcium from the SR, about **70 to 75%** of the calcium transient.",
+"This process is called **calcium-induced calcium release (CICR)**, a specific feature of cardiac muscle."
+]
+},
+"phys_cm1_16": {
+"s": [
+31,
+30
+],
+"p": [
+125,
+126,
+127,
+121
+],
+"q": [
+"**Stronger contraction**: L-type channel phosphorylation increases Ca++ entry (bigger trigger pool), which triggers more ryanodine receptor release.",
+"**Faster relaxation**: phospholamban phosphorylation and troponin I phosphorylation both speed relaxation.",
+"**Faster contraction velocity**: cMyBP-C phosphorylation increases cross-bridge cycling.",
+"per slide 37, TnI phosphorylation speeds Ca++ dissociation from TnC, which contributes to faster relaxation."
+]
+},
+"phys_cm1_17": {
+"s": [
+13
+],
+"p": [
+58,
+60,
+66,
+67
+],
+"q": [
+"The precise definition: preload is the **stretch on the cardiac muscle before contraction is activated**.",
+"**In the whole heart or ventricle**: **ventricular end-diastolic volume (EDV)**.",
+"Circulating blood volume falls, so less blood returns to the heart.",
+"the slide lists the factors affecting preload as circulating blood volume, venous return, right atrial pressure, and diastolic duration (heart rate)."
+]
+},
+"phys_cm1_18": {
+"s": [
+32,
+10
+],
+"p": [
+51
+],
+"q": [
+"Modulation of contractile strength in cardiac muscle is based on two mechanisms: it's **regulated by preload** and **regulated by contractility**."
+]
+},
+"phys_cm1_19": {
+"s": [
+22
+],
+"p": [
+93,
+95,
+94
+],
+"q": [
+"The results suggest that **increasing the sarcomere length of cardiac muscle induces a length-dependent increase in Ca2+ sensitivity**.",
+"So there are two mechanisms, and this effect is **in addition to** filament overlap.",
+"In fact, **filament overlap contributes about 40%** of the length-tension relationship, and the **length-dependent increase in Ca2+ sensitivity contributes about 60%**.",
+"The **ascending limb of the length-tension relationship is explained partly by thick and thin filament overlap and partly by a length-dependent increase in Ca2+ sensitivity.**",
+"In cardiac muscle, the steeper ascending limb comes from two mechanisms, overlap and, contributing more, the length-dependent increase in calcium sensitivity."
+]
+},
+"phys_cm1_20": {
+"s": [
+22
+],
+"p": [
+92,
+93
+],
+"q": [
+"But the longer the stretch, the greater the force developed.",
+"The results suggest that **increasing the sarcomere length of cardiac muscle induces a length-dependent increase in Ca2+ sensitivity**."
+]
+},
+"phys_cm1_21": {
+"s": [
+28
+],
+"p": [
+110
+],
+"q": [
+"slide 32 also states that **Vmax at zero load is not affected by changes in preload** (three preload levels share the same Vmax), while at a given afterload a greater preload gives a greater initial velocity."
+]
+},
+"phys_cm1_22": {
+"s": [
+7,
+8
+],
+"p": [
+36,
+37,
+38,
+39
+],
+"q": [
+"Intracellular calcium has to fall to start relaxation.",
+"**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A).",
+"**Ca2+ extrusion, about 30%.** Calcium is pumped out by the **Na+-Ca2+ exchanger (NCX)** and by the ATP-dependent **sarcolemmal Ca2+ pump**.",
+"Once intracellular calcium falls, calcium dissociates from troponin C, and the cardiac muscle relaxes."
+]
+},
+"phys_cm1_23": {
+"s": [
+30
+],
+"p": [
+117
+],
+"q": [
+"When norepinephrine binds the **beta-1 receptor**, it activates **adenylyl cyclase (AC)**, which converts ATP to **cyclic AMP**.",
+"cAMP acts as a second messenger and activates **protein kinase A (PKA)**."
+]
+},
+"phys_cm1_24": {
+"s": [
+20
+],
+"p": [
+88,
+89,
+87,
+86,
+85,
+93
+],
+"q": [
+"Compared with skeletal muscle, how is cardiac muscle's ascending limb different? It's **much steeper**.",
+"the slide puts the maximum at 2.3 to 2.4 µm and says the curve is truncated because cardiac sarcomeres are hard to stretch beyond 2.4 µm.",
+"In vivo, the normal working range is rather narrow in skeletal muscle compared with cardiac muscle, because the ventricle can fill with more blood and stretch much more.",
+"But in vitro, as on this slide, isolated skeletal muscle sarcomeres can be stretched over a much wider range than cardiac muscle.",
+"When sarcomere length is less than 2 µm, the colliding effect decreases the force.",
+"When it's stretched beyond 2.2 µm, there's less overlap, so force is reduced.",
+"Because this mechanism is more prominent in cardiac muscle, the ascending limb of the cardiac length-tension relationship is steeper than in skeletal muscle."
+]
+},
+"phys_cm1_25": {
+"s": [
+5
+],
+"p": [
+8,
+10,
+11
+],
+"q": [
+"Some receptors are very important in cardiac muscle compared with skeletal muscle, such as the **beta receptors** on cardiac myocytes.",
+"But in cardiac muscle, **extracellular Ca2+ is rapidly important for contraction**.",
+"The troponin system exists in cardiac muscle, the same as in skeletal muscle."
+]
+},
+"phys_cm2_01": {
+"s": [
+29
+],
+"p": [
+113,
+115,
+80,
+81,
+104,
+61
+],
+"q": [
+"With **norepinephrine**, developed pressure is much higher, and the slope of the tangent line (max dP/dt) is much steeper than control.",
+"the slide also notes norepinephrine induces faster relaxation, and curve C is a failing heart.",
+"If maximum pressure is increased, then B must be norepinephrine administration or sympathetic activation.",
+"Venous return increases, preload increases, stroke volume and cardiac output increase, so blood pressure can be restored.",
+"If preload decreases for whatever reason, such as hemorrhage, or **dehydration** in very hot weather when you don't drink enough fluid, circulating blood volume decreases, so preload decreases.",
+"Contractility can be reduced by a **beta blocker**, or in **heart failure**.",
+"In the ventricle, more end-diastolic volume creates higher end-diastolic pressure."
+]
+},
+"phys_cm2_02": {
+"s": [
+25,
+36
+],
+"p": [
+105
+],
+"q": [
+"So the increased force comes from **two mechanisms: increased preload and increased contractility**.",
+"Venous return increases, so preload increases (Frank-Starling mechanism).",
+"Sympathetic nerve activity also increases, so contractility increases too."
+]
+},
+"phys_cm2_03": {
+"s": [
+6,
+5
+],
+"p": [
+13,
+16
+],
+"q": [
+"The **intercalated discs** are the electrical and mechanical connections between cells.",
+"They're an **invagination of the cell membrane**, so the inside of a T-tubule contains extracellular fluid."
+]
+},
+"phys_cm2_04": {
+"s": [
+31,
+30
+],
+"p": [
+120,
+121,
+118,
+122
+],
+"q": [
+"When phospholamban is phosphorylated, that inhibition is reduced, so SERCA pumps more calcium back into the SR.",
+"per slide 37, TnI phosphorylation speeds Ca++ dissociation from TnC, which contributes to faster relaxation.",
+"**L-type calcium channel (dihydropyridine receptor)**: phosphorylation increases Ca++ influx from the extracellular space, so the **trigger pool** increases, which activates more of the activator pool.",
+"Phosphorylation **increases the rate of cross-bridge cycling**, so contraction velocity increases."
+]
+},
+"phys_cm2_05": {
+"s": [
+7,
+8
+],
+"p": [
+15,
+16
+],
+"q": [
+"On the T-tubule membrane sits the L-type calcium channel",
+"Blocking it decreases calcium entry into cardiac cells, which can decrease heart rate and contractility."
+]
+},
+"phys_cm2_06": {
+"s": [
+7
+],
+"p": [
+37,
+19
+],
+"q": [
+"**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A).",
+"We've also discussed the main function of the SERCA pump, pumping calcium from the sarcoplasm into the SR."
+]
+},
+"phys_cm2_07": {
+"s": [
+24,
+25,
+29
+],
+"p": [
+100,
+103,
+114,
+98
+],
+"q": [
+"the slide defines contractility as a change in cardiac performance independent of changes in preload or afterload",
+"**With contractility, the point moves between curves.**",
+"Put a catheter into the ventricle and measure dP/dt and maximum pressure.",
+"There are lots of inotropic agents: **norepinephrine** is one, and increased **sympathetic nerve activity** is another."
+]
+},
+"phys_cm2_08": {
+"s": [
+24,
+28,
+29
+],
+"p": [
+99,
+103,
+109,
+114
+],
+"q": [
+"These are the ways to evaluate whether contractility has changed.",
+"**With contractility, the point moves between curves.**",
+"If Vmax increases, contractility increased.",
+"Put a catheter into the ventricle and measure dP/dt and maximum pressure."
+]
+},
+"phys_cm2_09": {
+"s": [
+28
+],
+"p": [
+110,
+109
+],
+"q": [
+"slide 32 also states that **Vmax at zero load is not affected by changes in preload** (three preload levels share the same Vmax), while at a given afterload a greater preload gives a greater initial velocity.",
+"So an increase in Vmax, or in initial velocity at any given load, tells you contractility is increased."
+]
+},
+"phys_cm2_10": {
+"s": [
+16,
+15
+],
+"p": [
+71,
+72,
+76
+],
+"q": [
+"Cardiac output equals stroke volume times heart rate.",
+"So the left ventricular output becomes the venous return to the right side."
+]
+},
+"phys_cm2_11": {
+"s": [
+19
+],
+"p": [
+85,
+70,
+84,
+86,
+87
+],
+"q": [
+"Skeletal muscle has a **plateau** at the optimal fiber length, two points from **2.0 to 2.2 µm**.",
+"When sarcomere length is less than 2 µm, the colliding effect decreases the force.",
+"To answer your earlier question: the **active curve** shown here is the mathematical difference between the total developed force and the passive stretch.",
+"When it's stretched beyond 2.2 µm, there's less overlap, so force is reduced.",
+"But in vitro, as on this slide, isolated skeletal muscle sarcomeres can be stretched over a much wider range than cardiac muscle.",
+"And in cardiac muscle there's **no plateau**."
+]
+},
+"phys_cm2_12": {
+"s": [
+5,
+6,
+7
+],
+"p": [
+37,
+20,
+17,
+38
+],
+"q": [
+"**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A).",
+"Normally it **inhibits** the SERCA pump.",
+"The second structure, as we mentioned, is on the SR, more specifically on the **terminal cisternae**.",
+"**Ca2+ extrusion, about 30%.** Calcium is pumped out by the **Na+-Ca2+ exchanger (NCX)** and by the ATP-dependent **sarcolemmal Ca2+ pump**."
+]
+},
+"phys_cm2_13": {
+"s": [
+28
+],
+"p": [
+110
+],
+"q": [
+"slide 32 also states that **Vmax at zero load is not affected by changes in preload** (three preload levels share the same Vmax), while at a given afterload a greater preload gives a greater initial velocity."
+]
+},
+"phys_cm2_14": {
+"s": [
+29
+],
+"p": [
+112,
+111
+],
+"q": [
+"Draw a tangent line at the initial rise and you get the rate of pressure change, which is **maximal dP/dt**.",
+"dl/dt is a velocity; dP/dt is the same idea for pressure."
+]
+},
+"phys_cm2_15": {
+"s": [
+7,
+8,
+31
+],
+"p": [
+33,
+29,
+32,
+119,
+31
+],
+"q": [
+"This process is called **calcium-induced calcium release (CICR)**, a specific feature of cardiac muscle.",
+"This incoming calcium quickly activates another calcium channel, the **ryanodine receptor**, on the terminal cisternae of the SR, increasing its conductance.",
+"The **activator pool**: calcium from the SR, about **70 to 75%** of the calcium transient.",
+"**Ryanodine receptor**: phosphorylation increases its conductance, so for a given trigger pool, more calcium is released.",
+"The **trigger pool**: calcium from the extracellular fluid, about **30%** of the calcium transient."
+]
+},
+"phys_cm2_16": {
+"s": [
+7
+],
+"p": [
+38,
+37
+],
+"q": [
+"**Ca2+ extrusion, about 30%.** Calcium is pumped out by the **Na+-Ca2+ exchanger (NCX)** and by the ATP-dependent **sarcolemmal Ca2+ pump**.",
+"**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A)."
+]
+},
+"phys_cm2_17": {
+"s": [
+5,
+10
+],
+"p": [
+49,
+51,
+50,
+9
+],
+"q": [
+"In skeletal muscle, as we've discussed, contractile strength is increased by **recruitment**, bringing in more contractile units, or motor units.",
+"So there's **100% recruitment**, and as we said, **no tetanization**.",
+"So because of the long action potential and the refractory period, **tetanization can't be initiated in cardiac muscle**.",
+"**Intrinsic rhythmicity.** The heart is a rhythmically contracting organ, and its rate and contraction are controlled by the autonomic nervous system."
+]
+},
+"phys_cm2_18": {
+"s": [
+28
+],
+"p": [
+109,
+98,
+110,
+106
+],
+"q": [
+"The load-velocity curve **shifts upward when norepinephrine is given**.",
+"Norepinephrine increases contractility, so shortening velocity increases.",
+"There are lots of inotropic agents: **norepinephrine** is one, and increased **sympathetic nerve activity** is another.",
+"slide 32 also states that **Vmax at zero load is not affected by changes in preload** (three preload levels share the same Vmax), while at a given afterload a greater preload gives a greater initial velocity.",
+"If a beta blocker is given, contractility falls, so Vmax falls and initial velocity at any load falls too.",
+"At zero load, shortening velocity is highest. As load increases, shortening velocity decreases."
+]
+},
+"phys_cm2_19": {
+"s": [
+25
+],
+"p": [
+105,
+102,
+103
+],
+"q": [
+"So the increased force comes from **two mechanisms: increased preload and increased contractility**.",
+"A to C is the effect of preload on one curve; B to D is the effect of preload on the other.",
+"**With contractility, the point moves between curves.**"
+]
+},
+"phys_cm2_20": {
+"s": [
+7,
+8
+],
+"p": [
+18,
+35
+],
+"q": [
+"When intracellular calcium rises, calcium binds troponin C, which initiates the thin and thick filament interaction, then cross-bridge cycling and muscle contraction.",
+"Then troponin can move more tropomyosin away to expose more myosin-binding sites on the actin filament, so cross-bridge cycling and **contraction force increase**."
+]
+},
+"phys_cm2_21": {
+"s": [
+29,
+28,
+25
+],
+"p": [
+113,
+109,
+103,
+126
+],
+"q": [
+"With **norepinephrine**, developed pressure is much higher, and the slope of the tangent line (max dP/dt) is much steeper than control.",
+"the slide also notes norepinephrine induces faster relaxation, and curve C is a failing heart.",
+"If Vmax increases, contractility increased.",
+"The B-D curve comes from giving **norepinephrine**."
+]
+},
+"phys_cm2_22": {
+"s": [
+31
+],
+"p": [
+123,
+125,
+126,
+120,
+118,
+119,
+122
+],
+"q": [
+"With beta stimulation, here using **isoproterenol** (a non-selective beta agonist), the **calcium transient is much larger**.",
+"Following that, the maximum force is higher, the slope of the rising contraction is steeper, and the **relaxation phase is much faster**.",
+"**Stronger contraction**: L-type channel phosphorylation increases Ca++ entry (bigger trigger pool), which triggers more ryanodine receptor release.",
+"**Faster relaxation**: phospholamban phosphorylation and troponin I phosphorylation both speed relaxation.",
+"When phospholamban is phosphorylated, that inhibition is reduced, so SERCA pumps more calcium back into the SR.",
+"Intracellular calcium falls faster and **relaxation is faster**.",
+"phosphorylation increases Ca++ influx from the extracellular space, so the **trigger pool** increases, which activates more of the activator pool.",
+"phosphorylation increases its conductance, so for a given trigger pool, more calcium is released.",
+"Phosphorylation **increases the rate of cross-bridge cycling**, so contraction velocity increases."
+]
+},
+"phys_cm2_23": {
+"s": [
+20
+],
+"p": [
+88,
+87
+],
+"q": [
+"Compared with skeletal muscle, how is cardiac muscle's ascending limb different? It's **much steeper**.",
+"The optimal length is only one point, **2.2 µm**."
+]
+},
+"phys_cm2_24": {
+"s": [
+10,
+12
+],
+"p": [
+54
+],
+"q": [
+"Skeletal muscles are attached to bones by their **origins and insertions**, so their length can change only a little in vivo, and preload has little effect on the force they develop.",
+"So in the body, preload plays a limited role in skeletal muscle but is a major regulator in cardiac muscle."
+]
+},
+"phys_cm2_25": {
+"s": [
+13
+],
+"p": [
+67,
+65,
+66
+],
+"q": [
+"the slide lists the factors affecting preload as circulating blood volume, venous return, right atrial pressure, and diastolic duration (heart rate).",
+"Less blood returns to the right atrium, so **right atrial pressure falls**."
+]
+},
+"phys_cm3_01": {
+"s": [
+7,
+8,
+30
+],
+"p": [
+20,
+120,
+37
+],
+"q": [
+"Normally it **inhibits** the SERCA pump.",
+"When phospholamban is phosphorylated, that inhibition is reduced, so SERCA pumps more calcium back into the SR.",
+"SERCA is normally inhibited by **phospholamban**, but phospholamban can be phosphorylated, which reduces its inhibition of SERCA."
+]
+},
+"phys_cm3_02": {
+"s": [
+16,
+13
+],
+"p": [
+80,
+81,
+100,
+110,
+67
+],
+"q": [
+"Venous return increases, preload increases, stroke volume and cardiac output increase, so blood pressure can be restored.",
+"If preload decreases for whatever reason, such as hemorrhage, or **dehydration** in very hot weather when you don't drink enough fluid, circulating blood volume decreases, so preload decreases.",
+"the slide defines contractility as a change in cardiac performance independent of changes in preload or afterload",
+"**Vmax at zero load is not affected by changes in preload**",
+"the slide lists the factors affecting preload as circulating blood volume, venous return, right atrial pressure, and diastolic duration (heart rate)."
+]
+},
+"phys_cm3_03": {
+"s": [
+5
+],
+"p": [
+11,
+9,
+10
+],
+"q": [
+"The troponin system exists in cardiac muscle, the same as in skeletal muscle.",
+"**Intrinsic rhythmicity.** The heart is a rhythmically contracting organ, and its rate and contraction are controlled by the autonomic nervous system.",
+"But in cardiac muscle, **extracellular Ca2+ is rapidly important for contraction**."
+]
+},
+"phys_cm3_04": {
+"s": [
+17,
+13
+],
+"p": [
+64,
+60,
+61,
+62
+],
+"q": [
+"So for the whole heart we mentioned three indices: end-diastolic volume, end-diastolic pressure, and right atrial pressure.",
+"**In the whole heart or ventricle**: **ventricular end-diastolic volume (EDV)**.",
+"In the ventricle, more end-diastolic volume creates higher end-diastolic pressure.",
+"That's why right atrial pressure can be used as an index of preload."
+]
+},
+"phys_cm3_05": {
+"s": [
+7
+],
+"p": [
+32,
+31,
+37,
+38
+],
+"q": [
+"The **activator pool**: calcium from the SR, about **70 to 75%** of the calcium transient.",
+"The **trigger pool**: calcium from the extracellular fluid, about **30%** of the calcium transient.",
+"**Ca2+ extrusion, about 30%.** Calcium is pumped out by the **Na+-Ca2+ exchanger (NCX)** and by the ATP-dependent **sarcolemmal Ca2+ pump**.",
+"**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A)."
+]
+},
+"phys_cm3_06": {
+"s": [
+7,
+8
+],
+"p": [
+16,
+33,
+10
+],
+"q": [
+"Blocking it decreases calcium entry into cardiac cells, which can decrease heart rate and contractility.",
+"The initial extracellular calcium causes the SR calcium release.",
+"Two things there: extracellular calcium is needed for E-C coupling, and the response is very fast."
+]
+},
+"phys_cm3_07": {
+"s": [
+25,
+28,
+29
+],
+"p": [
+109,
+104,
+113
+],
+"q": [
+"If a beta blocker is given, contractility falls, so Vmax falls and initial velocity at any load falls too.",
+"Contractility can be reduced by a **beta blocker**, or in **heart failure**.",
+"So increased contractility means increased developed ventricular pressure and increased dP/dt."
+]
+},
+"phys_cm3_08": {
+"s": [
+20
+],
+"p": [
+87,
+88,
+89
+],
+"q": [
+"Compared with skeletal muscle, its range is much, much narrower.",
+"And in cardiac muscle there's **no plateau**.",
+"Compared with skeletal muscle, how is cardiac muscle's ascending limb different? It's **much steeper**.",
+"Also, the stretch range of cardiac sarcomeres is much smaller than skeletal muscle, only from about **1.8 µm** up to about **2.3 µm**, with 2.2 here."
+]
+},
+"phys_cm3_09": {
+"s": [
+22,
+23
+],
+"p": [
+93,
+95,
+94,
+84
+],
+"q": [
+"In fact, **filament overlap contributes about 40%** of the length-tension relationship, and the **length-dependent increase in Ca2+ sensitivity contributes about 60%**.",
+"The **ascending limb of the length-tension relationship is explained partly by thick and thin filament overlap and partly by a length-dependent increase in Ca2+ sensitivity.**",
+"But its contribution isn't as important as in cardiac muscle, and the underlying mechanism in skeletal muscle is more complicated.",
+"When the muscle is very short, the filaments collide, and the force developed is very much reduced.",
+"In cardiac muscle, the steeper ascending limb comes from two mechanisms, overlap and, contributing more, the length-dependent increase in calcium sensitivity."
+]
+},
+"phys_cm3_10": {
+"s": [
+15
+],
+"p": [
+71,
+72
+],
+"q": [
+"Cardiac output equals stroke volume times heart rate."
+]
+},
+"phys_cm3_11": {
+"s": [
+16
+],
+"p": [
+76
+],
+"q": [
+"Also, we have two ventricles, right and left, and in the steady state their stroke volumes and cardiac outputs have to be equal.",
+"So the left ventricular output becomes the venous return to the right side.",
+"If left ventricular output increases, venous return to the right heart increases, preload increases, and right-sided output also increases."
+]
+},
+"phys_cm3_12": {
+"s": [
+25
+],
+"p": [
+102,
+103,
+104
+],
+"q": [
+"So the summary is: **with preload, the point moves within the curve.**",
+"**With contractility, the point moves between curves.**",
+"From D to C? Decreased contractility."
+]
+},
+"phys_cm3_13": {
+"s": [
+19
+],
+"p": [
+70
+],
+"q": [
+"To answer your earlier question: the **active curve** shown here is the mathematical difference between the total developed force and the passive stretch."
+]
+},
+"phys_cm3_14": {
+"s": [
+7,
+8
+],
+"p": [
+39,
+37,
+38,
+24
+],
+"q": [
+"Once intracellular calcium falls, calcium dissociates from troponin C, and the cardiac muscle relaxes.",
+"**Ca2+ sequestration, about 70%.** This requires activating the **SERCA pump** (SERCA2A).",
+"**Ca2+ extrusion, about 30%.** Calcium is pumped out by the **Na+-Ca2+ exchanger (NCX)** and by the ATP-dependent **sarcolemmal Ca2+ pump**.",
+"**Sarcolemmal Ca2+ ATPase**: calcium is pumped from intracellular to extracellular against its gradient, so it also needs ATP."
+]
+},
+"phys_cm3_15": {
+"s": [
+31,
+30
+],
+"p": [
+122,
+127
+],
+"q": [
+"Phosphorylation **increases the rate of cross-bridge cycling**, so contraction velocity increases.",
+"**Faster contraction velocity**: cMyBP-C phosphorylation increases cross-bridge cycling."
+]
+},
+"phys_cm3_16": {
+"s": [
+6,
+7,
+8
+],
+"p": [
+12,
+17
+],
+"q": [
+"Yes, in the sarcoplasmic reticulum, specifically in the **terminal cisternae**.",
+"**T-tubules and the sarcoplasmic reticulum are two different membrane systems.**"
+]
+},
+"phys_cm3_17": {
+"s": [
+30
+],
+"p": [
+116
+],
+"q": [
+"Cardio comes first, so **cardiac is beta-1**; vascular comes second, so **vascular is beta-2**."
+]
+},
+"phys_cm3_18": {
+"s": [
+20
+],
+"p": [
+89
+],
+"q": [
+"You can't actually stretch a cardiac sarcomere beyond this point, so the curve is **truncated** at about 2.3 µm.",
+"the slide puts the maximum at 2.3 to 2.4 µm and says the curve is truncated because cardiac sarcomeres are hard to stretch beyond 2.4 µm."
+]
+},
+"phys_cm3_19": {
+"s": [
+16,
+24
+],
+"p": [
+82,
+80,
+100
+],
+"q": [
+"Venous return increases, preload increases, stroke volume and cardiac output increase, so blood pressure can be restored.",
+"the slide defines contractility as a change in cardiac performance independent of changes in preload or afterload"
+]
+},
+"phys_cm3_20": {
+"s": [
+29
+],
+"p": [
+113,
+104,
+81,
+61,
+80
+],
+"q": [
+"the slide also notes norepinephrine induces faster relaxation, and curve C is a failing heart.",
+"Contractility can be reduced by a **beta blocker**, or in **heart failure**.",
+"If preload decreases for whatever reason, such as hemorrhage, or **dehydration** in very hot weather when you don't drink enough fluid, circulating blood volume decreases, so preload decreases.",
+"In the ventricle, more end-diastolic volume creates higher end-diastolic pressure.",
+"Venous return increases, preload increases, stroke volume and cardiac output increase, so blood pressure can be restored.",
+"So increased contractility means increased developed ventricular pressure and increased dP/dt."
+]
+},
+"phys_cm3_21": {
+"s": [
+29,
+24
+],
+"p": [
+112,
+114,
+64
+],
+"q": [
+"Draw a tangent line at the initial rise and you get the rate of pressure change, which is **maximal dP/dt**.",
+"This is the **more practical way to measure contractility clinically**.",
+"Put a catheter into the ventricle and measure dP/dt and maximum pressure.",
+"Shifting the length-tension curve or the force-velocity curve is more of a laboratory method.",
+"So for the whole heart we mentioned three indices: end-diastolic volume, end-diastolic pressure, and right atrial pressure."
+]
+},
+"phys_cm3_22": {
+"s": [
+28
+],
+"p": [
+110
+],
+"q": [
+"slide 32 also states that **Vmax at zero load is not affected by changes in preload** (three preload levels share the same Vmax), while at a given afterload a greater preload gives a greater initial velocity."
+]
+},
+"phys_cm3_23": {
+"s": [
+13
+],
+"p": [
+67,
+79
+],
+"q": [
+"the slide lists the factors affecting preload as circulating blood volume, venous return, right atrial pressure, and diastolic duration (heart rate).",
+"If preload falls, what happens to stroke volume and cardiac output? They fall."
+]
+},
+"phys_cm3_24": {
+"s": [
+7,
+21,
+31
+],
+"p": [
+35,
+18,
+121,
+39
+],
+"q": [
+"So normally, troponin C binding is below the saturation level.",
+"When intracellular calcium rises, calcium binds troponin C, which initiates the thin and thick filament interaction, then cross-bridge cycling and muscle contraction.",
+"per slide 37, TnI phosphorylation speeds Ca++ dissociation from TnC, which contributes to faster relaxation.",
+"Once intracellular calcium falls, calcium dissociates from troponin C, and the cardiac muscle relaxes."
+]
+},
+"phys_cm3_25": {
+"s": [
+10
+],
+"p": [
+51,
+52
+],
+"q": [
+"Modulation of contractile strength in cardiac muscle is based on two mechanisms: it's **regulated by preload** and **regulated by contractility**."
+]
+}
+}

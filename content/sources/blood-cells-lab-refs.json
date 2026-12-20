@@ -1,0 +1,1677 @@
+{
+ "hist_bclab_d1_01": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   11,
+   4,
+   7
+  ],
+  "q": [
+   "point out the following blood-formed elements shown in image 2: erythrocytes, platelets, leukocyte",
+   "Erythrocytes lack a nucleus, are eosinophilic"
+  ]
+ },
+ "hist_bclab_d1_02": {
+  "s": [
+   6,
+   1
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "Neutrophils, distinguished by the highly lobulated nucleus, are the most common of leukocytes."
+  ]
+ },
+ "hist_bclab_d1_03": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   11,
+   0
+  ],
+  "q": [
+   "To view the morphology of blood cells, a peripheral blood smear is prepared. Explain the preparation (Image 1)."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     5
+    ],
+    "p": [
+     7
+    ],
+    "q": [
+     "So instead of centrifuging the whole blood, you **drop whole blood on a microscope slide and, with a second slide, smear it over the first slide**, hence the term **blood smear**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_04": {
+  "s": [
+   5
+  ],
+  "p": [
+   11
+  ],
+  "q": [
+   "Explain why the term 'blood-formed elements' is used instead of blood cells."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     1,
+     2
+    ],
+    "p": [
+     1
+    ],
+    "q": [
+     "When we talk about blood formed elements, the reason we use that phrase is that **platelets are a fragment of a larger cell, the megakaryocyte**, which you'll hear about in Dr."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_05": {
+  "s": [
+   5,
+   1
+  ],
+  "p": [
+   11,
+   4
+  ],
+  "q": [
+   "Explain why we say 'use the staining characteristics of erythrocytes as our ruler'.",
+   "out-number leukocytes by 1000 to 1"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     6,
+     7
+    ],
+    "p": [
+     8,
+     10
+    ],
+    "q": [
+     "So you can ask: is a cell smaller or larger?"
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_06": {
+  "s": [
+   1
+  ],
+  "p": [
+   7,
+   2
+  ],
+  "q": [
+   "This requires that you examine a minimum of 100 leukocytes and note the percent of each cell type."
+  ]
+ },
+ "hist_bclab_d1_07": {
+  "s": [
+   1
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "out-number leukocytes by 1000 to 1"
+  ]
+ },
+ "hist_bclab_d1_08": {
+  "s": [
+   8,
+   7,
+   1
+  ],
+  "p": [
+   6,
+   12
+  ],
+  "q": [
+   "Look for small lymphocytes."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     34,
+     35,
+     6
+    ],
+    "p": [
+     56,
+     8
+    ],
+    "q": [
+     "Basophils are also **10 to 12 microns**, with the **same nucleus-to-cytoplasm ratio, typically two lobes**, and **coarse purple-blue, non-uniform granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_09": {
+  "s": [
+   8,
+   7,
+   1
+  ],
+  "p": [
+   6,
+   12
+  ],
+  "q": [
+   "monocytes generally display an oval-shaped nucleus with a slight indentation and several cytoplasmic granules"
+  ]
+ },
+ "hist_bclab_d1_10": {
+  "s": [
+   10,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Neutrophils, distinguished by the highly lobulated nucleus"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     34,
+     35,
+     31
+    ],
+    "p": [
+     56,
+     52
+    ],
+    "q": [
+     "Basophils are also **10 to 12 microns**, with the **same nucleus-to-cytoplasm ratio, typically two lobes**, and **coarse purple-blue, non-uniform granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_11": {
+  "s": [
+   10,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Eosinophils have large specific granules that stain red."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     34,
+     35,
+     36
+    ],
+    "p": [
+     56,
+     58
+    ],
+    "q": [
+     "Basophils are also **10 to 12 microns**, with the **same nucleus-to-cytoplasm ratio, typically two lobes**, and **coarse purple-blue, non-uniform granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_12": {
+  "s": [
+   10,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Basophils occur on an average of only 1 per 100 white cells"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     34,
+     35,
+     36
+    ],
+    "p": [
+     56,
+     58
+    ],
+    "q": [
+     "Basophils are also **10 to 12 microns**, with the **same nucleus-to-cytoplasm ratio, typically two lobes**, and **coarse purple-blue, non-uniform granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_13": {
+  "s": [
+   1
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "Basophils occur on an average of only 1 per 100 white cells and you may have difficulty finding one on your slide."
+  ]
+ },
+ "hist_bclab_d1_14": {
+  "s": [
+   1
+  ],
+  "p": [
+   5
+  ],
+  "q": [
+   "are the most common of leukocytes"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     7
+    ],
+    "p": [
+     12
+    ],
+    "q": [
+     "When you look at the leukocytes on a smear, you will see **neutrophils, because 40 to 75 percent of leukocytes are neutrophils**, and you will see **lymphocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   12,
+   4
+  ],
+  "q": [
+   "Define the term 'agranulocyte'."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     37,
+     7
+    ],
+    "p": [
+     11
+    ],
+    "q": [
+     "**All of them, the agranulocytes and the granulocytes, contain a nonspecific granule called the azurophilic granule.**"
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_16": {
+  "s": [
+   9
+  ],
+  "p": [
+   13,
+   4
+  ],
+  "q": [
+   "Define the term 'granulocyte'."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     37,
+     7,
+     36
+    ],
+    "p": [
+     11,
+     58
+    ],
+    "q": [
+     "But the granulocytes, the **neutrophils, eosinophils and basophils, also contain a specific granule for that particular cell, and that's what makes them unique**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_17": {
+  "s": [
+   20,
+   12
+  ],
+  "p": [
+   7,
+   14
+  ],
+  "q": [
+   "Platelets are small cytoplasmic fragments characterized by the presence of granules."
+  ]
+ },
+ "hist_bclab_d1_18": {
+  "s": [
+   12,
+   11
+  ],
+  "p": [
+   14,
+   3
+  ],
+  "q": [
+   "in the transmission electron micrograph (image 10)"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     18,
+     32
+    ],
+    "p": [
+     37
+    ],
+    "q": [
+     "In this transmission electron micrograph of platelets, you see all the dense granules, no nuclei; it's a small fragment."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_19": {
+  "s": [
+   16,
+   15,
+   2
+  ],
+  "p": [
+   16,
+   8
+  ],
+  "q": [
+   "identify regions of hematopoietic tissue, veins (central sinus) and arteries",
+   "It is characteristically large and thin walled."
+  ]
+ },
+ "hist_bclab_d1_20": {
+  "s": [
+   18,
+   17,
+   3
+  ],
+  "p": [
+   17,
+   9,
+   10
+  ],
+  "q": [
+   "adipocytes, medullary sinuses (sinusoids) and megakaryocytes",
+   "you should note the presence of megakaryocytes within these extravascular spaces of bone marrow"
+  ]
+ },
+ "hist_bclab_d1_21": {
+  "s": [
+   2
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "The central vein travels with the branches of the nutrient artery in the central longitudinal axis. It is characteristically large and thin walled."
+  ]
+ },
+ "hist_bclab_d1_22": {
+  "s": [
+   3
+  ],
+  "p": [
+   9
+  ],
+  "q": [
+   "Endothelial cells and a partial basement membrane comprise the sinus wall."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     36,
+     34
+    ],
+    "p": [
+     71
+    ],
+    "q": [
+     "[Editor's note: the lecturer called the endothelium \"continuous\" because its cells are joined; the gaps are in the basement membrane."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_23": {
+  "s": [
+   3
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "This network of reticular cells forms the stroma of the marrow"
+  ]
+ },
+ "hist_bclab_d1_24": {
+  "s": [
+   3
+  ],
+  "p": [
+   10
+  ],
+  "q": [
+   "you should note the presence of megakaryocytes within these extravascular spaces of bone marrow"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     34,
+     36,
+     29
+    ],
+    "p": [
+     69,
+     64
+    ],
+    "q": [
+     "We need lots of nutrients, so **lots of blood comes in to bring food and oxygen through the nutrient artery.**"
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_25": {
+  "s": [
+   2
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "Between the sinuses lies the marrow parenchyma; this may be hematopoietic or fatty."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     34,
+     36
+    ],
+    "p": [
+     69
+    ],
+    "q": [
+     "**Between the sinuses and the bone is the marrow: the hematopoietic space, bounded on one side by the vasculature and on the other by the bone.**"
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_26": {
+  "s": [
+   12
+  ],
+  "p": [
+   3,
+   14
+  ],
+  "q": [
+   "platelets to erythrocytes"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     18,
+     32
+    ],
+    "p": [
+     37
+    ],
+    "q": [
+     "In a simple cartoon: no nucleus, a cytoskeleton, mitochondria, and **dense granules that release ADP**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_27": {
+  "s": [
+   10
+  ],
+  "p": [
+   3,
+   13
+  ],
+  "q": [
+   "Compare the electron microscopic appearance of nongranular leukocytes to granular leukocytes"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     32,
+     31
+    ],
+    "p": [
+     54
+    ],
+    "q": [
+     "In this cartoon of the eosinophil, the granules have a **crystalline core**, which is unique: **specific crystalloid granules**, and the protein to think about is **major basic protein**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d1_28": {
+  "s": [
+   1
+  ],
+  "p": [
+   1
+  ],
+  "q": [
+   "Describe the morphology, features, functions, and lifespan of blood formed elements."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     9,
+     10,
+     15
+    ],
+    "p": [
+     15,
+     28
+    ],
+    "q": [
+     "The red blood cell's **lifespan is 120 days**, which means that at about 120 days the cell is cleared from circulation."
+    ]
+   },
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     3
+    ],
+    "p": [
+     5,
+     4
+    ],
+    "q": [
+     "Because red cells last 120 days from the time they're born, every day you lose 1/120th of them."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_01a": {
+  "s": [
+   1,
+   7
+  ],
+  "p": [
+   6,
+   12
+  ],
+  "q": [
+   "Monocytes and large lymphocytes are not easily distinguished from each other."
+  ]
+ },
+ "hist_bclab_d2_01b": {
+  "s": [
+   20,
+   7
+  ],
+  "p": [
+   12,
+   6
+  ],
+  "q": [
+   "chromatin pattern, nuclear shape, cytoplasm : nucleus ratio"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     40,
+     39,
+     38
+    ],
+    "p": [
+     64,
+     66
+    ],
+    "q": [
+     "In the **large lymphocyte you can see little speckles in the cytoplasm: those are azurophilic granules, and it's still considered an agranulocyte.**"
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_02": {
+  "s": [
+   19,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Eosinophils have large specific granules that stain red."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     32,
+     31,
+     36
+    ],
+    "p": [
+     53,
+     45
+    ],
+    "q": [
+     "Since these granules pick up eosin so well, **the major protein in these granules is probably basic**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_03a": {
+  "s": [
+   19,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Identify the granulocyte in each image."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     36,
+     28,
+     34
+    ],
+    "p": [
+     58,
+     56
+    ],
+    "q": [
+     "The neutrophil cytoplasm is slightly pinkish, really neutral staining; the **eosinophils have bright orange-red granules**; the **basophils have large blue-purple granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_03b": {
+  "s": [
+   19,
+   9
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "Describe key morphological features that indicates which granulocyte is being viewed"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     36,
+     34,
+     28
+    ],
+    "p": [
+     45,
+     47
+    ],
+    "q": [
+     "That's where the names come from, so **you can almost predict the type of compound in the granules from the way they interact with these dyes**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_04": {
+  "s": [
+   9,
+   7
+  ],
+  "p": [
+   12,
+   13
+  ],
+  "q": [
+   "Give a major function of each cell."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     35,
+     34,
+     30
+    ],
+    "p": [
+     57,
+     51
+    ],
+    "q": [
+     "The basophil **participates in allergic responses, and it's just like a mast cell**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_05a": {
+  "s": [
+   1
+  ],
+  "p": [
+   7,
+   5,
+   2
+  ],
+  "q": [
+   "Attempt to perform a differential blood cell count.",
+   "you may have difficulty finding one on your slide"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     7
+    ],
+    "p": [
+     12
+    ],
+    "q": [
+     "When you look at the leukocytes on a smear, you will see **neutrophils, because 40 to 75 percent of leukocytes are neutrophils**, and you will see **lymphocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_05b": {
+  "s": [
+   1
+  ],
+  "p": [
+   4
+  ],
+  "q": [
+   "Examine the preparation at low magnification and select an area in the center of the smear for further study with higher magnification."
+  ]
+ },
+ "hist_bclab_d2_06": {
+  "s": [
+   12,
+   1
+  ],
+  "p": [
+   7,
+   14,
+   4
+  ],
+  "q": [
+   "Platelets are small cytoplasmic fragments characterized by the presence of granules."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     5,
+     36,
+     34
+    ],
+    "p": [
+     7,
+     45
+    ],
+    "q": [
+     "They typically use **Giemsa stain or Wright stain**, which has **eosin** and an equivalent to hematoxylin known as **methylene blue**, plus some other components."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_07": {
+  "s": [
+   20,
+   5
+  ],
+  "p": [
+   11,
+   4
+  ],
+  "q": [
+   "Erythrocytes lack a nucleus, are eosinophilic"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     10,
+     11
+    ],
+    "p": [
+     19
+    ],
+    "q": [
+     "That's because the erythrocyte is kind of like a jelly donut: it's a **biconcave disc, and in the center there's very little hemoglobin**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_08a": {
+  "s": [
+   16,
+   15,
+   2
+  ],
+  "p": [
+   16,
+   8
+  ],
+  "q": [
+   "Discuss the architecture of the bone marrow cavity, focusing on the vasculature.",
+   "Terminal sinuses connect with the central vein."
+  ]
+ },
+ "hist_bclab_d2_08b": {
+  "s": [
+   2,
+   16
+  ],
+  "p": [
+   8
+  ],
+  "q": [
+   "Between the sinuses lies the marrow parenchyma"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     34,
+     36
+    ],
+    "p": [
+     69
+    ],
+    "q": [
+     "Where the arteries turn to veins are **special capillaries called sinuses**, where the cells cross into the blood."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_09": {
+  "s": [
+   16,
+   2
+  ],
+  "p": [
+   8,
+   16
+  ],
+  "q": [
+   "It is characteristically large and thin walled."
+  ]
+ },
+ "hist_bclab_d2_10a": {
+  "s": [
+   18,
+   3
+  ],
+  "p": [
+   17,
+   10
+  ],
+  "q": [
+   "megakaryocytes"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Blood chapter)"
+  ]
+ },
+ "hist_bclab_d2_10b": {
+  "s": [
+   18,
+   3
+  ],
+  "p": [
+   10,
+   17
+  ],
+  "q": [
+   "megakaryocytes within these extravascular spaces"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     29,
+     31
+    ],
+    "p": [
+     64
+    ],
+    "q": [
+     "**The megakaryocyte sits next to the sinus, where the blood from the marrow is being dumped, and pinches off platelets from its processes.**"
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_11": {
+  "s": [
+   2,
+   3
+  ],
+  "p": [
+   8,
+   10
+  ],
+  "q": [
+   "Do not attempt to study blood cell types in this preparation.",
+   "blood cells within the stroma cannot be classified according to maturation stages"
+  ]
+ },
+ "hist_bclab_d2_12": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Link specific glycoproteins to responses."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     20,
+     19,
+     21
+    ],
+    "p": [
+     38,
+     40
+    ],
+    "q": [
+     "So we call GPIb the **adhesion receptor**, also known as the **von Willebrand factor receptor**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_13a": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Explain what pathology is linked to defects in these glycoproteins."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     20,
+     21
+    ],
+    "p": [
+     40
+    ],
+    "q": [
+     "There are defects in GPIb: **Bernard-Soulier syndrome**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_13b": {
+  "s": [
+   14,
+   13
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Explain what pathology is linked to defects in these glycoproteins."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     21,
+     3
+    ],
+    "p": [
+     41
+    ],
+    "q": [
+     "If you have a patient with Bernard-Soulier or Glanzmann thrombasthenia, you will need to **consult the primary physician or the hematologist** to know how to proceed."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_14": {
+  "s": [
+   13
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Explain why aspirin may need to be stopped 7-10 days prior to some surgical procedures."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     17,
+     18
+    ],
+    "p": [
+     34
+    ],
+    "q": [
+     "Because **aspirin is an irreversible inhibitor of platelet function**, so once a platelet sees it, **it's weakened for the rest of its life, seven to ten days**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_15": {
+  "s": [
+   7
+  ],
+  "p": [
+   3,
+   12
+  ],
+  "q": [
+   "Compare the electron microscopic appearance of nongranular leukocytes to granular leukocytes"
+  ],
+  "c": [
+   "Ross MH, Pawlina W. Histology: A Text and Atlas, 7th ed. (Blood chapter)"
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     33,
+     29,
+     32
+    ],
+    "p": [
+     55,
+     54
+    ],
+    "q": [
+     "Unlike the neutrophil: in this transmission electron micrograph, **if you see the crystalline core in the granules, you'd say that's an eosinophil; no one else has these crystalline cores**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d2_16": {
+  "s": [
+   13,
+   14
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Explain the individual steps involved in platelet responses."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     24,
+     22
+    ],
+    "p": [
+     43
+    ],
+    "q": [
+     "The two antithrombotic drugs: **aspirin, which decreases thromboxane synthesis, and clopidogrel (Plavix), which decreases the effectiveness of ADP**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_01a": {
+  "s": [
+   19,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Give a major function of each cell."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     27,
+     28
+    ],
+    "p": [
+     46
+    ],
+    "q": [
+     "The concern: **low neutrophil counts, neutropenia, markedly increase the risk of gingival and periodontal infections, oral ulcers and poor wound healing**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_01b": {
+  "s": [
+   10,
+   9
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "Give a major function of each cell."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     33,
+     29,
+     28
+    ],
+    "p": [
+     55,
+     50
+    ],
+    "q": [
+     "And just like neutrophils, **eosinophils don't work in the blood: they marginate, undergo diapedesis and chemotax to the parasite**, but instead of phagocytosis they degranulate onto the parasite."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_02a": {
+  "s": [
+   19,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Eosinophils have large specific granules that stain red."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     7,
+     27,
+     28
+    ],
+    "p": [
+     12,
+     46
+    ],
+    "q": [
+     "When you look at the leukocytes on a smear, you will see **neutrophils, because 40 to 75 percent of leukocytes are neutrophils**, and you will see **lymphocytes**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_02b": {
+  "s": [
+   10,
+   9
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "Give a major function of each cell."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     33,
+     29
+    ],
+    "p": [
+     55
+    ],
+    "q": [
+     "Here the eosinophil is recognizing a specific type of parasite, and **instead of phagocytosing it, it forms little synapse-like contacts and degranulates right on the membrane of the parasite, poking holes in it and killing it**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_03a": {
+  "s": [
+   19,
+   9
+  ],
+  "p": [
+   13
+  ],
+  "q": [
+   "Give a major function of each cell."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     35,
+     34
+    ],
+    "p": [
+     57
+    ],
+    "q": [
+     "The basophil **participates in allergic responses, and it's just like a mast cell**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_03b": {
+  "s": [
+   10,
+   9
+  ],
+  "p": [
+   13,
+   5
+  ],
+  "q": [
+   "Identify the granulocyte in each image."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     34,
+     35
+    ],
+    "p": [
+     56
+    ],
+    "q": [
+     "Basophils are also **10 to 12 microns**, with the **same nucleus-to-cytoplasm ratio, typically two lobes**, and **coarse purple-blue, non-uniform granules**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_04a": {
+  "s": [
+   20,
+   11
+  ],
+  "p": [
+   14,
+   7
+  ],
+  "q": [
+   "Give a major function of the platelet."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     16,
+     27
+    ],
+    "p": [
+     31
+    ],
+    "q": [
+     "**Below 20,000 per microliter you can get spontaneous bleeds**; below that level they may give a **transfusion** to bring the platelets up."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_04b": {
+  "s": [
+   12,
+   13
+  ],
+  "p": [
+   14,
+   15
+  ],
+  "q": [
+   "Explain why aspirin may need to be stopped 7-10 days prior to some surgical procedures."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     24,
+     22,
+     17
+    ],
+    "p": [
+     43,
+     34
+    ],
+    "q": [
+     "The two antithrombotic drugs: **aspirin, which decreases thromboxane synthesis, and clopidogrel (Plavix), which decreases the effectiveness of ADP**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_05a": {
+  "s": [
+   20,
+   7
+  ],
+  "p": [
+   12
+  ],
+  "q": [
+   "Identify the agranulocyte in each image."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     40,
+     39
+    ],
+    "p": [
+     65
+    ],
+    "q": [
+     "Can you tell me whether each of these is a T cell or a B cell just by looking?"
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_05b": {
+  "s": [
+   20,
+   1
+  ],
+  "p": [
+   6,
+   12
+  ],
+  "q": [
+   "These features, when observed together, are diagnostic."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     38,
+     41,
+     40
+    ],
+    "p": [
+     60,
+     64
+    ],
+    "q": [
+     "In a monocyte the **nucleus-to-cytoplasm ratio is essentially one to one**, and the **nucleus is typically indented**; you'll hear people say kidney-shaped."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_06a": {
+  "s": [
+   18,
+   3,
+   4
+  ],
+  "p": [
+   17,
+   10
+  ],
+  "q": [
+   "megakaryocytes"
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     3,
+     29,
+     31
+    ],
+    "p": [
+     4,
+     64
+    ],
+    "q": [
+     "It's not a half-life like radioactive decay; they actually **live for 120 days and then they die**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_06b": {
+  "s": [
+   16,
+   2,
+   3
+  ],
+  "p": [
+   8,
+   9,
+   16
+  ],
+  "q": [
+   "Terminal sinuses connect with the central vein."
+  ],
+  "x": [
+   {
+    "k": "blood-cell-formation",
+    "n": "Blood Cell Formation",
+    "s": [
+     34,
+     36
+    ],
+    "p": [
+     69
+    ],
+    "q": [
+     "Where the arteries turn to veins are **special capillaries called sinuses**, where the cells cross into the blood."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_07a": {
+  "s": [
+   6,
+   5
+  ],
+  "p": [
+   11,
+   4
+  ],
+  "q": [
+   "Explain why we say 'use the staining characteristics of erythrocytes as our ruler'."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     10,
+     11
+    ],
+    "p": [
+     19
+    ],
+    "q": [
+     "That's because the erythrocyte is kind of like a jelly donut: it's a **biconcave disc, and in the center there's very little hemoglobin**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_07b": {
+  "s": [
+   6
+  ],
+  "p": [
+   1
+  ],
+  "q": [
+   "Describe the morphology, features, functions, and lifespan of blood formed elements."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     12,
+     8
+    ],
+    "p": [
+     23
+    ],
+    "q": [
+     "When the red cells come out, they have to get back into circulation, and they **squeeze through slits between the cells of the splenic sinusoids**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_08a": {
+  "s": [
+   6,
+   14
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Explain what pathology is linked to defects in these glycoproteins."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     21,
+     3,
+     20
+    ],
+    "p": [
+     41,
+     40
+    ],
+    "q": [
+     "The disease associated with a defect in GPIIb-IIIa is **Glanzmann thrombasthenia**."
+    ]
+   }
+  ]
+ },
+ "hist_bclab_d3_08b": {
+  "s": [
+   6,
+   14
+  ],
+  "p": [
+   15
+  ],
+  "q": [
+   "Explain what pathology is linked to defects in these glycoproteins."
+  ],
+  "x": [
+   {
+    "k": "blood-cells",
+    "n": "Blood Cells",
+    "s": [
+     20,
+     21
+    ],
+    "p": [
+     40
+    ],
+    "q": [
+     "The endothelial lining has been ripped off, collagen is exposed, von Willebrand factor binds it, and platelets adhere to the von Willebrand factor through GPIb."
+    ]
+   }
+  ]
+ }
+}
