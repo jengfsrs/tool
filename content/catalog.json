@@ -828,6 +828,8 @@
      "id": "physiology-exam-5",
      "name": "Exam 5",
      "title": "Physiology Exam 5",
+     "review": true,
+     "examDate": "2027-01-15",
      "topics": [
       {
        "name": "Intro to the CNS and Its Anatomy",
