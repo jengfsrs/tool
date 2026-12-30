@@ -44,4 +44,9 @@ The Claude project's files hold only the raw lecture material (slide decks, reco
 - `.github/workflows/pages.yml` tests, question checks, build and deploy; `keepalive.yml` pings Supabase twice a day
   so the free project is not paused
 
+One thread publishes. Only the release thread of the Claude project pushes to this repo; every other thread packs
+its finished, checked work with `python3 tools/handoff.py pack ...` and the release thread applies it, re-runs every
+check and publishes in batches: straight to `main` for questions and small fixes, as a pull request for changes to
+login, sync or saved progress.
+
 Only `main` deploys to GitHub Pages. A new deploy shows an *Update ready* button instead of reloading mid-exam.
