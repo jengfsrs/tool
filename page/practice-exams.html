@@ -4374,7 +4374,7 @@ html[data-theme="dark"] .options-menu { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4
     }
     return guideBlobs[id];
   }
-  function sniffType(b) { return b[0] === 0x89 && b[1] === 0x50 ? 'image/png' : 'image/jpeg'; }
+  function sniffType(b) { return b[0] === 0x89 && b[1] === 0x50 ? 'image/png' : b[0] === 0x52 && b[1] === 0x49 && b[8] === 0x57 && b[9] === 0x45 ? 'image/webp' : 'image/jpeg'; }
   function docHTML() {
     var d = view.doc, body, foot = '';
     if (d.kind === 'guide') {

@@ -8,13 +8,17 @@ The repo is the home of the text: content/catalog.json, content/questions/*.csv 
 written and edited here, and this script never touches them. It only brings in what is too big to author in git:
 
   slides    the slides the topic's refs cite (content/sources/<key>-refs.json, "s" and "x"), from
-            <src>/exam/slides/<key>/NN.jpg, re-saved at 1280 px JPEG q72
+            <src>/exam/slides/<key>/NN.jpg, re-saved at 1280 px WebP q70
   figures   the figures the topic's CSVs name in their image column, from <src>/exam/figures/, re-saved at
-            1600 px JPEG q82 unless the original is smaller
-  guide     the topic's catalog "guide" (guides/<key>.pdf), from --guide or <src>/exam/guides/<key>.pdf, plus
-            its page pack guides/<key>.json for the page's viewer
+            1600 px WebP q78 unless the original is smaller
+  guide     the topic's catalog "guide" (guides/<key>.pdf), from --guide or <src>/exam/guides/<key>.pdf, with its
+            pictures brought down to 200 ppi, plus its page pack guides/<key>.json (WebP pages) for the viewer
+
+File names stay as the page and the CSVs know them (NN.jpg, name.png) while the bytes are WebP: browsers read an
+image by its content, not its name, and keeping the names means no question, ref or saved progress changes.
   transcript PDF   the topic's "transcriptPdf", from --transcript-pdf or <src>/exam/transcripts/<key>.pdf
 
+Needs Pillow, pdftoppm (poppler) and, for guides, pymupdf (pip install pymupdf).
 One topic takes seconds. Files that already hold the same bytes are left alone, so git only sees real changes.
 A file already in content/ whose source is missing is kept (the repo copy is then the only copy).
 --all does every topic (minutes, it reads everything over the network drive); --prune with --all also removes
@@ -32,6 +36,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = REPO + '/content'
 ALL = '--all' in args
 FORCE = '--force' in args
+REPACK = '--repack' in args  # rebuild every guide's page pack (after changing how pages are saved)
 keys = [a for i, a in enumerate(args) if not a.startswith('--') and (i == 0 or args[i - 1] not in ('--src', '--guide', '--transcript-pdf'))]
 if not ALL and len(keys) != 1: sys.exit(__doc__)
 problems, used, changed = [], set(), []
@@ -54,7 +59,7 @@ def shrunk(path, size, quality, keep_smaller):
     else:
         im = im.convert('RGB')
     im.thumbnail((size, size), Image.LANCZOS)
-    o = io.BytesIO(); im.save(o, 'JPEG', quality=quality, optimize=True, progressive=True)
+    o = io.BytesIO(); im.save(o, 'WEBP', quality=quality, method=6)
     data = o.getvalue()
     return raw if keep_smaller and len(raw) <= len(data) else data
 
@@ -70,14 +75,26 @@ def media(rel, src, make):
 def slides(key, nums):
     for n in sorted(nums):
         name = '%02d.jpg' % n
-        media('slides/%s/%s' % (key, name), '%s/slides/%s/%s' % (EXAM, key, name), lambda s: shrunk(s, 1280, 72, False))
+        media('slides/%s/%s' % (key, name), '%s/slides/%s/%s' % (EXAM, key, name), lambda s: shrunk(s, 1280, 70, False))
 
 def guide_pack(pdf):
     with tempfile.TemporaryDirectory() as td:
         subprocess.run(['pdftoppm', '-r', '150', '-jpeg', '-jpegopt', 'quality=85', pdf, td + '/p'], check=True, stderr=subprocess.DEVNULL)
         pages = sorted(os.listdir(td), key=lambda n: int(re.findall(r'\d+', n)[-1]))
-        pk = {'%02d' % (i + 1): base64.b64encode(shrunk(td + '/' + n, 1700, 80, True)).decode() for i, n in enumerate(pages)}
+        pk = {'%02d' % (i + 1): base64.b64encode(shrunk(td + '/' + n, 1700, 78, True)).decode() for i, n in enumerate(pages)}
     return json.dumps(pk, separators=(',', ':')).encode()
+
+def guide_pdf(src):
+    """The guide PDF with its pictures brought down to 200 ppi (the originals embed them at about 350 ppi, five to
+    ten times the bytes). A PDF this script already shrank is marked in its keywords and returned as it is."""
+    import pymupdf
+    raw = open(src, 'rb').read()
+    d = pymupdf.open(stream=raw, filetype='pdf')
+    if 'pe-shrunk' in (d.metadata.get('keywords') or ''): return raw
+    d.rewrite_images(dpi_threshold=230, dpi_target=200, quality=80)
+    md = dict(d.metadata); md['keywords'] = ((md.get('keywords') or '') + ' pe-shrunk').strip(); d.set_metadata(md)
+    data = d.tobytes(garbage=4, deflate=True)
+    return data if len(data) < len(raw) else raw
 
 def topic(t):
     key = t.get('source')
@@ -87,7 +104,7 @@ def topic(t):
         for row in csv.DictReader(io.open(f, encoding='utf-8')):
             img = (row.get('image') or '').strip()
             if img and not img.startswith(('data:', 'https:')):
-                media('figures/' + img, EXAM + '/figures/' + img, lambda s: shrunk(s, 1600, 82, True))
+                media('figures/' + img, EXAM + '/figures/' + img, lambda s: shrunk(s, 1600, 78, True))
     if not key: return  # a past-exam import: figures only
     rf = OUT + '/sources/%s-refs.json' % key
     cited, xcited = set(), {}
@@ -104,8 +121,13 @@ def topic(t):
     g = t.get('guide')
     if g:
         src = (opt('--guide') if not ALL else None) or EXAM + '/' + g
-        media(g, src, lambda s: open(s, 'rb').read())
-        if os.path.exists(OUT + '/' + g): media(g[:-4] + '.json', OUT + '/' + g, guide_pack)
+        if not os.path.exists(src) and os.path.exists(OUT + '/' + g): src = OUT + '/' + g  # the repo copy is the only copy
+        before = len(changed)
+        media(g, src, guide_pdf)
+        if os.path.exists(OUT + '/' + g):
+            pack = g[:-4] + '.json'
+            if len(changed) > before or FORCE or REPACK or not have(pack): put(pack, guide_pack(OUT + '/' + g))
+            else: used.add(pack)
     tp = t.get('transcriptPdf')
     if tp: media(tp, (opt('--transcript-pdf') if not ALL else None) or EXAM + '/' + tp, lambda s: open(s, 'rb').read())
 
