@@ -29,11 +29,11 @@ const dist = path.join(__dirname, '../dist');
     await p.click('[data-act=set-toggle]'); await p.click('[data-act=host-account]');
     if (tab) await p.click('.host-tabs [data-t=' + tab + ']');
   }
-  async function signIn(p, up) {
+  async function signIn(p, up, login = 'Jordan') {
     await account(p);
-    await p.fill('.host-body input[type=email]', 'jordan@example.com'); await p.fill('.host-body input[type=password]', 'secret123');
+    await p.fill('.host-body input[name=login]', login); await p.fill('.host-body input[type=password]', 'secret123');
     await p.click('.host-body button[value=' + (up ? 'up' : 'in') + ']');
-    await p.waitForSelector('text=Signed in as');
+    await p.waitForSelector('text=Signed in as').catch(async e => { console.log('MSG', await p.evaluate(() => (document.querySelector('.host-msg') || {}).textContent), await p.evaluate(() => !!document.querySelector('.host-body form'))); throw e; });
     await p.click('.host-x');
   }
   async function answerSome(p) {
@@ -57,7 +57,9 @@ const dist = path.join(__dirname, '../dist');
 
   // device B: sign in, gets A's progress
   const B = await device('B');
-  await signIn(B.p, false);
+  await signIn(B.p, false, 'jordan');  // usernames ignore case
+  assert.equal(await B.p.evaluate(() => JSON.parse(localStorage.getItem('tool-auth')).email), 'jordan@jengfsrs.invalid');
+  assert.match(await B.p.evaluate(() => PE_HOST.label()), /Signed in as jordan$/);
   await B.p.waitForTimeout(1500);
   const bKeys = await keys(B.p);
   for (const k of aKeys) assert.ok(bKeys.includes(k), 'device B has ' + k);
@@ -108,8 +110,20 @@ const dist = path.join(__dirname, '../dist');
   console.log('offline: home + exam render, saved media served; unknown file ->', q);
   await C.ctx.setOffline(false);
 
+  // an account made with an email before usernames existed still signs in, and shows the email
+  const D = await device('D');
+  await signIn(D.p, true, 'old@school.edu');
+  assert.match(await D.p.evaluate(() => PE_HOST.label()), /Signed in as old@school\.edu$/);
+  await account(D.p); await D.p.click('[data-h=signout]'); await D.p.click('.host-x');
+  await signIn(D.p, false, 'old@school.edu');
+  // a taken username gets a plain message
+  await account(D.p); await D.p.click('[data-h=signout]');
+  await D.p.fill('.host-body input[name=login]', 'JORDAN'); await D.p.fill('.host-body input[type=password]', 'whatever1');
+  await D.p.click('.host-body button[value=up]'); await D.p.waitForSelector('text=That username is taken');
+  console.log('email account still signs in; taken username explained');
+
   await browser.close(); web.close(); sb.close();
-  const real = errors.filter(e => !/questions\/x\.csv|ERR_INTERNET_DISCONNECTED/.test(e));
+  const real = errors.filter(e => !/questions\/x\.csv|ERR_INTERNET_DISCONNECTED|^D: 400 .*\/auth\/v1\/signup$/.test(e));
   if (real.length) { console.log('ERRORS\n' + real.join('\n')); process.exit(1); }
   console.log('e2e passed');
 })().catch(e => { console.error(e); process.exit(1); });

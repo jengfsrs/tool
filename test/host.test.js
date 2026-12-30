@@ -55,3 +55,12 @@ test('expired access token refreshes; a dead refresh token signs out with not_gr
   assert.equal(await g2.claude.use('db'), null);
   srv.close();
 });
+
+test('usernames become stand-in addresses; anything with @ stays an email', () => {
+  const { g } = load('YOUR_SUPABASE_URL'), H = g.PE_HOST;
+  assert.deepEqual({ ...H.toEmail('  Jordan ') }, { email: 'jordan@jengfsrs.invalid', user: true });
+  assert.deepEqual({ ...H.toEmail('me@school.edu') }, { email: 'me@school.edu' });
+  assert.ok(H.toEmail('ab').bad); assert.ok(H.toEmail('has space').bad); assert.ok(H.toEmail('.dot').bad);
+  assert.equal(H.shown('jordan@jengfsrs.invalid'), 'jordan');
+  assert.equal(H.shown('me@school.edu'), 'me@school.edu');
+});
