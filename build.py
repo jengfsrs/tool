@@ -37,11 +37,15 @@ head = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
         '<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">'
         '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">'
         '<meta name="apple-mobile-web-app-title" content="Jeng FSRS"><meta name="apple-mobile-web-app-status-bar-style" content="default">'
+        # iOS home screen apps blur ~105pt under the status bar unless an opaque, fixed, full-width box sits at the
+        # top center (WebKit's edge color check, see github.com/rexdotsh/ios-pwa-top-blur). The strip is that box.
+        '<style>.top-edge{display:none}@media (display-mode: standalone){.top-edge{display:block;position:fixed;'
+        'top:0;left:0;right:0;height:calc(12px + env(safe-area-inset-top, 0px));z-index:45;background-color:var(--bg)}}</style>'
         '<script src="config.js"></script><script src="host.js"></script>\n')
 assert page.lstrip().startswith('<title>'), 'page should start with its <title>'
 page = re.sub(r'<title>[^<]*</title>', '<title>Jeng FSRS</title>', page, count=1)
 i = page.index('</style>') + len('</style>')
-page = head + page[:i] + '\n</head><body>' + page[i:] + '\n<script>' + read(W + 'register.js').replace('</script', '<\\/script') + '</script>\n</body></html>\n'
+page = head + page[:i] + '\n</head><body><div class="top-edge" aria-hidden="true"></div>' + page[i:] + '\n<script>' + read(W + 'register.js').replace('</script', '<\\/script') + '</script>\n</body></html>\n'
 open(out + 'index.html', 'w', encoding='utf-8').write(page)
 open(out + 'robots.txt', 'w').write('User-agent: *\nDisallow: /\n')
 open(out + '.nojekyll', 'w').close()
