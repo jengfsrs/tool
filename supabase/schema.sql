@@ -31,3 +31,9 @@ revoke all on public.exam_docs from anon, public;
 grant select, insert, update, delete on public.exam_docs to authenticated;
 revoke execute on function public.push_doc(text, text, bigint) from anon, public;
 grant execute on function public.push_doc(text, text, bigint) to authenticated;
+
+-- Keep-alive for the daily GitHub job (.github/workflows/keepalive.yml): one harmless query that a signed-out
+-- visitor may run, so the free project keeps seeing database activity and is not paused.
+create or replace function public.keepalive() returns timestamptz
+language sql stable security invoker set search_path = '' as $$ select now(); $$;
+grant execute on function public.keepalive() to anon, authenticated;
