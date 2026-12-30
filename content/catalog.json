@@ -799,6 +799,26 @@
        "guide": "guides/colonic-phase.pdf",
        "transcript": true,
        "transcriptPdf": "transcripts/colonic-phase.pdf"
+      },
+      {
+       "name": "Case Studies and Review Questions",
+       "practice": [
+        {
+         "id": "phys_rve",
+         "title": "Endocrine Practice Questions",
+         "file": "questions/review-endocrine-practice-questions.csv"
+        },
+        {
+         "id": "phys_rva",
+         "title": "Adrenal Gland Review Questions",
+         "file": "questions/review-adrenal-questions.csv"
+        },
+        {
+         "id": "phys_rvg",
+         "title": "GI Review Questions",
+         "file": "questions/review-gi-questions.csv"
+        }
+       ]
       }
      ],
      "review": true,

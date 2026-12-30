@@ -3,6 +3,7 @@
     python3 tools/import_media.py <source key> [--guide <pdf>] [--transcript-pdf <pdf>] [--src /mnt/project-files]
     python3 tools/import_media.py <source key> --force     # after re-cropping a figure or re-rendering slides
     python3 tools/import_media.py --all [--prune]
+    python3 tools/import_media.py <slugged topic name>  # a topic with no source key: its figures only
 
 The repo is the home of the text: content/catalog.json, content/questions/*.csv and content/sources/*.json are
 written and edited here, and this script never touches them. It only brings in what is too big to author in git:
@@ -133,8 +134,10 @@ def topic(t):
 
 cat = json.load(open(OUT + '/catalog.json', encoding='utf-8'))
 topics = [t for c in cat['classes'] for u in c['exams'] for t in u.get('topics', [])]
-todo = topics if ALL else [t for t in topics if t.get('source') == keys[0]]
-if not todo: sys.exit('no topic in content/catalog.json has "source": "%s"' % keys[0])
+def slug(name): return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+# a topic with no source key (lecturer question sets only) is named by its slugged name: "Case Studies and Review Questions" -> case-studies-and-review-questions
+todo = topics if ALL else [t for t in topics if t.get('source') == keys[0] or (not t.get('source') and slug(t['name']) == keys[0])]
+if not todo: sys.exit('no topic in content/catalog.json has "source": "%s" (or, with no source, that slugged name)' % keys[0])
 for t in todo: topic(t)
 if problems: print('\n'.join(problems))
 gone = 0
