@@ -2,8 +2,8 @@
 
     python3 build.py
 
-content/   the served tree (catalog.json, questions/, sources/, slides/, figures/, guides/, transcripts/),
-           written by tools/import_project.py
+content/   the served tree: catalog.json, questions/ and sources/ are written here; slides/, figures/, guides/
+           and transcripts/ are copied in by tools/import_media.py
 page/      practice-exams.html, the exam page (shared with the claude.ai artifacts)
 pwa/       host.js (Supabase sync, downloads, Account dialog), config.js, sw.js, register.js, manifest, icons
 vendor/    math.js for the calculator
