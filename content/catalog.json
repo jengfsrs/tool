@@ -830,6 +830,38 @@
      "title": "Physiology Exam 5",
      "topics": [
       {
+       "name": "Intro to the CNS and Its Anatomy",
+       "practice": [
+        {
+         "id": "phys_ns_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/intro-to-cns-depth-1.csv"
+        },
+        {
+         "id": "phys_ns_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/intro-to-cns-depth-2.csv"
+        },
+        {
+         "id": "phys_ns_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/intro-to-cns-depth-3.csv"
+        },
+        {
+         "id": "phys_nsq",
+         "title": "Study Questions",
+         "file": "questions/intro-to-cns-study-questions.csv"
+        }
+       ],
+       "source": "intro-to-cns",
+       "guide": "guides/intro-to-cns.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/intro-to-cns.pdf"
+      },
+      {
        "name": "Visual System",
        "practice": [
         {

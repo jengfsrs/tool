@@ -1,0 +1,373 @@
+{
+"lecture": "Intro to the CNS and Its Anatomy",
+"paras": [
+{
+"h": "Introduction (slide 1)",
+"t": "Good morning, everyone who's here, and good afternoon to everyone watching remotely or after the fact. I'm Dr. Leonard, and I'm a card-carrying neuroscientist. As you can see from this first slide, I have an email address and a phone number, and I encourage you to call or email me if you have any questions."
+},
+{
+"h": "Introduction (slide 1)",
+"t": "This is a complex topic that we're entering into, and we really want you all to succeed. This is the neurophysiology part of dental physiology, and hooray, this is the last section of your physiology course. Even though we're close to the end, there's still a long way to go and a lot of material, which we recognize is challenging. We're not going to make you into neuroscientists in one semester, but we hope to inspire you a little and to give you a sound foundation of knowledge about the nervous system, so you'll be well-educated dentists. Of course you need to put in the work, and your faculty are here to help you. Email is a great way to reach us."
+},
+{
+"h": "Introduction (slide 1)",
+"t": "As a neuroscientist I recognize that all organs are important and vital to our well-being, but the brain is simply amazing; it's the best organ in the body. The brain is the organ of thought, of love and anger, and it provides us with memory. It is the organ of who we are and the organ of hope. It is currently the most complex object we know about in the universe. The human brain confers a remarkable selective advantage: it gives us behavioral flexibility in the face of a changing, unpredictable and often threatening environment, and it helps ensure our reproductive success and hence the survival of our species. [Aside: he refers students to the Darwin Awards for notable exceptions.]"
+},
+{
+"h": "Introduction (slide 1)",
+"t": "Our brains are the product of evolution, and they share remarkable similarities with those of antecedent species, so we've learned a huge amount about how the human brain works by studying those species. Some of the processes in our nerve cells, such as communication within a nerve cell and between nerve cells, are phylogenetically very old; many of those molecular processes predate nervous systems. We've learned a great deal from squids and fruit flies that applies to all mammals and humans. And the plan of the nervous system, the way it's laid out, is highly conserved across species: the plan of the brain of the jawless hagfish, the most primitive vertebrate we know, is really similar to the plan of your brain."
+},
+{
+"h": "Introduction (slide 1)",
+"t": "In this section of the course you'll learn how physical stimuli are detected by our major senses, how the brain processes this information to give rise to sensation and perception, how motor output controls our movements and how sensory information is used to control that movement. Finally we'll talk about homeostatic processes in the brain, in particular how the brain regulates waking and sleep. Although the emphasis is on nervous system function, you need some basic anatomy of the nervous system to appreciate how those functions are implemented, so today's lecture introduces the anatomical organization of the brain and its cellular constituents. You'll cover some of this in more depth in your anatomy course; many images come from your anatomy textbook, your physiology text, or standard neuroscience texts such as *Neuroscience* by Dale Purves, which is in the library."
+},
+{
+"h": "Introduction (slide 1)",
+"t": "Despite the enormous burden of brain-related diseases, most brains look pretty similar: you can't tell that a brain is abnormal simply by looking at it. [He shows a shelf of human brains collected by a Cornell professor, then plays a clip from Mel Brooks' *Young Frankenstein* with Marty Feldman and Teri Garr, in which Igor admits the brain he took was \"Abby Normal\".]"
+},
+{
+"h": "Course schedule (slide 2)",
+"t": "Here is what we'll cover over the next several weeks. Because of the problems with the ExamSoft software, we pushed our lectures ahead. Today I'm talking about the introduction and anatomy of the brain. Then there are two pre-recorded lectures, one on sensory receptors, proprioceptors and some basic reflexes, and one on the visual system, followed next Tuesday by auditory, olfactory and taste. When you come back from your break, Exam 4 is currently scheduled on the fifth, and we pick up the course on the seventh, when I'll talk about pain and vestibular physiology, then motor systems, and we finish with sleep and circadian neurobiology."
+},
+{
+"h": "Objectives and outline (slides 3-4)",
+"t": "The next slide lists the objectives for this lecture. I encourage you to go through these and use them as a study guide for this material."
+},
+{
+"h": "Objectives and outline (slides 3-4)",
+"t": "The outline: first I'll bring everyone up to speed on terms of anatomical orientation. Then we'll talk about the cells of the nervous system, then the basic organization of the nervous system, then the cranial nerves, and finally the coverings of the nervous system, the fluid-filled spaces and the production of cerebrospinal fluid."
+},
+{
+"h": "Terms of anatomical orientation (slides 5-6)",
+"t": "When we describe the relationship between structures in the nervous system, we need to know what we're talking about. Think of a quadrupedal animal like a rat or a mouse. The **rostral** end of the animal is the nose end, which is the **anterior** direction. Moving toward the **caudal** end, the tail end, is the **posterior** direction. The **dorsal** surface is aligned with the **superior** direction and the **ventral** surface with the **inferior** direction. These directions are absolute with respect to the body plan: my ventral surface is my ventral surface whether I'm standing upright or lying down, and the same is true for orientations within the nervous system."
+},
+{
+"h": "Terms of anatomical orientation (slides 5-6)",
+"t": "Humans, because we evolved an upright posture, have a complication. There is a **flexure in the neuraxis between the midbrain and the forebrain**, and it causes some confusion worth clarifying now. In the **forebrain**, **dorsal is aligned with superior** and ventral with inferior, just as it would be in a quadrupedal animal. But once you get down to the **brainstem**, after the neuraxis has flexed and turned, **dorsal is aligned with posterior** and ventral with anterior. So when you look at a section of the brain, it helps to know whether you're in the brainstem or the forebrain, because otherwise the terms dorsal and ventral will be confusing. For example, **caudal is inferior in the brainstem but posterior in the forebrain**."
+},
+{
+"h": "Terms of anatomical orientation (slides 5-6)",
+"t": "Another key element of anatomical sections is that they are usually aligned with particular planes. Many of the sections we show are **coronal** (or frontal) sections, which cut the brain in the plane shown here in green. Another common orientation is the **sagittal** section; a midsagittal section bisects the brain along the midline, shown in the blue frame. More rarely you'll see **horizontal** sections, shown in gray. The same structure generally looks different depending on the plane of section it is viewed in."
+},
+{
+"h": "Terms of anatomical orientation (slides 5-6)",
+"t": "The other key point is the names of the directions with regard to these planes. Moving toward the midline is the **medial** direction; moving away from the midline is **lateral**. Moving up is superior and moving down is inferior. Moving this way is the rostral or anterior direction, and this way is the caudal or posterior direction. Knowing this terminology lets you describe the relative location of structures or regions even if you don't know what those structures are."
+},
+{
+"h": "Terms of anatomical orientation (slides 5-6)",
+"t": "For example, what is point R with respect to point P? [No one answers.] R is **lateral** to point P, Q is anterior to P, and P is posterior to Q and medial to R. Those are all terms you should be comfortable with. A second example: this is a coronal section through the brainstem at the level of the olivary complex. This is the hypoglossal nucleus and this is one of the vestibular nuclei. The hypoglossal nuclei are **medial** to the vestibular nuclei, and the vestibular nuclei are lateral to the hypoglossal nuclei. [These example images are not in the posted slide deck.]"
+},
+{
+"h": "Terms of anatomical orientation (slides 5-6)",
+"t": "Another term we use all the time, and that is sometimes confusing, is **ipsilateral** versus **contralateral**. These often describe the trajectory of fiber pathways that move from one side of the brain to the other. Ipsilateral means a target on the same side as the source, and contralateral means a target on the opposite side. So P is ipsilateral to R and Q, and contralateral to S, which is on the other side of the midline."
+},
+{
+"h": "Central and peripheral nervous system (slide 7)",
+"t": "What are the parts of the nervous system? Sensory stimuli, such as light, sound, odorants, chemicals and mechanical stimuli from the external and internal environment, act on specialized **receptors** or on the free nerve endings of sensory neurons. These receptors **translate the physical stimulus energy into neural signals**, usually a change in membrane potential and in action potential frequency, and that information is communicated to the central nervous system."
+},
+{
+"h": "Central and peripheral nervous system (slide 7)",
+"t": "The nervous system is composed of a **central nervous system** and a **peripheral nervous system**. The sensory ganglia, nerves and sensory receptors are largely in the peripheral nervous system: the sensory neurons have their **cell bodies in the peripheral nervous system** and an axon that projects into the central nervous system, where they contact recipient neurons, very often in the spinal cord, and of course in the brainstem as well."
+},
+{
+"h": "Central and peripheral nervous system (slide 7)",
+"t": "The central nervous system processes that sensory information and can generate motor output, and there are two major forms of motor output. The **visceral motor system** has many of its cell bodies in the peripheral nervous system: these are the **autonomic ganglia and nerves**. Much of the parasympathetic and sympathetic nervous systems and the enteric nervous system is in the periphery. The visceral motor system causes contraction or relaxation of **smooth muscle, cardiac muscle and glands**. In addition there is the **somatic motor system**, where the **cell bodies are in the central nervous system** but the axons leave the CNS, traverse the periphery and innervate **skeletal muscle**, which produces movement."
+},
+{
+"h": "Neurons and their four main parts (slides 8-10)",
+"t": "Now the cells that make up the nervous system. The brain is composed of **neurons, glia, and the cells that form the vasculature**. We're basically not going to talk about the vascular cells; that was covered extensively earlier in your course."
+},
+{
+"h": "Neurons and their four main parts (slides 8-10)",
+"t": "Neurons are typically thought of as the main **computing elements** of the nervous system. They're **electrically excitable**. They receive input from other neurons via **chemical and, rarely, electrical synapses**, and they provide output to other neurons, so they form the networks of cells that do computations in our nervous system. Some of them provide output to muscle cells and glands."
+},
+{
+"h": "Neurons and their four main parts (slides 8-10)",
+"t": "Neurons typically have **four main parts**. They have a **cell body**, also known as a perikaryon or **soma**, which is the part that contains the **nucleus**. Most neurons, although not all, have **dendrites**: branched processes that typically emerge from the cell body, and they are the **main receptive surface** for inputs. We talk about the dendritic arborization of neurons because, much like branches and leaves on trees increase the surface area for collecting light, dendrites appear to function to collect information from other neurons very broadly; they increase the surface area, and that's where connections are made. Then there's an output element, an **axon**, that typically emerges from the cell body. This is the **main output pathway**, and it can be very long and very branched. Finally, at the end of the axons there are **terminal arborizations** containing **presynaptic boutons**, which release neurotransmitter in response to action potentials that propagate along the axon into the terminal arborization."
+},
+{
+"h": "Neurons and their four main parts (slides 8-10)",
+"t": "Neurons are diverse in their shape and their electrical properties. **Dendrites have different electrical properties from axons, terminals and even cell bodies.** This diversity in form and function is not random; it relates to the specific functions of the neurons. We won't have much time to talk about that diversity in this course, but I want you to be aware of it."
+},
+{
+"h": "Neurons and their four main parts (slides 8-10)",
+"t": "Here are three neuronal examples: a **pyramidal cell** from the neocortex of the cerebrum, a drawing of a **motor neuron** from the spinal cord, and my all-time favorite neuron, the **Purkinje cell** from the cerebellum, which is the principal output of the cerebellar cortex. All of these have a cell body, dendrites and an axon. The dendrites **receive synaptic inputs**, and the axons **conduct the electrical output** of the computations that occur within each cell."
+},
+{
+"h": "Pyramidal and Purkinje neurons (slides 11-12)",
+"t": "These are reconstructed neurons. The rotating one is a **layer 5 cortical pyramidal neuron**. It's called pyramidal because the soma has almost a pyramidal shape. From the base corners of the pyramid emerge the **basilar dendrites**, shown in green and yellow, and they provide inputs to the cell that are very different from the inputs arriving on the other side. The **apical dendrite**, in yellow, leaves the top of the cell, heads toward the pial surface of the brain, the outer surface of the cortex, often branches, and gives rise to **oblique dendrites**, in blue."
+},
+{
+"h": "Pyramidal and Purkinje neurons (slides 11-12)",
+"t": "Over here is a cerebellar Purkinje cell, I believe from mouse brain, filled with a fluorescent dye through a patch pipette and imaged so you can see the whole cell, including the nucleus and all the dendrites. What's amazing about that elaborate dendrite is that it is almost entirely **planar**: the whole dendritic tree lies in a single plane. The reason appears to be to enhance the packing of these neurons in the cerebellar cortex."
+},
+{
+"h": "Pyramidal and Purkinje neurons (slides 11-12)",
+"t": "On the next slide is a piece of cerebellar cortex where all the Purkinje cells have been labeled by immunocytochemistry and the volume reconstructed. When you look down the row of Purkinje cells, the dendrites are all in planes stacked on top of each other, which enables fibers that course through them to form synapses on thousands and thousands of Purkinje cells as they pass by. [Aside: in rat cerebellar cortex one fiber can synapse on about 80,000 Purkinje cells.]"
+},
+{
+"h": "Dendritic spines and synapses (slide 13)",
+"t": "As I indicated, dendrites typically function as the receptive regions of neurons; most of the synaptic connections from other neurons terminate on them. Some neurons have dendrites that are even more specialized for receiving synaptic inputs: they're covered with tiny protrusions called **dendritic spines**. This is another neocortical pyramidal neuron, from layer 3 of human cingulate cortex; you don't need to know where that is. You can see the apical dendrite, the basilar dendrites and some oblique dendrites, and if you zoom in, the basilar and oblique dendrites are encrusted with these tiny protrusions. At the beginning of the 20th century some neuroanatomists thought these were artifacts of fixation; we now know they are authentic. They're colorized here in red, and there are tremendous numbers of them. Some have bulbous heads and long necks, others shorter necks and much wider heads, and the morphology of the spines is thought to reflect their relative stability."
+},
+{
+"h": "Dendritic spines and synapses (slide 13)",
+"t": "What we now know is that on each spine there is typically an **excitatory synaptic terminal**. You can't really see these by standard light microscopy, but **electron microscopy** reveals them. This electron micrograph shows a synapse onto a spine of one of these pyramidal neurons, and the drawing illustrates it. The **spine itself is the postsynaptic process**; attached to it is the presynaptic terminal from another neuron. At the synapse the pre- and postsynaptic membranes become very parallel, and the space between them is the **synaptic cleft**. The electron-dense material on the postsynaptic side is the **postsynaptic density**, which is filled with important proteins: postsynaptic density protein, receptors, ion channels, and cytoskeletal elements that anchor all of these to the neuron's cytoskeleton. On the presynaptic side you can see **synaptic vesicles** clustered near the release site; some are docked and ready to be released, and others wait in a **reserve pool** slightly farther from the release site."
+},
+{
+"h": "Dendritic spines and synapses (slide 13)",
+"t": "This is an excitatory synapse, and what correlates with excitatory synapses, at least in the cerebrum, is a **very thick postsynaptic density**. They're called **asymmetric synapses** because the postsynaptic side is thicker than the presynaptic side, sometimes referred to as **Gray type I** synapses. An **inhibitory synapse rarely occurs on the spine itself**; inhibitory synapses tend to occur on the **dendritic shaft, the cell body, sometimes even the axon, and sometimes the neck of the spine**, and they **lack this postsynaptic density**."
+},
+{
+"h": "Axons and their terminals (slide 14)",
+"t": "So far we've discussed the cell body, the dendrites, and spines and the synapses on them. Now the axons. **Most neurons have a single axon that exits the soma, but each axon can have many branches**, and they can be very complex depending on the cell type. Here is an example from a structure in the temporal lobe called the **hippocampus**. The scale bar is 1 mm, and the cell body is here, too small to see. The multicolored tracings show the extent of the axon of that single neuron: there are maybe seven different branches, and some extend over 20 mm from the cell body. So these pyramidal cell axons have a **profuse local arborization**, and the same axon, or a branch of it, also sends an **extended projection** far away."
+},
+{
+"h": "Axons and their terminals (slide 14)",
+"t": "At the ends of these axons are **terminal fields**, fields of presynaptic terminals, illustrated here from a structure called the superior colliculus. Each of these is the end of an axon that gives rise to a spray of terminals. These are called **boutons terminaux**, terminal boutons. These swellings contain synaptic vesicles; they are the presynaptic terminals and form synapses with targets you can't see. In addition to this spray of terminals there are **en passant boutons**, like those in panel E, which occur **along the extent of the axon itself**. They look like beads on a string, and they are presynaptic elements that form synapses in passing. [Aside: some neurons, for example serotonin neurons, release transmitter into the free extracellular space without a specific postsynaptic partner, which contributes to \"volume transmission\".]"
+},
+{
+"h": "Three types of neurons by shape (slide 15)",
+"t": "To summarize neuronal shapes, there are three broad types of neurons. **Most central nervous system neurons are multipolar**: a cell body with multiple dendrites and a **single axon** that emerges from the soma and gives rise to axon terminals, often branching into several terminal fields. **Bipolar neurons** have a cell body with an axon at one end and another process on the other side. These are typically seen in sensory organs like the **cochlea** and the vestibular ganglia: they have an axon, and terminals that reach in and receive input from particular receptor cells. And a lot of neurons in the **peripheral nervous system** are **unipolar**: a cell body with a single axon that splits into one branch that goes to the central nervous system and another branch that goes to the periphery, giving rise to free nerve endings or specific somatosensory receptors."
+},
+{
+"h": "Three types of neurons by shape (slide 15)",
+"t": "Those are the three broadest categories of neuronal structure. There are extensive variations on the multipolar neuron: pyramidal cells and Purkinje cells look very different, but both are multipolar."
+},
+{
+"h": "Glial cells (slide 16)",
+"t": "Now the next type of cells in the nervous system, the glial cells. There are **four types of glial cells in the CNS: astrocytes, oligodendrocytes, microglia and ependymal cells**. Glia, which literally means glue, are historically thought of as supporting cells. We now know they have much more active roles in **regulating the cellular environment and the flow of information across synapses**. There are about **10 times more glial cells than neurons** in the brain. [Aside about Einstein's brain having more glial cells than most people's.]"
+},
+{
+"h": "Glial cells (slide 16)",
+"t": "In the CNS there are **astrocytes**, star-shaped cells; **oligodendrocytes**, which make the **myelin** wrapping around myelinated axons in the central nervous system; **microglia**, which are **resident immune cells** of the central nervous system; and **ependymal cells**, which **line the fluid-filled spaces** within the nervous system, and a specialized form of them generates cerebrospinal fluid as a filtrate of the blood."
+},
+{
+"h": "Glial cells (slide 16)",
+"t": "In the **peripheral nervous system** there are **Schwann cells**, which are analogous to oligodendrocytes: they make the myelin of myelinated peripheral axons. And there are **satellite cells**, which are very much like astrocytes; they support clusters of cell bodies in the peripheral nervous system, for example in sensory ganglia."
+},
+{
+"h": "Astrocytes (slide 17)",
+"t": "This is what an astrocyte looks like. It's star-shaped and looks a bit neuronal, but it **doesn't have an axon**. It has a cell body and multiple processes. One hallmark of astrocytes is that they contain **glial fibrillary acidic protein (GFAP)**, so they can be visualized with fluorescent antibodies against GFAP, shown in red in panel B. What's perhaps surprising is that if you fill one of these cells with dye, you find that the GFAP intermediate filaments form only a cytoskeletal core: the **fine processes extend far beyond the extent visualized with GFAP**. This glial cell filled with green fluorescent dye has processes going all over the place, and those fine processes with little GFAP are the ones that **interact with synapses**."
+},
+{
+"h": "Astrocytes (slide 17)",
+"t": "They don't make myelin. Rather, they chemically confine the space around synapses, where they can **modulate transmission by taking up neurotransmitter**, and they can **buffer ions** away from that restricted space. In addition, astrocytes very often form **end-feet that contact blood vessels**, and they **form part of the blood-brain barrier**. Panel C shows anti-GFAP labeling of astrocyte intermediate filaments contacting blood vessels, and when you fill an individual astrocyte you see that besides end-feet it can ensheath blood vessels with tubes of processes that help form part of the blood-brain barrier. We'll talk about astrocytes again with synaptic transmission later in the course: they give rise to the **tripartite synapse**, made of the presynaptic terminal, the postsynaptic element and the ensheathing astrocyte, the three parts of a typical central synapse."
+},
+{
+"h": "Oligodendrocytes and Schwann cells (slide 18)",
+"t": "In contrast to astrocytes, **oligodendrocytes make myelin**. Here is the cell body of an oligodendrocyte, and it gives rise to myelin wrappings around an axon passing by, shown in red. They form **myelin sheaths around axons in the central nervous system**; in the peripheral nervous system this function is subserved by an analogous glial cell, the **Schwann cell**. The white arrows point to places where a developing [he said \"astrocyte\"; the slide says oligodendrocyte] cell is forming a myelin sheath around these axons."
+},
+{
+"h": "Oligodendrocytes and Schwann cells (slide 18)",
+"t": "Here are a mature Schwann cell and an oligodendrocyte by electron microscopy, and you can see the remarkable organization of the myelin wrapping around the axon. The dark material is lipid bilayers that have had almost all the cytoplasm squeezed out from between them, so they form essentially a sheet wrapped many times around the axon. This makes the axon, where the sheath is present, **much less leaky**, so ions that flow in during the action potential don't leak out there; instead the current jumps to the next gap between myelin sheaths. The sheaths are interrupted by **nodes of Ranvier**, unmyelinated segments of exposed axon with a **high density of the ion channels that drive action potentials**. By insulating the segments between the nodes, myelin enables **more rapid conduction** of the impulse down the axon."
+},
+{
+"h": "Oligodendrocytes and Schwann cells (slide 18)",
+"t": "One difference between Schwann cells and oligodendrocytes: **Schwann cells wrap around a single axon, whereas oligodendrocytes can contribute myelin to multiple axons**, which seems more efficient in the central nervous system."
+},
+{
+"h": "Microglia (slide 19)",
+"t": "The third type of glial cell is the **microglia**. Microglia derive from **macrophage stem cells that migrate into the nervous system early in development**, and they serve as **resident immune cells in the CNS**, which is normally protected from circulating immune cells. They **phagocytose debris**, and they can even serve as **antigen-presenting cells** in response to damage and infection. This is a very hotly investigated area. There is emerging evidence that they also function in **sculpting and maintaining synaptic function**, that is, the synaptic connections between neurons."
+},
+{
+"h": "Microglia (slide 19)",
+"t": "[A student asks what debris they phagocytose.] I don't know if there's a limit to what they will consume. I suppose they phagocytose protein deposits and parts of cells that have died in the nervous system. I believe, though I don't know this exactly, that they're involved in gobbling up small deposits of amyloid beta protein, which accumulates in very high amounts in Alzheimer's disease. I think of them as general garbage collectors."
+},
+{
+"h": "Ependymal cells (slide 20)",
+"t": "The fourth type of glial cell is the **ependymal cell**. They **line the fluid-filled cavities of the central nervous system**, and they have **cilia** that beat in a very organized way to help **move the cerebrospinal fluid** around the fluid-filled spaces. They have **tight junctions** between them, which limit the penetration of fluid from the cavity directly into the underlying brain tissue, the parenchyma. You find them in the **ventricles of the brain and in the central canal of the spinal cord**. [He plays a video of beating ependymal cilia; he notes that the cilia contain motile proteins and that calcium entry plays a role, but what coordinates the beating has not been clearly worked out.] A subclass of these cells also participates in **filtering blood to produce cerebrospinal fluid**, in a structure formed by ependymal cells called the **choroid plexus** (plural plexi), which is found in a number of places in the ventricular spaces of the brain."
+},
+{
+"h": "Cellular interactions in the brain (slide 21)",
+"t": "The next picture shows how all of these cells interact. I'm not going to go through it here: we have neurons, astrocytes, oligodendrocytes, microglia, blood vessels, ependymal cells, and the outer pial surface of the brain. We'll talk about the pia mater shortly. [Slide note: astrocytes form end-feet on neurons, capillaries, ependyma and pia; oligodendrocytes form myelin on axons.]"
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "Now the gross organization of the nervous system. This image from your anatomy text (Moore) shows a human brain bisected along the midline, so we're looking at the medial surface, and it has landmarks you can find in virtually all human brains."
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "The outer convoluted layer is the **cerebrum**. The cerebrum is essentially a **cortical sheet that's been folded up to increase the surface area** that fits within the cranium. As you ascend the evolutionary hierarchy, brains become more and more folded; the human brain is super folded because it has a lot of surface area for the volume of our skull. Dolphins, porpoises and non-human primates have very folded brains, while more primitive, antecedent species have fewer and fewer folds; a mouse has very few folds in its brain."
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "Does anyone know what this thick white matter structure is? It looks almost like a callus, and in fact that's what it's called: the **corpus callosum**. It contains millions of **myelinated fibers that connect one hemisphere of the brain to the opposite hemisphere**, and it's a real hallmark; you can see it in every brain."
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "Underneath the cerebrum and the corpus callosum is the structure shown in yellow, the **diencephalon**, which has two parts: the **thalamus**, located up here, and the **hypothalamus** below it, hence \"hypo\". [He points out the interthalamic adhesion, a small round dot where the two sides of the thalamus touch, and says \"you don't have to know that\".] The **thalamus is in a sense the gateway to the cerebral cortex: all sensory inputs except olfaction reach their primary sensory cortical areas by first making synapses in the thalamus.** The **hypothalamus** is a phylogenetically very old part of the brain. It's where the **pituitary connects through the infundibular stalk**, and it plays a vital role in regulating all kinds of **homeostatic processes**: sleep and wake states, feeding, temperature, thirst, really basic drives, and reward as well."
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "So you've got to know the cerebrum and the diencephalon. Then this purple structure is the **midbrain**, which has two parts, a roof and a core. The roof is called the **tectum**, and it has two bumps on it, the **colliculi**: the superior colliculus and the inferior colliculus. The core is the **tegmentum**, which literally means core. The fluid-filled space that divides the tectum from the tegmentum is the **cerebral aqueduct**, which some of you may know as the aqueduct of Sylvius."
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "Behind that is the **pons**, or bridge, a bulging structure that is intimately connected to the **cerebellum**; the pons and cerebellum are separated by a fluid-filled space, the **fourth ventricle**. Below that is the **medulla** oblongata, and below that, of course, is the **spinal cord**. The spinal cord is the part of the central nervous system that exits the **foramen magnum**, the opening in the skull; that's where the spinal cord begins. It also has a fluid-filled space, the spinal canal."
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "So there you have it: the cerebrum, interconnected across the midline by the corpus callosum, sits on top of the diencephalon, and together those make the **forebrain**. Then you have the **hindbrain**, which includes the midbrain, the pons and the medulla, and beyond that the spinal cord. [The midbrain is usually classed separately from the hindbrain; this is how he grouped it in the lecture.] The cerebellum is also part of the hindbrain: it develops with the pons, and it's a \"little brain\" containing the Purkinje cells you saw before."
+},
+{
+"h": "Major parts of the CNS (slides 22-23)",
+"t": "Those are the gross structures I would expect you to know the names of, and you should be able to identify them. For example, if I pointed to this structure and asked you to name it... [A student answers: the midbrain.] Exactly correct."
+},
+{
+"h": "Sulci, gyri and the three major fissures (slide 24)",
+"t": "Now the cerebrum. As I mentioned, it is highly folded, or convoluted. It's a tissue sheet, and the folding increases the surface area so more of it can be packed into the cranium. The folds are characteristic and recognizable from brain to brain, so they all have names, but I'm not going to ask you to know all of them. The crevices between the folds are called **sulci** (singular sulcus), and the mounds between the crevices are called **gyri**."
+},
+{
+"h": "Sulci, gyri and the three major fissures (slide 24)",
+"t": "I'd like you to know **three crevices** that are critical. The first is so big it's called a fissure: the **longitudinal fissure**, the space **between the two hemispheres**. You should know that. Then there is the **central sulcus**, which is trickier to identify, but it's important because it **separates the frontal cortex from the parietal cortex**, and the gyri in front of it and behind it are where **primary motor and sensory cortices** are located, all along either side of the central sulcus. The central sulcus runs down almost to the temporal lobe. The third is the **lateral fissure**, which **separates the temporal lobe from the frontal and parietal lobes**. It's very large too; you could pull it apart if you were looking at a real brain. These fissures help define the main lobes of the brain."
+},
+{
+"h": "Four lobes of the cerebrum (slide 25)",
+"t": "There are **four lobes of the cerebral cortex**, and I want you to know these. The **frontal lobe** has its posterior boundary at the central sulcus. The **parietal lobe** is posterior to the central sulcus and is bounded on its lateral side by the **temporal lobe**, which is delineated by the lateral fissure. The back boundary of both the temporal and parietal lobes delineates the edges of the **occipital lobe**; I'm not going to ask you to know the name of the sulcus that bounds it, because we don't refer to it very often. So the four lobes are frontal, parietal, occipital and temporal, and you can see them on the lateral surface in this diagram and on the medial surface as well."
+},
+{
+"h": "Four lobes of the cerebrum (slide 25)",
+"t": "The **frontal lobe** is the structure that has **expanded enormously in human evolution**; we have a lot more frontal lobe than most of our antecedent species. **Primary motor cortex is located in the frontal lobe, in the precentral gyrus**; \"pre\" here means in front of the central sulcus. The **postcentral gyrus, in the parietal lobe, is where primary somatosensory cortex** is. In the **temporal lobe is primary auditory cortex**, which receives the input from your organs of hearing, the cochleae. And in the **occipital lobe is primary visual cortex**."
+},
+{
+"h": "Four lobes of the cerebrum (slide 25)",
+"t": "So I could ask you a question like this on the following slide: identify that lobe. [A student answers: the parietal lobe.] Exactly right."
+},
+{
+"h": "Primary motor and somatosensory cortex (slide 26)",
+"t": "Now the arrangement of motor and sensory areas in the cerebral cortex. The **precentral gyrus is motor** and the **postcentral gyrus is somatosensory**: here is primary motor cortex, and just behind it, in the postcentral gyrus, primary somatosensory cortex."
+},
+{
+"h": "Primary motor and somatosensory cortex (slide 26)",
+"t": "What's amazing is that the body is **topographically mapped** along these strips, the motor strip and the somatosensory strip. In the motor system this map was generated with low-intensity local electrical stimulation, to see which body part moves when neurons at each point are activated. The opposite approach generated the somatosensory map: stimulating or touching different body parts to find which neurons fire. The two maps are remarkably concordant and laid out in a very similar manner. The somatosensory body map is often called the **homunculus**, the little person inside your head, and there's a motor homunculus on this side."
+},
+{
+"h": "Primary motor and somatosensory cortex (slide 26)",
+"t": "This is a coronal section through the two strips. On the medial surface, at the midline, you have the representation of the most inferior parts of the body, the **feet and toes**. As you move up and laterally you get more superior parts of the body: knee, hips, chest, arms, and the fingers out here. Going even more laterally in somatosensory cortex there's an enormous representation of the **face, the tongue and the pharynx**. The **area of cortex devoted to a body part is directly related to how sensitive we are there, or how precisely we move that body part** in the case of motor cortex. There's an enormous somatosensory representation of the fingers and fingertips but a very modest one for the buttocks or the back, which correlates with our ability to discriminate fine distances with those structures. Similarly there's an enormous representation of the **lips, mouth, teeth and gums**, all parts of cortex relevant to dentistry. On the motor side it's the same: a huge representation devoted to finger movement but very little to hip movement, and the eyes, face, lips, jaw and tongue have an enormous amount of cortical tissue devoted to controlling their movement. [Slide: about 40% of these areas are occupied by craniofacial representation, including the mouth.]"
+},
+{
+"h": "Primary motor and somatosensory cortex (slide 26)",
+"t": "Now a question. Electrical stimulation at this marked site: does it produce movement or touch sensation? [A student: movement.] Correct. Why? [Student: it's in the frontal lobe.] Correct: it's in **primary motor cortex**, sometimes called **M1**. And what part of the body would electrical stimulation there move? [A student: the mouth.] Yes, it's the mouth. Remember there's a topography to the layout of motor and somatosensory cortex, and we'll come back to it in detail later."
+},
+{
+"h": "Primary motor and somatosensory cortex (slide 26)",
+"t": "Going back one slide: on the motor side, the lateral portion represents the face, the head and the tongue. Its output is called the **corticobulbar projection, because the motor nuclei that control these structures are located in the brainstem**. Everything more medial gives rise to the **corticospinal system, because the motor nuclei that control those structures are in the spinal cord**. We'll talk about that in more detail later."
+},
+{
+"h": "Spinal cord organization (slide 27)",
+"t": "Now the spinal cord. It's an arrangement opposite to the brain's, in the sense that the **gray matter**, which is highly enriched in neurons, is **not on the exterior surface but on the interior**, and it's **surrounded by the white matter**. It's as if the white matter fiber tracts on the outside were protecting the gray matter inside. The gray matter has a characteristic **H shape or butterfly shape** in the middle. The **central canal** contains cerebrospinal fluid throughout the length of the cord."
+},
+{
+"h": "Spinal cord organization (slide 27)",
+"t": "This H-shaped gray matter has horns. The **dorsal horn** is up here on both sides, and the **ventral horn**, or anterior horn, is down here. That's very important: **sensory input comes in through the dorsal horn**, so it's primarily sensory, and synapses on neurons in the dorsal horn. In the **ventral horn are the cell bodies of the motor neurons** that provide output from the spinal cord."
+},
+{
+"h": "Spinal cord organization (slide 27)",
+"t": "Surrounding the gray matter is **white matter consisting mostly of myelinated fiber tracts ascending to the brain and descending from the brain**. Those tracts also have a topography: tracts that regulate motor output tend to be in the medial (ventral) or lateral regions of white matter, whereas the **sensory fibers heading up to the brain are in the dorsal region** of white matter."
+},
+{
+"h": "Spinal cord organization (slide 27)",
+"t": "So: there's the central canal, the gray matter, and the white matter around it. The dorsal horn receives the sensory fiber inputs from the **spinal sensory nerves, which have their cell bodies in the dorsal root ganglia, in the peripheral nervous system**, as I mentioned before; their fibers come in and terminate in the dorsal horn, and some make it all the way to the ventral horn. And there's the ventral horn, with the **ventral roots** of the spinal nerves: the motor axons cluster together and bundle into the larger spinal nerves."
+},
+{
+"h": "Myelin-stained section of the spinal cord (slide 28)",
+"t": "Here is a cross-section through the spinal cord stained for myelin with Luxol blue, so you can see how it looks. The spinal canal is marked with an asterisk. The **gray matter is weakly stained because there's not much myelin in it**. This is the dorsal horn on both sides, this is the midline, and this is the ventral horn on either side."
+},
+{
+"h": "Myelin-stained section of the spinal cord (slide 28)",
+"t": "DF, LF and VF stand for the funiculi. The **dorsal funiculus, or dorsal column, is where the sensory fibers ascend to the brain**. The **lateral funiculus, or lateral column, contains a mixture of motor and sensory fibers**, some descending and some ascending. [He said \"descending into the brain\"; he means descending from the brain.] The **ventral funiculus also contains a lot of descending fibers that regulate activity in the ventral horn**. Funiculus is a new word; you can think of it as a **column**. That's essentially what it means: a cross-section through fibers running perpendicular to the plane of section, so these fibers form a column that extends the length of the spinal cord."
+},
+{
+"h": "Dermatomes (slide 29)",
+"t": "The body is innervated systematically by the sensory fibers from each dorsal root ganglion, and the body surface innervated by each nerve is called that nerve's **dermatome**. The **sensory neurons from each dorsal root innervate a belt-like band of skin**, the dermatome, and you can map the dermatome structure: cervical roots innervate this portion, thoracic roots this, lumbar roots the front of the legs, and sacral roots down here. On the right are the cervical, thoracic, lumbar and sacral levels of the spinal cord. The fibers from the most inferior, sacral part of the cord exit the spine much farther below, and that cluster of nerve fibers traveling in the spinal canal is called the horse's tail, the cauda equina. I'm not going to emphasize which dermatome is correlated with which nerve. We'll talk about facial innervation later, which is most relevant to your interest, in particular the dermatomes of the cranial nerves that innervate the mouth."
+},
+{
+"h": "Cranial nerves (slides 30-31)",
+"t": "Now the cranial nerves. This is a drawing of the ventral, or inferior, surface of the brain, where you can see the various cranial nerves. There are **12 cranial nerves**. **Some are purely sensory, some are purely motor, and others contain both motor and sensory fibers.**"
+},
+{
+"h": "Cranial nerves (slides 30-31)",
+"t": "We'll talk about some of these with the sensory systems. Dr. Fisher will talk about the olfactory system, and a lecture from Dr. Ross covers the optic nerve. I'll talk briefly about the oculomotor nerve, the third cranial nerve. We're not really going to talk about the trochlear nerve."
+},
+{
+"h": "Cranial nerves (slides 30-31)",
+"t": "What's important for you to know is the **trigeminal nerve (CN V)**, because its **sensory root innervates the face, the sinuses and the teeth**, and its **motor root controls the muscles of mastication**. We'll mention the abducens, the sixth cranial nerve. You should also know the **facial nerve (CN VII)**: it provides **sensory innervation (taste) of the anterior two-thirds of the tongue**, and the **motor portion of the facial nerve controls the muscles of facial expression**. Damage to the facial nerve produces very characteristic, visible changes in those muscles of facial expression. Farther posteriorly there's the auditory-vestibular nerve, which Dr. Fisher and I will cover, then the glossopharyngeal, vagus and spinal accessory nerves. And finally the **hypoglossal nerve, the 12th cranial nerve, which provides movement of most of the tongue**. We'll talk about that as well."
+},
+{
+"h": "Cranial nerves (slides 30-31)",
+"t": "You can see the nerves illustrated here. The olfactory tract is very clear; the olfactory nerves are very small and short, coming from the olfactory receptors and synapsing in the bulb. There's the optic nerve, in blue, where the fibers come from the eyes and half of them cross at the **optic chiasm**. The oculomotor nerve innervates four of the six extraocular muscles, and the trochlear nerve innervates one of the extraocular muscles. The trigeminal nerve, in purple, is enormous and has multiple branches. The abducens comes out between the pons and the medulla, inferior to the pons, and the oculomotor comes out above the pons, in the midbrain."
+},
+{
+"h": "Cranial nerves (slides 30-31)",
+"t": "In your objectives I wanted you to be able to identify the cranial nerves that innervate the teeth, tongue and face. So focus on knowing which cranial nerves innervate the tongue, the inside of the mouth and the muscles of the face: **the fifth, the facial, and the hypoglossal**, which comes out in multiple roots right there."
+},
+{
+"h": "The trigeminal nerve (CN V) (slide 32)",
+"t": "To underscore the importance of the trigeminal nerve, here's how it looks. There are **three major branches of the sensory part of the trigeminal nerve**. The **ophthalmic division (V1)** innervates the upper part of the head and the region around the eyes, including some of the lacrimal glands. The **maxillary nerve (V2)** innervates the upper part of the jaw and some of the sinuses; it **innervates the upper teeth**. The **mandibular division (V3)**, the third division, innervates the **lower portion of the jaw**; in particular the **inferior alveolar nerve plays an important role in innervating the lower teeth**. Similarly, the **posterior superior alveolar nerve** innervates some of the upper teeth, as does the **infraorbital nerve**. So that's three sensory divisions of the fifth cranial nerve. There's also a **motor division**, which innervates the **muscles of mastication**, such as the masseter and temporalis, and plays a key role in controlling them."
+},
+{
+"h": "Oral dermatomes and nerve blocks (slide 33)",
+"t": "Blocking nerve conduction in these branches is very important when you want to numb the inside of the mouth, and the next slide shows the oral dermatomes. If you did an **infraorbital nerve block**, you would block **most, but not all, of the upper teeth**; you'd have to do a **posterior superior alveolar block** as well to block the **molars in the back**. So **infraorbital plus posterior superior alveolar blocks are needed for all the upper teeth on a given side**. In the mandible, you just need an **inferior alveolar block** to block **virtually all of the teeth on that side**, although some gum innervation is left at the back by the molars."
+},
+{
+"h": "Oral dermatomes and nerve blocks (slide 33)",
+"t": "Obviously you're going to learn how to do this in much more detail; I just wanted to illustrate the oral dermatomes arising from branches of the fifth cranial nerve."
+},
+{
+"h": "The meninges (slides 34-35)",
+"t": "The last topic today is the meninges, the ventricles and the cerebrospinal fluid. The **meninges** are the membranous coverings of the central nervous system, and there are **three layers**. This illustration shows the skin, the bone, and the meninges, situated between the bone and the brain. The outermost layer, very tough and leathery, is the **dura mater**. Under the dura is the **arachnoid** layer, which is more delicate and has a large space between it and the final layer, the **pia mater**. The pia mater **clings very tightly to the neural tissue itself**; you can't peel it off. It's a layer of cells lying on all the surfaces of the brain."
+},
+{
+"h": "The meninges (slides 34-35)",
+"t": "**Between the pia mater and the arachnoid is the subarachnoid space.** Vessels travel in the subarachnoid space, there's a characteristic trabecular structure in it, and it is **filled with cerebrospinal fluid that circulates around the brain**."
+},
+{
+"h": "The meninges (slides 34-35)",
+"t": "The other point worth making is that some of the **dura mater expands out and forms blood-containing sinuses**, which drain into the venous return. That's ultimately where cerebrospinal fluid, a lot of which is produced every day, is deposited: it passes through little **granulations, outcroppings of the subarachnoid space into the sinuses**. One of those sinuses is the **superior sagittal sinus**; there's also a very large sigmoid sinus. It contains venous blood and absorbs the cerebrospinal fluid through these **arachnoid granulations**."
+},
+{
+"h": "The meninges (slides 34-35)",
+"t": "So those are the three layers you should know: the dura mater, the arachnoid mater and the pia mater."
+},
+{
+"h": "The ventricular system (slide 36)",
+"t": "Next, the fluid-filled spaces within the brain and spinal cord. They contain **cerebrospinal fluid, which bathes the brain and helps remove waste**. These spaces are called the **ventricles**. You have to imagine this a little: there's an interior system of **four continuous ventricles** filled with cerebrospinal fluid."
+},
+{
+"h": "The ventricular system (slide 36)",
+"t": "There are two large **lateral ventricles**, which form an interior volume that protrudes into all the lobes of the brain: part is in the frontal lobe, part in the parietal lobe, a horn goes out into the occipital lobe and a horn goes down into the temporal lobe. They're bilaterally symmetric, one on either side of the brain. They connect to a midline ventricle, the **third ventricle**, which is **formed by the walls of the diencephalon**. [The gray space wraps around the interthalamic adhesion.] Fluid moves from the lateral ventricles into the third ventricle, which is inferior to them, through an opening called the **interventricular foramen**. Once the fluid is in the third ventricle it exits into the **cerebral aqueduct**; the midbrain aqueduct, the aqueduct of Sylvius and the cerebral aqueduct are all the same structure. It runs through the midbrain and empties into the **fourth ventricle**, the space **under the cerebellum and above the pons**. At that point cerebrospinal fluid can go in several directions: it can leave the fourth ventricle and flow into the **subarachnoid space**, which circulates around the rest of the brain, and some of it can move into the **central canal of the spinal cord**."
+},
+{
+"h": "The ventricular system (slide 36)",
+"t": "Here's what this looks like in three dimensions. You can clearly see the lateral ventricles with the horn going out into the temporal lobe, the third ventricle at the midline formed by the walls of the diencephalon, with a hole where the interthalamic adhesion is, and the aqueduct leaving the third ventricle and delivering cerebrospinal fluid to the fourth ventricle. From the fourth ventricle it can leave through the **lateral apertures and the median (posterior) aperture**, or go down into the spinal canal. When it leaves the fourth ventricle through those three apertures, it moves into the subarachnoid space."
+},
+{
+"h": "CSF production and flow (slide 37)",
+"t": "As I said, **cerebrospinal fluid is made in the choroid plexus**. The choroid plexus is located in the **lateral ventricle**, and some extends into the **third ventricle**; it's this red, frilly substance. These are **specialized ependymal cells that filter the blood, remove the protein, and make this very clear cerebrospinal fluid**. [Slide: CSF composition is like blood but with much lower protein and no cells.]"
+},
+{
+"h": "CSF production and flow (slide 37)",
+"t": "It's produced in the lateral ventricles and the third ventricle, and it flows through these spaces into the third ventricle, into the aqueduct, and then into the **fourth ventricle, where there's another choroid plexus** producing cerebrospinal fluid. It then leaves the fourth ventricle by going either into the spinal canal or into the subarachnoid space. The subarachnoid space is continuous throughout the extent of the brain."
+},
+{
+"h": "CSF production and flow (slide 37)",
+"t": "From the subarachnoid space, CSF moves into the brain itself by following the **periarterial spaces**: the arteries that carry blood into the brain have small spaces between them and the brain tissue, and through those periarterial spaces cerebrospinal fluid penetrates into the parenchyma and the local **extracellular space**. Similarly, it moves out of the extracellular space and leaves the brain via **perivenous spaces**, in addition to being **absorbed by the blood via the arachnoid granulations** I mentioned before."
+},
+{
+"h": "CSF production and flow (slide 37)",
+"t": "An important point is that the **volume of cerebrospinal fluid in the human brain at any given time is about 130 mL, but we make about 350 mL per day**. So we're clearing out 200-plus mL a day from our brains. Because our brains are in a bony cavity, the cranium, it would be really problematic if we stopped clearing it. If there's an **obstruction to this flow**, fluid **accumulates behind the obstruction** and **compresses the brain tissue**. That is exactly what happens in **hydrocephalus**, where you typically see an **expansion of the ventricles upstream of the obstruction**."
+},
+{
+"h": "CSF production and flow (slide 37)",
+"t": "A quick question: cerebrospinal fluid is made by what? [A student: the choroid plexus.] Exactly correct. Now, what if we had an **obstruction of the cerebral aqueduct**, here? Would you expect the fourth ventricle to expand? An expansion of the lateral ventricles? An expansion of the central canal of the spinal cord? The third ventricle to shrink? [A student answers the lateral ventricles: there would be an expansion upstream of the block.] Right. The cerebrospinal fluid produced up here can't flow out of those spaces, so you get an **expansion of the lateral ventricles** [and, upstream of the aqueduct, the third ventricle]. That's very often what you see in hydrocephalus, because the aqueduct is a **narrow space** and it wouldn't be surprising if it's a weak point for occlusion. An embolism, a tumor growing there, or a clot could obstruct the narrow cerebral aqueduct and generate hydrocephalus."
+},
+{
+"h": "Summary (slide 38)",
+"t": "I'm not going to read all of these; you can read them. These are the high points of what we talked about today. We talked about the terms of orientation and pointed out the difference between quadrupedal animals and the upright posture of bipedal animals, which led to the rotation in the neuraxis. We talked about neurons, glia and vascular cells; dendrites, axons and axon terminals; the shapes of neurons; and the four types of glial cells. We talked about the organization of the peripheral and central nervous systems and the major parts of the CNS: the cerebrum, the diencephalon, the midbrain, the pons and cerebellum, and the medulla and spinal cord. The cerebrum has many sulci and gyri, and the three major sulci you should know are the longitudinal fissure, the lateral fissure and the central sulcus. The cerebrum has four lobes. The spinal cord has central gray matter and surrounding white matter; sensory input reaches the cord via the dorsal roots and motor output exits via the ventral roots. We talked about the 12 cranial nerves, and I really want you to **focus on cranial nerves V, VII and XII**, and on the innervation by the maxillary and mandibular branches of cranial nerve V. The CNS is covered by the meninges: the dura, arachnoid and pia mater. And we talked about the interior spaces: the lateral ventricles, the third ventricle, the cerebral aqueduct, the fourth ventricle and the spinal canal, and how fluid is made by the choroid plexus, moves from the lateral to the third to the fourth ventricles and into the subarachnoid spaces, and is resorbed by the blood via the arachnoid granulations and some veins."
+},
+{
+"h": "Summary (slide 38)",
+"t": "That's what I had to tell you today. Good luck with the course, and reach out to your professors if anything doesn't make sense. Thank you for your attention. [Closing remark: \"Watch Young Frankenstein over the break.\"]"
+}
+]
+}

@@ -1,0 +1,2278 @@
+{
+"phys_ns_d1_01": {
+"s": [
+5,
+38
+],
+"p": [
+10
+],
+"q": [
+"In the **forebrain**, **dorsal is aligned with superior** and ventral with inferior"
+]
+},
+"phys_ns_d1_02": {
+"s": [
+5,
+38
+],
+"p": [
+10
+],
+"q": [
+"once you get down to the **brainstem**, after the neuraxis has flexed and turned, **dorsal is aligned with posterior** and ventral with anterior"
+]
+},
+"phys_ns_d1_03": {
+"s": [
+5,
+38
+],
+"p": [
+10
+],
+"q": [
+"There is a **flexure in the neuraxis between the midbrain and the forebrain**"
+]
+},
+"phys_ns_d1_04": {
+"s": [
+6
+],
+"p": [
+12,
+13
+],
+"q": [
+"Moving toward the midline is the **medial** direction; moving away from the midline is **lateral**",
+"R is **lateral** to point P"
+]
+},
+"phys_ns_d1_05": {
+"s": [
+6
+],
+"p": [
+14
+],
+"q": [
+"Ipsilateral means a target on the same side as the source, and contralateral means a target on the opposite side."
+]
+},
+"phys_ns_d1_06": {
+"s": [
+5
+],
+"p": [
+9
+],
+"q": [
+"These directions are absolute with respect to the body plan",
+"my ventral surface is my ventral surface whether I'm standing upright or lying down"
+]
+},
+"phys_ns_d1_07": {
+"s": [
+7,
+27
+],
+"p": [
+16,
+66
+],
+"q": [
+"the sensory neurons have their **cell bodies in the peripheral nervous system**",
+"**spinal sensory nerves, which have their cell bodies in the dorsal root ganglia, in the peripheral nervous system**"
+]
+},
+"phys_ns_d1_08": {
+"s": [
+7
+],
+"p": [
+15
+],
+"q": [
+"These receptors **translate the physical stimulus energy into neural signals**, usually a change in membrane potential and in action potential frequency"
+]
+},
+"phys_ns_d1_09": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"**somatic motor system**, where the **cell bodies are in the central nervous system**",
+"innervate **skeletal muscle**, which produces movement"
+]
+},
+"phys_ns_d1_10": {
+"s": [
+7,
+16
+],
+"p": [
+17,
+16
+],
+"q": [
+"**somatic motor system**, where the **cell bodies are in the central nervous system**",
+"The sensory ganglia, nerves and sensory receptors are largely in the peripheral nervous system"
+]
+},
+"phys_ns_d1_11": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"The **visceral motor system** has many of its cell bodies in the peripheral nervous system",
+"**smooth muscle, cardiac muscle and glands**",
+"Much of the parasympathetic and sympathetic nervous systems and the enteric nervous system is in the periphery"
+]
+},
+"phys_ns_d1_12": {
+"s": [
+9,
+10
+],
+"p": [
+20
+],
+"q": [
+"they are the **main receptive surface** for inputs",
+"they increase the surface area, and that's where connections are made"
+]
+},
+"phys_ns_d1_13": {
+"s": [
+9,
+10
+],
+"p": [
+20,
+22
+],
+"q": [
+"This is the **main output pathway**, and it can be very long and very branched",
+"the axons **conduct the electrical output**"
+]
+},
+"phys_ns_d1_14": {
+"s": [
+13
+],
+"p": [
+27
+],
+"q": [
+"on each spine there is typically an **excitatory synaptic terminal**",
+"The **spine itself is the postsynaptic process**"
+]
+},
+"phys_ns_d1_15": {
+"s": [
+13
+],
+"p": [
+28
+],
+"q": [
+"**very thick postsynaptic density**",
+"They're called **asymmetric synapses** because the postsynaptic side is thicker than the presynaptic side"
+]
+},
+"phys_ns_d1_16": {
+"s": [
+13
+],
+"p": [
+28
+],
+"q": [
+"An **inhibitory synapse rarely occurs on the spine itself**",
+"**dendritic shaft, the cell body, sometimes even the axon, and sometimes the neck of the spine**"
+]
+},
+"phys_ns_d1_17": {
+"s": [
+14
+],
+"p": [
+29
+],
+"q": [
+"**Most neurons have a single axon that exits the soma, but each axon can have many branches**"
+]
+},
+"phys_ns_d1_18": {
+"s": [
+14
+],
+"p": [
+30
+],
+"q": [
+"which occur **along the extent of the axon itself**",
+"They look like beads on a string"
+]
+},
+"phys_ns_d1_19": {
+"s": [
+15
+],
+"p": [
+31,
+29
+],
+"q": [
+"**Most central nervous system neurons are multipolar**",
+"**Most neurons have a single axon that exits the soma, but each axon can have many branches**"
+]
+},
+"phys_ns_d1_20": {
+"s": [
+15
+],
+"p": [
+31
+],
+"q": [
+"a lot of neurons in the **peripheral nervous system** are **unipolar**",
+"one branch that goes to the central nervous system and another branch that goes to the periphery"
+]
+},
+"phys_ns_d1_21": {
+"s": [
+17,
+21
+],
+"p": [
+36,
+37
+],
+"q": [
+"it **doesn't have an axon**",
+"**fine processes extend far beyond the extent visualized with GFAP**",
+"**modulate transmission by taking up neurotransmitter**",
+"**form part of the blood-brain barrier**"
+]
+},
+"phys_ns_d1_22": {
+"s": [
+17
+],
+"p": [
+37
+],
+"q": [
+"they give rise to the **tripartite synapse**, made of the presynaptic terminal, the postsynaptic element and the ensheathing astrocyte"
+]
+},
+"phys_ns_d1_23": {
+"s": [
+18
+],
+"p": [
+40
+],
+"q": [
+"**Schwann cells wrap around a single axon, whereas oligodendrocytes can contribute myelin to multiple axons**"
+]
+},
+"phys_ns_d1_24": {
+"s": [
+18
+],
+"p": [
+39
+],
+"q": [
+"**much less leaky**",
+"**high density of the ion channels that drive action potentials**",
+"**more rapid conduction**"
+]
+},
+"phys_ns_d1_25": {
+"s": [
+19
+],
+"p": [
+41
+],
+"q": [
+"Microglia derive from **macrophage stem cells that migrate into the nervous system early in development**",
+"serve as **resident immune cells in the CNS**",
+"They **phagocytose debris**",
+"**antigen-presenting cells**"
+]
+},
+"phys_ns_d1_26": {
+"s": [
+20,
+37
+],
+"p": [
+43,
+85
+],
+"q": [
+"**line the fluid-filled cavities of the central nervous system**",
+"**move the cerebrospinal fluid**",
+"**tight junctions**",
+"**specialized ependymal cells that filter the blood, remove the protein, and make this very clear cerebrospinal fluid**"
+]
+},
+"phys_ns_d1_27": {
+"s": [
+16
+],
+"p": [
+35
+],
+"q": [
+"which are very much like astrocytes; they support clusters of cell bodies in the peripheral nervous system"
+]
+},
+"phys_ns_d1_28": {
+"s": [
+24
+],
+"p": [
+46
+],
+"q": [
+"The cerebrum is essentially a **cortical sheet that's been folded up to increase the surface area**",
+"a mouse has very few folds in its brain"
+]
+},
+"phys_ns_d1_29": {
+"s": [
+23
+],
+"p": [
+47
+],
+"q": [
+"**myelinated fibers that connect one hemisphere of the brain to the opposite hemisphere**"
+]
+},
+"phys_ns_d1_30": {
+"s": [
+23
+],
+"p": [
+48
+],
+"q": [
+"the **diencephalon**, which has two parts: the **thalamus**, located up here, and the **hypothalamus** below it"
+]
+},
+"phys_ns_d1_31": {
+"s": [
+23
+],
+"p": [
+48
+],
+"q": [
+"**thalamus is in a sense the gateway to the cerebral cortex: all sensory inputs except olfaction reach their primary sensory cortical areas by first making synapses in the thalamus.**"
+]
+},
+"phys_ns_d1_32": {
+"s": [
+23
+],
+"p": [
+48
+],
+"q": [
+"It's where the **pituitary connects through the infundibular stalk**",
+"sleep and wake states, feeding, temperature, thirst"
+]
+},
+"phys_ns_d1_33": {
+"s": [
+23
+],
+"p": [
+49
+],
+"q": [
+"The fluid-filled space that divides the tectum from the tegmentum is the **cerebral aqueduct**"
+]
+},
+"phys_ns_d1_34": {
+"s": [
+24,
+25
+],
+"p": [
+54
+],
+"q": [
+"it **separates the frontal cortex from the parietal cortex**"
+]
+},
+"phys_ns_d1_35": {
+"s": [
+24,
+25
+],
+"p": [
+54
+],
+"q": [
+"which **separates the temporal lobe from the frontal and parietal lobes**"
+]
+},
+"phys_ns_d1_36": {
+"s": [
+25,
+26
+],
+"p": [
+56
+],
+"q": [
+"**Primary motor cortex is located in the frontal lobe, in the precentral gyrus**"
+]
+},
+"phys_ns_d1_37": {
+"s": [
+25,
+26
+],
+"p": [
+56
+],
+"q": [
+"in the **occipital lobe is primary visual cortex**",
+"In the **temporal lobe is primary auditory cortex**",
+"The **postcentral gyrus, in the parietal lobe, is where primary somatosensory cortex**"
+]
+},
+"phys_ns_d1_38": {
+"s": [
+26
+],
+"p": [
+60
+],
+"q": [
+"the most inferior parts of the body, the **feet and toes**"
+]
+},
+"phys_ns_d1_39": {
+"s": [
+26
+],
+"p": [
+60
+],
+"q": [
+"The **area of cortex devoted to a body part is directly related to how sensitive we are there, or how precisely we move that body part**"
+]
+},
+"phys_ns_d1_40": {
+"s": [
+26
+],
+"p": [
+62
+],
+"q": [
+"**corticobulbar projection, because the motor nuclei that control these structures are located in the brainstem**"
+]
+},
+"phys_ns_d1_41": {
+"s": [
+27,
+38
+],
+"p": [
+63,
+64
+],
+"q": [
+"the **gray matter**, which is highly enriched in neurons, is **not on the exterior surface but on the interior**",
+"**sensory input comes in through the dorsal horn**",
+"In the **ventral horn are the cell bodies of the motor neurons**"
+]
+},
+"phys_ns_d1_42": {
+"s": [
+28
+],
+"p": [
+68
+],
+"q": [
+"The **dorsal funiculus, or dorsal column, is where the sensory fibers ascend to the brain**"
+]
+},
+"phys_ns_d1_43": {
+"s": [
+28,
+27
+],
+"p": [
+67
+],
+"q": [
+"The **gray matter is weakly stained because there's not much myelin in it**"
+]
+},
+"phys_ns_d1_44": {
+"s": [
+29
+],
+"p": [
+69
+],
+"q": [
+"The **sensory neurons from each dorsal root innervate a belt-like band of skin**"
+]
+},
+"phys_ns_d1_45": {
+"s": [
+31,
+32
+],
+"p": [
+72,
+75
+],
+"q": [
+"its **sensory root innervates the face, the sinuses and the teeth**",
+"its **motor root controls the muscles of mastication**",
+"**innervates the upper teeth**",
+"**inferior alveolar nerve plays an important role in innervating the lower teeth**"
+]
+},
+"phys_ns_d1_46": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**sensory innervation (taste) of the anterior two-thirds of the tongue**",
+"**motor portion of the facial nerve controls the muscles of facial expression**"
+]
+},
+"phys_ns_d1_47": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**hypoglossal nerve, the 12th cranial nerve, which provides movement of most of the tongue**"
+]
+},
+"phys_ns_d1_48": {
+"s": [
+31,
+32
+],
+"p": [
+75,
+72
+],
+"q": [
+"The **ophthalmic division (V1)** innervates the upper part of the head and the region around the eyes",
+"**sensory innervation (taste) of the anterior two-thirds of the tongue**",
+"**muscles of mastication**, such as the masseter and temporalis"
+]
+},
+"phys_ns_d1_49": {
+"s": [
+33
+],
+"p": [
+76
+],
+"q": [
+"**infraorbital plus posterior superior alveolar blocks are needed for all the upper teeth on a given side**"
+]
+},
+"phys_ns_d1_50": {
+"s": [
+33
+],
+"p": [
+76
+],
+"q": [
+"**virtually all of the teeth on that side**"
+]
+},
+"phys_ns_d1_51": {
+"s": [
+35
+],
+"p": [
+78
+],
+"q": [
+"The outermost layer, very tough and leathery, is the **dura mater**",
+"Under the dura is the **arachnoid** layer",
+"The pia mater **clings very tightly to the neural tissue itself**"
+]
+},
+"phys_ns_d1_52": {
+"s": [
+35
+],
+"p": [
+79
+],
+"q": [
+"**Between the pia mater and the arachnoid is the subarachnoid space.**",
+"**filled with cerebrospinal fluid that circulates around the brain**"
+]
+},
+"phys_ns_d1_53": {
+"s": [
+37
+],
+"p": [
+85
+],
+"q": [
+"**cerebrospinal fluid is made in the choroid plexus**"
+]
+},
+"phys_ns_d1_54": {
+"s": [
+37,
+38
+],
+"p": [
+85,
+86
+],
+"q": [
+"The choroid plexus is located in the **lateral ventricle**, and some extends into the **third ventricle**",
+"**fourth ventricle, where there's another choroid plexus**"
+]
+},
+"phys_ns_d1_55": {
+"s": [
+37,
+38
+],
+"p": [
+85
+],
+"q": [
+"**specialized ependymal cells that filter the blood, remove the protein, and make this very clear cerebrospinal fluid**"
+]
+},
+"phys_ns_d1_56": {
+"s": [
+35,
+37
+],
+"p": [
+80
+],
+"q": [
+"absorbs the cerebrospinal fluid through these **arachnoid granulations**"
+]
+},
+"phys_ns_d1_57": {
+"s": [
+36
+],
+"p": [
+83
+],
+"q": [
+"through an opening called the **interventricular foramen**"
+]
+},
+"phys_ns_d1_58": {
+"s": [
+36
+],
+"p": [
+83
+],
+"q": [
+"which is **formed by the walls of the diencephalon**"
+]
+},
+"phys_ns_d1_59": {
+"s": [
+36,
+37
+],
+"p": [
+83,
+84,
+80
+],
+"q": [
+"the fluid is in the third ventricle it exits into the **cerebral aqueduct**",
+"**lateral apertures and the median (posterior) aperture**",
+"some of it can move into the **central canal of the spinal cord**",
+"absorbs the cerebrospinal fluid through these **arachnoid granulations**"
+]
+},
+"phys_ns_d1_60": {
+"s": [
+37
+],
+"p": [
+87
+],
+"q": [
+"CSF moves into the brain itself by following the **periarterial spaces**",
+"leaves the brain via **perivenous spaces**"
+]
+},
+"phys_ns_d1_61": {
+"s": [
+37
+],
+"p": [
+88
+],
+"q": [
+"**volume of cerebrospinal fluid in the human brain at any given time is about 130 mL, but we make about 350 mL per day**",
+"So we're clearing out 200-plus mL a day from our brains"
+]
+},
+"phys_ns_d1_62": {
+"s": [
+37
+],
+"p": [
+88
+],
+"q": [
+"**expansion of the ventricles upstream of the obstruction**",
+"fluid **accumulates behind the obstruction**"
+]
+},
+"phys_ns_d2_01a": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"**caudal is inferior in the brainstem but posterior in the forebrain**"
+]
+},
+"phys_ns_d2_01b": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"**caudal is inferior in the brainstem but posterior in the forebrain**"
+]
+},
+"phys_ns_d2_02a": {
+"s": [
+6
+],
+"p": [
+13
+],
+"q": [
+"Q is anterior to P, and P is posterior to Q and medial to R"
+]
+},
+"phys_ns_d2_02b": {
+"s": [
+6
+],
+"p": [
+13
+],
+"q": [
+"Q is anterior to P, and P is posterior to Q and medial to R"
+]
+},
+"phys_ns_d2_03": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"**somatic motor system**, where the **cell bodies are in the central nervous system**",
+"these are the **autonomic ganglia and nerves**"
+]
+},
+"phys_ns_d2_04a": {
+"s": [
+13
+],
+"p": [
+28
+],
+"q": [
+"they **lack this postsynaptic density**",
+"**dendritic shaft, the cell body, sometimes even the axon, and sometimes the neck of the spine**"
+]
+},
+"phys_ns_d2_04b": {
+"s": [
+13
+],
+"p": [
+27,
+28
+],
+"q": [
+"on each spine there is typically an **excitatory synaptic terminal**",
+"**very thick postsynaptic density**"
+]
+},
+"phys_ns_d2_05a": {
+"s": [
+9,
+13
+],
+"p": [
+20,
+26
+],
+"q": [
+"they are the **main receptive surface** for inputs",
+"most of the synaptic connections from other neurons terminate on them"
+]
+},
+"phys_ns_d2_05b": {
+"s": [
+9
+],
+"p": [
+20
+],
+"q": [
+"This is the **main output pathway**",
+"release neurotransmitter in response to action potentials that propagate along the axon into the terminal arborization"
+]
+},
+"phys_ns_d2_06": {
+"s": [
+15,
+11
+],
+"p": [
+31,
+32
+],
+"q": [
+"These are typically seen in sensory organs like the **cochlea**",
+"pyramidal cells and Purkinje cells look very different, but both are multipolar"
+]
+},
+"phys_ns_d2_07a": {
+"s": [
+18
+],
+"p": [
+38
+],
+"q": [
+"They form **myelin sheaths around axons in the central nervous system**",
+"in the peripheral nervous system this function is subserved by an analogous glial cell, the **Schwann cell**"
+]
+},
+"phys_ns_d2_07b": {
+"s": [
+18
+],
+"p": [
+38,
+39
+],
+"q": [
+"in the peripheral nervous system this function is subserved by an analogous glial cell, the **Schwann cell**",
+"**more rapid conduction**"
+]
+},
+"phys_ns_d2_08": {
+"s": [
+17
+],
+"p": [
+37
+],
+"q": [
+"**modulate transmission by taking up neurotransmitter**",
+"**buffer ions**"
+]
+},
+"phys_ns_d2_09": {
+"s": [
+16,
+17,
+18,
+19,
+20
+],
+"p": [
+40,
+37,
+43,
+41
+],
+"q": [
+"**Schwann cells wrap around a single axon, whereas oligodendrocytes can contribute myelin to multiple axons**",
+"**form part of the blood-brain barrier**",
+"**move the cerebrospinal fluid**",
+"They **phagocytose debris**"
+]
+},
+"phys_ns_d2_10": {
+"s": [
+20,
+37
+],
+"p": [
+43,
+87
+],
+"q": [
+"**tight junctions**",
+"CSF moves into the brain itself by following the **periarterial spaces**"
+]
+},
+"phys_ns_d2_11a": {
+"s": [
+23
+],
+"p": [
+48
+],
+"q": [
+"**thalamus is in a sense the gateway to the cerebral cortex: all sensory inputs except olfaction reach their primary sensory cortical areas by first making synapses in the thalamus.**"
+]
+},
+"phys_ns_d2_11b": {
+"s": [
+23,
+25
+],
+"p": [
+48,
+56
+],
+"q": [
+"The **thalamus is in a sense the gateway to the cerebral cortex: all sensory inputs except olfaction reach their primary sensory cortical areas by first making synapses in the thalamus.**",
+"in the **occipital lobe is primary visual cortex**"
+]
+},
+"phys_ns_d2_12": {
+"s": [
+23,
+36
+],
+"p": [
+83,
+49
+],
+"q": [
+"which is **formed by the walls of the diencephalon**",
+"The fluid-filled space that divides the tectum from the tegmentum is the **cerebral aqueduct**"
+]
+},
+"phys_ns_d2_13a": {
+"s": [
+26
+],
+"p": [
+58,
+60
+],
+"q": [
+"the **postcentral gyrus is somatosensory**",
+"there's an enormous representation of the **face, the tongue and the pharynx**"
+]
+},
+"phys_ns_d2_13b": {
+"s": [
+26
+],
+"p": [
+58,
+60
+],
+"q": [
+"The **precentral gyrus is motor**",
+"the most inferior parts of the body, the **feet and toes**"
+]
+},
+"phys_ns_d2_14a": {
+"s": [
+25,
+26
+],
+"p": [
+56,
+59
+],
+"q": [
+"**Primary motor cortex is located in the frontal lobe, in the precentral gyrus**",
+"to see which body part moves when neurons at each point are activated"
+]
+},
+"phys_ns_d2_14b": {
+"s": [
+25
+],
+"p": [
+56
+],
+"q": [
+"In the **temporal lobe is primary auditory cortex**, which receives the input from your organs of hearing, the cochleae"
+]
+},
+"phys_ns_d2_15a": {
+"s": [
+26
+],
+"p": [
+62
+],
+"q": [
+"**corticospinal system, because the motor nuclei that control those structures are in the spinal cord**"
+]
+},
+"phys_ns_d2_15b": {
+"s": [
+26
+],
+"p": [
+62
+],
+"q": [
+"**corticobulbar projection, because the motor nuclei that control these structures are located in the brainstem**"
+]
+},
+"phys_ns_d2_16a": {
+"s": [
+27,
+29
+],
+"p": [
+69,
+64
+],
+"q": [
+"The **sensory neurons from each dorsal root innervate a belt-like band of skin**",
+"**sensory input comes in through the dorsal horn**"
+]
+},
+"phys_ns_d2_16b": {
+"s": [
+27,
+28
+],
+"p": [
+64,
+66
+],
+"q": [
+"In the **ventral horn are the cell bodies of the motor neurons**",
+"the **ventral roots** of the spinal nerves"
+]
+},
+"phys_ns_d2_17a": {
+"s": [
+28
+],
+"p": [
+68
+],
+"q": [
+"The **dorsal funiculus, or dorsal column, is where the sensory fibers ascend to the brain**"
+]
+},
+"phys_ns_d2_17b": {
+"s": [
+28
+],
+"p": [
+68
+],
+"q": [
+"The **ventral funiculus also contains a lot of descending fibers that regulate activity in the ventral horn**"
+]
+},
+"phys_ns_d2_18": {
+"s": [
+27,
+28
+],
+"p": [
+68,
+66,
+63
+],
+"q": [
+"**lateral funiculus, or lateral column, contains a mixture of motor and sensory fibers**",
+"**spinal sensory nerves, which have their cell bodies in the dorsal root ganglia, in the peripheral nervous system**",
+"you can think of it as a **column**",
+"The **central canal** contains cerebrospinal fluid throughout the length of the cord"
+]
+},
+"phys_ns_d2_19": {
+"s": [
+32,
+33
+],
+"p": [
+75
+],
+"q": [
+"also a **motor division**, which innervates the **muscles of mastication**",
+"**inferior alveolar nerve plays an important role in innervating the lower teeth**"
+]
+},
+"phys_ns_d2_20a": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**motor portion of the facial nerve controls the muscles of facial expression**",
+"Damage to the facial nerve produces very characteristic, visible changes"
+]
+},
+"phys_ns_d2_20b": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**hypoglossal nerve, the 12th cranial nerve, which provides movement of most of the tongue**"
+]
+},
+"phys_ns_d2_21": {
+"s": [
+33
+],
+"p": [
+76
+],
+"q": [
+"you would block **most, but not all, of the upper teeth**",
+"**molars in the back**"
+]
+},
+"phys_ns_d2_22": {
+"s": [
+31,
+32
+],
+"p": [
+75,
+72
+],
+"q": [
+"The **ophthalmic division (V1)** innervates the upper part of the head and the region around the eyes",
+"**inferior alveolar nerve plays an important role in innervating the lower teeth**",
+"**motor portion of the facial nerve controls the muscles of facial expression**",
+"**hypoglossal nerve, the 12th cranial nerve, which provides movement of most of the tongue**"
+]
+},
+"phys_ns_d2_23a": {
+"s": [
+36,
+37
+],
+"p": [
+83,
+88
+],
+"q": [
+"through an opening called the **interventricular foramen**",
+"**expansion of the ventricles upstream of the obstruction**"
+]
+},
+"phys_ns_d2_23b": {
+"s": [
+36,
+37
+],
+"p": [
+84,
+88
+],
+"q": [
+"**lateral apertures and the median (posterior) aperture**",
+"**expansion of the ventricles upstream of the obstruction**"
+]
+},
+"phys_ns_d2_24": {
+"s": [
+35
+],
+"p": [
+79
+],
+"q": [
+"**Between the pia mater and the arachnoid is the subarachnoid space.**",
+"**filled with cerebrospinal fluid that circulates around the brain**"
+]
+},
+"phys_ns_d2_25": {
+"s": [
+37,
+36
+],
+"p": [
+85,
+83,
+87,
+82
+],
+"q": [
+"**specialized ependymal cells that filter the blood, remove the protein, and make this very clear cerebrospinal fluid**",
+"It runs through the midbrain and empties into the **fourth ventricle**",
+"leaves the brain via **perivenous spaces**",
+"**cerebrospinal fluid, which bathes the brain and helps remove waste**"
+]
+},
+"phys_ns_d2_26": {
+"s": [
+23,
+36
+],
+"p": [
+48,
+83,
+51
+],
+"q": [
+"**thalamus is in a sense the gateway to the cerebral cortex: all sensory inputs except olfaction reach their primary sensory cortical areas by first making synapses in the thalamus.**",
+"the **hypothalamus** below it, hence \"hypo\"",
+"which is **formed by the walls of the diencephalon**",
+"together those make the **forebrain**"
+]
+},
+"phys_ns_d3_01a": {
+"s": [
+36,
+37
+],
+"p": [
+89
+],
+"q": [
+"what if we had an **obstruction of the cerebral aqueduct**",
+"expansion of the lateral ventricles",
+"the aqueduct is a **narrow space**"
+]
+},
+"phys_ns_d3_01b": {
+"s": [
+37,
+35
+],
+"p": [
+80,
+88
+],
+"q": [
+"absorbs the cerebrospinal fluid through these **arachnoid granulations**",
+"**volume of cerebrospinal fluid in the human brain at any given time is about 130 mL, but we make about 350 mL per day**",
+"Because our brains are in a bony cavity, the cranium"
+]
+},
+"phys_ns_d3_02a": {
+"s": [
+37,
+36
+],
+"p": [
+86,
+84
+],
+"q": [
+"**fourth ventricle, where there's another choroid plexus**",
+"**lateral apertures and the median (posterior) aperture**"
+]
+},
+"phys_ns_d3_02b": {
+"s": [
+36,
+37
+],
+"p": [
+83,
+85,
+86
+],
+"q": [
+"through an opening called the **interventricular foramen**",
+"The choroid plexus is located in the **lateral ventricle**, and some extends into the **third ventricle**",
+"**fourth ventricle, where there's another choroid plexus**"
+]
+},
+"phys_ns_d3_03a": {
+"s": [
+5,
+6
+],
+"p": [
+10
+],
+"q": [
+"In the **forebrain**, **dorsal is aligned with superior** and ventral with inferior",
+"**caudal is inferior in the brainstem but posterior in the forebrain**"
+]
+},
+"phys_ns_d3_03b": {
+"s": [
+5,
+6
+],
+"p": [
+10
+],
+"q": [
+"once you get down to the **brainstem**, after the neuraxis has flexed and turned, **dorsal is aligned with posterior** and ventral with anterior",
+"**caudal is inferior in the brainstem but posterior in the forebrain**"
+]
+},
+"phys_ns_d3_04a": {
+"s": [
+33,
+32
+],
+"p": [
+76
+],
+"q": [
+"**virtually all of the teeth on that side**",
+"you'd have to do a **posterior superior alveolar block** as well to block the **molars in the back**"
+]
+},
+"phys_ns_d3_04b": {
+"s": [
+32,
+33
+],
+"p": [
+75
+],
+"q": [
+"The **maxillary nerve (V2)** innervates the upper part of the jaw",
+"**posterior superior alveolar nerve** innervates some of the upper teeth",
+"also a **motor division**, which innervates the **muscles of mastication**"
+]
+},
+"phys_ns_d3_05a": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**sensory innervation (taste) of the anterior two-thirds of the tongue**",
+"**motor portion of the facial nerve controls the muscles of facial expression**"
+]
+},
+"phys_ns_d3_05b": {
+"s": [
+32,
+31
+],
+"p": [
+75
+],
+"q": [
+"innervates the **lower portion of the jaw**",
+"**motor division**, which innervates the **muscles of mastication**"
+]
+},
+"phys_ns_d3_06a": {
+"s": [
+26,
+24
+],
+"p": [
+58,
+59,
+54
+],
+"q": [
+"The **precentral gyrus is motor**",
+"The two maps are remarkably concordant and laid out in a very similar manner",
+"it **separates the frontal cortex from the parietal cortex**"
+]
+},
+"phys_ns_d3_06b": {
+"s": [
+26
+],
+"p": [
+60,
+59
+],
+"q": [
+"the most inferior parts of the body, the **feet and toes**",
+"The two maps are remarkably concordant and laid out in a very similar manner"
+]
+},
+"phys_ns_d3_07a": {
+"s": [
+29,
+27,
+28
+],
+"p": [
+69,
+68
+],
+"q": [
+"The **sensory neurons from each dorsal root innervate a belt-like band of skin**",
+"The **dorsal funiculus, or dorsal column, is where the sensory fibers ascend to the brain**"
+]
+},
+"phys_ns_d3_07b": {
+"s": [
+28,
+27
+],
+"p": [
+68,
+65
+],
+"q": [
+"The **dorsal funiculus, or dorsal column, is where the sensory fibers ascend to the brain**",
+"tracts that regulate motor output tend to be in the medial (ventral) or lateral regions of white matter"
+]
+},
+"phys_ns_d3_08a": {
+"s": [
+18
+],
+"p": [
+39,
+38
+],
+"q": [
+"**much less leaky**",
+"**more rapid conduction**",
+"in the peripheral nervous system this function is subserved by an analogous glial cell, the **Schwann cell**"
+]
+},
+"phys_ns_d3_08b": {
+"s": [
+18
+],
+"p": [
+40
+],
+"q": [
+"**Schwann cells wrap around a single axon, whereas oligodendrocytes can contribute myelin to multiple axons**"
+]
+},
+"phys_ns_d3_09a": {
+"s": [
+36,
+37
+],
+"p": [
+83,
+88
+],
+"q": [
+"which is **formed by the walls of the diencephalon**",
+"**expansion of the ventricles upstream of the obstruction**"
+]
+},
+"phys_ns_d3_09b": {
+"s": [
+23,
+36,
+37
+],
+"p": [
+49,
+88
+],
+"q": [
+"The fluid-filled space that divides the tectum from the tegmentum is the **cerebral aqueduct**",
+"**expansion of the ventricles upstream of the obstruction**"
+]
+},
+"phys_ns_d3_10a": {
+"s": [
+23,
+25
+],
+"p": [
+48,
+56
+],
+"q": [
+"**thalamus is in a sense the gateway to the cerebral cortex: all sensory inputs except olfaction reach their primary sensory cortical areas by first making synapses in the thalamus.**",
+"In the **temporal lobe is primary auditory cortex**"
+]
+},
+"phys_ns_d3_10b": {
+"s": [
+23,
+25,
+26
+],
+"p": [
+48,
+56
+],
+"q": [
+"**thalamus is in a sense the gateway to the cerebral cortex: all sensory inputs except olfaction reach their primary sensory cortical areas by first making synapses in the thalamus.**",
+"The **postcentral gyrus, in the parietal lobe, is where primary somatosensory cortex**"
+]
+},
+"phys_ns_d3_11a": {
+"s": [
+15,
+32
+],
+"p": [
+31,
+16,
+75
+],
+"q": [
+"a lot of neurons in the **peripheral nervous system** are **unipolar**",
+"the sensory neurons have their **cell bodies in the peripheral nervous system**",
+"**inferior alveolar nerve plays an important role in innervating the lower teeth**"
+]
+},
+"phys_ns_d3_11b": {
+"s": [
+15,
+32,
+33
+],
+"p": [
+31,
+75,
+16
+],
+"q": [
+"a lot of neurons in the **peripheral nervous system** are **unipolar**",
+"as does the **infraorbital nerve**",
+"the sensory neurons have their **cell bodies in the peripheral nervous system**"
+]
+},
+"phys_nsq_01": {
+"s": [
+7
+],
+"p": [
+17,
+16
+],
+"q": [
+"these are the **autonomic ganglia and nerves**",
+"The sensory ganglia, nerves and sensory receptors are largely in the peripheral nervous system"
+]
+},
+"phys_nsq_02": {
+"s": [
+24,
+25
+],
+"p": [
+54
+],
+"q": [
+"which **separates the temporal lobe from the frontal and parietal lobes**"
+]
+},
+"phys_nsq_03": {
+"s": [
+25
+],
+"p": [
+56
+],
+"q": [
+"In the **temporal lobe is primary auditory cortex**"
+]
+},
+"phys_nsq_04": {
+"s": [
+25
+],
+"p": [
+55
+],
+"q": [
+"back boundary of both the temporal and parietal lobes delineates the edges of the **occipital lobe**"
+]
+},
+"phys_nsq_05": {
+"s": [
+25
+],
+"p": [
+55
+],
+"q": [
+"The **parietal lobe** is posterior to the central sulcus"
+]
+},
+"phys_nsq_06": {
+"s": [
+25,
+26
+],
+"p": [
+56
+],
+"q": [
+"**Primary motor cortex is located in the frontal lobe, in the precentral gyrus**"
+]
+},
+"phys_nsq_07": {
+"s": [
+25
+],
+"p": [
+55
+],
+"q": [
+"The **frontal lobe** has its posterior boundary at the central sulcus"
+]
+},
+"phys_nsq_08": {
+"s": [
+36,
+24
+],
+"p": [
+83
+],
+"q": [
+"There are two large **lateral ventricles**"
+]
+},
+"phys_nsq_09": {
+"s": [
+25
+],
+"p": [
+55
+],
+"q": [
+"back boundary of both the temporal and parietal lobes delineates the edges of the **occipital lobe**"
+]
+},
+"phys_nsq_10": {
+"s": [
+24
+],
+"p": [
+54
+],
+"q": [
+"the space **between the two hemispheres**"
+]
+},
+"phys_nsq_11": {
+"s": [
+25
+],
+"p": [
+55
+],
+"q": [
+"The **frontal lobe** has its posterior boundary at the central sulcus"
+]
+},
+"phys_nsq_12": {
+"s": [
+23
+],
+"p": [
+49
+],
+"q": [
+"this purple structure is the **midbrain**"
+]
+},
+"phys_nsq_13": {
+"s": [
+23
+],
+"p": [
+47
+],
+"q": [
+"**myelinated fibers that connect one hemisphere of the brain to the opposite hemisphere**"
+]
+},
+"phys_nsq_14": {
+"s": [
+23
+],
+"p": [
+48
+],
+"q": [
+"the **thalamus**, located up here, and the **hypothalamus** below it"
+]
+},
+"phys_nsq_15": {
+"s": [
+28,
+27
+],
+"p": [
+66
+],
+"q": [
+"the **ventral roots** of the spinal nerves"
+]
+},
+"phys_nsq_16": {
+"s": [
+28
+],
+"p": [
+68
+],
+"q": [
+"The **ventral funiculus also contains a lot of descending fibers that regulate activity in the ventral horn**"
+]
+},
+"phys_nsq_17": {
+"s": [
+27,
+28
+],
+"p": [
+64
+],
+"q": [
+"In the **ventral horn are the cell bodies of the motor neurons**"
+]
+},
+"phys_nsq_18": {
+"s": [
+28
+],
+"p": [
+68
+],
+"q": [
+"The **dorsal funiculus, or dorsal column, is where the sensory fibers ascend to the brain**"
+]
+},
+"phys_nsq_19": {
+"s": [
+27
+],
+"p": [
+64
+],
+"q": [
+"**sensory input comes in through the dorsal horn**"
+]
+},
+"phys_nsq_20": {
+"s": [
+28,
+27
+],
+"p": [
+67
+],
+"q": [
+"The **gray matter is weakly stained because there's not much myelin in it**"
+]
+},
+"phys_nsq_21": {
+"s": [
+31,
+32
+],
+"p": [
+72
+],
+"q": [
+"its **sensory root innervates the face, the sinuses and the teeth**"
+]
+},
+"phys_nsq_22": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"You should also know the **facial nerve (CN VII)**"
+]
+},
+"phys_nsq_23": {
+"s": [
+31
+],
+"p": [
+73
+],
+"q": [
+"The trigeminal nerve, in purple, is enormous and has multiple branches"
+]
+},
+"phys_nsq_24": {
+"s": [
+33,
+32
+],
+"p": [
+76,
+75
+],
+"q": [
+"**virtually all of the teeth on that side**",
+"**inferior alveolar nerve plays an important role in innervating the lower teeth**"
+]
+},
+"phys_nsq_25": {
+"s": [
+18
+],
+"p": [
+40
+],
+"q": [
+"**Schwann cells wrap around a single axon, whereas oligodendrocytes can contribute myelin to multiple axons**"
+]
+},
+"phys_nsq_26": {
+"s": [
+17
+],
+"p": [
+37
+],
+"q": [
+"they can **buffer ions** away from that restricted space"
+]
+},
+"phys_nsq_27": {
+"s": [
+14
+],
+"p": [
+29
+],
+"q": [
+"**Most neurons have a single axon that exits the soma, but each axon can have many branches**"
+]
+},
+"phys_nsq_28": {
+"s": [
+13
+],
+"p": [
+26
+],
+"q": [
+"they're covered with tiny protrusions called **dendritic spines**"
+]
+},
+"phys_nsq_29": {
+"s": [
+27,
+15
+],
+"p": [
+66,
+31
+],
+"q": [
+"**spinal sensory nerves, which have their cell bodies in the dorsal root ganglia, in the peripheral nervous system**",
+"a lot of neurons in the **peripheral nervous system** are **unipolar**"
+]
+},
+"phys_nsq_30": {
+"s": [
+31,
+32
+],
+"p": [
+72
+],
+"q": [
+"its **motor root controls the muscles of mastication**"
+]
+},
+"phys_nsq_31": {
+"s": [
+37,
+35,
+20
+],
+"p": [
+85,
+80
+],
+"q": [
+"**cerebrospinal fluid is made in the choroid plexus**",
+"absorbs the cerebrospinal fluid through these **arachnoid granulations**"
+]
+},
+"phys_nsq_32": {
+"s": [
+36,
+37
+],
+"p": [
+83,
+87,
+80
+],
+"q": [
+"through an opening called the **interventricular foramen**",
+"CSF moves into the brain itself by following the **periarterial spaces**",
+"absorbs the cerebrospinal fluid through these **arachnoid granulations**"
+]
+},
+"phys_nsq_33": {
+"s": [
+1,
+23
+],
+"p": [
+2
+],
+"q": [
+"The brain is the organ of thought"
+]
+},
+"phys_nsq_34": {
+"s": [
+7,
+23
+],
+"p": [
+50
+],
+"q": [
+"spinal cord is the part of the central nervous system that exits the **foramen magnum**"
+]
+},
+"phys_nsq_35": {
+"s": [
+18
+],
+"p": [
+38
+],
+"q": [
+"They form **myelin sheaths around axons in the central nervous system**"
+]
+},
+"phys_nsq_36": {
+"s": [
+31,
+32
+],
+"p": [
+72
+],
+"q": [
+"its **motor root controls the muscles of mastication**"
+]
+},
+"phys_nsq_37": {
+"s": [
+24
+],
+"p": [
+54
+],
+"q": [
+"it **separates the frontal cortex from the parietal cortex**"
+]
+},
+"phys_nsq_38": {
+"s": [
+17
+],
+"p": [
+37
+],
+"q": [
+"**form part of the blood-brain barrier**"
+]
+},
+"phys_nsq_39": {
+"s": [
+25
+],
+"p": [
+56
+],
+"q": [
+"**Primary motor cortex is located in the frontal lobe, in the precentral gyrus**"
+]
+},
+"phys_nsq_40": {
+"s": [
+15
+],
+"p": [
+31
+],
+"q": [
+"**Most central nervous system neurons are multipolar**"
+]
+},
+"phys_nsq_41": {
+"s": [
+19
+],
+"p": [
+41
+],
+"q": [
+"They **phagocytose debris**"
+]
+},
+"phys_nsq_42": {
+"s": [
+20,
+37
+],
+"p": [
+85
+],
+"q": [
+"**specialized ependymal cells that filter the blood, remove the protein, and make this very clear cerebrospinal fluid**"
+]
+},
+"phys_nsq_43": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**hypoglossal nerve, the 12th cranial nerve, which provides movement of most of the tongue**"
+]
+},
+"phys_nsq_44": {
+"s": [
+35
+],
+"p": [
+79
+],
+"q": [
+"**Between the pia mater and the arachnoid is the subarachnoid space.**"
+]
+},
+"phys_nsq_45": {
+"s": [
+23
+],
+"p": [
+51
+],
+"q": [
+"it's a \"little brain\" containing the Purkinje cells"
+]
+},
+"phys_nsq_46": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"its **sensory root innervates the face, the sinuses and the teeth**"
+]
+},
+"phys_nsq_47": {
+"s": [
+17
+],
+"p": [
+37
+],
+"q": [
+"**form part of the blood-brain barrier**"
+]
+},
+"phys_nsq_48": {
+"s": [
+36
+],
+"p": [
+83
+],
+"q": [
+"It runs through the midbrain and empties into the **fourth ventricle**"
+]
+},
+"phys_nsq_49": {
+"s": [
+18
+],
+"p": [
+40
+],
+"q": [
+"**Schwann cells wrap around a single axon, whereas oligodendrocytes can contribute myelin to multiple axons**"
+]
+},
+"phys_nsq_50": {
+"s": [
+24
+],
+"p": [
+54
+],
+"q": [
+"it **separates the frontal cortex from the parietal cortex**"
+]
+},
+"phys_nsq_51": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**sensory innervation (taste) of the anterior two-thirds of the tongue**"
+]
+},
+"phys_nsq_52": {
+"s": [
+27
+],
+"p": [
+63
+],
+"q": [
+"The **central canal** contains cerebrospinal fluid throughout the length of the cord"
+]
+},
+"phys_nsq_53": {
+"s": [
+7
+],
+"p": [
+17
+],
+"q": [
+"innervate **skeletal muscle**, which produces movement"
+]
+},
+"phys_nsq_54": {
+"s": [
+25
+],
+"p": [
+56
+],
+"q": [
+"in the **occipital lobe is primary visual cortex**"
+]
+},
+"phys_nsq_55": {
+"s": [
+19
+],
+"p": [
+41
+],
+"q": [
+"serve as **resident immune cells in the CNS**"
+]
+},
+"phys_nsq_56": {
+"s": [
+31
+],
+"p": [
+72
+],
+"q": [
+"**hypoglossal nerve, the 12th cranial nerve, which provides movement of most of the tongue**"
+]
+},
+"phys_nsq_57": {
+"s": [
+31
+],
+"p": [
+70
+],
+"q": [
+"There are **12 cranial nerves**."
+]
+},
+"phys_nsq_58": {
+"s": [
+32
+],
+"p": [
+75
+],
+"q": [
+"There are **three major branches of the sensory part of the trigeminal nerve**"
+]
+},
+"phys_nsq_59": {
+"s": [
+31
+],
+"p": [
+73
+],
+"q": [
+"The abducens comes out between the pons and the medulla"
+]
+},
+"phys_nsq_60": {
+"s": [
+32,
+33
+],
+"p": [
+75
+],
+"q": [
+"**inferior alveolar nerve plays an important role in innervating the lower teeth**"
+]
+}
+}
