@@ -1,7 +1,7 @@
 /* GitHub Pages host for the practice exam page.
    The page was written for claude.ai artifacts and asks the host for three things through
    claude.use(name): 'db' + 'user' (account sync) and 'downloads' (saving a file). This file
-   provides them here: sync goes to Supabase (email + password sign-in, table exam_docs, see
+   provides them here: sync goes to Supabase (username or email + password sign-in, table exam_docs, see
    supabase/schema.sql) and downloads become ordinary browser downloads. It also owns the
    Account dialog (sign-in, offline copies, moving progress over from the artifacts) and the
    "Update ready" button. Loaded before the page script. */
@@ -47,6 +47,23 @@ function token() {
   return refreshing;
 }
 function signOutLocal() { me = {}; saveMe(); }
+
+/* Usernames: Supabase only does email + password, so a username becomes a stand-in address on
+   a reserved .invalid domain that never receives mail (sign-up works because "Confirm email" is
+   off). Anything with an @ is used as a real email, so older email accounts still sign in. */
+var UDOM = '@jengfsrs.invalid';
+function toEmail(login) {
+  login = String(login || '').trim();
+  if (login.indexOf('@') >= 0) return { email: login };
+  var u = login.toLowerCase();
+  if (!/^[a-z0-9][a-z0-9._-]{2,29}$/.test(u)) return { bad: 'Usernames are 3 to 30 letters or numbers (dots, dashes and underscores are fine too).' };
+  return { email: u + UDOM, user: true };
+}
+function shown(email) {
+  email = email || '';
+  var i = email.length - UDOM.length;
+  return i > 0 && email.slice(i).toLowerCase() === UDOM ? email.slice(0, i) : email;
+}
 function signedIn() { return READY && !!me.refresh; }
 
 /* a collection shaped like the artifact db the page was written for:
@@ -110,7 +127,7 @@ function ensureBox() {
     '.host-tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--text-secondary);padding:8px 10px;font:inherit;cursor:pointer}' +
     '.host-tabs button.on{color:var(--text);border-bottom-color:var(--accent);font-weight:600}' +
     '.host-body{padding:16px 20px 20px}.host-body p{margin:0 0 12px}.host-muted{color:var(--text-secondary);font-size:13px}' +
-    '.host-body input[type=email],.host-body input[type=password]{width:100%;padding:9px 10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface-2);color:var(--text);font:inherit;margin:0 0 8px}' +
+    '.host-body input[type=text],.host-body input[type=password]{width:100%;padding:9px 10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface-2);color:var(--text);font:inherit;margin:0 0 8px}' +
     '.host-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.host-msg{margin-top:10px;font-size:13px;color:var(--text-secondary)}' +
     '.host-list{list-style:none;margin:0;padding:0}.host-list li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--border)}' +
     '.host-list li:first-child{border-top:0}.host-list small{display:block;color:var(--text-muted)}' +
@@ -126,18 +143,22 @@ function ensureBox() {
 }
 function open() { ui.open = true; ui.msg = ''; paint(); loadOffline(); }
 function close() { ui.open = false; paint(); }
-function label() { return !READY ? 'Offline copies and importing progress' : signedIn() ? 'Signed in as ' + (me.email || 'you') : 'Not signed in. Progress stays on this device.'; }
+/* repaint only when the Offline tab shows: a repaint swaps the dialog's buttons, and one landing
+   mid-click on the Sync tab used to swallow a Sign in press */
+function paintOffline() { if (ui.tab === 'offline') paint(); }
+function label() { return !READY ? 'Offline copies and importing progress' : signedIn() ? 'Signed in as ' + (shown(me.email) || 'you') : 'Not signed in. Progress stays on this device.'; }
 
 function syncHTML() {
   if (!READY) return '<p>Account sync isn\'t set up on this site yet. Progress is saved on this device.</p>';
-  if (signedIn()) return '<p>Signed in as <b>' + esc(me.email) + '</b>. Progress syncs to every device signed in to this account.</p>' +
+  if (signedIn()) return '<p>Signed in as <b>' + esc(shown(me.email)) + '</b>. Progress syncs to every device signed in to this account.</p>' +
     '<p class="host-muted">' + (lastSync ? 'Last synced ' + new Date(lastSync).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + '.' : 'Syncing…') + '</p>' +
     '<div class="host-row"><button type="button" class="primaryLight small" data-h="signout">Sign out</button></div>';
   return '<p>Sign in to keep progress in step across your devices. Without an account it stays on this device.</p>' +
-    '<form><input type="email" name="email" autocomplete="username" placeholder="Email" required>' +
+    '<form><input type="text" name="login" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Username (or email)" aria-label="Username or email" required>' +
     '<input type="password" name="password" autocomplete="current-password" placeholder="Password" minlength="6" required>' +
     '<div class="host-row"><button class="primaryDark small" value="in"' + (ui.busy ? ' disabled' : '') + '>Sign in</button>' +
-    '<button class="primaryLight small" value="up"' + (ui.busy ? ' disabled' : '') + '>Create account</button></div></form>';
+    '<button class="primaryLight small" value="up"' + (ui.busy ? ' disabled' : '') + '>Create account</button></div></form>' +
+    '<p class="host-muted" style="margin:10px 0 0">A username account has no reset email, so keep the password in a password manager.</p>';
 }
 function offlineHTML() {
   var o = ui.offline;
@@ -163,12 +184,12 @@ function paint() {
   if (!ui.open) { box.innerHTML = ''; return; }
   var tabs = [['sync', 'Sync'], ['offline', 'Offline'], ['move', 'Move progress']];
   var body = ui.tab === 'offline' ? offlineHTML() : ui.tab === 'move' ? moveHTML() : syncHTML();
-  var keep = box.querySelector('input[type=email]'), em = keep && keep.value, pw = box.querySelector('input[type=password]'), pv = pw && pw.value;
+  var keep = box.querySelector('input[name=login]'), em = keep && keep.value, pw = box.querySelector('input[type=password]'), pv = pw && pw.value;
   box.innerHTML = '<div class="host-dlg" data-h="close-bg"><div class="host-card" role="dialog" aria-modal="true" aria-label="Account and sync">' +
     '<div class="host-head"><b>Account and sync</b><button type="button" class="host-x" data-h="close" aria-label="Close">&times;</button></div>' +
     '<div class="host-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" aria-selected="' + (ui.tab === t[0]) + '" class="' + (ui.tab === t[0] ? 'on' : '') + '" data-h="tab" data-t="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' +
     '<div class="host-body">' + body + (ui.msg ? '<div class="host-msg" role="status">' + esc(ui.msg) + '</div>' : '') + '</div></div></div>';
-  var e2 = box.querySelector('input[type=email]'), p2 = box.querySelector('input[type=password]');
+  var e2 = box.querySelector('input[name=login]'), p2 = box.querySelector('input[type=password]');
   if (em && e2) e2.value = em;
   if (pv && p2) p2.value = pv;
 }
@@ -190,7 +211,9 @@ function onClick(e) {
 /* ---------- sign-in ---------- */
 function signIn(up) {
   var f = box.querySelector('form'); if (!f || ui.busy) return;
-  var email = f.email.value.trim(), password = f.password.value;
+  var id = toEmail(f.login.value), email = id.email, password = f.password.value;
+  if (id.bad) { ui.msg = id.bad; return paint(); }
+  var what = id.user ? 'username' : 'email';
   ui.busy = true; ui.msg = ''; paint();
   call(up ? '/auth/v1/signup' : '/auth/v1/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: email, password: password }) })
     .then(function (b) {
@@ -199,8 +222,9 @@ function signIn(up) {
       if (window.PE_PAGE) PE_PAGE.reconnect();
     }, function (e) {
       var m = e.message || '';
-      ui.msg = /fetch|load failed|network/i.test(m) ? 'You\'re offline.' : /invalid login/i.test(m) ? 'Wrong email or password. New here? Use Create account.' :
-        /not confirmed/i.test(m) ? 'This account still needs its email confirmed.' : /already registered/i.test(m) ? 'That email already has an account. Use Sign in.' : m || 'Sign-in failed.';
+      ui.msg = /fetch|load failed|network/i.test(m) ? 'You\'re offline.' : /invalid login/i.test(m) ? 'Wrong ' + what + ' or password. New here? Use Create account.' :
+        /not confirmed/i.test(m) ? 'This account still needs its email confirmed.' : /already registered/i.test(m) ? (id.user ? 'That username is taken. If it\'s yours, use Sign in.' : 'That email already has an account. Use Sign in.') :
+        /password/i.test(m) && /6 char/i.test(m) ? 'Passwords need at least 6 characters.' : m || 'Sign-in failed.';
     })
     .then(function () { ui.busy = false; paint(); if (window.PE_PAGE) PE_PAGE.render(); });
 }
@@ -237,7 +261,7 @@ function loadOffline() {
       ui.offline = o;
       return navigator.storage && navigator.storage.estimate ? navigator.storage.estimate().then(function (e) { o.usage = e.usage; }) : null;
     });
-  }).then(paint, function () { ui.offline = { units: [] }; paint(); });
+  }).then(paintOffline, function () { ui.offline = { units: [] }; paintOffline(); });
 }
 function unitOf(id) { return ui.offline && ui.offline.units.filter(function (u) { return u.id === id; })[0]; }
 function saveUnit(id) {
@@ -249,7 +273,7 @@ function saveUnit(id) {
     function worker() {
       var f = queue.shift(); if (!f) return Promise.resolve();
       return c.match(f).then(function (hit) { return hit || fetch(f).then(function (r) { if (!r.ok) throw 0; return c.put(f, r); }); })
-        .catch(function () { fails++; }).then(function () { p.n++; if (p.n % 5 === 0) paint(); return worker(); });
+        .catch(function () { fails++; }).then(function () { p.n++; if (p.n % 5 === 0) paintOffline(); return worker(); });
     }
     return Promise.all([worker(), worker(), worker(), worker()]).then(function () {
       delete ui.prog[id]; ui.msg = fails ? fails + ' files didn\'t download. Try again when the connection is better.' : u.title + ' is saved for offline use.';
@@ -266,6 +290,6 @@ function dropUnit(id) {
   }).then(function () { ui.msg = u.title + ' removed from this device.'; loadOffline(); });
 }
 
-window.PE_HOST = { open: open, label: label, mathjs: 'vendor/math.js' };
+window.PE_HOST = { toEmail: toEmail, shown: shown, open: open, label: label, mathjs: 'vendor/math.js' };
 document.addEventListener('DOMContentLoaded', paint);
 })();
