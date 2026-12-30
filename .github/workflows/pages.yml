@@ -10,8 +10,9 @@ on:
 permissions:
   contents: read
 
+# One group per branch or pull request, so a pull request's run can never cancel a deploy of main.
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
