@@ -1,0 +1,1283 @@
+{
+"phys_ats_d1_01": {
+"s": [
+5,
+11
+],
+"p": [
+3
+],
+"q": [
+"Their effect is to reflect sound of different frequencies in different ways",
+"**The shape of the outer ear filters the spectrum.**"
+]
+},
+"phys_ats_d1_02": {
+"s": [
+12,
+5
+],
+"p": [
+14
+],
+"q": [
+"It depends on the **elevation** of the sound",
+"Because the sound reflects differently off your external ear depending on its elevation"
+]
+},
+"phys_ats_d1_03": {
+"s": [
+6,
+7,
+17
+],
+"p": [
+4
+],
+"q": [
+"those vibrations need to be turned back into pressure: into compression of the fluids within the chambers of the cochlea",
+"translates pressure waves in the air around you into **mechanical vibrations through the bones**"
+]
+},
+"phys_ats_d1_04": {
+"s": [
+4,
+6,
+7,
+5
+],
+"p": [
+2,
+5,
+3
+],
+"q": [
+"All of the sensing of sound, of vibrations, is done in a small region of the inner ear, the **cochlea**",
+"it is essentially a sequence of fluid-filled tubes that is spiraled up",
+"**The shape of the outer ear filters the spectrum.**"
+]
+},
+"phys_ats_d1_05": {
+"s": [
+10
+],
+"p": [
+10,
+9
+],
+"q": [
+"**a low threshold means you are very sensitive**",
+"But this y-axis represents a **threshold**"
+]
+},
+"phys_ats_d1_06": {
+"s": [
+10
+],
+"p": [
+11
+],
+"q": [
+"**lowest in the region of a couple of thousand hertz**",
+"which corresponds to the typical range of the human voice"
+]
+},
+"phys_ats_d1_07": {
+"s": [
+9
+],
+"p": [
+8
+],
+"q": [
+"its spectrogram has **one spike at one frequency**",
+"has a recipe distributed much more widely over frequencies"
+]
+},
+"phys_ats_d1_08": {
+"s": [
+21
+],
+"p": [
+30
+],
+"q": [
+"you can get **localized damage to the hair cells**",
+"while the hair cells before and after that point on the cochlear partition are still healthy"
+]
+},
+"phys_ats_d1_09": {
+"s": [
+21
+],
+"p": [
+31
+],
+"q": [
+"**the threshold at that one spot would be expected to go up**",
+"That changes the shape of the audiogram"
+]
+},
+"phys_ats_d1_10": {
+"s": [
+14
+],
+"p": [
+17,
+18
+],
+"q": [
+"**High frequencies** peak right near where the ossicles push against the cochlea",
+"The beginning of the cochlea, where high frequencies peak, is called the **base** of the cochlea"
+]
+},
+"phys_ats_d1_11": {
+"s": [
+14,
+15
+],
+"p": [
+17,
+16
+],
+"q": [
+"Complex sounds deposit a variety of wave peaks along the cochlea",
+"the sound comes in and pops up the specific keys that jointly make it up"
+]
+},
+"phys_ats_d1_12": {
+"s": [
+16
+],
+"p": [
+19
+],
+"q": [
+"peaks of the vibrations on the cochlear partition are **close to the scale of individual water molecules**"
+]
+},
+"phys_ats_d1_13": {
+"s": [
+18,
+19
+],
+"p": [
+23,
+29
+],
+"q": [
+"The tectorial membrane is not directly connected to the basilar membrane; it can **shear** back and forth",
+"The cochlear partition is that whole flexible complex."
+]
+},
+"phys_ats_d1_14": {
+"s": [
+19
+],
+"p": [
+23,
+24
+],
+"q": [
+"the up-and-down movement makes the tectorial membrane shear relative to the basilar membrane below",
+"When the membranes shear, they **deflect the hair bundles**"
+]
+},
+"phys_ats_d1_15": {
+"s": [
+19
+],
+"p": [
+25
+],
+"q": [
+"the hair bundles are deflected perpendicular to this",
+"the hair bundles are pushed **radially, in and out**"
+]
+},
+"phys_ats_d1_16": {
+"s": [
+20
+],
+"p": [
+27,
+26
+],
+"q": [
+"the **fluid in the space between the membranes sloshes back and forth and drags the inner hair cell bundles**",
+"**the hair bundles of the outer hair cells are connected to the tectorial membrane, whereas the inner hair cell bundles are not.**"
+]
+},
+"phys_ats_d1_17": {
+"s": [
+18,
+20
+],
+"p": [
+22
+],
+"q": [
+"the one inner hair cell is actually **an entire row of inner hair cells**",
+"three outer hair cells are a cross-section of **three rows of outer hair cells**"
+]
+},
+"phys_ats_d1_18": {
+"s": [
+22,
+20
+],
+"p": [
+26,
+32
+],
+"q": [
+"**it is the inner hair cells that send information to the brain.**",
+"So the inner hair cells send afferent, sensory information to the brain"
+]
+},
+"phys_ats_d1_19": {
+"s": [
+22,
+20,
+23
+],
+"p": [
+32,
+26,
+33
+],
+"q": [
+"The **outer hair cells can be commanded by the brain**",
+"**it is the inner hair cells that send information to the brain.**",
+"a special **voltage-sensitive protein called prestin**"
+]
+},
+"phys_ats_d1_20": {
+"s": [
+23
+],
+"p": [
+34,
+33
+],
+"q": [
+"they **expand or contract**, sort of like ion channels, **except they don't pass any current**",
+"a special **voltage-sensitive protein called prestin**"
+]
+},
+"phys_ats_d1_21": {
+"s": [
+23
+],
+"p": [
+34
+],
+"q": [
+"This is a way your brain can **protect your ear against loud sounds**",
+"some experiments show it can **enhance sensitivity** to certain types of sounds"
+]
+},
+"phys_ats_d1_22": {
+"s": [
+26,
+27,
+29
+],
+"p": [
+39,
+40
+],
+"q": [
+"**Sour is specific for acidity, for pH.**",
+"**Umami is pretty specific to glutamate**-containing foods",
+"bitter things are often organic compounds, carbon rings and such",
+"**very similar molecules elicit completely different experiences**"
+]
+},
+"phys_ats_d1_23": {
+"s": [
+33
+],
+"p": [
+48,
+49
+],
+"q": [
+"**The tastes that use G protein-coupled receptors are sweet, umami and bitter.**",
+"**Sour and salty are both ionotropic.**"
+]
+},
+"phys_ats_d1_24": {
+"s": [
+33
+],
+"p": [
+46,
+47
+],
+"q": [
+"the important aspect is that **the binding site is separate**",
+"G protein-coupled receptors are useful because **the sensitivity can be changed**"
+]
+},
+"phys_ats_d1_25": {
+"s": [
+34
+],
+"p": [
+50
+],
+"q": [
+"the chemicals activate heat receptors",
+"activate different TRP channels that **normally sense heat**",
+"activate receptors that **sense cold**"
+]
+},
+"phys_ats_d1_26": {
+"s": [
+31,
+43
+],
+"p": [
+42,
+43,
+60
+],
+"q": [
+"on top they don't have stereocilia: **they have microvilli**",
+"The channels sit on the microvilli",
+"**olfactory receptor cells have true cilia**"
+]
+},
+"phys_ats_d1_27": {
+"s": [
+30
+],
+"p": [
+41
+],
+"q": [
+"The little bumps on your tongue are **not the taste buds; they are papillae**",
+"**increase the surface area**"
+]
+},
+"phys_ats_d1_28": {
+"s": [
+32
+],
+"p": [
+45
+],
+"q": [
+"activates **voltage-sensitive calcium channels**, which lets **calcium in**",
+"**tastant binds receptor, depolarization, calcium influx, neurotransmitter release, firing of the postsynaptic afferent.**"
+]
+},
+"phys_ats_d1_29": {
+"s": [
+32
+],
+"p": [
+45
+],
+"q": [
+"because either the tastant itself is an ion or the tastant opens these channels",
+"They let **cations** pass"
+]
+},
+"phys_ats_d1_30": {
+"s": [
+35,
+36
+],
+"p": [
+52
+],
+"q": [
+"at the **back of the tongue**, receptors are more sensitive to **bitter**",
+"So it's an **average phenomenon**",
+"there is some of each, but more bitter"
+]
+},
+"phys_ats_d1_31": {
+"s": [
+37
+],
+"p": [
+53
+],
+"q": [
+"**Bitter travels along cranial nerve IX, the glossopharyngeal nerve**",
+"which go along **cranial nerve VII, the facial nerve**"
+]
+},
+"phys_ats_d1_32": {
+"s": [
+37,
+24
+],
+"p": [
+53,
+36
+],
+"q": [
+"That gives a **shortcut to a reflex like the gag reflex** for potentially hazardous substances",
+"which is important for the **gag reflex**"
+]
+},
+"phys_ats_d1_33": {
+"s": [
+42,
+43,
+44
+],
+"p": [
+60,
+59,
+61
+],
+"q": [
+"**olfactory receptor cells have true cilia**",
+"**penetrate through little perforations in the cribriform plate**",
+"Activation of the receptor cell depolarizes it through the **entry of cations**",
+"Individual receptor cells send projections to different **glomeruli**"
+]
+},
+"phys_ats_d1_34": {
+"s": [
+44
+],
+"p": [
+61
+],
+"q": [
+"On the cilia of the receptor cells are the **odorant receptor proteins**, and **these are all G protein-coupled receptors**"
+]
+},
+"phys_ats_d1_35": {
+"s": [
+45
+],
+"p": [
+63
+],
+"q": [
+"**each receptor neuron expresses one kind of odorant receptor**",
+"the receptors on them are all one type, one amino acid variant"
+]
+},
+"phys_ats_d1_36": {
+"s": [
+46
+],
+"p": [
+63,
+64
+],
+"q": [
+"**one odorant activates a variety of different receptors**",
+"a single odorant activates a particular subset"
+]
+},
+"phys_ats_d1_37": {
+"s": [
+45,
+39
+],
+"p": [
+62,
+56
+],
+"q": [
+"**These small differences in the receptor proteins change which odorants a receptor is sensitive to.**",
+"**mutations can affect the binding and sensitivity to different odorants**"
+]
+},
+"phys_ats_d1_38": {
+"s": [
+43,
+47
+],
+"p": [
+60,
+65
+],
+"q": [
+"**different odors are represented as different constellations of glomeruli in the olfactory bulb**",
+"different chemicals light up **different constellations of glomeruli**"
+]
+},
+"phys_ats_d1_39": {
+"s": [
+48
+],
+"p": [
+66,
+67
+],
+"q": [
+"**some of the information bypasses the thalamus**",
+"generally all sensory information coming through the brainstem travels through the **thalamus**"
+]
+},
+"phys_ats_d1_40": {
+"s": [
+48
+],
+"p": [
+67,
+66
+],
+"q": [
+"So the **medial olfactory system projects to limbic, emotion-related regions** of the brain",
+"That is the **medial olfactory system**, also called the **primitive olfactory system**"
+]
+},
+"phys_ats_d1_41": {
+"s": [
+48
+],
+"p": [
+69,
+68
+],
+"q": [
+"**the lateral olfactory area is where context and memory get infused.**",
+"Information that goes to the **lateral olfactory area projects to other cortical regions and the hippocampus**"
+]
+},
+"phys_ats_d1_42": {
+"s": [
+49
+],
+"p": [
+70
+],
+"q": [
+"Taste and smell information is **integrated in the orbitofrontal cortex**"
+]
+},
+"phys_ats_d2_01a": {
+"s": [
+21,
+10,
+52
+],
+"p": [
+31,
+30
+],
+"q": [
+"**the threshold at that one spot would be expected to go up**",
+"you can get **localized damage to the hair cells**"
+]
+},
+"phys_ats_d2_01b": {
+"s": [
+52,
+21,
+10
+],
+"p": [
+31,
+30
+],
+"q": [
+"**the threshold at that one spot would be expected to go up**",
+"while the hair cells before and after that point on the cochlear partition are still healthy"
+]
+},
+"phys_ats_d2_02a": {
+"s": [
+14
+],
+"p": [
+17
+],
+"q": [
+"**Low frequencies**, for example 100 Hz, make their way far along the cochlear partition and peak near the tip of the spiral, the **apex**",
+"**High frequencies** peak right near where the ossicles push against the cochlea"
+]
+},
+"phys_ats_d2_02b": {
+"s": [
+14,
+15
+],
+"p": [
+17
+],
+"q": [
+"Complex sounds deposit a variety of wave peaks along the cochlea",
+"make their way far along the cochlear partition and peak near the tip of the spiral, the **apex**"
+]
+},
+"phys_ats_d2_03a": {
+"s": [
+14,
+21
+],
+"p": [
+18,
+31
+],
+"q": [
+"The beginning of the cochlea, where high frequencies peak, is called the **base** of the cochlea",
+"**the threshold at that one spot would be expected to go up**"
+]
+},
+"phys_ats_d2_03b": {
+"s": [
+14,
+21
+],
+"p": [
+17,
+31
+],
+"q": [
+"make their way far along the cochlear partition and peak near the tip of the spiral",
+"**the threshold at that one spot would be expected to go up**"
+]
+},
+"phys_ats_d2_04": {
+"s": [
+20,
+22
+],
+"p": [
+26
+],
+"q": [
+"**the hair bundles of the outer hair cells are connected to the tectorial membrane, whereas the inner hair cell bundles are not.**",
+"That makes this counterintuitive, because **it is the inner hair cells that send information to the brain.**"
+]
+},
+"phys_ats_d2_05": {
+"s": [
+19
+],
+"p": [
+23,
+25
+],
+"q": [
+"Because the tectorial membrane is fixed at one end, toward the center of the cochlea, the up-and-down movement makes the tectorial membrane shear relative to the basilar membrane below",
+"the hair bundles are deflected perpendicular to this"
+]
+},
+"phys_ats_d2_06a": {
+"s": [
+22,
+23
+],
+"p": [
+33,
+34
+],
+"q": [
+"Changes in the voltage of an outer hair cell, which can be induced by the brain's command of those cells, **change the mechanics of the ear**",
+"This is a way your brain can **protect your ear against loud sounds**"
+]
+},
+"phys_ats_d2_06b": {
+"s": [
+22,
+23
+],
+"p": [
+32
+],
+"q": [
+"So the inner hair cells send afferent, sensory information to the brain",
+"The **outer hair cells can be commanded by the brain**"
+]
+},
+"phys_ats_d2_07": {
+"s": [
+33,
+53
+],
+"p": [
+49,
+48
+],
+"q": [
+"**Sour and salty are both ionotropic.**",
+"**The tastes that use G protein-coupled receptors are sweet, umami and bitter.**"
+]
+},
+"phys_ats_d2_08a": {
+"s": [
+33
+],
+"p": [
+47,
+48
+],
+"q": [
+"G protein-coupled receptors are useful because **the sensitivity can be changed**",
+"**The tastes that use G protein-coupled receptors are sweet, umami and bitter.**"
+]
+},
+"phys_ats_d2_08b": {
+"s": [
+33
+],
+"p": [
+49
+],
+"q": [
+"**Sour and salty are both ionotropic.**",
+"The alternative is **ionotropic**, where the binding is on the channel itself."
+]
+},
+"phys_ats_d2_09": {
+"s": [
+32,
+33
+],
+"p": [
+45
+],
+"q": [
+"because either the tastant itself is an ion or the tastant opens these channels",
+"activates **voltage-sensitive calcium channels**, which lets **calcium in**"
+]
+},
+"phys_ats_d2_10a": {
+"s": [
+37
+],
+"p": [
+53
+],
+"q": [
+"**Bitter travels along cranial nerve IX, the glossopharyngeal nerve**",
+"That gives a **shortcut to a reflex like the gag reflex**"
+]
+},
+"phys_ats_d2_10b": {
+"s": [
+37
+],
+"p": [
+53
+],
+"q": [
+"**Bitter travels along cranial nerve IX, the glossopharyngeal nerve**",
+"versus all the others, which go along **cranial nerve VII, the facial nerve**"
+]
+},
+"phys_ats_d2_11": {
+"s": [
+34
+],
+"p": [
+50
+],
+"q": [
+"Some compounds, like **menthol**, activate receptors that **sense cold**",
+"which is why minty things taste cool"
+]
+},
+"phys_ats_d2_12a": {
+"s": [
+46,
+45
+],
+"p": [
+64,
+56
+],
+"q": [
+"a single odorant activates a particular subset",
+"**mutations can affect the binding and sensitivity to different odorants**"
+]
+},
+"phys_ats_d2_12b": {
+"s": [
+46,
+45
+],
+"p": [
+62,
+64
+],
+"q": [
+"**These small differences in the receptor proteins change which odorants a receptor is sensitive to.**",
+"the combination, the constellation, gives a complex subjective experience"
+]
+},
+"phys_ats_d2_13": {
+"s": [
+51,
+45,
+49
+],
+"p": [
+56,
+70,
+37
+],
+"q": [
+"**mutations can affect the binding and sensitivity to different odorants**",
+"Taste and smell information is **integrated in the orbitofrontal cortex**",
+"your perceived taste of something is a combination of the two"
+]
+},
+"phys_ats_d2_14a": {
+"s": [
+49,
+48
+],
+"p": [
+70
+],
+"q": [
+"Taste and smell information is **integrated in the orbitofrontal cortex**",
+"which region, if damaged, would interfere with the ability to integrate them"
+]
+},
+"phys_ats_d2_14b": {
+"s": [
+48
+],
+"p": [
+69,
+67
+],
+"q": [
+"**the lateral olfactory area is where context and memory get infused.**",
+"So the **medial olfactory system projects to limbic, emotion-related regions** of the brain"
+]
+},
+"phys_ats_d2_15": {
+"s": [
+48,
+40
+],
+"p": [
+67
+],
+"q": [
+"certain smells just mean danger",
+"So the **medial olfactory system projects to limbic, emotion-related regions** of the brain"
+]
+},
+"phys_ats_d2_16": {
+"s": [
+12,
+5
+],
+"p": [
+14
+],
+"q": [
+"Because the sound reflects differently off your external ear depending on its elevation, the ear **filters the frequencies** that actually get into your ear",
+"The green, red and blue traces are spectrograms of the same sound as your ear hears it from each elevation"
+]
+},
+"phys_ats_d2_17": {
+"s": [
+46,
+44,
+33,
+48
+],
+"p": [
+63,
+61,
+49,
+66
+],
+"q": [
+"This is similar to a complex sound being represented at different locations on the basilar membrane.",
+"**these are all G protein-coupled receptors**",
+"**Sour and salty are both ionotropic.**",
+"**some of the information bypasses the thalamus**"
+]
+},
+"phys_ats_d2_18": {
+"s": [
+14
+],
+"p": [
+18,
+17
+],
+"q": [
+"but base as in bottom",
+"make their way far along the cochlear partition and peak near the tip of the spiral"
+]
+},
+"phys_ats_d2_19": {
+"s": [
+21,
+14,
+10
+],
+"p": [
+30,
+31,
+17
+],
+"q": [
+"you can get **localized damage to the hair cells**",
+"**the threshold at that one spot would be expected to go up**",
+"**High frequencies** peak right near where the ossicles push against the cochlea"
+]
+},
+"phys_ats_d2_20": {
+"s": [
+46,
+45,
+48
+],
+"p": [
+63,
+64,
+69
+],
+"q": [
+"**one odorant activates a variety of different receptors**",
+"the combination, the constellation, gives a complex subjective experience",
+"**the lateral olfactory area is where context and memory get infused.**"
+]
+},
+"phys_ats_d3_01a": {
+"s": [
+21,
+14,
+10
+],
+"p": [
+17,
+31,
+30
+],
+"q": [
+"**High frequencies** peak right near where the ossicles push against the cochlea",
+"**the threshold at that one spot would be expected to go up**",
+"you can get **localized damage to the hair cells**"
+]
+},
+"phys_ats_d3_01b": {
+"s": [
+21,
+14,
+10
+],
+"p": [
+17,
+31,
+30
+],
+"q": [
+"make their way far along the cochlear partition and peak near the tip of the spiral",
+"**the threshold at that one spot would be expected to go up**",
+"while the hair cells before and after that point on the cochlear partition are still healthy"
+]
+},
+"phys_ats_d3_02a": {
+"s": [
+54,
+6
+],
+"p": [
+4
+],
+"q": [
+"translates pressure waves in the air around you into **mechanical vibrations through the bones**",
+"those vibrations need to be turned back into pressure"
+]
+},
+"phys_ats_d3_02b": {
+"s": [
+54,
+6,
+14
+],
+"p": [
+4
+],
+"q": [
+"translates pressure waves in the air around you into **mechanical vibrations through the bones**",
+"those vibrations need to be turned back into pressure: into compression of the fluids within the chambers of the cochlea"
+]
+},
+"phys_ats_d3_03a": {
+"s": [
+55,
+12,
+5
+],
+"p": [
+14,
+3
+],
+"q": [
+"Because the sound reflects differently off your external ear depending on its elevation, the ear **filters the frequencies** that actually get into your ear",
+"**The shape of the outer ear filters the spectrum.**"
+]
+},
+"phys_ats_d3_03b": {
+"s": [
+12,
+5,
+14
+],
+"p": [
+14,
+3
+],
+"q": [
+"The green, red and blue traces are spectrograms of the same sound as your ear hears it from each elevation",
+"**The shape of the outer ear filters the spectrum.**"
+]
+},
+"phys_ats_d3_04a": {
+"s": [
+19,
+18
+],
+"p": [
+23,
+24
+],
+"q": [
+"The tectorial membrane is not directly connected to the basilar membrane; it can **shear** back and forth",
+"When the membranes shear, they **deflect the hair bundles**"
+]
+},
+"phys_ats_d3_04b": {
+"s": [
+20,
+22
+],
+"p": [
+27,
+26
+],
+"q": [
+"the **fluid in the space between the membranes sloshes back and forth and drags the inner hair cell bundles**",
+"**it is the inner hair cells that send information to the brain.**"
+]
+},
+"phys_ats_d3_05a": {
+"s": [
+22,
+23
+],
+"p": [
+32,
+34
+],
+"q": [
+"The **outer hair cells can be commanded by the brain**",
+"they **expand or contract**, sort of like ion channels, **except they don't pass any current**",
+"This is a way your brain can **protect your ear against loud sounds**"
+]
+},
+"phys_ats_d3_05b": {
+"s": [
+22,
+23
+],
+"p": [
+34,
+32
+],
+"q": [
+"some experiments show it can **enhance sensitivity** to certain types of sounds",
+"The **outer hair cells can be commanded by the brain**"
+]
+},
+"phys_ats_d3_06a": {
+"s": [
+32,
+33
+],
+"p": [
+45
+],
+"q": [
+"activates **voltage-sensitive calcium channels**, which lets **calcium in**",
+"**tastant binds receptor, depolarization, calcium influx, neurotransmitter release, firing of the postsynaptic afferent.**"
+]
+},
+"phys_ats_d3_06b": {
+"s": [
+33,
+32
+],
+"p": [
+48,
+49
+],
+"q": [
+"**The tastes that use G protein-coupled receptors are sweet, umami and bitter.**",
+"**Sour and salty are both ionotropic.**"
+]
+},
+"phys_ats_d3_07a": {
+"s": [
+42,
+49,
+25
+],
+"p": [
+59,
+70,
+37
+],
+"q": [
+"**penetrate through little perforations in the cribriform plate**",
+"Taste and smell information is **integrated in the orbitofrontal cortex**",
+"your perceived taste of something is a combination of the two"
+]
+},
+"phys_ats_d3_07b": {
+"s": [
+49,
+42,
+48
+],
+"p": [
+70,
+59
+],
+"q": [
+"which region, if damaged, would interfere with the ability to integrate them",
+"**penetrate through little perforations in the cribriform plate**"
+]
+},
+"phys_ats_d3_08a": {
+"s": [
+48
+],
+"p": [
+66,
+67,
+68
+],
+"q": [
+"**some of the information bypasses the thalamus**",
+"So the **medial olfactory system projects to limbic, emotion-related regions** of the brain",
+"Information that goes to the **lateral olfactory area projects to other cortical regions and the hippocampus**"
+]
+},
+"phys_ats_d3_08b": {
+"s": [
+48,
+46
+],
+"p": [
+69,
+68
+],
+"q": [
+"**the lateral olfactory area is where context and memory get infused.**",
+"the same smell of French cheese can mean a bathroom or a cheese plate depending on the context"
+]
+},
+"phys_ats_d3_09a": {
+"s": [
+6,
+17,
+19,
+22
+],
+"p": [
+4,
+24,
+26
+],
+"q": [
+"translates pressure waves in the air around you into **mechanical vibrations through the bones**",
+"When the membranes shear, they **deflect the hair bundles**",
+"**it is the inner hair cells that send information to the brain.**"
+]
+},
+"phys_ats_d3_09b": {
+"s": [
+19,
+20,
+22
+],
+"p": [
+25,
+23,
+32
+],
+"q": [
+"the hair bundles are pushed **radially, in and out**",
+"the up-and-down movement makes the tectorial membrane shear relative to the basilar membrane below",
+"So the inner hair cells send afferent, sensory information to the brain"
+]
+},
+"phys_ats_d3_10a": {
+"s": [
+42,
+43,
+44,
+48
+],
+"p": [
+60,
+59,
+67
+],
+"q": [
+"**olfactory receptor cells have true cilia**",
+"**penetrate through little perforations in the cribriform plate**",
+"So the **medial olfactory system projects to limbic, emotion-related regions** of the brain"
+]
+},
+"phys_ats_d3_10b": {
+"s": [
+43,
+48,
+49
+],
+"p": [
+60,
+70
+],
+"q": [
+"Individual receptor cells send projections to different **glomeruli**",
+"Taste and smell information is **integrated in the orbitofrontal cortex**"
+]
+},
+"phys_ats_d3_11a": {
+"s": [
+33,
+32,
+26
+],
+"p": [
+49,
+45,
+39
+],
+"q": [
+"**Sour and salty are both ionotropic.**",
+"**tastant binds receptor, depolarization, calcium influx, neurotransmitter release, firing of the postsynaptic afferent.**",
+"**Sour is specific for acidity, for pH.**"
+]
+},
+"phys_ats_d3_11b": {
+"s": [
+33,
+32
+],
+"p": [
+46,
+45
+],
+"q": [
+"the important aspect is that **the binding site is separate**",
+"activates **voltage-sensitive calcium channels**, which lets **calcium in**"
+]
+}
+}

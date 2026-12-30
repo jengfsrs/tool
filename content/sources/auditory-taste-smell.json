@@ -1,0 +1,297 @@
+{
+"lecture": "Auditory, Taste and Smell",
+"paras": [
+{
+"h": "Auditory system: objectives and the parts of the ear (slides 1-8)",
+"t": "So today you have three senses for the price of one. We're going to go through audition, the gustatory sense and olfaction, so smell. We start with the auditory system, which is my favorite, since a lot of my work has been in that field."
+},
+{
+"h": "Auditory system: objectives and the parts of the ear (slides 1-8)",
+"t": "What you should be able to do is use what I teach you to interpret **hearing thresholds**, to identify **structure-function relationships within the inner ear**, which is critical to how we parse sounds, to draw the relative locations of **traveling waves**, to understand why certain structural features of the **external ear** matter for locating sounds, and to relate intense sounds to **localized damage**."
+},
+{
+"h": "Auditory system: objectives and the parts of the ear (slides 1-8)",
+"t": "All of the sensing of sound, of vibrations, is done in a small region of the inner ear, the **cochlea**. Together the inner ear is made of the cochlea, the vestibule and the semicircular canals. You should already have seen the basic function of the other two in the vestibular lecture. We're going to focus largely on the cochlea."
+},
+{
+"h": "Auditory system: objectives and the parts of the ear (slides 1-8)",
+"t": "The ridges on the external ear are not just developmental quirks. Their effect is to reflect sound of different frequencies in different ways, so the sound that gets into your ear has been filtered differentially. **The shape of the outer ear filters the spectrum.**"
+},
+{
+"h": "Auditory system: objectives and the parts of the ear (slides 1-8)",
+"t": "As sound gets to the ear, the **tympanic membrane**, the eardrum, translates pressure waves in the air around you into **mechanical vibrations through the bones**, the malleus to the stapes. By the time it gets to the cochlea, those vibrations need to be turned back into pressure: into compression of the fluids within the chambers of the cochlea."
+},
+{
+"h": "Auditory system: objectives and the parts of the ear (slides 1-8)",
+"t": "The cochlea is about **two and a half turns**. It is a bony spiral structure, and inside it you have flexible membranes that vibrate in response to sound. If you look at a cross-section of the cochlea you see what looks like a bunch of little bubbles, because it is essentially a sequence of fluid-filled tubes that is spiraled up."
+},
+{
+"h": "Pitch, frequency and the spectrogram (slide 9)",
+"t": "Before I talk about how sound is parsed within the cochlea, I need to introduce pitch and frequency. A tuning fork, when you ring it, delivers sound at one particular frequency, also called a **pitch**."
+},
+{
+"h": "Pitch, frequency and the spectrogram (slide 9)",
+"t": "What you need to be able to read, and some graphs I would show you on exam questions use it, is a **spectrogram**. It shows you the recipe of a particular sound in terms of frequencies: frequency on the x-axis and amplitude on the y-axis. [A few minutes of discussion about posting the slides on Canvas are left out here.]"
+},
+{
+"h": "Pitch, frequency and the spectrogram (slide 9)",
+"t": "Because a tuning fork emits one frequency, its spectrogram has **one spike at one frequency**: that sound is essentially just one pitch. A more complex sound, say a human voice, has a recipe distributed much more widely over frequencies. That distribution of frequencies, also called the **timbre**, differs depending on whether a person is speaking softly or loudly: in a raised voice the peak is skewed toward higher frequencies."
+},
+{
+"h": "Threshold of hearing: the audiogram (slide 10)",
+"t": "For normal human hearing there is a **threshold of hearing curve**. As in the spectrogram, frequency is on the x-axis. The y-axis is in decibels, sound pressure level, which is how we quantify the intensity or pressure of sound. But this y-axis represents a **threshold**."
+},
+{
+"h": "Threshold of hearing: the audiogram (slide 10)",
+"t": "Just like when people say you have a low threshold for pain, meaning a very soft touch makes you respond a lot, **a low threshold means you are very sensitive**. So in hearing, if you have a low threshold for certain sounds, you are very perceptive in that range."
+},
+{
+"h": "Threshold of hearing: the audiogram (slide 10)",
+"t": "A plot of hearing threshold is also called an **audiogram**; audiologists measure it in people. It has this shape, the magenta curve. On the frequency axis I've drawn the range of a normal keyboard: humans have a low threshold for sounds within and above the keyboard's range, and **lowest in the region of a couple of thousand hertz**, which corresponds to the typical range of the human voice. That's where our hearing is optimized."
+},
+{
+"h": "Threshold of hearing: the audiogram (slide 10)",
+"t": "I pause on this because some of the exam questions may show you a picture of this curve and ask things like how a given injury would affect it."
+},
+{
+"h": "The outer ear filters sound by elevation (slides 11-12)",
+"t": "As I showed before, the external ear is a bit like fun-house mirrors that reflect sound differently."
+},
+{
+"h": "The outer ear filters sound by elevation (slides 11-12)",
+"t": "How does this work? It depends on the **elevation** of the sound. Here's a person, and the sound icons show sound delivered at eye level, from above and from below. Because the sound reflects differently off your external ear depending on its elevation, the ear **filters the frequencies** that actually get into your ear. The green, red and blue traces are spectrograms of the same sound as your ear hears it from each elevation. That relates the function of your external ear to what you actually hear."
+},
+{
+"h": "Traveling waves along the cochlear partition (slides 13-16)",
+"t": "This somewhat dated animation shows the journey of sound from the outside world into the inner ear. You travel through the air as pressure waves, make your way through the ear canal, push against the tympanic membrane, turn into vibrations through the ossicles. If you unravel the cochlea there is one central flexible membrane, the **basilar membrane**, and sounds get turned into pressure waves that deposit individual peaks depending on location. Complex sounds, not just pure tones, distribute waves that span the whole partition. This is called the **cochlear partition**; I'll show you it is actually a complex of membranes."
+},
+{
+"h": "Traveling waves along the cochlear partition (slides 13-16)",
+"t": "The analogy is that the cochlea is like an **inverse piano**: instead of playing a note and getting a sound, the sound comes in and pops up the specific keys that jointly make it up."
+},
+{
+"h": "Traveling waves along the cochlear partition (slides 13-16)",
+"t": "On these diving-board-looking drawings of the unrolled cochlea you see the location of the traveling wave peaks as a function of frequency. **Low frequencies**, for example 100 Hz, make their way far along the cochlear partition and peak near the tip of the spiral, the **apex**. **High frequencies** peak right near where the ossicles push against the cochlea, and medium frequencies peak in the middle. Complex sounds deposit a variety of wave peaks along the cochlea."
+},
+{
+"h": "Traveling waves along the cochlear partition (slides 13-16)",
+"t": "The beginning of the cochlea, where high frequencies peak, is called the **base** of the cochlea. That's not \"bass\" as in a low baritone sound, but base as in bottom, like the base of a mountain. So don't get confused there."
+},
+{
+"h": "Traveling waves along the cochlear partition (slides 13-16)",
+"t": "In the video the wave peaks looked like a visible fraction of the height of the chamber. Drawn to scale, with water molecules for reference, at the threshold of hearing the peaks of the vibrations on the cochlear partition are **close to the scale of individual water molecules**. So very small."
+},
+{
+"h": "Chambers of the cochlea and the organ of Corti (slides 17-18)",
+"t": "You can think of the cochlea as a **fluid-filled tube that is wrapped over itself**, so in the unraveled picture you have two major chambers, and the whole thing is spiraled up."
+},
+{
+"h": "Chambers of the cochlea and the organ of Corti (slides 17-18)",
+"t": "If you take a slice through it and zoom in on the cochlear partition, it is not just one floppy membrane but a combination of layers, in particular two main components: an overlying **tectorial membrane** and, underneath, the **basilar membrane** with a complex of cells on it. There are supporting cells of a couple of types, Deiters' cells for example; you won't need to know the names of the supporting cells. But importantly, among the cells on top of the basilar membrane are the **hair cells**, which I believe you saw in your vestibular lecture. The hairs on top are **stereocilia**."
+},
+{
+"h": "Chambers of the cochlea and the organ of Corti (slides 17-18)",
+"t": "There is one pink hair cell and three green ones. The green ones are **outer hair cells**. Inner versus outer refers to the distance from the center of the spiral: the hair cells closer to the center are **inner hair cells** and the ones farther away are outer hair cells. This is a cross-section, so if you look from above, the one inner hair cell is actually **an entire row of inner hair cells**, and the three outer hair cells are a cross-section of **three rows of outer hair cells**."
+},
+{
+"h": "Shear between the membranes bends the hair bundles (slides 19-20)",
+"t": "The tectorial membrane is not directly connected to the basilar membrane; it can **shear** back and forth. During a traveling wave this whole complex moves **up and down**. If you picture the wave fluctuating up and down on one part of the diving board and take a cross-section there, that is this up-and-down motion. Because the tectorial membrane is fixed at one end, toward the center of the cochlea, the up-and-down movement makes the tectorial membrane shear relative to the basilar membrane below."
+},
+{
+"h": "Shear between the membranes bends the hair bundles (slides 19-20)",
+"t": "That matters because in between the tectorial membrane and the cochlear partition are the stereocilia, the hair bundles of the hair cells. When the membranes shear, they **deflect the hair bundles**. So an up-and-down motion, seen in cross-section, turns into a shear that moves the hair bundles back and forth."
+},
+{
+"h": "Shear between the membranes bends the hair bundles (slides 19-20)",
+"t": "Orientation is important for you to understand here, and to really get in 3D. Travel of the waves along the cochlear partition is, at any one point, an up-and-down motion, and the hair bundles are deflected perpendicular to this: if the left of the screen is the central axis of the cochlea, the hair bundles are pushed **radially, in and out**."
+},
+{
+"h": "Shear between the membranes bends the hair bundles (slides 19-20)",
+"t": "In an electron micrograph of the cochlear cross-section you see the tectorial membrane and the hair cells. The three rows of outer hair cells have a different relationship to the tectorial membrane than the inner hair cells: **the hair bundles of the outer hair cells are connected to the tectorial membrane, whereas the inner hair cell bundles are not.** That makes this counterintuitive, because **it is the inner hair cells that send information to the brain.**"
+},
+{
+"h": "Shear between the membranes bends the hair bundles (slides 19-20)",
+"t": "Both get moved during sound. The **inner hair bundles move even though they are not connected**, because of the shear between the two membranes: the **fluid in the space between the membranes sloshes back and forth and drags the inner hair cell bundles**. The outer hair cell bundles move because they are connected to the tectorial membrane."
+},
+{
+"h": "Shear between the membranes bends the hair bundles (slides 19-20)",
+"t": "In a scanning electron micrograph looking down on a patch of the basilar membrane you see one row, the tops of the stereocilia of the inner hair cells, and three squiggly lines: the hair bundles of the outer hair cells have a wedge shape, each wedge being the bundle of one outer hair cell. So there are three rows of outer hair cells."
+},
+{
+"h": "Shear between the membranes bends the hair bundles (slides 19-20)",
+"t": "When I say **cochlear partition**, I mean this complex of the two major membranes, the tectorial membrane and the basilar membrane with all its cells. The cochlear partition is that whole flexible complex."
+},
+{
+"h": "Frequency-specific damage and the audiogram (slide 21)",
+"t": "Because pure tones are deposited at individual spots on the cochlear partition, look at this animal experiment, where the animal was exposed to an extremely loud, very high-amplitude sound at one pitch. That pitch's **characteristic place** is where you now see **no hair cells**. If you are exposed to very high-intensity sound at one particular frequency, you can get **localized damage to the hair cells**, while the hair cells before and after that point on the cochlear partition are still healthy."
+},
+{
+"h": "Frequency-specific damage and the audiogram (slide 21)",
+"t": "Remember the audiogram, the graph of the ear's sensitivity, where a very low threshold means you are very sensitive. If you are exposed to a very intense sound at, say, 1,000 Hz, your hearing at that frequency degrades, which means **the threshold at that one spot would be expected to go up**. That changes the shape of the audiogram. For an exam we may ask how a sound of a given kind would affect the audiogram: the answer is a change in its shape there."
+},
+{
+"h": "Inner hair cells are afferent; outer hair cells are efferent modulators (slides 22-23)",
+"t": "As I said, it is the **inner hair cells that send information to the brain**. You may have heard the terminology: nerves that carry sensory information to the brain are **afferent**, while the brain's control over your motor system goes through **efferent** projections. So the inner hair cells send afferent, sensory information to the brain. The **outer hair cells can be commanded by the brain**."
+},
+{
+"h": "Inner hair cells are afferent; outer hair cells are efferent modulators (slides 22-23)",
+"t": "The membranes of the outer hair cells are jam-packed with a special **voltage-sensitive protein called prestin**. Changes in the voltage of an outer hair cell, which can be induced by the brain's command of those cells, **change the mechanics of the ear** through the activity of the outer hair cells."
+},
+{
+"h": "Inner hair cells are afferent; outer hair cells are efferent modulators (slides 22-23)",
+"t": "In this freeze-fracture image of a patch of outer hair cell membrane there is so much of this protein that it looks hexagonally packed. As the figure shows, depending on the voltage these proteins take up more or less space: they **expand or contract**, sort of like ion channels, **except they don't pass any current**. This is a way your brain can **protect your ear against loud sounds**, and some experiments show it can **enhance sensitivity** to certain types of sounds, for example when you're paying attention to a certain timbre."
+},
+{
+"h": "Inner hair cells are afferent; outer hair cells are efferent modulators (slides 22-23)",
+"t": "The auditory part is the most detailed of the three senses we're covering today, at least in my delivery."
+},
+{
+"h": "Gustatory system: objectives and why taste matters (slides 24-25)",
+"t": "Now the gustatory system, taste. The **layout of the different taste receptors on the tongue** differs spatially, and you should be able to identify a general spatial layout. Different **cranial nerves are biased toward bitter versus non-bitter** sensation, which is important for the **gag reflex**, an automatic detection of potentially hazardous substances in food. You can categorize the receptors for different tastants by how they pass current, the mechanism by which the chemicals open the receptors. And in taste receptor cells there is a particular **cascade**, depending on the kind of receptor, that you should be able to sketch."
+},
+{
+"h": "Gustatory system: objectives and why taste matters (slides 24-25)",
+"t": "Why is taste important? Most basically, to **differentiate between things that can hurt you, like poisons, and things that don't**. We're pretty good at finding hazardous substances bad-tasting. You've probably heard that your senses of taste and smell are interrelated: your perceived taste of something is a combination of the two, which is why a wine taster needs a good sense of smell. The concentration of the tastant matters as well."
+},
+{
+"h": "The five basic tastes and their chemicals (slides 26-29)",
+"t": "There are five basic taste experiences: **sweet, bitter, sour, salty and umami**."
+},
+{
+"h": "The five basic tastes and their chemicals (slides 26-29)",
+"t": "For sweet, a variety of molecules activate the sweet perception, and a diverse set of chemical compounds activates bitter; bitter things are often organic compounds, carbon rings and such. **Sour is specific for acidity, for pH.** Salty is activated by chemical salts, ions like the sodium ion. **Umami is pretty specific to glutamate**-containing foods like monosodium glutamate, so it is a pretty specific receptor. Glucose is an example for sweet."
+},
+{
+"h": "The five basic tastes and their chemicals (slides 26-29)",
+"t": "Sometimes two chemicals that activate the same taste are similar, like sucrose and Splenda: as a sugar substitute it is a very similar molecule, with small changes that make it digest differently. But sometimes **very similar molecules elicit completely different experiences**: two isomers of the same molecule, tryptophan, taste bitter or sweet."
+},
+{
+"h": "Taste buds and taste receptor cells (slides 30-31)",
+"t": "The little bumps on your tongue are **not the taste buds; they are papillae**. There are different forms of papillae, and I won't expect you to know their morphology for the test. The main point is that they are structures that **increase the surface area** over which chemicals are exposed to the taste buds."
+},
+{
+"h": "Taste buds and taste receptor cells (slides 30-31)",
+"t": "Zooming in, a taste bud is made of a bunch of different kinds of cells, and on top they don't have stereocilia: **they have microvilli**. Each taste bud, with its many **taste receptor cells**, is innervated by sensory nerves that branch off. In this fluorescence image the receptor cells are green and the afferent nerve terminals are red: wherever there is red there is a synapse onto a taste receptor cell, so there is innervation throughout the taste bud."
+},
+{
+"h": "From tastant to transmitter: the cascade (slide 32)",
+"t": "The channels sit on the microvilli. Taste receptor cells are **electrically excitable** cells: like neurons, depolarization leads to fusion of neurotransmitter-containing vesicles at a region near the afferent nerves."
+},
+{
+"h": "From tastant to transmitter: the cascade (slide 32)",
+"t": "On the microvilli there are two basic kinds of taste receptors: kinds where the **binding is directly on the channel**, and kinds where the binding is **separate from the channel**."
+},
+{
+"h": "From tastant to transmitter: the cascade (slide 32)",
+"t": "The cascade, which you should have an idea of, starts with **tastant binding** to the receptors, which leads to **depolarization**, because either the tastant itself is an ion or the tastant opens these channels. They let **cations** pass, like voltage-gated sodium channels or excitatory ligand-gated channels such as the acetylcholine receptor. The depolarization then, just as in neurons, activates **voltage-sensitive calcium channels**, which lets **calcium in**, and that releases transmitter onto the afferent nerve and gives excitatory postsynaptic potentials. So the chain is: **tastant binds receptor, depolarization, calcium influx, neurotransmitter release, firing of the postsynaptic afferent.**"
+},
+{
+"h": "Two receptor mechanisms: G protein-coupled vs ionotropic (slide 33)",
+"t": "There are two specific kinds. The first is **G protein-coupled receptors**, so second messenger. You won't need to know the specific intracellular signaling mechanisms, but the important aspect is that **the binding site is separate**: the tastant binds at a different place from the channel that ultimately opens and lets ions through."
+},
+{
+"h": "Two receptor mechanisms: G protein-coupled vs ionotropic (slide 33)",
+"t": "You might ask why you would ever want the binding to be separate; doesn't that seem inefficient? In general, G protein-coupled receptors are useful because **the sensitivity can be changed** by the cells, by the nervous system: you have a volume knob on the inside."
+},
+{
+"h": "Two receptor mechanisms: G protein-coupled vs ionotropic (slide 33)",
+"t": "**The tastes that use G protein-coupled receptors are sweet, umami and bitter.** [He mentions that some of these receptors are made of two of the same subunit and others of one unit, and says you don't need to know it for the test.]"
+},
+{
+"h": "Two receptor mechanisms: G protein-coupled vs ionotropic (slide 33)",
+"t": "The alternative is **ionotropic**, where the binding is on the channel itself. **Sour and salty are both ionotropic.**"
+},
+{
+"h": "Hot peppers and cool mint: TRP channels (slide 34)",
+"t": "There are channels that normally sense temperature, of the **TRP channel family**, and certain chemicals can also bind to them and therefore evoke the experience of a temperature change. **Capsaicin**, the chemical in chili pepper, and other chemicals in peppercorns or mustard activate different TRP channels that **normally sense heat**. That's why foods containing them taste hot: the chemicals activate heat receptors. Some compounds, like **menthol**, activate receptors that **sense cold**, which is why minty things taste cool."
+},
+{
+"h": "Hot peppers and cool mint: TRP channels (slide 34)",
+"t": "[He adds a fun fact: there are several kinds of heat-sensitive channels, each sensitive to different compounds, which is why Sichuan peppercorns feel different from capsaicin.]"
+},
+{
+"h": "Taste regions of the tongue and cranial nerves (slides 35-37)",
+"t": "In each papilla in different parts of the tongue, the taste receptor cells have a different distribution of sensitivities. In broad strokes: at the **back of the tongue**, receptors are more sensitive to **bitter**; **salty** is more on the **sides**; **sweet** is more at the **front**; and **sour** is also on the sides but excluding the front. It's not exclusive to those regions. If you break down the papillae at the back of the tongue by how many receptors of each kind they have, there is some of each, but more bitter. So it's an **average phenomenon**."
+},
+{
+"h": "Taste regions of the tongue and cranial nerves (slides 35-37)",
+"t": "Different parts of the tongue travel along different cranial nerves. **Bitter travels along cranial nerve IX, the glossopharyngeal nerve**, versus all the others, which go along **cranial nerve VII, the facial nerve**. That gives a **shortcut to a reflex like the gag reflex** for potentially hazardous substances."
+},
+{
+"h": "Gustatory cortex (slide 38)",
+"t": "Senses are represented on different parts of the cerebral cortex, as you might have seen in Dr. Leonard's overview of the brain. Touch is mapped like a homunculus, with regions of the body mapped to regions of the primary sensory cortex. Taste may seem more amorphous, but there may be a stereotyped spatial distribution of the different tastes in the brain. I would say that is not 100% converged upon; the same goes for olfaction."
+},
+{
+"h": "Olfaction: objectives and why smell matters (slides 39-41)",
+"t": "Olfaction is the last of the three senses. Again, you'll get practice questions for this test that are very representative of the test itself, so make sure you can do the practice problems and talk to me if you can't."
+},
+{
+"h": "Olfaction: objectives and why smell matters (slides 39-41)",
+"t": "For olfaction you should be able to **sketch the journey of olfaction, starting with the odorant and ending in regions of the central nervous system**. We didn't focus on the molecular structure of the taste receptor proteins, but for olfaction you should know that **mutations can affect the binding and sensitivity to different odorants**. And on the last slide I'll show you that the parts of the brain where smell is represented have somewhat different roles; that's kind of a vocabulary memorization thing."
+},
+{
+"h": "Olfaction: objectives and why smell matters (slides 39-41)",
+"t": "Why smell? On a primal level, to **sense danger**, the smell of smoke; to identify promising, likely non-poisonous foods; to bond socially; and to bond with offspring."
+},
+{
+"h": "Olfaction: objectives and why smell matters (slides 39-41)",
+"t": "Unlike something like umami, smells have no \"pure tone\": **smells are generally complexes of many different compounds**. Even something you think is specific, like lemon, is a combination of many different odorants."
+},
+{
+"h": "Peripheral components of olfaction (slides 42-43)",
+"t": "Zoomed all the way out, in a cross-section of the head there is a separation between the nasal cavity and the brain called the **cribriform plate**. **Olfactory nerves**, which end in the receptor cells, **penetrate through little perforations in the cribriform plate**. So your nasal cavity is separated from your central nervous system by only a thin layer of bone. The structure shaded yellow is the **olfactory bulb**. In humans it is relatively small. In other animals the olfactory bulb is very pronounced, reflecting that olfaction is an extremely dominant sense for them; for humans not so much anymore."
+},
+{
+"h": "Peripheral components of olfaction (slides 42-43)",
+"t": "Zooming in to the receptors: where taste has microvilli and audition has stereocilia, **olfactory receptor cells have true cilia** at their receptor ends. This is the **olfactory epithelium** in the nasal cavity. Individual receptor cells send projections to different **glomeruli**, nexus points where the input of different olfactory receptor cells merges. Ultimately this creates a **spatially complex constellation** that represents different smells. In the auditory system, sounds are deposited at different places along the cochlea; in the olfactory system, **different odors are represented as different constellations of glomeruli in the olfactory bulb**."
+},
+{
+"h": "Odorant transduction (slide 44)",
+"t": "On the cilia of the receptor cells are the **odorant receptor proteins**, and **these are all G protein-coupled receptors**. Activation of the receptor cell depolarizes it through the **entry of cations**. Then, as in taste receptor cells and other neurons, the membrane depolarization carried to the rest of the cell leads to **release of neurotransmitter**."
+},
+{
+"h": "Odorant receptor proteins: one receptor per neuron, many receptors per odorant (slides 45-46)",
+"t": "The transmembrane structure of most odorant receptor proteins looks more or less the same, with certain spots, shown in green, as **variable amino acids**. Those spots differ between receptor proteins, but the structure is largely conserved. **These small differences in the receptor proteins change which odorants a receptor is sensitive to.**"
+},
+{
+"h": "Odorant receptor proteins: one receptor per neuron, many receptors per odorant (slides 45-46)",
+"t": "Importantly, **each receptor neuron expresses one kind of odorant receptor**. On one neuron there are many cilia, and the receptors on them are all one type, one amino acid variant. In contrast, **one odorant activates a variety of different receptors**. This is similar to a complex sound being represented at different locations on the basilar membrane."
+},
+{
+"h": "Odorant receptor proteins: one receptor per neuron, many receptors per odorant (slides 45-46)",
+"t": "So with a set of, say, 14 odorant receptors, a single odorant activates a particular subset, and the combination, the constellation, gives a complex subjective experience like sweet, herbal or woody. Woody is not one specific molecule; these complex experiences depend on context and memory, like wine tasters describing hints of cherry and oak. You have to have the memory of being in a forest."
+},
+{
+"h": "Imaging glomerular activity (slide 47)",
+"t": "You can see these constellations in animal experiments. In a mouse you can use fluorescence microscopy to image the electrical or calcium activity of neurons. Looking down at the top of the brain, the olfactory bulb is huge compared with humans, and different chemicals light up **different constellations of glomeruli**: again, the analog of the basilar membrane and sound."
+},
+{
+"h": "Central olfactory pathways (slide 48)",
+"t": "Where does smell information travel in the brain? Starting at the olfactory bulb, **some of the information bypasses the thalamus** and goes straight to other areas. That is the **medial olfactory system**, also called the **primitive olfactory system**, and it does not pass through the thalamus."
+},
+{
+"h": "Central olfactory pathways (slide 48)",
+"t": "As you have seen in other sensory systems, generally all sensory information coming through the brainstem travels through the **thalamus**, which has a sort of switchboard function: it routes different senses to different parts of the cortex. The thalamus can also change the strength with which sensory input is projected to the cortex, turning the volume up or down. Having sensory information shunted directly to other areas reflects that smell is a very primitive, important sense: you don't want to have to think about whether a smell is good or bad; certain smells just mean danger. So the **medial olfactory system projects to limbic, emotion-related regions** of the brain."
+},
+{
+"h": "Central olfactory pathways (slide 48)",
+"t": "Information that goes to the **lateral olfactory area projects to other cortical regions and the hippocampus**. As you know from Dr. Leonard's lecture on the structure of the brain, the hippocampus is where memories are formed and stored; not only the hippocampus, but that is a critical role for it. Because input through the lateral olfactory area reaches the hippocampus, your **memory of the contexts of different smells influences your perception** of them. An example: the same smell of French cheese can mean a bathroom or a cheese plate depending on the context."
+},
+{
+"h": "Central olfactory pathways (slide 48)",
+"t": "So the fact you should remember: **the lateral olfactory area is where context and memory get infused.**"
+},
+{
+"h": "Smell and taste are integrated in the orbitofrontal cortex (slide 49)",
+"t": "Here is the structural basis for the idea that taste and smell are interrelated. Taste and smell information is **integrated in the orbitofrontal cortex**: the overlay is in the orbitofrontal cortex. That's a fact you should remember for the test. You'll see in the practice questions that a sample question would be which region of the brain is responsible for this, or which region, if damaged, would interfere with the ability to integrate them. So that's a factual memorization thing."
+},
+{
+"h": "Smell and taste are integrated in the orbitofrontal cortex (slide 49)",
+"t": "[In answer to a student question about wine tasting: almost certainly yes, part of those \"hints\" come from this integration with smell, though memory and context matter for taste on its own too. He adds that other senses also overlap, for example strong multimodal overlap of hearing and vision in the cortex, which helps localize things in space.]"
+},
+{
+"h": "Quiz (slides 51-55)",
+"t": "[The deck ends with five quiz questions that the recording does not go through: (1) how a mutation in olfactory receptor OR6A2 could make cilantro taste like soap; (2) which audiogram fits years of exposure to an intense 523 Hz tone; (3) whether gymnema tea, which blocks sweet receptors, affects sour or salty taste; (4) whether ear plugs help the patient or the hygienist with an ultrasonic scaler whose vibrations travel through the skull and move the ossicles directly; (5) whether insert ear plugs or ear-protecting headphones most impair judging the elevation of a sound source, and why.]"
+}
+]
+}

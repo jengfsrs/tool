@@ -828,7 +828,35 @@
      "id": "physiology-exam-5",
      "name": "Exam 5",
      "title": "Physiology Exam 5",
-     "topics": []
+     "topics": [
+      {
+       "name": "Auditory, Taste and Smell",
+       "practice": [
+        {
+         "id": "phys_ats_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/auditory-taste-smell-depth-1.csv"
+        },
+        {
+         "id": "phys_ats_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/auditory-taste-smell-depth-2.csv"
+        },
+        {
+         "id": "phys_ats_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/auditory-taste-smell-depth-3.csv"
+        }
+       ],
+       "source": "auditory-taste-smell",
+       "guide": "guides/auditory-taste-smell.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/auditory-taste-smell.pdf"
+      }
+     ]
     }
    ]
   },
