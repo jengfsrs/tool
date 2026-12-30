@@ -84,11 +84,43 @@ def load(name):
     if not os.path.exists(d + '/handoff.json'): sys.exit('no handoff ' + d)
     return d, json.load(open(d + '/handoff.json'))
 
+def merge_catalog(d, h):
+    """Two handoffs packed from the same main each add a topic to one exam, so their patches collide in
+    catalog.json. Merge as data: what this handoff added or changed against its base goes onto the current file.
+    New topics are appended to their exam; put them in card order by hand if the order matters."""
+    C = 'content/catalog.json'
+    base = json.loads(sh(['git', 'show', h['base'] + ':' + C]))
+    ours = json.loads(sh(['git', 'show', 'HEAD:' + C]))
+    with tempfile.TemporaryDirectory() as td:
+        os.makedirs(td + '/content'); open(td + '/' + C, 'w', encoding='utf-8').write(sh(['git', 'show', h['base'] + ':' + C]))
+        r = subprocess.run(['git', 'apply', '--include=' + C, d + '/change.patch'], cwd=td, capture_output=True, text=True)
+        if r.returncode: sys.exit('could not rebuild the handoff\'s catalog: ' + r.stderr[-1000:])
+        theirs = json.load(open(td + '/' + C, encoding='utf-8'))
+    exams = lambda cat: {u['id']: u for c in cat['classes'] for u in c['exams']}
+    if [c['id'] for c in theirs['classes']] != [c['id'] for c in base['classes']] or set(exams(theirs)) != set(exams(base)):
+        sys.exit('the handoff adds or removes a class or an exam; merge content/catalog.json by hand')
+    B, O, T = exams(base), exams(ours), exams(theirs)
+    for uid, t in T.items():
+        b, o = B[uid], O[uid]
+        for k, v in t.items():
+            if k != 'topics' and b.get(k) != v: o[k] = v
+        bt = {x['name']: x for x in b.get('topics', [])}
+        for x in t.get('topics', []):
+            if bt.get(x['name']) == x: continue
+            names = [y['name'] for y in o.setdefault('topics', [])]
+            if x['name'] in names: o['topics'][names.index(x['name'])] = x
+            else: o['topics'].append(x)
+    open(R + '/' + C, 'w', encoding='utf-8').write(json.dumps(ours, indent=1, ensure_ascii=False))
+
 def apply(argv):
     d, h = load(argv[0])
     if sh(['git', 'status', '--porcelain']).strip(): sys.exit('the working tree is not clean; commit or stash first')
     r = subprocess.run(['git', 'apply', '--3way', '--index', d + '/change.patch'], cwd=R, capture_output=True, text=True)
-    if r.returncode: sys.exit('patch did not apply cleanly (resolve by hand, then commit):\n' + r.stderr[-3000:])
+    if r.returncode:
+        unmerged = sh(['git', 'diff', '--name-only', '--diff-filter=U']).split()
+        if unmerged != ['content/catalog.json']: sys.exit('patch did not apply cleanly (resolve by hand, then commit):\n' + r.stderr[-3000:])
+        merge_catalog(d, h); sh(['git', 'add', 'content/catalog.json'])
+        print('catalog.json: both sides added topics to the same list; merged them (check the card order)')
     for k in h['topics']:
         cmd = [sys.executable, 'tools/import_media.py', k]
         if k in h['guide']: cmd += ['--guide', h['guide'][k]]
