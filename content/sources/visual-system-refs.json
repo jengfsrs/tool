@@ -1,0 +1,1510 @@
+{
+"phys_vs_d1_01": {
+"s": [
+3
+],
+"p": [
+3,
+4
+],
+"q": [
+"**the main focusing of the image is done at the outer surface of the cornea**",
+"the amount of bending of light by a lens depends a lot on the **difference in index of refraction between the two surfaces**"
+]
+},
+"phys_vs_d1_02": {
+"s": [
+6,
+4
+],
+"p": [
+12,
+8
+],
+"q": [
+"**contract the ciliary muscle**",
+"**the tension on the zonular fibers is relaxed and the lens rounds up and becomes more convex**",
+"**ciliary muscle is not contracted, there's tension on the zonular fibers**",
+"**is bilateral**"
+]
+},
+"phys_vs_d1_03": {
+"s": [
+3
+],
+"p": [
+6
+],
+"q": [
+"**refractive power is measured in diopters**",
+"**1 over the focal distance in meters**"
+]
+},
+"phys_vs_d1_04": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"**myopia, the eye is too long and the image is in front of the retina**",
+"your eyeglasses are **concave**"
+]
+},
+"phys_vs_d1_05": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"**hyperopia, or farsightedness, the image is behind the retina**",
+"we put an additional lens in front, and now the image is focused on the retina"
+]
+},
+"phys_vs_d1_06": {
+"s": [
+7
+],
+"p": [
+13
+],
+"q": [
+"**The lens gets stiffer and stiffer**",
+"**ability to see close objects diminishes**",
+"**about a meter away and you need reading glasses**"
+]
+},
+"phys_vs_d1_07": {
+"s": [
+8
+],
+"p": [
+14
+],
+"q": [
+"**pupillary constrictor muscle**",
+"**muscarinic cholinergic receptors**",
+"**can be blocked by drugs like atropine**"
+]
+},
+"phys_vs_d1_08": {
+"s": [
+9
+],
+"p": [
+16
+],
+"q": [
+"**inside the rod the discs are not connected to the outer plasma membrane of the cell**",
+"**in cones the disc-like folds are actually part of the plasma membrane**"
+]
+},
+"phys_vs_d1_09": {
+"s": [
+10
+],
+"p": [
+18,
+17
+],
+"q": [
+"**the cones are at low density, but not zero, as you go to the side, and in the very center, in the fovea, there's a very high density of cones**",
+"**The rods have their highest density near the foveal region, but in the fovea itself their density goes down to zero.**",
+"**their spatial distribution in the retina is not uniform, and it is not the same for rods and cones**"
+]
+},
+"phys_vs_d1_10": {
+"s": [
+12,
+19
+],
+"p": [
+23,
+19
+],
+"q": [
+"**only your rods are working; the cone threshold is higher up here**",
+"**cones are responsible for color vision and rods are not**"
+]
+},
+"phys_vs_d1_11": {
+"s": [
+11
+],
+"p": [
+20,
+21
+],
+"q": [
+"**peak sensitivity is around 560 nanometers**",
+"**peaks at about 510 nanometers**"
+]
+},
+"phys_vs_d1_12": {
+"s": [
+11,
+17
+],
+"p": [
+22,
+35
+],
+"q": [
+"which is primarily sensitive to blue light, but not only",
+"**very few blue cones in the center of the fovea**"
+]
+},
+"phys_vs_d1_13": {
+"s": [
+19
+],
+"p": [
+39
+],
+"q": [
+"**cones have a faster response to a flash of light, and rods are much slower**",
+"**the overlap is much longer for rods than it is for cones**"
+]
+},
+"phys_vs_d1_14": {
+"s": [
+13,
+25,
+10
+],
+"p": [
+25
+],
+"q": [
+"**But this high acuity in the fovea only applies in photopic light conditions. In very dim light, the fovea is where you have the worst acuity.**",
+"the only cells detecting light are the rods, and they're not in the fovea at all"
+]
+},
+"phys_vs_d1_15": {
+"s": [
+14
+],
+"p": [
+26
+],
+"q": [
+"**the photoreceptors are at the back of the retina**",
+"**in the center of the fovea the retina is much thinner, so there's much less light scattering**"
+]
+},
+"phys_vs_d1_16": {
+"s": [
+15
+],
+"p": [
+27
+],
+"q": [
+"**right in the fovea there are no blood vessels**",
+"**the blood vessels would also cause light scattering and diminish the image quality**"
+]
+},
+"phys_vs_d1_17": {
+"s": [
+16
+],
+"p": [
+30,
+29
+],
+"q": [
+"**Even though you lose acuity, you gain sensitivity, because the ganglion cell can sum up the signals from all the photoreceptors that converge onto it.**",
+"**In the fovea, each photoreceptor has its own personal ganglion cell**"
+]
+},
+"phys_vs_d1_18": {
+"s": [
+17
+],
+"p": [
+36
+],
+"q": [
+"**blue light is focused at a different level than the light for red and green cones, so it would blur the image**",
+"**the focal length of the lens is not the same for all wavelengths**"
+]
+},
+"phys_vs_d1_19": {
+"s": [
+17,
+16
+],
+"p": [
+32,
+33,
+34,
+35
+],
+"q": [
+"a **high density of thin cones**;",
+"a **thin retina with no blood vessels** in the foveal region;",
+"**minimal convergence** onto ganglion cells;",
+"**very few blue cones in the center of the fovea**"
+]
+},
+"phys_vs_d1_20": {
+"s": [
+20
+],
+"p": [
+40
+],
+"q": [
+"**the potential sits somewhere between the sodium and potassium equilibrium potentials**",
+"**primarily permeable to potassium ions**",
+"**sodium channels in the outer segment membrane**"
+]
+},
+"phys_vs_d1_21": {
+"s": [
+18
+],
+"p": [
+37,
+38
+],
+"q": [
+"**the cell hyperpolarizes**",
+"**greatly outlasts the duration of the stimulus**",
+"**close to the potassium equilibrium potential**"
+]
+},
+"phys_vs_d1_22": {
+"s": [
+20,
+22
+],
+"p": [
+41,
+46
+],
+"q": [
+"**In the light, the main thing that changes is that these sodium channels, which were open in the dark, close**",
+"The predominant conductance left is the potassium conductance",
+"**change in shape activates transducin**"
+]
+},
+"phys_vs_d1_23": {
+"s": [
+21
+],
+"p": [
+42,
+43
+],
+"q": [
+"**channel that is sensitive, on the inside of the membrane, to the concentration of cyclic GMP (cGMP)**",
+"**as you add cGMP at higher and higher concentrations, it opens the channels more and more**"
+]
+},
+"phys_vs_d1_24": {
+"s": [
+22
+],
+"p": [
+46
+],
+"q": [
+"**Light activates the rhodopsin molecule.**",
+"**change in shape activates transducin**",
+"**activates the phosphodiesterase**",
+"**The phosphodiesterase breaks down the cGMP**"
+]
+},
+"phys_vs_d1_25": {
+"s": [
+22
+],
+"p": [
+45,
+43
+],
+"q": [
+"**the cGMP concentration is high**",
+"**as you add cGMP at higher and higher concentrations, it opens the channels more and more**"
+]
+},
+"phys_vs_d1_26": {
+"s": [
+23
+],
+"p": [
+48,
+49,
+50
+],
+"q": [
+"**each activated rhodopsin molecule can activate about 100 transducin molecules**",
+"**each transducin activates about one phosphodiesterase**",
+"**each activated phosphodiesterase can break down about 1000 cGMP molecules**"
+]
+},
+"phys_vs_d1_27": {
+"s": [
+23
+],
+"p": [
+51
+],
+"q": [
+"**total amplification of about a factor of 10⁵**",
+"**if a single photon is absorbed by one rhodopsin molecule in a photoreceptor, the cascade can cause a change in membrane potential that can be detected with an electrode**"
+]
+},
+"phys_vs_d1_28": {
+"s": [
+26
+],
+"p": [
+55
+],
+"q": [
+"**horizontal cells**",
+"which make connections **laterally**",
+"**both make synapses onto ganglion cells**"
+]
+},
+"phys_vs_d1_29": {
+"s": [
+27
+],
+"p": [
+57,
+58
+],
+"q": [
+"**The one cell that does generate action potentials is the ganglion cell**",
+"**rods and cones are graded; horizontal cells and bipolar cells are graded; amacrine cells are graded, but occasionally you can detect small, weak spikes in them; and the ganglion cells are the only output cells, and they send action potentials.**"
+]
+},
+"phys_vs_d1_30": {
+"s": [
+27
+],
+"p": [
+56
+],
+"q": [
+"**you don't need action potentials, because these are relatively short cells**",
+"**The potential generated in the outer segment can spread electrotonically through the cell and activate transmitter release at the other end.**"
+]
+},
+"phys_vs_d1_31": {
+"s": [
+28
+],
+"p": [
+60
+],
+"q": [
+"**In the dark, the photoreceptors, which are depolarized, are constantly releasing transmitter**",
+"**When light hits the photoreceptors, it causes the cell to hyperpolarize and stops the release of transmitter**"
+]
+},
+"phys_vs_d1_32": {
+"s": [
+30,
+31
+],
+"p": [
+63,
+62
+],
+"q": [
+"**a light flash in the center causes an increase in action potentials, and a light flash on the outer part causes a decrease**",
+"**if you put the spot of light over to the side, you get the opposite response**"
+]
+},
+"phys_vs_d1_33": {
+"s": [
+31
+],
+"p": [
+63
+],
+"q": [
+"in the center you get an **inhibition** of firing, and in the annulus around it you get **excitation**"
+]
+},
+"phys_vs_d1_34": {
+"s": [
+31
+],
+"p": [
+64
+],
+"q": [
+"**if you have diffuse light that activates both the center and the surround, the excitation and inhibition cancel each other, so diffuse illumination causes very little change in firing rate**"
+]
+},
+"phys_vs_d1_35": {
+"s": [
+32,
+31
+],
+"p": [
+65,
+64
+],
+"q": [
+"**this ring and this ring are actually exactly the same intensity**",
+"**The reason they look different is that their surround, their background, is different**",
+"**this cell is particularly sensitive to the contrast between the light in the center and the surround, and not particularly sensitive to overall light intensity.**"
+]
+},
+"phys_vs_d1_36": {
+"s": [
+33
+],
+"p": [
+66
+],
+"q": [
+"the **orange and brown contrast occurs because of the illumination of the surrounding tiles**",
+"**the processing of visual information, not only in its spatial configuration but also in its color, depends on context**"
+]
+},
+"phys_vs_d1_37": {
+"s": [
+34,
+35
+],
+"p": [
+67,
+68,
+69
+],
+"q": [
+"**This class of cells, with no color difference in their responses, is called magnocellular, or M, cells.**",
+"**The cells with color contrast are called parvocellular, or P, cells.**",
+"**M cells have much larger dendritic fields than P cells**",
+"**maximally excited by red light in the center and maximally inhibited by green light in the periphery**"
+]
+},
+"phys_vs_d1_38": {
+"s": [
+36
+],
+"p": [
+71,
+70,
+72
+],
+"q": [
+"they have a **very slow response**",
+"**a few cells in the ganglion cell layer have very extensive dendritic fields, and these cells themselves are light sensitive**",
+"**They play an important role in the control of circadian rhythms**",
+"**that helps control the pupil**"
+]
+},
+"phys_vs_d1_39": {
+"s": [
+39
+],
+"p": [
+75
+],
+"q": [
+"**The temporal retina, which looks at the right side of the visual field, sends its axons into the left optic tract, so they go ipsilaterally. The nasal retina, which looks at the left visual field, sends its axons to the other side, so they cross.**"
+]
+},
+"phys_vs_d1_40": {
+"s": [
+39
+],
+"p": [
+74
+],
+"q": [
+"**information from the left side of the body goes to the right side of the brain, and information from the right side of the body goes to the left side of the brain**",
+"**Each eye itself looks at both parts of the visual field.**"
+]
+},
+"phys_vs_d1_41": {
+"s": [
+40,
+37
+],
+"p": [
+76
+],
+"q": [
+"**Each axon synapses on the lateral geniculate nucleus**",
+"**the first synapse occurs at the lateral geniculate nucleus, and then through the optic radiation the information goes to the visual cortex**"
+]
+},
+"phys_vs_d1_42": {
+"s": [
+40
+],
+"p": [
+76
+],
+"q": [
+"**the part of the retina with the maximum sensitivity, the fovea, gets mapped onto the largest part of the visual cortex**"
+]
+},
+"phys_vs_d1_43": {
+"s": [
+41
+],
+"p": [
+77
+],
+"q": [
+"**a vertical bar of light on the screen makes the cell fire action potentials at a maximum rate, but bars of light at other orientations, even though they're at the same position so the same retinal cells detect the light, cause a much weaker response**"
+]
+},
+"phys_vs_d1_44": {
+"s": [
+42
+],
+"p": [
+78
+],
+"q": [
+"**But if you move the electrode vertically through the different layers of the cortex, the preferred orientation of the cells does not change.**"
+]
+},
+"phys_vs_d1_45": {
+"s": [
+43
+],
+"p": [
+79
+],
+"q": [
+"**If a bar of light at three or four locations in the visual field activates three or four different cells, and these all synapse together onto this cell, then the summation of these inputs, which are all activated by the same bar of light, will make the cell respond.**",
+"**a bar of light at another angle would activate only one of these cells and not the others, and then you wouldn't get a response strong enough to activate this cell.**"
+]
+},
+"phys_vs_d1_46": {
+"s": [
+44
+],
+"p": [
+80
+],
+"q": [
+"**in the visual cortex there are cells that can respond to light in either the left eye or the right eye**",
+"**if you shine light in both eyes you get a stronger response**"
+]
+},
+"phys_vs_d1_47": {
+"s": [
+45
+],
+"p": [
+82
+],
+"q": [
+"**In the animals that had an eye sutured, these cells were absent: there were no cells that responded to light from either eye; each responded to one or the other.**",
+"**if they did the experiment at a later stage of life, say after the animal was a year old, there was no difference**"
+]
+},
+"phys_vs_d1_48": {
+"s": [
+12
+],
+"p": [
+23
+],
+"q": [
+"**only your rods are working; the cone threshold is higher up here**"
+]
+},
+"phys_vs_d1_49": {
+"s": [
+20,
+18
+],
+"p": [
+41,
+38
+],
+"q": [
+"That's how you get the **saturation** I showed on the earlier slide.",
+"**the membrane potential goes down toward the potassium equilibrium potential**",
+"**close to the potassium equilibrium potential**"
+]
+},
+"phys_vs_d1_50": {
+"s": [
+26
+],
+"p": [
+55
+],
+"q": [
+"there are synapses from the bipolar cells and from another cell type, the **amacrine cell**, and **both make synapses onto ganglion cells**"
+]
+},
+"phys_vs_d2_01": {
+"s": [
+3
+],
+"p": [
+4
+],
+"q": [
+"the amount of bending of light by a lens depends a lot on the **difference in index of refraction between the two surfaces**",
+"That's why **the cornea is the most important part of imaging**",
+"the vitreous humor and the aqueous humor are almost the same"
+]
+},
+"phys_vs_d2_02a": {
+"s": [
+6,
+4
+],
+"p": [
+12,
+8
+],
+"q": [
+"**contract the ciliary muscle**",
+"**the tension on the zonular fibers is relaxed and the lens rounds up and becomes more convex**",
+"**is bilateral**"
+]
+},
+"phys_vs_d2_02b": {
+"s": [
+6,
+4
+],
+"p": [
+12,
+8
+],
+"q": [
+"If the **ciliary muscle is not contracted, there's tension on the zonular fibers**",
+"If the lens is relatively flat, it doesn't focus that much, and that's when we look at things that are far away",
+"**is bilateral**"
+]
+},
+"phys_vs_d2_03": {
+"s": [
+7,
+3
+],
+"p": [
+13,
+6
+],
+"q": [
+"**The lens gets stiffer and stiffer**",
+"**ability to see close objects diminishes**",
+"**1 over the focal distance in meters**"
+]
+},
+"phys_vs_d2_04": {
+"s": [
+5
+],
+"p": [
+10
+],
+"q": [
+"**myopia, the eye is too long and the image is in front of the retina**",
+"**hyperopia, or farsightedness, the image is behind the retina**",
+"your eyeglasses are **concave**"
+]
+},
+"phys_vs_d2_05a": {
+"s": [
+10,
+12,
+13
+],
+"p": [
+18,
+23
+],
+"q": [
+"**The rods have their highest density near the foveal region, but in the fovea itself their density goes down to zero.**",
+"**only your rods are working; the cone threshold is higher up here**"
+]
+},
+"phys_vs_d2_05b": {
+"s": [
+10,
+13,
+24
+],
+"p": [
+18,
+25,
+24
+],
+"q": [
+"**the cones are at low density, but not zero, as you go to the side, and in the very center, in the fovea, there's a very high density of cones**",
+"In photopic conditions the cones are working",
+"**your highest acuity is when you're looking straight ahead, when the part of the image you care about is focused on the fovea**"
+]
+},
+"phys_vs_d2_06": {
+"s": [
+16,
+17
+],
+"p": [
+29,
+30
+],
+"q": [
+"**In the periphery there's a much higher density of photoreceptors than ganglion cells, by about a factor of 120 to 1.**",
+"**Even though you lose acuity, you gain sensitivity, because the ganglion cell can sum up the signals from all the photoreceptors that converge onto it.**"
+]
+},
+"phys_vs_d2_07": {
+"s": [
+14,
+15,
+16,
+17
+],
+"p": [
+26,
+27,
+29,
+35
+],
+"q": [
+"**in the center of the fovea the retina is much thinner, so there's much less light scattering**",
+"**right in the fovea there are no blood vessels**",
+"**In the fovea, each photoreceptor has its own personal ganglion cell**",
+"**very few blue cones in the center of the fovea**"
+]
+},
+"phys_vs_d2_08a": {
+"s": [
+22,
+20
+],
+"p": [
+46,
+40
+],
+"q": [
+"**The phosphodiesterase breaks down the cGMP**",
+"**the channel closes**",
+"That's where the **−40 millivolt resting potential** of the receptor comes from."
+]
+},
+"phys_vs_d2_08b": {
+"s": [
+22
+],
+"p": [
+46
+],
+"q": [
+"**change in shape activates transducin**",
+"**activates the phosphodiesterase**",
+"**The phosphodiesterase breaks down the cGMP**"
+]
+},
+"phys_vs_d2_09": {
+"s": [
+20,
+18
+],
+"p": [
+40,
+41,
+38
+],
+"q": [
+"**the potential sits somewhere between the sodium and potassium equilibrium potentials**",
+"That's how you get the **saturation** I showed on the earlier slide.",
+"**close to the potassium equilibrium potential**"
+]
+},
+"phys_vs_d2_10a": {
+"s": [
+23
+],
+"p": [
+48,
+50,
+51
+],
+"q": [
+"**each activated rhodopsin molecule can activate about 100 transducin molecules**",
+"**each activated phosphodiesterase can break down about 1000 cGMP molecules**",
+"**total amplification of about a factor of 10⁵**"
+]
+},
+"phys_vs_d2_10b": {
+"s": [
+23
+],
+"p": [
+49,
+50
+],
+"q": [
+"**each transducin activates about one phosphodiesterase**",
+"**each activated phosphodiesterase can break down about 1000 cGMP molecules**"
+]
+},
+"phys_vs_d2_11": {
+"s": [
+28
+],
+"p": [
+60
+],
+"q": [
+"**calcium is coming in, causing vesicle fusion and transmitter release**",
+"**When light hits the photoreceptors, it causes the cell to hyperpolarize and stops the release of transmitter**",
+"the postsynaptic cell stops responding to transmitter"
+]
+},
+"phys_vs_d2_12": {
+"s": [
+27
+],
+"p": [
+58,
+57
+],
+"q": [
+"**rods and cones are graded; horizontal cells and bipolar cells are graded; amacrine cells are graded, but occasionally you can detect small, weak spikes in them; and the ganglion cells are the only output cells, and they send action potentials.**",
+"graded electrotonic potentials could not send information that far"
+]
+},
+"phys_vs_d2_13a": {
+"s": [
+31
+],
+"p": [
+64
+],
+"q": [
+"**maximal response when the spot is a certain size**",
+"**if you have diffuse light that activates both the center and the surround, the excitation and inhibition cancel each other, so diffuse illumination causes very little change in firing rate**"
+]
+},
+"phys_vs_d2_13b": {
+"s": [
+31
+],
+"p": [
+63,
+64
+],
+"q": [
+"in the center you get an **inhibition** of firing, and in the annulus around it you get **excitation**",
+"**if you have diffuse light that activates both the center and the surround, the excitation and inhibition cancel each other, so diffuse illumination causes very little change in firing rate**"
+]
+},
+"phys_vs_d2_14": {
+"s": [
+30,
+31
+],
+"p": [
+63,
+62
+],
+"q": [
+"**a light flash in the center causes an increase in action potentials, and a light flash on the outer part causes a decrease**",
+"**outside of that an annulus where the response is negative, and outside that no response at all**"
+]
+},
+"phys_vs_d2_15": {
+"s": [
+32,
+31
+],
+"p": [
+65,
+64
+],
+"q": [
+"**The reason they look different is that their surround, their background, is different**",
+"**this cell is particularly sensitive to the contrast between the light in the center and the surround, and not particularly sensitive to overall light intensity.**"
+]
+},
+"phys_vs_d2_16": {
+"s": [
+34,
+35
+],
+"p": [
+67,
+68,
+69
+],
+"q": [
+"**This class of cells, with no color difference in their responses, is called magnocellular, or M, cells.**",
+"**The cells with color contrast are called parvocellular, or P, cells.**",
+"**M cells have much larger dendritic fields than P cells**",
+"Those are both on-center cells, but you also have similar color-contrast off-center cells"
+]
+},
+"phys_vs_d2_17a": {
+"s": [
+34
+],
+"p": [
+68
+],
+"q": [
+"**maximally excited by red light in the center and maximally inhibited by green light in the periphery**"
+]
+},
+"phys_vs_d2_17b": {
+"s": [
+34
+],
+"p": [
+68
+],
+"q": [
+"another cell maximally excited by green in the center and inhibited by red in the periphery"
+]
+},
+"phys_vs_d2_18": {
+"s": [
+36
+],
+"p": [
+71,
+72
+],
+"q": [
+"they have a **very slow response**",
+"**their spectral sensitivity is slightly different from the rods and the cones**",
+"**They play an important role in the control of circadian rhythms**"
+]
+},
+"phys_vs_d2_19a": {
+"s": [
+39
+],
+"p": [
+75
+],
+"q": [
+"**The temporal retina, which looks at the right side of the visual field, sends its axons into the left optic tract, so they go ipsilaterally. The nasal retina, which looks at the left visual field, sends its axons to the other side, so they cross.**"
+]
+},
+"phys_vs_d2_19b": {
+"s": [
+39
+],
+"p": [
+75,
+74
+],
+"q": [
+"**The temporal retina, which looks at the right side of the visual field, sends its axons into the left optic tract, so they go ipsilaterally. The nasal retina, which looks at the left visual field, sends its axons to the other side, so they cross.**",
+"**information from the left side of the body goes to the right side of the brain, and information from the right side of the body goes to the left side of the brain**"
+]
+},
+"phys_vs_d2_20": {
+"s": [
+40,
+16
+],
+"p": [
+76,
+29
+],
+"q": [
+"**the part of the retina with the maximum sensitivity, the fovea, gets mapped onto the largest part of the visual cortex**",
+"**In the fovea, each photoreceptor has its own personal ganglion cell**"
+]
+},
+"phys_vs_d2_21": {
+"s": [
+43
+],
+"p": [
+79
+],
+"q": [
+"**a bar of light at another angle would activate only one of these cells and not the others, and then you wouldn't get a response strong enough to activate this cell.**"
+]
+},
+"phys_vs_d2_22a": {
+"s": [
+45
+],
+"p": [
+82,
+83
+],
+"q": [
+"**In the animals that had an eye sutured, these cells were absent: there were no cells that responded to light from either eye; each responded to one or the other.**",
+"**it's not fixed at birth, and it's not a genetically determined distribution**"
+]
+},
+"phys_vs_d2_22b": {
+"s": [
+45
+],
+"p": [
+82
+],
+"q": [
+"**if they did the experiment at a later stage of life, say after the animal was a year old, there was no difference**"
+]
+},
+"phys_vs_d2_23": {
+"s": [
+10,
+12,
+19,
+9
+],
+"p": [
+17,
+23,
+39,
+19
+],
+"q": [
+"**their spatial distribution in the retina is not uniform, and it is not the same for rods and cones**",
+"**only your rods are working; the cone threshold is higher up here**",
+"**cones have a faster response to a flash of light, and rods are much slower**",
+"**cones are responsible for color vision and rods are not**"
+]
+},
+"phys_vs_d2_24": {
+"s": [
+17
+],
+"p": [
+36
+],
+"q": [
+"**We detect blue with the cones just outside the fovea, and then psychophysically we bring that sensation into the foveal image**",
+"**blue light is focused at a different level than the light for red and green cones, so it would blur the image**"
+]
+},
+"phys_vs_d2_25": {
+"s": [
+28,
+27
+],
+"p": [
+60,
+58
+],
+"q": [
+"**In the dark, the photoreceptors, which are depolarized, are constantly releasing transmitter**",
+"**calcium is coming in, causing vesicle fusion and transmitter release**",
+"**same basic mechanism**",
+"**rods and cones are graded; horizontal cells and bipolar cells are graded; amacrine cells are graded, but occasionally you can detect small, weak spikes in them; and the ganglion cells are the only output cells, and they send action potentials.**"
+]
+},
+"phys_vs_d2_26": {
+"s": [
+21,
+22
+],
+"p": [
+42,
+46
+],
+"q": [
+"**channel that is sensitive, on the inside of the membrane, to the concentration of cyclic GMP (cGMP)**",
+"**The phosphodiesterase breaks down the cGMP**"
+]
+},
+"phys_vs_d3_01a": {
+"s": [
+7,
+6
+],
+"p": [
+13
+],
+"q": [
+"**The lens gets stiffer and stiffer**",
+"the lens doesn't round up as much as it did when you were younger",
+"**about a meter away and you need reading glasses**"
+]
+},
+"phys_vs_d3_01b": {
+"s": [
+12,
+11,
+8
+],
+"p": [
+12,
+8
+],
+"q": [
+"If the **ciliary muscle is not contracted, there's tension on the zonular fibers**",
+"If we want to look at things that are closer, we need a more powerful lens"
+]
+},
+"phys_vs_d3_02a": {
+"s": [
+13,
+12,
+10
+],
+"p": [
+25,
+23,
+18
+],
+"q": [
+"**But this high acuity in the fovea only applies in photopic light conditions. In very dim light, the fovea is where you have the worst acuity.**",
+"**only your rods are working; the cone threshold is higher up here**",
+"**The rods have their highest density near the foveal region, but in the fovea itself their density goes down to zero.**"
+]
+},
+"phys_vs_d3_02b": {
+"s": [
+18,
+10,
+29
+],
+"p": [
+18,
+17,
+29
+],
+"q": [
+"**the cones are at low density, but not zero, as you go to the side, and in the very center, in the fovea, there's a very high density of cones**",
+"as you go more to the side the cones are larger and at much lower density",
+"there's no way for the ganglion cell to distinguish which photoreceptor provided the input"
+]
+},
+"phys_vs_d3_03a": {
+"s": [
+22,
+20,
+28
+],
+"p": [
+46,
+41,
+60
+],
+"q": [
+"**activates the phosphodiesterase**",
+"**the membrane potential goes down toward the potassium equilibrium potential**",
+"**When light hits the photoreceptors, it causes the cell to hyperpolarize and stops the release of transmitter**"
+]
+},
+"phys_vs_d3_03b": {
+"s": [
+22,
+20,
+28
+],
+"p": [
+46,
+40,
+60
+],
+"q": [
+"**The phosphodiesterase breaks down the cGMP**",
+"That's where the **−40 millivolt resting potential** of the receptor comes from.",
+"**In the dark, the photoreceptors, which are depolarized, are constantly releasing transmitter**"
+]
+},
+"phys_vs_d3_04a": {
+"s": [
+23
+],
+"p": [
+48,
+49
+],
+"q": [
+"**each activated rhodopsin molecule can activate about 100 transducin molecules**",
+"**each transducin activates about one phosphodiesterase**"
+]
+},
+"phys_vs_d3_04b": {
+"s": [
+23
+],
+"p": [
+48,
+49,
+51
+],
+"q": [
+"**each activated rhodopsin molecule can activate about 100 transducin molecules**",
+"**each transducin activates about one phosphodiesterase**",
+"**if a single photon is absorbed by one rhodopsin molecule in a photoreceptor, the cascade can cause a change in membrane potential that can be detected with an electrode**"
+]
+},
+"phys_vs_d3_05a": {
+"s": [
+28
+],
+"p": [
+60
+],
+"q": [
+"**calcium is coming in, causing vesicle fusion and transmitter release**",
+"**When light hits the photoreceptors, it causes the cell to hyperpolarize and stops the release of transmitter**",
+"the postsynaptic cell stops responding to transmitter"
+]
+},
+"phys_vs_d3_05b": {
+"s": [
+28,
+27,
+41
+],
+"p": [
+60,
+56
+],
+"q": [
+"**When light hits the photoreceptors, it causes the cell to hyperpolarize and stops the release of transmitter**",
+"**The potential generated in the outer segment can spread electrotonically through the cell and activate transmitter release at the other end.**",
+"**calcium is coming in, causing vesicle fusion and transmitter release**"
+]
+},
+"phys_vs_d3_06a": {
+"s": [
+31
+],
+"p": [
+63,
+64
+],
+"q": [
+"in the center you get an **inhibition** of firing, and in the annulus around it you get **excitation**",
+"**if you have diffuse light that activates both the center and the surround, the excitation and inhibition cancel each other, so diffuse illumination causes very little change in firing rate**"
+]
+},
+"phys_vs_d3_06b": {
+"s": [
+31,
+30
+],
+"p": [
+64,
+63
+],
+"q": [
+"**this cell is particularly sensitive to the contrast between the light in the center and the surround, and not particularly sensitive to overall light intensity.**",
+"**a light flash in the center causes an increase in action potentials, and a light flash on the outer part causes a decrease**"
+]
+},
+"phys_vs_d3_07a": {
+"s": [
+16
+],
+"p": [
+30,
+29
+],
+"q": [
+"**Even though you lose acuity, you gain sensitivity, because the ganglion cell can sum up the signals from all the photoreceptors that converge onto it.**",
+"there's no way for the ganglion cell to distinguish which photoreceptor provided the input"
+]
+},
+"phys_vs_d3_07b": {
+"s": [
+28,
+29
+],
+"p": [
+28,
+29
+],
+"q": [
+"what matters is not the acuity measured at the level of the photoreceptors but what's measured at the **output of the eye**",
+"there's no way for the ganglion cell to distinguish which photoreceptor provided the input"
+]
+},
+"phys_vs_d3_08a": {
+"s": [
+39
+],
+"p": [
+74,
+75
+],
+"q": [
+"**Each eye itself looks at both parts of the visual field.**",
+"**the paths that the axons from these two regions follow are split**"
+]
+},
+"phys_vs_d3_08b": {
+"s": [
+40,
+39
+],
+"p": [
+76,
+74
+],
+"q": [
+"**Each axon synapses on the lateral geniculate nucleus**",
+"**information from the left side of the body goes to the right side of the brain, and information from the right side of the body goes to the left side of the brain**"
+]
+},
+"phys_vs_d3_09a": {
+"s": [
+42
+],
+"p": [
+78
+],
+"q": [
+"**as you move through the cortex the preferred orientation changes**",
+"**But if you move the electrode vertically through the different layers of the cortex, the preferred orientation of the cells does not change.**"
+]
+},
+"phys_vs_d3_09b": {
+"s": [
+43,
+41
+],
+"p": [
+79,
+77
+],
+"q": [
+"**If a bar of light at three or four locations in the visual field activates three or four different cells, and these all synapse together onto this cell, then the summation of these inputs, which are all activated by the same bar of light, will make the cell respond.**",
+"**a vertical bar of light on the screen makes the cell fire action potentials at a maximum rate, but bars of light at other orientations, even though they're at the same position so the same retinal cells detect the light, cause a much weaker response**"
+]
+},
+"phys_vs_d3_10a": {
+"s": [
+45
+],
+"p": [
+82,
+83
+],
+"q": [
+"**In the animals that had an eye sutured, these cells were absent: there were no cells that responded to light from either eye; each responded to one or the other.**",
+"**it's not fixed at birth, and it's not a genetically determined distribution**"
+]
+},
+"phys_vs_d3_10b": {
+"s": [
+45
+],
+"p": [
+82
+],
+"q": [
+"**In the animals that had an eye sutured, these cells were absent: there were no cells that responded to light from either eye; each responded to one or the other.**",
+"**if they did the experiment at a later stage of life, say after the animal was a year old, there was no difference**"
+]
+},
+"phys_vs_d3_11a": {
+"s": [
+36
+],
+"p": [
+70,
+72
+],
+"q": [
+"**a few cells in the ganglion cell layer have very extensive dendritic fields, and these cells themselves are light sensitive**",
+"**that helps control the pupil**",
+"**They play an important role in the control of circadian rhythms**"
+]
+},
+"phys_vs_d3_11b": {
+"s": [
+36
+],
+"p": [
+72
+],
+"q": [
+"**They play an important role in the control of circadian rhythms**",
+"our detection of daylight and night through these ganglion cells"
+]
+},
+"phys_vs_d3_12a": {
+"s": [
+17
+],
+"p": [
+36
+],
+"q": [
+"**blue light is focused at a different level than the light for red and green cones, so it would blur the image**",
+"To avoid that problem there are no blue cones to distort the image in the fovea"
+]
+},
+"phys_vs_d3_12b": {
+"s": [
+15,
+14
+],
+"p": [
+27,
+26
+],
+"q": [
+"**the blood vessels would also cause light scattering and diminish the image quality**",
+"**the photoreceptors are at the back of the retina**"
+]
+},
+"phys_vsq_01": {
+"s": [
+22
+],
+"p": [
+46
+],
+"q": [
+"**Light activates the rhodopsin molecule.**",
+"**change in shape activates transducin**",
+"**The phosphodiesterase breaks down the cGMP**"
+]
+},
+"phys_vsq_02": {
+"s": [
+31
+],
+"p": [
+63,
+64
+],
+"q": [
+"in the center you get an **inhibition** of firing, and in the annulus around it you get **excitation**",
+"**if you have diffuse light that activates both the center and the surround, the excitation and inhibition cancel each other, so diffuse illumination causes very little change in firing rate**"
+]
+},
+"phys_vsq_03": {
+"s": [
+18,
+10,
+11,
+12
+],
+"p": [
+37,
+17,
+21,
+23
+],
+"q": [
+"**the cell hyperpolarizes**",
+"**their spatial distribution in the retina is not uniform, and it is not the same for rods and cones**",
+"**peaks at about 510 nanometers**",
+"**only your rods are working; the cone threshold is higher up here**"
+]
+}
+}

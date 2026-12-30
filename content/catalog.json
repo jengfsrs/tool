@@ -830,6 +830,38 @@
      "title": "Physiology Exam 5",
      "topics": [
       {
+       "name": "Visual System",
+       "practice": [
+        {
+         "id": "phys_vs_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/visual-system-depth-1.csv"
+        },
+        {
+         "id": "phys_vs_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/visual-system-depth-2.csv"
+        },
+        {
+         "id": "phys_vs_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/visual-system-depth-3.csv"
+        },
+        {
+         "id": "phys_vsq",
+         "title": "Practice Questions",
+         "file": "questions/visual-system-practice-questions.csv"
+        }
+       ],
+       "source": "visual-system",
+       "guide": "guides/visual-system.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/visual-system.pdf"
+      },
+      {
        "name": "Auditory, Taste and Smell",
        "practice": [
         {

@@ -1,0 +1,354 @@
+{
+"lecture": "Visual System",
+"paras": [
+{
+"h": "Introduction (slide 1)",
+"t": "Today we're going to talk about the visual system as we march our way through the various sensory systems in the body. The visual system is obviously very important, because this is the way we get most of our information about the outside world. From the point of view of neuroscience, and of trying to understand how the brain works, the visual system is the part of the system we know most about. Probably that is because we can define the inputs that come into the visual system so precisely. Compare that, for example, to temperature, which is very hard to localize both temporally and spatially. Visual inputs are very precise, and that has made the system amenable to analysis by neuroscientists and physicians throughout its history."
+},
+{
+"h": "The eye as a camera (slide 2)",
+"t": "Here's the eye in schematic form. It's not anatomically perfect, but it's pretty close, and it has most of the important things you need to appreciate about the eye. The eye works a little bit like a camera, at least at the front end of visual processing, in the sense that it has to take an image of the outside world, record it and send it back to the brain. To do that it uses a bunch of the mechanisms found in a camera. It has a **lens system to focus the light**, and it has a recording system, like a film or a CCD chip, which is the **retina**."
+},
+{
+"h": "The eye as a camera (slide 2)",
+"t": "The eye has a sort of axis of symmetry through here. It starts at the cornea, goes through the lens, the aqueous humor up here and the vitreous humor, to the retina and then the **fovea**, which you'll see soon is the most critical part of the retina, where all the high-precision color and spatial resolution images are processed. And there is the **optic disc**, where the axons from the retina go out to the higher brain centers."
+},
+{
+"h": "Image formation: the cornea does most of the focusing (slide 3)",
+"t": "The first thing the eye has to do is form an image, and it uses a lens system to do that. There is a structure called the lens, which you'll see is very important. But actually, **the main focusing of the image is done at the outer surface of the cornea**."
+},
+{
+"h": "Image formation: the cornea does most of the focusing (slide 3)",
+"t": "The reason is that the amount of bending of light by a lens depends a lot on the **difference in index of refraction between the two surfaces**. The lens, which is a focusing element, has an index of refraction that's not too different from the two fluid chambers it's up against. The lens has an index of refraction of about 1.38 [slide: 1.386], and the vitreous humor and the aqueous humor are almost the same. That little bit of difference is important, but it's not as big as the difference in index of refraction between the air and the cornea. That's why **the cornea is the most important part of imaging**."
+},
+{
+"h": "Image formation: the cornea does most of the focusing (slide 3)",
+"t": "You're all familiar with this. If you swim underwater, all of a sudden the image gets blurry. The reason is that you're no longer using air as the outer medium; you're using water, which has an index of refraction closer to the cornea's. But if you put on goggles underwater and restore that air interface, all of a sudden what you're looking at becomes clearer."
+},
+{
+"h": "Image formation: the cornea does most of the focusing (slide 3)",
+"t": "A few useful facts here, in addition to the indices of refraction. The lens has a focal length, and, relevant to any eyeglasses you'll be using, the **refractive power is measured in diopters**, which is just equal to **1 over the focal distance in meters**."
+},
+{
+"h": "Image formation: the cornea does most of the focusing (slide 3)",
+"t": "\\text{Refractive power (diopters)} = \\frac{1}{\\text{focal distance (m)}}",
+"tex": true,
+"svg": "<svg style=\"vertical-align: -2.172ex;\" xmlns=\"http://www.w3.org/2000/svg\" width=\"48.27ex\" height=\"5.208ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -1342 21335.6 2302\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" transform=\"scale(1,-1)\"><g data-mml-node=\"math\"><g data-mml-node=\"mtext\"><path data-c=\"52\" d=\"M130 622Q123 629 119 631T103 634T60 637H27V683H202H236H300Q376 683 417 677T500 648Q595 600 609 517Q610 512 610 501Q610 468 594 439T556 392T511 361T472 343L456 338Q459 335 467 332Q497 316 516 298T545 254T559 211T568 155T578 94Q588 46 602 31T640 16H645Q660 16 674 32T692 87Q692 98 696 101T712 105T728 103T732 90Q732 59 716 27T672 -16Q656 -22 630 -22Q481 -16 458 90Q456 101 456 163T449 246Q430 304 373 320L363 322L297 323H231V192L232 61Q238 51 249 49T301 46H334V0H323Q302 3 181 3Q59 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM491 499V509Q491 527 490 539T481 570T462 601T424 623T362 636Q360 636 340 636T304 637H283Q238 637 234 628Q231 624 231 492V360H289Q390 360 434 378T489 456Q491 467 491 499Z\"></path><path data-c=\"65\" d=\"M28 218Q28 273 48 318T98 391T163 433T229 448Q282 448 320 430T378 380T406 316T415 245Q415 238 408 231H126V216Q126 68 226 36Q246 30 270 30Q312 30 342 62Q359 79 369 104L379 128Q382 131 395 131H398Q415 131 415 121Q415 117 412 108Q393 53 349 21T250 -11Q155 -11 92 58T28 218ZM333 275Q322 403 238 411H236Q228 411 220 410T195 402T166 381T143 340T127 274V267H333V275Z\" transform=\"translate(736,0)\"></path><path data-c=\"66\" d=\"M273 0Q255 3 146 3Q43 3 34 0H26V46H42Q70 46 91 49Q99 52 103 60Q104 62 104 224V385H33V431H104V497L105 564L107 574Q126 639 171 668T266 704Q267 704 275 704T289 705Q330 702 351 679T372 627Q372 604 358 590T321 576T284 590T270 627Q270 647 288 667H284Q280 668 273 668Q245 668 223 647T189 592Q183 572 182 497V431H293V385H185V225Q185 63 186 61T189 57T194 54T199 51T206 49T213 48T222 47T231 47T241 46T251 46H282V0H273Z\" transform=\"translate(1180,0)\"></path><path data-c=\"72\" d=\"M36 46H50Q89 46 97 60V68Q97 77 97 91T98 122T98 161T98 203Q98 234 98 269T98 328L97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 60 434T96 436Q112 437 131 438T160 441T171 442H174V373Q213 441 271 441H277Q322 441 343 419T364 373Q364 352 351 337T313 322Q288 322 276 338T263 372Q263 381 265 388T270 400T273 405Q271 407 250 401Q234 393 226 386Q179 341 179 207V154Q179 141 179 127T179 101T180 81T180 66V61Q181 59 183 57T188 54T193 51T200 49T207 48T216 47T225 47T235 46T245 46H276V0H267Q249 3 140 3Q37 3 28 0H20V46H36Z\" transform=\"translate(1486,0)\"></path><path data-c=\"61\" d=\"M137 305T115 305T78 320T63 359Q63 394 97 421T218 448Q291 448 336 416T396 340Q401 326 401 309T402 194V124Q402 76 407 58T428 40Q443 40 448 56T453 109V145H493V106Q492 66 490 59Q481 29 455 12T400 -6T353 12T329 54V58L327 55Q325 52 322 49T314 40T302 29T287 17T269 6T247 -2T221 -8T190 -11Q130 -11 82 20T34 107Q34 128 41 147T68 188T116 225T194 253T304 268H318V290Q318 324 312 340Q290 411 215 411Q197 411 181 410T156 406T148 403Q170 388 170 359Q170 334 154 320ZM126 106Q126 75 150 51T209 26Q247 26 276 49T315 109Q317 116 318 175Q318 233 317 233Q309 233 296 232T251 223T193 203T147 166T126 106Z\" transform=\"translate(1878,0)\"></path><path data-c=\"63\" d=\"M370 305T349 305T313 320T297 358Q297 381 312 396Q317 401 317 402T307 404Q281 408 258 408Q209 408 178 376Q131 329 131 219Q131 137 162 90Q203 29 272 29Q313 29 338 55T374 117Q376 125 379 127T395 129H409Q415 123 415 120Q415 116 411 104T395 71T366 33T318 2T249 -11Q163 -11 99 53T34 214Q34 318 99 383T250 448T370 421T404 357Q404 334 387 320Z\" transform=\"translate(2378,0)\"></path><path data-c=\"74\" d=\"M27 422Q80 426 109 478T141 600V615H181V431H316V385H181V241Q182 116 182 100T189 68Q203 29 238 29Q282 29 292 100Q293 108 293 146V181H333V146V134Q333 57 291 17Q264 -10 221 -10Q187 -10 162 2T124 33T105 68T98 100Q97 107 97 248V385H18V422H27Z\" transform=\"translate(2822,0)\"></path><path data-c=\"69\" d=\"M69 609Q69 637 87 653T131 669Q154 667 171 652T188 609Q188 579 171 564T129 549Q104 549 87 564T69 609ZM247 0Q232 3 143 3Q132 3 106 3T56 1L34 0H26V46H42Q70 46 91 49Q100 53 102 60T104 102V205V293Q104 345 102 359T88 378Q74 385 41 385H30V408Q30 431 32 431L42 432Q52 433 70 434T106 436Q123 437 142 438T171 441T182 442H185V62Q190 52 197 50T232 46H255V0H247Z\" transform=\"translate(3211,0)\"></path><path data-c=\"76\" d=\"M338 431Q344 429 422 429Q479 429 503 431H508V385H497Q439 381 423 345Q421 341 356 172T288 -2Q283 -11 263 -11Q244 -11 239 -2Q99 359 98 364Q93 378 82 381T43 385H19V431H25L33 430Q41 430 53 430T79 430T104 429T122 428Q217 428 232 431H240V385H226Q187 384 184 370Q184 366 235 234L286 102L377 341V349Q377 363 367 372T349 383T335 385H331V431H338Z\" transform=\"translate(3489,0)\"></path><path data-c=\"65\" d=\"M28 218Q28 273 48 318T98 391T163 433T229 448Q282 448 320 430T378 380T406 316T415 245Q415 238 408 231H126V216Q126 68 226 36Q246 30 270 30Q312 30 342 62Q359 79 369 104L379 128Q382 131 395 131H398Q415 131 415 121Q415 117 412 108Q393 53 349 21T250 -11Q155 -11 92 58T28 218ZM333 275Q322 403 238 411H236Q228 411 220 410T195 402T166 381T143 340T127 274V267H333V275Z\" transform=\"translate(4017,0)\"></path><path data-c=\"20\" d=\"\" transform=\"translate(4461,0)\"></path><path data-c=\"70\" d=\"M36 -148H50Q89 -148 97 -134V-126Q97 -119 97 -107T97 -77T98 -38T98 6T98 55T98 106Q98 140 98 177T98 243T98 296T97 335T97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 61 434T98 436Q115 437 135 438T165 441T176 442H179V416L180 390L188 397Q247 441 326 441Q407 441 464 377T522 216Q522 115 457 52T310 -11Q242 -11 190 33L182 40V-45V-101Q182 -128 184 -134T195 -145Q216 -148 244 -148H260V-194H252L228 -193Q205 -192 178 -192T140 -191Q37 -191 28 -194H20V-148H36ZM424 218Q424 292 390 347T305 402Q234 402 182 337V98Q222 26 294 26Q345 26 384 80T424 218Z\" transform=\"translate(4711,0)\"></path><path data-c=\"6F\" d=\"M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z\" transform=\"translate(5267,0)\"></path><path data-c=\"77\" d=\"M90 368Q84 378 76 380T40 385H18V431H24L43 430Q62 430 84 429T116 428Q206 428 221 431H229V385H215Q177 383 177 368Q177 367 221 239L265 113L339 328L333 345Q323 374 316 379Q308 384 278 385H258V431H264Q270 428 348 428Q439 428 454 431H461V385H452Q404 385 404 369Q404 366 418 324T449 234T481 143L496 100L537 219Q579 341 579 347Q579 363 564 373T530 385H522V431H529Q541 428 624 428Q692 428 698 431H703V385H697Q696 385 691 385T682 384Q635 377 619 334L559 161Q546 124 528 71Q508 12 503 1T487 -11H479Q460 -11 456 -4Q455 -3 407 133L361 267Q359 263 266 -4Q261 -11 243 -11H238Q225 -11 220 -3L90 368Z\" transform=\"translate(5767,0)\"></path><path data-c=\"65\" d=\"M28 218Q28 273 48 318T98 391T163 433T229 448Q282 448 320 430T378 380T406 316T415 245Q415 238 408 231H126V216Q126 68 226 36Q246 30 270 30Q312 30 342 62Q359 79 369 104L379 128Q382 131 395 131H398Q415 131 415 121Q415 117 412 108Q393 53 349 21T250 -11Q155 -11 92 58T28 218ZM333 275Q322 403 238 411H236Q228 411 220 410T195 402T166 381T143 340T127 274V267H333V275Z\" transform=\"translate(6489,0)\"></path><path data-c=\"72\" d=\"M36 46H50Q89 46 97 60V68Q97 77 97 91T98 122T98 161T98 203Q98 234 98 269T98 328L97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 60 434T96 436Q112 437 131 438T160 441T171 442H174V373Q213 441 271 441H277Q322 441 343 419T364 373Q364 352 351 337T313 322Q288 322 276 338T263 372Q263 381 265 388T270 400T273 405Q271 407 250 401Q234 393 226 386Q179 341 179 207V154Q179 141 179 127T179 101T180 81T180 66V61Q181 59 183 57T188 54T193 51T200 49T207 48T216 47T225 47T235 46T245 46H276V0H267Q249 3 140 3Q37 3 28 0H20V46H36Z\" transform=\"translate(6933,0)\"></path><path data-c=\"20\" d=\"\" transform=\"translate(7325,0)\"></path><path data-c=\"28\" d=\"M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z\" transform=\"translate(7575,0)\"></path><path data-c=\"64\" d=\"M376 495Q376 511 376 535T377 568Q377 613 367 624T316 637H298V660Q298 683 300 683L310 684Q320 685 339 686T376 688Q393 689 413 690T443 693T454 694H457V390Q457 84 458 81Q461 61 472 55T517 46H535V0Q533 0 459 -5T380 -11H373V44L365 37Q307 -11 235 -11Q158 -11 96 50T34 215Q34 315 97 378T244 442Q319 442 376 393V495ZM373 342Q328 405 260 405Q211 405 173 369Q146 341 139 305T131 211Q131 155 138 120T173 59Q203 26 251 26Q322 26 373 103V342Z\" transform=\"translate(7964,0)\"></path><path data-c=\"69\" d=\"M69 609Q69 637 87 653T131 669Q154 667 171 652T188 609Q188 579 171 564T129 549Q104 549 87 564T69 609ZM247 0Q232 3 143 3Q132 3 106 3T56 1L34 0H26V46H42Q70 46 91 49Q100 53 102 60T104 102V205V293Q104 345 102 359T88 378Q74 385 41 385H30V408Q30 431 32 431L42 432Q52 433 70 434T106 436Q123 437 142 438T171 441T182 442H185V62Q190 52 197 50T232 46H255V0H247Z\" transform=\"translate(8520,0)\"></path><path data-c=\"6F\" d=\"M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z\" transform=\"translate(8798,0)\"></path><path data-c=\"70\" d=\"M36 -148H50Q89 -148 97 -134V-126Q97 -119 97 -107T97 -77T98 -38T98 6T98 55T98 106Q98 140 98 177T98 243T98 296T97 335T97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 61 434T98 436Q115 437 135 438T165 441T176 442H179V416L180 390L188 397Q247 441 326 441Q407 441 464 377T522 216Q522 115 457 52T310 -11Q242 -11 190 33L182 40V-45V-101Q182 -128 184 -134T195 -145Q216 -148 244 -148H260V-194H252L228 -193Q205 -192 178 -192T140 -191Q37 -191 28 -194H20V-148H36ZM424 218Q424 292 390 347T305 402Q234 402 182 337V98Q222 26 294 26Q345 26 384 80T424 218Z\" transform=\"translate(9298,0)\"></path><path data-c=\"74\" d=\"M27 422Q80 426 109 478T141 600V615H181V431H316V385H181V241Q182 116 182 100T189 68Q203 29 238 29Q282 29 292 100Q293 108 293 146V181H333V146V134Q333 57 291 17Q264 -10 221 -10Q187 -10 162 2T124 33T105 68T98 100Q97 107 97 248V385H18V422H27Z\" transform=\"translate(9854,0)\"></path><path data-c=\"65\" d=\"M28 218Q28 273 48 318T98 391T163 433T229 448Q282 448 320 430T378 380T406 316T415 245Q415 238 408 231H126V216Q126 68 226 36Q246 30 270 30Q312 30 342 62Q359 79 369 104L379 128Q382 131 395 131H398Q415 131 415 121Q415 117 412 108Q393 53 349 21T250 -11Q155 -11 92 58T28 218ZM333 275Q322 403 238 411H236Q228 411 220 410T195 402T166 381T143 340T127 274V267H333V275Z\" transform=\"translate(10243,0)\"></path><path data-c=\"72\" d=\"M36 46H50Q89 46 97 60V68Q97 77 97 91T98 122T98 161T98 203Q98 234 98 269T98 328L97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 60 434T96 436Q112 437 131 438T160 441T171 442H174V373Q213 441 271 441H277Q322 441 343 419T364 373Q364 352 351 337T313 322Q288 322 276 338T263 372Q263 381 265 388T270 400T273 405Q271 407 250 401Q234 393 226 386Q179 341 179 207V154Q179 141 179 127T179 101T180 81T180 66V61Q181 59 183 57T188 54T193 51T200 49T207 48T216 47T225 47T235 46T245 46H276V0H267Q249 3 140 3Q37 3 28 0H20V46H36Z\" transform=\"translate(10687,0)\"></path><path data-c=\"73\" d=\"M295 316Q295 356 268 385T190 414Q154 414 128 401Q98 382 98 349Q97 344 98 336T114 312T157 287Q175 282 201 278T245 269T277 256Q294 248 310 236T342 195T359 133Q359 71 321 31T198 -10H190Q138 -10 94 26L86 19L77 10Q71 4 65 -1L54 -11H46H42Q39 -11 33 -5V74V132Q33 153 35 157T45 162H54Q66 162 70 158T75 146T82 119T101 77Q136 26 198 26Q295 26 295 104Q295 133 277 151Q257 175 194 187T111 210Q75 227 54 256T33 318Q33 357 50 384T93 424T143 442T187 447H198Q238 447 268 432L283 424L292 431Q302 440 314 448H322H326Q329 448 335 442V310L329 304H301Q295 310 295 316Z\" transform=\"translate(11079,0)\"></path><path data-c=\"29\" d=\"M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z\" transform=\"translate(11473,0)\"></path></g><g data-mml-node=\"mo\" transform=\"translate(12139.8,0)\"><path data-c=\"3D\" d=\"M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z\"></path></g><g data-mml-node=\"mfrac\" transform=\"translate(13195.6,0)\"><g data-mml-node=\"mn\" transform=\"translate(3820,676)\"><path data-c=\"31\" d=\"M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z\"></path></g><g data-mml-node=\"mtext\" transform=\"translate(220,-710)\"><path data-c=\"66\" d=\"M273 0Q255 3 146 3Q43 3 34 0H26V46H42Q70 46 91 49Q99 52 103 60Q104 62 104 224V385H33V431H104V497L105 564L107 574Q126 639 171 668T266 704Q267 704 275 704T289 705Q330 702 351 679T372 627Q372 604 358 590T321 576T284 590T270 627Q270 647 288 667H284Q280 668 273 668Q245 668 223 647T189 592Q183 572 182 497V431H293V385H185V225Q185 63 186 61T189 57T194 54T199 51T206 49T213 48T222 47T231 47T241 46T251 46H282V0H273Z\"></path><path data-c=\"6F\" d=\"M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z\" transform=\"translate(306,0)\"></path><path data-c=\"63\" d=\"M370 305T349 305T313 320T297 358Q297 381 312 396Q317 401 317 402T307 404Q281 408 258 408Q209 408 178 376Q131 329 131 219Q131 137 162 90Q203 29 272 29Q313 29 338 55T374 117Q376 125 379 127T395 129H409Q415 123 415 120Q415 116 411 104T395 71T366 33T318 2T249 -11Q163 -11 99 53T34 214Q34 318 99 383T250 448T370 421T404 357Q404 334 387 320Z\" transform=\"translate(806,0)\"></path><path data-c=\"61\" d=\"M137 305T115 305T78 320T63 359Q63 394 97 421T218 448Q291 448 336 416T396 340Q401 326 401 309T402 194V124Q402 76 407 58T428 40Q443 40 448 56T453 109V145H493V106Q492 66 490 59Q481 29 455 12T400 -6T353 12T329 54V58L327 55Q325 52 322 49T314 40T302 29T287 17T269 6T247 -2T221 -8T190 -11Q130 -11 82 20T34 107Q34 128 41 147T68 188T116 225T194 253T304 268H318V290Q318 324 312 340Q290 411 215 411Q197 411 181 410T156 406T148 403Q170 388 170 359Q170 334 154 320ZM126 106Q126 75 150 51T209 26Q247 26 276 49T315 109Q317 116 318 175Q318 233 317 233Q309 233 296 232T251 223T193 203T147 166T126 106Z\" transform=\"translate(1250,0)\"></path><path data-c=\"6C\" d=\"M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z\" transform=\"translate(1750,0)\"></path><path data-c=\"20\" d=\"\" transform=\"translate(2028,0)\"></path><path data-c=\"64\" d=\"M376 495Q376 511 376 535T377 568Q377 613 367 624T316 637H298V660Q298 683 300 683L310 684Q320 685 339 686T376 688Q393 689 413 690T443 693T454 694H457V390Q457 84 458 81Q461 61 472 55T517 46H535V0Q533 0 459 -5T380 -11H373V44L365 37Q307 -11 235 -11Q158 -11 96 50T34 215Q34 315 97 378T244 442Q319 442 376 393V495ZM373 342Q328 405 260 405Q211 405 173 369Q146 341 139 305T131 211Q131 155 138 120T173 59Q203 26 251 26Q322 26 373 103V342Z\" transform=\"translate(2278,0)\"></path><path data-c=\"69\" d=\"M69 609Q69 637 87 653T131 669Q154 667 171 652T188 609Q188 579 171 564T129 549Q104 549 87 564T69 609ZM247 0Q232 3 143 3Q132 3 106 3T56 1L34 0H26V46H42Q70 46 91 49Q100 53 102 60T104 102V205V293Q104 345 102 359T88 378Q74 385 41 385H30V408Q30 431 32 431L42 432Q52 433 70 434T106 436Q123 437 142 438T171 441T182 442H185V62Q190 52 197 50T232 46H255V0H247Z\" transform=\"translate(2834,0)\"></path><path data-c=\"73\" d=\"M295 316Q295 356 268 385T190 414Q154 414 128 401Q98 382 98 349Q97 344 98 336T114 312T157 287Q175 282 201 278T245 269T277 256Q294 248 310 236T342 195T359 133Q359 71 321 31T198 -10H190Q138 -10 94 26L86 19L77 10Q71 4 65 -1L54 -11H46H42Q39 -11 33 -5V74V132Q33 153 35 157T45 162H54Q66 162 70 158T75 146T82 119T101 77Q136 26 198 26Q295 26 295 104Q295 133 277 151Q257 175 194 187T111 210Q75 227 54 256T33 318Q33 357 50 384T93 424T143 442T187 447H198Q238 447 268 432L283 424L292 431Q302 440 314 448H322H326Q329 448 335 442V310L329 304H301Q295 310 295 316Z\" transform=\"translate(3112,0)\"></path><path data-c=\"74\" d=\"M27 422Q80 426 109 478T141 600V615H181V431H316V385H181V241Q182 116 182 100T189 68Q203 29 238 29Q282 29 292 100Q293 108 293 146V181H333V146V134Q333 57 291 17Q264 -10 221 -10Q187 -10 162 2T124 33T105 68T98 100Q97 107 97 248V385H18V422H27Z\" transform=\"translate(3506,0)\"></path><path data-c=\"61\" d=\"M137 305T115 305T78 320T63 359Q63 394 97 421T218 448Q291 448 336 416T396 340Q401 326 401 309T402 194V124Q402 76 407 58T428 40Q443 40 448 56T453 109V145H493V106Q492 66 490 59Q481 29 455 12T400 -6T353 12T329 54V58L327 55Q325 52 322 49T314 40T302 29T287 17T269 6T247 -2T221 -8T190 -11Q130 -11 82 20T34 107Q34 128 41 147T68 188T116 225T194 253T304 268H318V290Q318 324 312 340Q290 411 215 411Q197 411 181 410T156 406T148 403Q170 388 170 359Q170 334 154 320ZM126 106Q126 75 150 51T209 26Q247 26 276 49T315 109Q317 116 318 175Q318 233 317 233Q309 233 296 232T251 223T193 203T147 166T126 106Z\" transform=\"translate(3895,0)\"></path><path data-c=\"6E\" d=\"M41 46H55Q94 46 102 60V68Q102 77 102 91T102 122T103 161T103 203Q103 234 103 269T102 328V351Q99 370 88 376T43 385H25V408Q25 431 27 431L37 432Q47 433 65 434T102 436Q119 437 138 438T167 441T178 442H181V402Q181 364 182 364T187 369T199 384T218 402T247 421T285 437Q305 442 336 442Q450 438 463 329Q464 322 464 190V104Q464 66 466 59T477 49Q498 46 526 46H542V0H534L510 1Q487 2 460 2T422 3Q319 3 310 0H302V46H318Q379 46 379 62Q380 64 380 200Q379 335 378 343Q372 371 358 385T334 402T308 404Q263 404 229 370Q202 343 195 315T187 232V168V108Q187 78 188 68T191 55T200 49Q221 46 249 46H265V0H257L234 1Q210 2 183 2T145 3Q42 3 33 0H25V46H41Z\" transform=\"translate(4395,0)\"></path><path data-c=\"63\" d=\"M370 305T349 305T313 320T297 358Q297 381 312 396Q317 401 317 402T307 404Q281 408 258 408Q209 408 178 376Q131 329 131 219Q131 137 162 90Q203 29 272 29Q313 29 338 55T374 117Q376 125 379 127T395 129H409Q415 123 415 120Q415 116 411 104T395 71T366 33T318 2T249 -11Q163 -11 99 53T34 214Q34 318 99 383T250 448T370 421T404 357Q404 334 387 320Z\" transform=\"translate(4951,0)\"></path><path data-c=\"65\" d=\"M28 218Q28 273 48 318T98 391T163 433T229 448Q282 448 320 430T378 380T406 316T415 245Q415 238 408 231H126V216Q126 68 226 36Q246 30 270 30Q312 30 342 62Q359 79 369 104L379 128Q382 131 395 131H398Q415 131 415 121Q415 117 412 108Q393 53 349 21T250 -11Q155 -11 92 58T28 218ZM333 275Q322 403 238 411H236Q228 411 220 410T195 402T166 381T143 340T127 274V267H333V275Z\" transform=\"translate(5395,0)\"></path><path data-c=\"20\" d=\"\" transform=\"translate(5839,0)\"></path><path data-c=\"28\" d=\"M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z\" transform=\"translate(6089,0)\"></path><path data-c=\"6D\" d=\"M41 46H55Q94 46 102 60V68Q102 77 102 91T102 122T103 161T103 203Q103 234 103 269T102 328V351Q99 370 88 376T43 385H25V408Q25 431 27 431L37 432Q47 433 65 434T102 436Q119 437 138 438T167 441T178 442H181V402Q181 364 182 364T187 369T199 384T218 402T247 421T285 437Q305 442 336 442Q351 442 364 440T387 434T406 426T421 417T432 406T441 395T448 384T452 374T455 366L457 361L460 365Q463 369 466 373T475 384T488 397T503 410T523 422T546 432T572 439T603 442Q729 442 740 329Q741 322 741 190V104Q741 66 743 59T754 49Q775 46 803 46H819V0H811L788 1Q764 2 737 2T699 3Q596 3 587 0H579V46H595Q656 46 656 62Q657 64 657 200Q656 335 655 343Q649 371 635 385T611 402T585 404Q540 404 506 370Q479 343 472 315T464 232V168V108Q464 78 465 68T468 55T477 49Q498 46 526 46H542V0H534L510 1Q487 2 460 2T422 3Q319 3 310 0H302V46H318Q379 46 379 62Q380 64 380 200Q379 335 378 343Q372 371 358 385T334 402T308 404Q263 404 229 370Q202 343 195 315T187 232V168V108Q187 78 188 68T191 55T200 49Q221 46 249 46H265V0H257L234 1Q210 2 183 2T145 3Q42 3 33 0H25V46H41Z\" transform=\"translate(6478,0)\"></path><path data-c=\"29\" d=\"M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z\" transform=\"translate(7311,0)\"></path></g><rect width=\"7900\" height=\"60\" x=\"120\" y=\"220\"></rect></g></g></g></svg>"
+},
+{
+"h": "Accommodation (slide 4)",
+"t": "We can focus on things that are close to us or things that are far away, and the way we do that is to **change the shape of the lens**. If the lens is relatively flat, it doesn't focus that much, and that's when we look at things that are far away. If we want to look at things that are closer, we need a more powerful lens, and the lens has to be rounder, like this. There are neural mechanisms that control this change in shape, which we'll go over in a second. An important thing to realize is that **accommodation**, which is what we call the change in focusing from near to far objects, **is bilateral**. You can't change the focus of one eye and not the other; they both go together."
+},
+{
+"h": "Errors of refraction (slide 5)",
+"t": "A normal eye, where you don't need eyeglasses, is in a condition called **emmetropia** [recording: \"emetropia\"]. When you look at an object, the image is formed accurately on the surface of the retina. But sometimes the eye's shape is not perfect and the image doesn't fall exactly on the retina."
+},
+{
+"h": "Errors of refraction (slide 5)",
+"t": "For example, in **hyperopia, or farsightedness, the image is behind the retina**. To correct for that, we put an additional lens in front, and now the image is focused on the retina. In the other direction, if you're nearsighted, a condition called **myopia, the eye is too long and the image is in front of the retina**. To correct for that, your eyeglasses are **concave**, which pushes the image back onto the retina. [Slide 5 labels hyperopia \"farsighted, cannot see near objects\" and myopia \"nearsighted, cannot see far objects\"; the hyperopia correction drawn is a convex lens.]"
+},
+{
+"h": "How the lens changes shape (slide 6)",
+"t": "How does the lens change its shape to look at far or close distances? The idea is that **the lens is like a gel, and naturally it rounds up to be spherical**. But the lens is attached to fibers called **zonular fibers**, which pull out radially and attach to a ring muscle called the **ciliary muscle**. You can think of it a bit like a wagon wheel: the lens is the center of the wheel, the zonular fibers are the spokes, and the ciliary muscle around the whole thing is the outer rim. So: lens in the center, zonular fibers to the outside, ciliary muscle around that."
+},
+{
+"h": "How the lens changes shape (slide 6)",
+"t": "If the **ciliary muscle is not contracted, there's tension on the zonular fibers**, and that pulls the lens out to each side and flattens it. But if you **contract the ciliary muscle**, so that ring of muscle gets narrower, then **the tension on the zonular fibers is relaxed and the lens rounds up and becomes more convex**."
+},
+{
+"h": "Change in accommodation with age (slide 7)",
+"t": "This natural rounding up of the lens becomes less powerful as we age. **The lens gets stiffer and stiffer**, and when you relax the tension on the zonular fibers, the lens doesn't round up as much as it did when you were younger. Therefore your **ability to see close objects diminishes**. This slide shows it: on the right side is the **near point**, the closest you can see. When you're young, about your age, you can focus very well on something **10 to 20 centimeters** in front of your eye. When you get older, the near point is **about a meter away and you need reading glasses**. That's why all of us need reading glasses as we get older. It's not exactly the same for everybody, and the error bars indicate that, but it's pretty hard to avoid this change in your life."
+},
+{
+"h": "The pupil (slide 8)",
+"t": "Another structure related to a camera is the **pupil**, which is like the lens opening of a camera. The pupil can dilate (open up) or contract. The structure that controls the pupil is the **iris**, and the opening and closing of the iris is controlled by the **pupillary constrictor muscle**, shown here, which is a **parasympathetic** muscle. It uses **muscarinic cholinergic receptors** at the synapse, and these cholinergic muscarinic receptors **can be blocked by drugs like atropine**, which is put in your eyes when you go to the doctor's office to have your eyes checked, as I wrote here. [Slide 8 also says pupil control is bilateral.]"
+},
+{
+"h": "Photoreceptors: rods and cones (slide 9)",
+"t": "Then the next, you might say the most important, part of the eye is the retina, where the light is detected. If you take a light microscope picture of a piece of retina, it looks like this: a very ordered structure with different layers. We'll go into the meaning of the different layers in the second half of this lecture, but for the moment I want to concentrate on the **photoreceptors**, which you see are very closely packed. If you inject a dye into one of them, you can see that a typical photoreceptor is an elongated structure, and at the end here the photoreceptor makes a synapse onto other cells."
+},
+{
+"h": "Photoreceptors: rods and cones (slide 9)",
+"t": "As you're probably familiar, there are two basic kinds of photoreceptors in the eye: **rods** and **cones**. Among the differences: rods have a more elongated outer segment, and **inside the rod the discs are not connected to the outer plasma membrane of the cell**; they are intracellular discs. The cones have a similar structure, but **in cones the disc-like folds are actually part of the plasma membrane**, whereas in rods the plasma membrane is just the envelope around the whole thing."
+},
+{
+"h": "Photoreceptor distribution across the retina (slide 10)",
+"t": "A very interesting, important and critical aspect of the photoreceptors is that **their spatial distribution in the retina is not uniform, and it is not the same for rods and cones**. This cartoon shows the cones in the foveal region, right in the center, and as you go more to the side the cones are larger and at much lower density. There are **no rods in the foveal region** (rods are the purple ones here), but there is a higher density of rods toward the periphery."
+},
+{
+"h": "Photoreceptor distribution across the retina (slide 10)",
+"t": "The graph emphasizes the point. Look at the green line: **the cones are at low density, but not zero, as you go to the side, and in the very center, in the fovea, there's a very high density of cones**. It's almost the exact opposite for the rods. **The rods have their highest density near the foveal region, but in the fovea itself their density goes down to zero.** The cartoon on the right shows what these eccentricity angles mean."
+},
+{
+"h": "Spectral sensitivity: photopic and scotopic vision (slide 11)",
+"t": "As you probably know, **cones are responsible for color vision and rods are not**, and this can be looked at in two different ways."
+},
+{
+"h": "Spectral sensitivity: photopic and scotopic vision (slide 11)",
+"t": "One is to measure the spectral sensitivity of a person's eye to lights of different wavelengths. Under what are called **photopic** conditions, which is relatively bright light, the **peak sensitivity is around 560 nanometers**. It doesn't have to be very bright: even a dimly lit room where you can still see color is bright enough, and that light condition is called photopic."
+},
+{
+"h": "Spectral sensitivity: photopic and scotopic vision (slide 11)",
+"t": "On the other hand, if you reduce the light intensity to very dim light, like your bedroom if you wake up at night and look around, you can see things, but you don't see color; you just see shades of gray. Those are **scotopic** light conditions, and the spectral sensitivity is different: it **peaks at about 510 nanometers** [slide 11 marks the scotopic peak at 500 nm]."
+},
+{
+"h": "Spectral sensitivity: photopic and scotopic vision (slide 11)",
+"t": "When you do more precise physiological experiments on animals and look at the spectral sensitivity of the photoreceptors themselves, you find, as I mentioned, **three different kinds of cones**, each predominantly sensitive to light of different wavelengths. There's the **S, or blue, cone**, which is primarily sensitive to blue light, but not only: it's also sensitive to purple and a little bit out to blue-green. Then there's the **M, or green, cone**, sensitive in the green region but also to other wavelengths [the recording drops the name]. Finally the **L, or long-wavelength, or red cone** is mostly sensitive out in the orange and red."
+},
+{
+"h": "Photoreceptor systems active at different light levels (slide 12)",
+"t": "So we have two different conditions of sensing light. One is photopic, the brighter light condition. Along the top here is the light intensity in log units. At higher light intensities you see color, but at lower light intensities, moonlight or starlight or your bedroom at night, you go all the way down to **scotopic** conditions, and there **only your rods are working; the cone threshold is higher up here**."
+},
+{
+"h": "Visual acuity across the retina (slide 13)",
+"t": "You all know instinctively that if you want to see something with spatial acuity, you turn your head to look right at that person or object. Even though you can see the object to the side with your peripheral vision, **your highest acuity is when you're looking straight ahead, when the part of the image you care about is focused on the fovea**."
+},
+{
+"h": "Visual acuity across the retina (slide 13)",
+"t": "If you measure acuity precisely as a function of displacement away from the center of the fovea, you find, as I showed, that the **acuity is highest right in the fovea**: you can distinguish two different objects that are very close together, but in your peripheral vision you can't distinguish those two objects. **But this high acuity in the fovea only applies in photopic light conditions. In very dim light, the fovea is where you have the worst acuity.** This surprising fact is due to the spatial distribution of the rods and cones. In photopic conditions the cones are working, and as you saw they're very densely packed in the foveal region. In scotopic conditions the only cells detecting light are the rods, and they're not in the fovea at all, so the acuity there goes way down."
+},
+{
+"h": "The retina is thinnest in the foveal region (slide 14)",
+"t": "The distribution of rods and cones is not the only factor that improves acuity in the foveal region. Another has to do with the **thickness of the retina**. I didn't mention it until now, though there were hints on previous slides: **the photoreceptors are at the back of the retina**. The light has to go through all the other layers of the retina before it reaches the photoreceptors, so **this tissue in front of the photoreceptors can scatter the light**, like something on a window making the light blurry. But **in the center of the fovea the retina is much thinner, so there's much less light scattering** for the image focused in that region, whereas to the side the retina is much thicker."
+},
+{
+"h": "Retinal blood vessels avoid the fovea (slide 15)",
+"t": "That also has to do with the blood vessels. The blood supplies nutrients to the retina, and if you look into the eye you can see this pattern of vascular structure pretty clearly. But interestingly, **right in the fovea there are no blood vessels**, because **the blood vessels would also cause light scattering and diminish the image quality**."
+},
+{
+"h": "Convergence onto ganglion cells (slide 16)",
+"t": "Another factor in acuity is that we don't perceive an object at the retina; we perceive it back in the brain someplace, where we come to an understanding of what the image might be. So what matters is not the acuity measured at the level of the photoreceptors but what's measured at the **output of the eye**, in the axons that go to the higher nervous system. As you'll see in the next hour in a bit more detail, synaptic connections within the retina take the output of the photoreceptors and feed it into **ganglion cells**, and **the ganglion cells are the one cell type that actually sends axons up** to the higher centers."
+},
+{
+"h": "Convergence onto ganglion cells (slide 16)",
+"t": "The connection from the photoreceptors to the ganglion cells is not the same in all parts of the retina. **In the fovea, each photoreceptor has its own personal ganglion cell**, so there's not much loss of acuity in the synaptic connections. **In the periphery there's a much higher density of photoreceptors than ganglion cells, by about a factor of 120 to 1.** As a consequence, in this **convergence** of photoreceptors onto ganglion cells **there's a loss of acuity**: light falling on this photoreceptor or that one goes to the same ganglion cell, so there's no way for the ganglion cell to distinguish which photoreceptor provided the input. Acuity is preserved in the fovea."
+},
+{
+"h": "Convergence onto ganglion cells (slide 16)",
+"t": "Why would convergence have developed if you lose acuity? **Even though you lose acuity, you gain sensitivity, because the ganglion cell can sum up the signals from all the photoreceptors that converge onto it.** That improves detection in the periphery. It's not so critical for us in modern civilization, with lights in all kinds of conditions, but for almost all animals, and for us during all of evolution when we didn't have lights, a good fraction of life was spent in dark or very dim conditions at night, and it was important then to have convergence and the increased sensitivity that comes from it."
+},
+{
+"h": "High acuity in the fovea: summary (slide 17)",
+"t": "So the fovea has high acuity because of:"
+},
+{
+"h": "High acuity in the fovea: summary (slide 17)",
+"t": "a **high density of thin cones**;",
+"li": true
+},
+{
+"h": "High acuity in the fovea: summary (slide 17)",
+"t": "a **thin retina with no blood vessels** in the foveal region;",
+"li": true
+},
+{
+"h": "High acuity in the fovea: summary (slide 17)",
+"t": "**minimal convergence** onto ganglion cells;",
+"li": true
+},
+{
+"h": "High acuity in the fovea: summary (slide 17)",
+"t": "and, something I didn't mention until now, **very few blue cones in the center of the fovea**.",
+"li": true
+},
+{
+"h": "High acuity in the fovea: summary (slide 17)",
+"t": "Why does that affect acuity? For all lenses, in cameras, microscopes and the eye, **the focal length of the lens is not the same for all wavelengths**. That gives something called **chromatic aberration**, which a good lens designer tries to correct for. In physiological terms, **blue light is focused at a different level than the light for red and green cones, so it would blur the image**. To avoid that problem there are no blue cones to distort the image in the fovea. You might ask how we know we're seeing blue there. **We detect blue with the cones just outside the fovea, and then psychophysically we bring that sensation into the foveal image**, so we don't miss the blue in the fovea."
+},
+{
+"h": "Photoreceptor responses to light (slide 18)",
+"t": "Now let me step into the physiology of light detection: how do photoreceptors detect light? First, what they do, and what all the sensory systems do, is **convert a stimulus into a change in membrane potential**. To see how that works, you can record from a photoreceptor in an animal and shine a light on the cell. At rest, a typical photoreceptor, in this case probably a rod, has a **resting membrane potential around −40 millivolts**. When you give a flash of light, unlike many other sensory systems, **the cell hyperpolarizes**: it goes more negative."
+},
+{
+"h": "Photoreceptor responses to light (slide 18)",
+"t": "This change in potential **greatly outlasts the duration of the stimulus**. The flash can be as short as a few milliseconds, but the electrical response persists for **hundreds of milliseconds**. And it's **graded**: as you increase the intensity of the light flash, the amount of hyperpolarization increases, but finally it reaches a level where, even as you increase the light intensity, it can't get any more hyperpolarized. So it is a graded, long-lasting change in potential, starting from a depolarized potential and going down to a level that turns out to be **close to the potassium equilibrium potential** of the cell."
+},
+{
+"h": "Cones respond faster than rods (slide 19)",
+"t": "Rods and cones are a little bit different: **cones have a faster response to a flash of light, and rods are much slower**, and that has some advantages in each case. First of all, the fact that the response to a light pulse lasts some hundred milliseconds is the reason we can watch movies or television and not see each frame flash before our eyes. Each frame blends together in our brain and it looks continuous, because the response to each frame overlaps the next, and **the overlap is much longer for rods than it is for cones**. [Slide 19: \"Cones have a higher temporal resolution than rods.\"]"
+},
+{
+"h": "Closing of Na⁺ channels hyperpolarizes the membrane (slide 20)",
+"t": "Looking at the mechanism of this potential change: at rest, a photoreceptor like this rod has **sodium channels in the outer segment membrane**. These are different sodium channels from the kind responsible for the action potential, and I'll go into that in a second. When the channels are open, sodium flows in. The **inner segment**, on the other hand, is **primarily permeable to potassium ions**. So the outer segment is primarily permeable to sodium and the inner segment primarily permeable to potassium, and just like at a synapse where you have both a sodium and a potassium conductance, **the potential sits somewhere between the sodium and potassium equilibrium potentials**. That's where the **−40 millivolt resting potential** of the receptor comes from. This is the condition **in the dark**: depolarized, at −40 millivolts."
+},
+{
+"h": "Closing of Na⁺ channels hyperpolarizes the membrane (slide 20)",
+"t": "**In the light, the main thing that changes is that these sodium channels, which were open in the dark, close**, so sodium can't go into the cell. The predominant conductance left is the potassium conductance, and if there's only a potassium conductance, **the membrane potential goes down toward the potassium equilibrium potential**. That's how you get the **saturation** I showed on the earlier slide."
+},
+{
+"h": "Photoreceptor channels opened by cGMP (slide 21)",
+"t": "So what is it about these sodium channels that makes them close in the light? We already saw sodium channels responsible for the action potential, which are voltage sensitive. Then we saw channels at the synapse that are sensitive to neurotransmitters on the outside, and channels in touch receptors that are sensitive to touch. Here we have a **channel that is sensitive, on the inside of the membrane, to the concentration of cyclic GMP (cGMP)**. cGMP is found inside the cell, and when it binds at the inside of the membrane it can **open the channel**."
+},
+{
+"h": "Photoreceptor channels opened by cGMP (slide 21)",
+"t": "This cartoon shows the experiment. A pipette patches onto the outer segment of a photoreceptor and rips off a little piece of membrane, so that the part that was inside the cell faces the bath [slide: inside-out patch]. If you then change the concentration of cGMP in the bath, that opens or closes the channels in this membrane, and you can test it: **as you add cGMP at higher and higher concentrations, it opens the channels more and more**."
+},
+{
+"h": "The transduction cascade (slide 22)",
+"t": "So how does that actually work in the photoreceptors? Remember the rods and cones each have these membranous discs, and in the discs is the protein **rhodopsin**, the light-absorbing molecule of the retina [the recording drops the word]. Rhodopsin can connect to and activate a **G protein**. It's one of many kinds of G proteins, and the one in the retina is called **transducin**. There's also an enzyme in the membrane, **phosphodiesterase**, shown symbolically here."
+},
+{
+"h": "The transduction cascade (slide 22)",
+"t": "This side shows **dark conditions**. In the dark, **the cGMP concentration is high**, and it **opens the channels**, so in the dark the channel is open and sodium is flowing in."
+},
+{
+"h": "The transduction cascade (slide 22)",
+"t": "What happens when light flashes onto the cell? **Light activates the rhodopsin molecule.** There's a whole detailed photochemistry, now pretty well understood, of how rhodopsin undergoes a change in shape, and that **change in shape activates transducin**, which in turn **activates the phosphodiesterase**. **The phosphodiesterase breaks down the cGMP**, so there's no longer cGMP bound to the sodium channel in the membrane, and **the channel closes**. So it's a more complicated process than what happens at a typical synapse, say the neuromuscular junction."
+},
+{
+"h": "Amplification in the cascade (slide 23)",
+"t": "Because of this cascading series of steps, we can follow what happens when light hits photoreceptors in the eye:"
+},
+{
+"h": "Amplification in the cascade (slide 23)",
+"t": "**each activated rhodopsin molecule can activate about 100 transducin molecules**; they move around in the lipid bilayer and contact each of these transducin molecules;",
+"li": true
+},
+{
+"h": "Amplification in the cascade (slide 23)",
+"t": "**each transducin activates about one phosphodiesterase**;",
+"li": true
+},
+{
+"h": "Amplification in the cascade (slide 23)",
+"t": "**each activated phosphodiesterase can break down about 1000 cGMP molecules** before it becomes inactivated.",
+"li": true
+},
+{
+"h": "Amplification in the cascade (slide 23)",
+"t": "Going through this series of steps gives a **total amplification of about a factor of 10⁵**. This means that **if a single photon is absorbed by one rhodopsin molecule in a photoreceptor, the cascade can cause a change in membrane potential that can be detected with an electrode**. It is an extremely sensitive process."
+},
+{
+"h": "Amplification in the cascade (slide 23)",
+"t": "So I think that's enough for the first half of this lecture. We'll take a few minutes' break and then start the second half."
+},
+{
+"h": "Layers of the retina (slide 25)",
+"t": "What we saw up to now were the basics of how the eye forms an image on the retina, and how the retina detects that light and converts it into an electrical signal. If you look at a light micrograph of the retina, usually a little bit to the side of the fovea, you see this very layered structure. **Light goes through the retina like this**, and that's why I put this arrow on it, to emphasize that **the photoreceptors are at the back end of the retina**. There are **three cell body layers**: an outer layer here, another layer of cell bodies here and a third layer of cell bodies here. But since we can't see any of the synaptic connections, we don't really know how this is organized at the level of the light microscope."
+},
+{
+"h": "Synaptic connections in the retina (slide 26)",
+"t": "On the other hand, through a lot of work, which this slide only summarizes, we have a pretty good idea of what the synaptic connections are within the retina. This schematic leaves out a lot of things, but it has the basic ideas behind the processing of visual information, so it's a useful diagram."
+},
+{
+"h": "Synaptic connections in the retina (slide 26)",
+"t": "Here are the photoreceptors, and light comes in from the bottom like this. The photoreceptors connect to two different kinds of cells. One is a kind of cell called a **bipolar cell**, because it has one end here and one end here. The others are **horizontal cells**, which make connections **laterally**. This is the **outer plexiform layer**, an outer layer of synapses. There's another layer of synapses here called the **inner plexiform layer** [recording: \"interplexiform\"], and at this level there are synapses from the bipolar cells and from another cell type, the **amacrine cell**, and **both make synapses onto ganglion cells**. So when light falls on the rods or cones and causes a change in membrane potential, that change is transmitted through these other cells, through their synaptic connections, to the ganglion cells, where you get the output."
+},
+{
+"h": "Membrane potentials in the retina (slide 27)",
+"t": "What kinds of potential changes occur? We already saw that the photoreceptors have these **graded hyperpolarizing potentials**, so they're not going to cause any action potentials. But to transmit information from one end of a photoreceptor to the other, **you don't need action potentials, because these are relatively short cells**, a few hundred microns long at most. **The potential generated in the outer segment can spread electrotonically through the cell and activate transmitter release at the other end.** Similarly, once the **bipolar cell** is activated it can send that potential change along the cell to its end; because this is a short distance, the potential spreads electrotonically. The **horizontal cells and amacrine cells**, for the most part, also send information to their target cells by a **graded, electrotonic** mechanism."
+},
+{
+"h": "Membrane potentials in the retina (slide 27)",
+"t": "**The one cell that does generate action potentials is the ganglion cell**, and it sends them out the **optic nerve** to the higher centers. This is a much longer distance, and graded electrotonic potentials could not send information that far, so it's important to generate action potentials there, but they're not needed in the other layers of the retina."
+},
+{
+"h": "Membrane potentials in the retina (slide 27)",
+"t": "To summarize the membrane potentials in the retina: **rods and cones are graded; horizontal cells and bipolar cells are graded; amacrine cells are graded, but occasionally you can detect small, weak spikes in them; and the ganglion cells are the only output cells, and they send action potentials.**"
+},
+{
+"h": "Synaptic transmission from photoreceptors (slide 28)",
+"t": "How does the synapse work in the retina? A couple of things about it are a bit surprising, a little different from what you'd find at the neuromuscular junction or at a synapse on cortical neurons. At the neuromuscular junction you start from a low, hyperpolarized resting potential with **no release of transmitter**; when action potentials come in they cause the release of transmitter, which doesn't last very long, and the transmitter acts on receptors and generates a postsynaptic response."
+},
+{
+"h": "Synaptic transmission from photoreceptors (slide 28)",
+"t": "In the retina it might seem different, because **the photoreceptor starts at a depolarized potential of about −40 millivolts** and goes from there to hyperpolarized. Is the mechanism different? It turns out the mechanism is in many ways similar to other synapses. **In the dark, the photoreceptors, which are depolarized, are constantly releasing transmitter**: the cells are depolarized, **calcium is coming in, causing vesicle fusion and transmitter release**. **When light hits the photoreceptors, it causes the cell to hyperpolarize and stops the release of transmitter**, and so the postsynaptic cell stops responding to transmitter. It's a little bit backwards, but it's the **same basic mechanism** as in other synapses."
+},
+{
+"h": "Measuring ganglion cell receptive fields (slide 29)",
+"t": "Now I want to go to what, from a neuroscientist's point of view and maybe even a clinician's, is one of the most exciting parts of visual processing: how the cortex, or other parts of the brain, respond when a flash of light is detected by the retina. Here's an experiment first done by Kuffler [recording: \"Kufor\"] in the 1950s, almost 70 years ago. He put an electrode into the brain, which could record from cortical cells or, pushed further in, from ganglion cells or their axons. The animal was paralyzed so it couldn't move, but it looked at a screen; a flash of light was put on the screen, and he asked what kind of signal came back to these cells. It's a bit like what I talked about two days ago for the somatosensory cortex when you touch the skin, and we saw there that cortical cells don't respond exactly the way the sensory receptors in the periphery do. The same turns out to be true for the visual system, only it was done first in the visual system, so historically this is where the revolution in sensory physiology occurred."
+},
+{
+"h": "The center-surround receptive field (slide 30)",
+"t": "What happens if you put a spot of light on the screen and record from a ganglion cell? If you put a spot of light in the center, **when the spot of light comes on there is an increase in the rate of action potentials**, so this ganglion cell detected the flash. A couple of things are interesting. One is that this spot of light is at one location: **if you put the spot of light over to the side, you get the opposite response**. If you move the spot around on the screen and ask where the response is positive, you find a general region that responds positively, **outside of that an annulus where the response is negative, and outside that no response at all**. This is what's called the **center-surround receptive field**, and this organization of the response to light was first found in the retina of the cat."
+},
+{
+"h": "On-center and off-center ganglion cells (slide 31)",
+"t": "If you look in more detail there are a couple of levels of complexity, of which I'll give you only a few points. When you look around, you find **at least two main classes of ganglion cells**. One has an **on response in the center**, which is what I just showed you: **a light flash in the center causes an increase in action potentials, and a light flash on the outer part causes a decrease**. In addition, there are other ganglion cells that have the **opposite response**: in the center you get an **inhibition** of firing, and in the annulus around it you get **excitation**. It's still center-surround, but in one case you have an **off-center** and in the other an **on-center** cell."
+},
+{
+"h": "On-center and off-center ganglion cells (slide 31)",
+"t": "The bottom of the slide shows that if you enlarge the stimulus spot, you get the **maximal response when the spot is a certain size**, matched to the center, but a ring of light on the surround can cause a very strong opposite response [recording: \"a very strong hyperpolarization\"]. And what makes it interesting from the point of view of psychophysics: **if you have diffuse light that activates both the center and the surround, the excitation and inhibition cancel each other, so diffuse illumination causes very little change in firing rate**. So **this cell is particularly sensitive to the contrast between the light in the center and the surround, and not particularly sensitive to overall light intensity.**"
+},
+{
+"h": "Contrast enhancement in perception (slide 32)",
+"t": "Psychophysically we experience this. Look at these two panels: **this ring and this ring are actually exactly the same intensity**, which you can prove to yourself by looking through a straw so that you see only one annulus at a time; you'll see they're about the same. **The reason they look different is that their surround, their background, is different**: in one case it's black and in the other it's white. **Seeing the contrast brings out the difference** between the two."
+},
+{
+"h": "Context in color perception (slide 33)",
+"t": "Looking in more detail, some characteristics of the ganglion cell receptive fields have more complex aspects. In particular, **their color response can be different depending on the context and the surround of the stimulus**. In this cartoon, this tile and this tile look like different colors, different intensities. But **if you take away the light from all the other tiles and leave only the light from those two, they turn out to have the same intensity**. So the **orange and brown contrast occurs because of the illumination of the surrounding tiles**. Over here is the opposite example: you can arrange things so that two tiles look the same, but when you take away the other tiles you see that they're actually different. So **the processing of visual information, not only in its spatial configuration but also in its color, depends on context**."
+},
+{
+"h": "M and P ganglion cells (slides 34-35)",
+"t": "What turns out to be partly responsible for the color contrast on the previous slide is that **some ganglion cells have different color sensitivity properties**. The center-surround receptive fields, on-center and off-center, that I showed you a couple of slides ago had **no particular color difference** between the response of the center and the surround; they had excitation in one and inhibition in the other. **This class of cells, with no color difference in their responses, is called magnocellular, or M, cells.**"
+},
+{
+"h": "M and P ganglion cells (slides 34-35)",
+"t": "If you look in more detail, you find that **some ganglion cells have center-surround receptive fields in which the color that maximally activates the center differs from the color that acts on the surround**. Here's a ganglion cell that is **maximally excited by red light in the center and maximally inhibited by green light in the periphery**, and you have the opposite: another cell maximally excited by green in the center and inhibited by red in the periphery. Those are both on-center cells, but you also have similar color-contrast off-center cells. That gives some hint of the complexity of the receptive fields. There is also contrast between blue and yellow, but I won't go into that. **The cells with color contrast are called parvocellular, or P, cells.**"
+},
+{
+"h": "M and P ganglion cells (slides 34-35)",
+"t": "They have a number of properties that are different, and I don't want to go into them; it's too complex for this lecture. But one property is that **M cells have much larger dendritic fields than P cells** (slide 35)."
+},
+{
+"h": "Light-sensitive ganglion cells: ipRGCs (slide 36)",
+"t": "The last slide I want to show about the retina itself, before going on to the higher centers, introduces a new kind of ganglion cell, discovered maybe 10 or 15 years ago, that has turned out to be very important. Up to now, everything I've told you has had the light-detecting cells be the rods and cones, which have their cell bodies and structures in the outer part of the retina. But it turns out that **a few cells in the ganglion cell layer have very extensive dendritic fields, and these cells themselves are light sensitive**. So it's not just the photoreceptors that are light sensitive; these ganglion cells are too. They are called **ipRGCs** [recording and slide 36: \"inner plexiform layer retinal ganglion cells\"]."
+},
+{
+"h": "Light-sensitive ganglion cells: ipRGCs (slide 36)",
+"t": "They have some differences. One is that they have a **very slow response**. Here is a flash of light that lasts a couple of minutes, and when you give it, the response turns on very slowly. That's in contrast to the photoreceptors, which respond in a few milliseconds; this one, even at a minute, is barely giving its maximal response. Also, **their spectral sensitivity is slightly different from the rods and the cones**."
+},
+{
+"h": "Light-sensitive ganglion cells: ipRGCs (slide 36)",
+"t": "What is the purpose of these light-sensitive ganglion cells? In the years since they were discovered, a number of things have been found. **They play an important role in the control of circadian rhythms**: we have a lot of biochemical and metabolic processes in the body that run on a day-night cycle, and that is partly controlled by our detection of daylight and night through these ganglion cells. [The recording drops a few words here.] They also detect the change in the environment from dark to light, and **that helps control the pupil** [slide 36: they project to nuclei controlling circadian rhythms and the pupillary light reflex]. A very interesting field."
+},
+{
+"h": "Main visual pathways (slides 37-38)",
+"t": "Let's look at the processing of light information from the retina, from the two eyes, back to the **striate cortex, also called the visual cortex**, which is similar to the somatosensory cortex we talked about last time for touch. Here's the ganglion cell axon coming out of the eye. **Some of these axons go ipsilaterally to the lateral geniculate nucleus, and some go contralaterally to the opposite nucleus** [recording: \"nucleus in the tectum\"; slide 37 shows the lateral geniculate nucleus], and some go to other centers like the superior colliculus or pretectum, but I won't go into those. Slide 38 is a picture of a real brain showing all these pathways."
+},
+{
+"h": "Visual fields and the optic chiasm (slide 39)",
+"t": "The main point for now is that some axons go ipsilaterally and some contralaterally, so which ones are which, and why? It has to do with the visual field the eye is looking at. You may remember that when we talked about the somatosensory system I pointed out that **information from the left side of the body goes to the right side of the brain, and information from the right side of the body goes to the left side of the brain**. The same thing occurs in the visual system. But, at least in humans, it's **not** the case that the left eye looks at the right visual field and the right eye looks at the left visual field. **Each eye itself looks at both parts of the visual field.**"
+},
+{
+"h": "Visual fields and the optic chiasm (slide 39)",
+"t": "We can divide the retina into two sections: the **temporal retina**, on the side of the head, and the **nasal retina**, close to the nose. Because of the focusing of the eye, **for the left eye, the nasal retina gets information from the left side of the visual field and the temporal retina gets information from the right side** [the lecturer describes the left eye throughout]. To preserve the rule that information from the left side goes to the right side of the brain and information from the right side goes to the left, **the paths that the axons from these two regions follow are split**. **The temporal retina, which looks at the right side of the visual field, sends its axons into the left optic tract, so they go ipsilaterally. The nasal retina, which looks at the left visual field, sends its axons to the other side, so they cross.** So some axons go ipsilaterally and some contralaterally, but it's not random: each one preserves the rule of sending information from the left side of the space the person is sensing to the right side of the brain."
+},
+{
+"h": "Retinotopic projection onto the visual cortex (slide 40)",
+"t": "What happens to this information? **Each axon synapses on the lateral geniculate nucleus**, which is in the thalamus [recording: \"part of the tectum\"]; we already saw in the previous lecture that the touch system also synapses in the thalamus. So **the first synapse occurs at the lateral geniculate nucleus, and then through the optic radiation the information goes to the visual cortex** [recording: \"somatosensory cortex\"; slides 37 and 40 show the striate/primary visual cortex]. As the information comes into the cortex, it's **mapped in an orderly way** onto this part of the visual cortex. And just as in the somatosensory system, where the part of the body surface with the maximum resolution, the fingertips, occupies the largest part of the somatosensory cortex, **the part of the retina with the maximum sensitivity, the fovea, gets mapped onto the largest part of the visual cortex**. So again it's an orderly map, but one that expands the part of the cortex responsible for the high-resolution part of the system."
+},
+{
+"h": "Orientation-selective cells in the visual cortex (slide 41)",
+"t": "If you give more complex stimuli to the animal and record from cells in the visual cortex, then, just like stroking the hand with a knife edge at different angles, you can shine a **bar of light** on the screen at different angles and ask whether the response is the same or different. What you find is that, depending on the angle of the bar, **there are angles where the response is preferred**. Here **a vertical bar of light on the screen makes the cell fire action potentials at a maximum rate, but bars of light at other orientations, even though they're at the same position so the same retinal cells detect the light, cause a much weaker response**."
+},
+{
+"h": "Orientation columns (slide 42)",
+"t": "The structure of this system is pretty orderly. **If you put an electrode horizontally through the visual cortex** and look at the preferred orientation of individual cells, you find that **as you move through the cortex the preferred orientation changes**: this cell responds maximally to a vertical bar of light, but this cell over here responds maximally to light at a different orientation. **But if you move the electrode vertically through the different layers of the cortex, the preferred orientation of the cells does not change.** So it's in the x-y plane of the cortex that the orientation preference changes, but not in the z direction, vertically through the cortex. This gives you a feeling for the kind of processing of visual information that begins at these first stages of the visual cortex."
+},
+{
+"h": "Model for oriented receptive fields (slide 43)",
+"t": "This is a model of how this kind of orientation sensitivity could be achieved. It's a model, but it's based on a lot of recordings. How do you get a response to a bar of light in one particular direction? **If a bar of light at three or four locations in the visual field activates three or four different cells, and these all synapse together onto this cell, then the summation of these inputs, which are all activated by the same bar of light, will make the cell respond.** On the other hand, **a bar of light at another angle would activate only one of these cells and not the others, and then you wouldn't get a response strong enough to activate this cell.** So it's the synaptic organization among these cells that determines which bar orientation the cell responds to."
+},
+{
+"h": "Binocular cells in the visual cortex (slide 44)",
+"t": "The last point I want to discuss is another aspect of visual processing, but it also has to do with how things are affected over time during development. These are cells that are **binocular**. Up to now all the cells we looked at responded to light in either the left visual field or the right visual field. But just as in the somatosensory cortex, where we found some cells that could respond to touching either hand, **in the visual cortex there are cells that can respond to light in either the left eye or the right eye**. Here's an experiment recording from one of these cells: when the right eye alone is stimulated you get a response, and when the left eye alone is stimulated the same cell gives a response. So this cell can detect light from either eye, and **if you shine light in both eyes you get a stronger response**."
+},
+{
+"h": "Monocular and binocular cells and early experience (slide 45)",
+"t": "This looks like a pretty simple experiment, but it led to a Nobel Prize for the people who did it. You can categorize the cells in the visual cortex by how well they respond to light in the left eye or the right eye. **Many cells respond primarily to light in one eye or the other, but a certain fraction respond equally to light in either eye.**"
+},
+{
+"h": "Monocular and binocular cells and early experience (slide 45)",
+"t": "That's an interesting fact, and we could leave it at that. But what these people did, their names were **Hubel and Wiesel** [recording: \"ubl and weasel\"], was ask whether this ability to detect light in either eye is something that happens at all stages of life, or whether a developmental program controls it. They took young animals [he says monkeys] and **sutured an eye closed for a couple of weeks**, then opened it and compared the responses with those of animals that developed normally. The normal animals had a distribution like this histogram, with a bunch of cells that respond to light in either eye. **In the animals that had an eye sutured, these cells were absent: there were no cells that responded to light from either eye; each responded to one or the other.** On the other hand, **if they did the experiment at a later stage of life, say after the animal was a year old, there was no difference**: suturing the eye closed for a couple of weeks didn't matter, and you still found these cells."
+},
+{
+"h": "Monocular and binocular cells and early experience (slide 45)",
+"t": "So it was only in the very early stages of development that these binocular cells developed, and **it was critical to have the experience of detecting light from both eyes for this to develop**. That's in the developmental program: **it's not fixed at birth, and it's not a genetically determined distribution**."
+},
+{
+"h": "Monocular and binocular cells and early experience (slide 45)",
+"t": "So I think I've shown you how light is processed in the retina and through some of the early stages of the visual system up to the cortex. We'll leave it at this point, and tomorrow we'll go on to discuss pain."
+}
+]
+}

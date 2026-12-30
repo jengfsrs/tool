@@ -53,7 +53,7 @@ for line in open(src, encoding='utf-8'):
 flush()
 tex = [p for p in paras if p.get('tex')]
 if tex and mj:
-    tool = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools', 'tex2svg.cjs')
+    tool = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tex2svg.cjs')
     res = subprocess.run(['node', tool], input=json.dumps([p['t'] for p in tex]), capture_output=True, text=True,
                          env=dict(os.environ, NODE_PATH=mj), check=True)
     for p, svg in zip(tex, json.loads(res.stdout)): p['svg'] = svg

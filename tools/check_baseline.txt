@@ -40,3 +40,4 @@ validate:questions/renal-review-practice-questions.csv
 validate:questions/renal-transporters-quiz.csv
 validate:questions/respiratory-mechanics-lecture-notes.csv
 validate:questions/small-intestinal-phase-practice-questions.csv
+validate:questions/visual-system-practice-questions.csv
