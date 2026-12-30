@@ -1,0 +1,449 @@
+{
+"lecture": "Sensory Receptors, Proprioceptors and Spinal Reflexes",
+"paras": [
+{
+"h": "Sensory systems (slide 2)",
+"t": "Hello to all of you. We're going to begin today a module on the physiology of the nervous system. I'll be giving a bunch of lectures and Dr. Leonard will be giving a few, and we'll be covering a lot of neuroscience. In this morning's lecture I'll go over the basics of sensory physiology and focus on the **somatosensory system**, that is touch and the related sensations."
+},
+{
+"h": "Sensory systems (slide 2)",
+"t": "Here's a cartoon from a textbook that shows the basic sensory systems you're all familiar with: vision, hearing, touch, smell and taste. And there's one here that we're not ordinarily conscious of, the **vestibular system**, which controls our sense of balance. We're not conscious of it almost all the time, but it's extremely important. I know because I've had some balance issues, and it can be very disconcerting if your balance isn't under control. Missing from this slide is an important sensation that we'll discuss in the next lecture, **proprioception**, the sensory system that gives us awareness of where our limbs are in space."
+},
+{
+"h": "Receptor specificity (slide 3)",
+"t": "Here's a summary of many of these basic sensations. A key point is that **each sensation has its own basic mechanism for transducing the stimulus into an electrical signal**, and each has special receptors that do that: for vision you have **photoreceptors**, for taste and smell **chemoreceptors**, and so on. I put a red square around the sensations I'll be talking about in this lecture or in the next few lectures."
+},
+{
+"h": "Labeled line theory (slide 4)",
+"t": "We have all these different sensations at the periphery that give us information about the external world, and each of them sends a signal to the brain and we become aware of it. How does this information get to the brain? We know it involves electrical signaling. Is it orderly? One basic principle, developed particularly in the early years of neurophysiology, is the **labeled line theory**: **each individual sensation has its own pathway to the brain**. The brain becomes conscious of vision because there are specialized axons or nerve cells that send that information to the brain."
+},
+{
+"h": "Labeled line theory (slide 4)",
+"t": "Once a sensation is transduced, each of them uses the **same basic mechanism of sending action potentials** into the brain. So the way the brain distinguishes among the sensations, at least in the beginning, is by **each sensation having its own separate pathway**."
+},
+{
+"h": "Perception is different from reception (slides 5-6)",
+"t": "But this does not continue all the way. An important thing, which we're all familiar with but may not always think about, is that **our perception of something is not the same as the transduction of the initial signal**."
+},
+{
+"h": "Perception is different from reception (slides 5-6)",
+"t": "This cartoon is one clear example, which you've probably seen in one context or another. Depending on how your mind is set, you'll either see two faces looking at each other or a vase or table that could be in your living room. Clearly, what the photoreceptors see has not changed when you switch from one to the other, but your conscious interpretation of what you're seeing has changed. So something goes on beyond the reception part of sensory physiology to help us interpret what we're looking at."
+},
+{
+"h": "Perception is different from reception (slides 5-6)",
+"t": "Here's one of my favorite examples. Look at \"hit the ball with the bat.\" Which letter you read depends on the context the shape is found in: this shape is an H in \"hit\", but the same shape over here is a B. We interpret it correctly and quickly because of our experience. And here's another one, an H in \"with\". That's our cultural context. Someone who had never come in contact with English would not make the same interpretation; they would see only the basic structure of the symbols. So **context** is an important part of how we turn sensations into conscious impressions."
+},
+{
+"h": "Typical peripheral sensory receptor (slide 7)",
+"t": "Having given this overview, which I don't want to call philosophical, let's get more particular and focus on the mechanisms."
+},
+{
+"h": "Typical peripheral sensory receptor (slide 7)",
+"t": "Here's a cartoon of the main kind of sensory receptor that gives information about the surface of the body, the skin. This is certainly touch, but also pain, temperature, tickling: there's a variety of sensations from the body surface, which we can call **somatosensory** sensations, and each has this basic mechanism for sending information back to the brain. The sensory receptor neuron typically has its **cell body in the dorsal root ganglion**, close to the spinal cord. One branch usually goes into the spinal cord and makes synapses there, which we'll talk about in the second lecture; for the moment I'm focusing on the pathway that goes up to the brain. In the periphery there's some kind of sensory ending that **transduces the stimulus into an electrical signal**."
+},
+{
+"h": "Typical peripheral sensory receptor (slide 7)",
+"t": "This cartoon shows a myelinated axon. **The majority of axons in peripheral nerves are myelinated**, but a certain subset are not, and we'll talk about them."
+},
+{
+"h": "Model of a mechanoreceptor (slide 8)",
+"t": "So how do we transmit touch? If I touch my skin, I feel it. How does that get transduced into an electrical signal? Basically, there are **channels in the membrane of the receptor that are opened when pressure or stretch is applied**. As this cartoon shows, a **cytoskeletal element is attached to the channel**, and when force pulls on that element, it opens the channel."
+},
+{
+"h": "Model of a mechanoreceptor (slide 8)",
+"t": "These channels are generally **permeable to both sodium and potassium about equally**. The driving force for sodium is inward and the driving force for potassium is outward, but **the driving force for sodium is greater**, because the membrane potential is further from the sodium equilibrium potential. So **more sodium flows in than potassium flows out, and you get a depolarization**, a positive-going electrical signal."
+},
+{
+"h": "Model of a mechanoreceptor (slide 8)",
+"t": "When this cartoon was made, it wasn't known what this channel was. Through some pretty amazing work, which led to a Nobel Prize about six years ago, the channel was found: a molecule called **Piezo2**, which transduces pressure or touch into an electrical signal. Here's a picture of the molecule; under stretch its central region opens and lets ions flow through. We're not going to get into the details of this molecule. That would be pretty interesting, but beyond what we hope to achieve in this class."
+},
+{
+"h": "Channel openings generate a graded receptor potential (slide 9)",
+"t": "So what happens when the force opens the channel? On an individual basis, these channels, like most channels in neurons and many other parts of the body, **don't open in a graded manner**. They **open in an all-or-none manner**: when pressure is applied, the channel **opens stochastically**. It doesn't follow the pressure exactly, but it **opens more often if the pressure is increased**."
+},
+{
+"h": "Channel openings generate a graded receptor potential (slide 9)",
+"t": "Is the idea of stochasticity understood? It's very important if you want any feeling for what channels do, and the same ideas apply to the channels for action potentials and synaptic potentials. At very low pressure just a couple of channels open; increase the pressure and more channels open, but stochastically."
+},
+{
+"h": "Channel openings generate a graded receptor potential (slide 9)",
+"t": "As you increase the pressure, the potential generated in the cell is **the sum of the currents from all the channels on that cell**, which could be hundreds of channels or more. Even though any individual channel is stochastic, when you look at the cell as a whole you see a **graded potential**: as more of them open, you get a larger potential. Here the force on the skin is increased, and you get a membrane potential change, the **receptor potential**, which **grows as the force increases**."
+},
+{
+"h": "A larger receptor potential leads to a higher firing rate (slide 10)",
+"t": "This is a key slide: it gives you a feeling for how electrical signals are generated and passed along the cell, and it's important to understand the basic ideas in it. Here's one of these dorsal root ganglion cells, here's the end of the axon where pressure is applied, here's the myelinated axon, and here's the terminal where the cell releases transmitter. We'll compare two stimuli: a weaker one of short duration and a stronger one of longer duration."
+},
+{
+"h": "A larger receptor potential leads to a higher firing rate (slide 10)",
+"t": "As on the previous slide, **the stronger the force, the bigger the receptor potential**, and the potential **lasts longer with a longer stimulus**. These receptor potentials can spread into the axon, but **they can't spread very far by themselves**, because the current leaks out across the membrane. So as the potential spreads down the axon, it **gets smaller and slower**, but the bigger one is always bigger than the other."
+},
+{
+"h": "A larger receptor potential leads to a higher firing rate (slide 10)",
+"t": "A short distance from the receptor end of the cell there are **voltage-dependent sodium and potassium channels**, so the receptor potential activates those channels and **generates action potentials**. Recording at the beginning of the myelinated part of the axon, the receptor potential is smaller than at the ending but still above threshold, so it generates action potentials that spread down the axon. The key property of action potentials is that **they spread without decrement**. I hope you all learned that at some point: that's the main purpose of action potentials, to carry information without significant loss."
+},
+{
+"h": "A larger receptor potential leads to a higher firing rate (slide 10)",
+"t": "So the subthreshold receptor potential dies away, but the action potentials propagate to the end of the cell. **The bigger, longer-lasting stimulus makes more action potentials, which persist for a longer time**. At the end, **the amount of neurotransmitter released is related to the action potentials that arrive at the terminal**. That's the basic idea: a stimulus is transduced into a receptor potential, which generates action potentials, which propagate down to the terminal."
+},
+{
+"h": "Slowly adapting and rapidly adapting receptors (slide 11)",
+"t": "Getting into this more precisely: even though receptors share this basic mechanism, they differ. Some receptors are **slowly adapting**: with a stimulus that goes on, lasts a while and goes off, the receptor potential is biggest at the beginning but **persists for the whole duration of the stimulus**. Other receptors, for the same stimulus, give a much shorter response: they **respond only during the change in pressure, not during the steady state**. Those are **rapidly adapting**. These two kinds of receptor potential then generate action potentials as on the previous slide, and the firing is related to the duration and amplitude of the receptor potential."
+},
+{
+"h": "Slowly adapting and rapidly adapting receptors (slide 11)",
+"t": "Here's increasing steady pressure applied to a slowly adapting receptor. As the pressure increases, the receptor potential gets bigger (not shown on this slide) and generates more and more action potentials. So **increasing the pressure increases the number of action potentials, and they last for the whole duration of the stimulus**."
+},
+{
+"h": "Slowly adapting and rapidly adapting receptors (slide 11)",
+"t": "A rapidly adapting receptor, responding primarily to the change, only fires while its receptor potential is above threshold. When the pressure rises slowly you get action potentials during the rise, but when you reach a steady state it no longer fires, because the receptor potential has gone back below threshold. As you **increase the rate of rise of the pressure, the firing rate increases**, but only for as long as the pressure is changing, until with the most rapidly changing stimulus you only get action potentials at the very beginning."
+},
+{
+"h": "Comparison of different touch receptors (slide 12)",
+"t": "Do the receptors have other characteristics besides slow or rapid adaptation? Looking at the mechanoreceptors in **glabrous skin**, the skin without hair, there are **four basic kinds of receptors**. There are probably more, but these are the basic ones you'll find in your textbook. Two have their endings **very close to the surface of the skin**: **Meissner's corpuscles** and **Merkel cells**. Two have their endings **deeper** under the skin: the **Pacinian corpuscle** and the **Ruffini endings**."
+},
+{
+"h": "Comparison of different touch receptors (slide 12)",
+"t": "It turns out that **the ones with corpuscular endings, Meissner's corpuscle and the Pacinian corpuscle, are rapidly adapting**: they respond to the change in pressure. **The Merkel cell and the Ruffini ending are slowly adapting**. I'll get to receptive fields in a second."
+},
+{
+"h": "Threshold sensitivity of some receptors is frequency dependent (slide 13)",
+"t": "Interestingly, even though the **Pacinian corpuscle** is below the surface of the skin, **it is the most sensitive receptor**, and because it is rapidly adapting it responds particularly well to a stimulus like a **tuning fork** against your skin: mechanical vibration is a rapidly changing stimulus. But it doesn't respond equally at all frequencies. If you use tuning forks of different frequencies and ask how much you have to indent the skin to get an electrical response, at **a little less than 300 Hz the Pacinian corpuscle responds to an indentation of about 1 micron**. That's extremely high sensitivity. At frequencies above or below that, it doesn't respond as well. **Meissner's corpuscle is not as sensitive** as the Pacinian corpuscle, and its **best frequency is lower, near 50 Hz**."
+},
+{
+"h": "Threshold sensitivity of some receptors is frequency dependent (slide 13)",
+"t": "Psychophysically, we don't know which cell is responding to the tuning fork; our detection threshold looks like this red curve. The red curve and the Pacinian curve pretty much overlap in the high-sensitivity region, which says that **our perception of very fine vibratory touch is dominated by the Pacinian corpuscles**."
+},
+{
+"h": "The Pacinian corpuscle's shell makes it rapidly adapting (slide 14)",
+"t": "Why are these corpuscles rapidly adapting? Experiments on Pacinian corpuscles illuminate this to some extent. An electrical recording is made from the sensory ending, which has an **onion-like wrapping** around it. Stimulate it with a probe and the response is dominated by the transitions in pressure, at the start and the end. What made this experiment interesting is that **if you carefully dissect off the onion-like wrapping and stimulate the bare ending, the response to the same stimulus is slowly adapting**. So **the corpuscular, onion-like structure is what turns a slowly adapting response into a rapidly adapting one**."
+},
+{
+"h": "Receptive field of a Meissner corpuscle (slide 15)",
+"t": "There are **about 50,000 axons in the peripheral nerves innervating the hand, of which about 90% are sensory**; the other 10% are motor axons, responsible for moving my hand. Each of those 45,000 or so sensory axons doesn't have an ending everywhere in the skin; each senses touch in the part of the skin where its ending is. You can measure that by touching the skin with something like a knitting needle: for any one axon there is **a place on the skin where you generate a receptor potential and action potentials, and a little way from that spot you get no response**. That localized region is the axon's **receptive field**. In this example, one axon responds over a region about 2 mm across and gives almost no response outside it, so its receptive field is about 2 mm in diameter. Is that clear? This cartoon shows the receptive fields of a collection of axons."
+},
+{
+"h": "Touch receptive fields (slide 16)",
+"t": "What do the receptive fields look like for the different receptor types? The ones close to the surface, **Merkel cells and Meissner corpuscles, have small receptive fields**. The deeper ones, the **Pacinian corpuscle and the Ruffini endings, each get input from a much larger area of skin**. It's kind of interesting that the Pacinian corpuscle, the most sensitive, also detects from the largest area."
+},
+{
+"h": "Different receptor types sense different aspects of the stimulus (slide 17)",
+"t": "Because each receptor type has a different receptive field size and a different adaptation, you can ask how each responds to the same stimulus, for example a finger moving across Braille dots, testing each receptor type in turn. The ones **close to the surface give a response that matches the pattern of the Braille dots**, whereas the **deeper ones, the Ruffini endings and the Pacinian corpuscle, still respond (notice how well the Pacinian responds) but lose the spatial precision** that the Merkel discs and Meissner corpuscles have."
+},
+{
+"h": "Tactile perception depends on more than touch receptors (slide 18)",
+"t": "Remember the \"hit the ball with the bat\" example: perception depends on context, and **what you perceive from touch also depends on more than the touch receptors themselves**. If you grab a baseball, knowing that it's a baseball depends not only on the touch receptors touching the ball but on **your awareness of where your fingers are**, your body configuration. [Aside: he jokes that Dr. Thompson likes to tell his class a baseball has 208 stitches, and that he beat him to it.] Sensations are complicated."
+},
+{
+"h": "The skin is covered with overlapping receptive fields (slide 19)",
+"t": "We said there are about 45,000 sensory axons coming into the hand, each with its receptive field, and wherever you touch your skin you feel it. **Each axon's ending covers a certain area, its receptive field, and another axon covers a different area**. If I touch here and here, I'm activating two different axons, so I know which finger I've touched: I have some **spatial discrimination**. I can also touch different parts of one finger and still tell them apart."
+},
+{
+"h": "Receptive field size varies in different parts of the body (slide 20)",
+"t": "How good is spatial discrimination by touch on different parts of the body? You can test it simply with a caliper opened wide or narrow, asking whether the person can tell there are two points. If the points are very close you can't distinguish them; open them wider and you can. This is called **two-point discrimination**, and it **varies tremendously over the body**. **On the fingers you can tell two points apart a couple of millimeters apart**. On the arms, shoulders and back it's much worse. **The lips are also pretty good, not quite as good as the fingers**. One of the worst areas is the legs: you have no significant spatial discrimination on the calves or thighs. That's an important thing to know."
+},
+{
+"h": "Temperature receptors (slides 21-22)",
+"t": "Let's talk briefly about a different somatosensory receptor in the skin: temperature. Something I didn't know when I first learned about this is that **you have separate receptors for warm and for cold**. It's not one receptor that spans the whole temperature range: **one receptor type increases its firing as the temperature goes up, and another increases its firing when the temperature goes down**."
+},
+{
+"h": "Temperature receptors (slides 21-22)",
+"t": "If we wanted the receptive field of a temperature receptor, it has a spatial aspect, but that's not what I care about when I sense the room temperature. **What matters is the temperature range over which the receptor responds**. A typical **cold fiber responds from about 5 °C up to about 36 or 37 °C**, and a **warm receptor starts at about 30 or 32 °C, peaks around 40 °C and dies off at 45 °C**. What about temperatures below 5 °C and above 45 °C? Those are mostly **perceived as pain**: the first thing we sense is the pain of the cold or the heat."
+},
+{
+"h": "Temperature receptors (slides 21-22)",
+"t": "**Both of these receptors are relatively rapidly adapting**. A classic example: take three glasses of water, cold, hot and room temperature. Put a finger of one hand in the cold water and a finger of the other in the hot water, let them adapt, then put both in the room-temperature water. The finger that was in hot water now senses the water as cold, and the one that was in cold water senses it as warm, even though they're sensing the same thing. That's their rapidly adapting character."
+},
+{
+"h": "Temperature receptors (slides 21-22)",
+"t": "A useful thing to know: **cold fibers generally send their signals to the spinal cord over small myelinated fibers, called Aδ fibers**, and I'll go into this classification in the next hour, **whereas warm fibers are generally unmyelinated fibers, called C fibers**."
+},
+{
+"h": "TRP receptors underlie temperature sensitivity (slides 23-24)",
+"t": "We talked about touch being transduced by Piezo channels. What are the receptors for temperature? There's a class called **TRP receptors**, which originally stood for transient receptor potential. There are a bunch of different ones, and **if a cell expresses some of these channels in its membrane, it responds to a change in temperature**. **Different TRP channels respond to different temperatures**, so **which ones are in the receptor determines the temperature range it responds to**. This TRPV2 receptor responds to high temperatures, and the ones with ANKTM1 respond to cold temperatures. [The recording says \"trip\" and \"nkm1\"; the slide labels are TRP and Anktm1.]"
+},
+{
+"h": "TRP receptors underlie temperature sensitivity (slides 23-24)",
+"t": "Interestingly, one of these, the **VR1 receptor, responds not only to temperature but also to the chemical capsaicin**, found in chili peppers and jalapeños. If you touch capsaicin extracted from these fruits to these receptors, they respond, so the receptor that normally signals warmth now signals the capsaicin. **That's why we perceive chili peppers as hot: they activate the same receptors as warmth**. Similarly, one TRP receptor responds not only to cool temperatures but also to **menthol**, so **the cool sensation from menthol comes from menthol activating the same receptors as the low-temperature receptors**."
+},
+{
+"h": "The body surface is mapped to the spinal cord (slide 25)",
+"t": "Let's follow the information from the skin into the spinal cord and up to the cortex. The axons coming from the periphery don't enter as a big mass of spaghetti: they go in a very **orderly** manner, so that **receptors from a certain part of the skin always map to a certain part of the spinal cord**. Each region of skin, called a **dermatome**, has its own mapping into the spinal cord. All the purple skin here maps to the thoracic region of the cord, the pale green part of the body maps to the lumbar region, and so on, and each region is subdivided into segments that map to different parts of the cord."
+},
+{
+"h": "Basic plan of sensory systems: the three-neuron chain (slide 26)",
+"t": "Let's look in a bit more detail at what happens as we follow touch receptors up into the brain. This cartoon shows both the touch receptors and the pain and temperature receptors; for the moment we'll ignore pain and temperature and follow only the **mechanosensory afferent fibers**, the red axon. The receptor ending is out here in the finger; the axon passes the dorsal root ganglion and enters the spinal cord. As I mentioned, it makes some synapses there, which we'll discuss later, but following the same axon, it **goes up to the medulla, to the cuneate nucleus, where it makes its first synapse**."
+},
+{
+"h": "Basic plan of sensory systems: the three-neuron chain (slide 26)",
+"t": "It goes up on the **ipsilateral** side of the spinal cord: a touch receptor from my left hand comes up on the left side of the cord, and one from my right hand on the right side. Ipsilateral means same side. So the axon goes up ipsilaterally and synapses in the cuneate nucleus, and then **the second-order neuron crosses over to the opposite side**, goes up through the midbrain and makes the next synapse in the **thalamus**. A particular part of the thalamus gets the mechanosensory, somatosensory information (other parts get input from other sensations): the **ventral posterior nuclear complex of the thalamus**. There it synapses, and **the third axon goes up to the somatosensory cortex**. To repeat: **first-order neuron, second-order neuron, third-order neuron**."
+},
+{
+"h": "Pathways from facial receptors (slides 27-28)",
+"t": "What about the facial receptors, which you're particularly interested in? It's pretty similar; only the structures differ. **The mechanosensory fibers from the face make their synapse not in the cuneate nucleus but in the principal nucleus of the trigeminal complex**. It's **still ipsilateral at this point; then it crosses to the opposite side and goes up to the thalamus**."
+},
+{
+"h": "Pathways from facial receptors (slides 27-28)",
+"t": "This is another cartoon I found on the web that shows the same basic idea, pointing out the receptors in the mouth. The touch receptors in the mouth (the green axon) come in and make their first synapse here, **whereas the other sensations, pain, temperature and proprioception, take different routes**, which we'll talk about later."
+},
+{
+"h": "Processing at relay nuclei (slides 29-31)",
+"t": "At each of these places where synapses are made, which are like **relay stations**, a number of things can happen. A bunch of axons can come together onto the same postsynaptic cell: that's **convergence**. Or one axon can come in and branch, each branch innervating a different cell: that's **divergence**. Then there's **lateral inhibition**, where one axon can inhibit the effect of a nearby axon; I'll show that in more detail in a second."
+},
+{
+"h": "Processing at relay nuclei (slides 29-31)",
+"t": "The last thing that happens at these relay stations, and this is pretty important, is that **the cortex sends signals down**. Axons don't just carry information up to the cortex; **the cortex sends signals down, and among its targets are these relay stops, both in the cuneate nucleus and in the thalamus**. That's important because **it helps determine what we pay attention to**. Right now my body is receiving all kinds of sensory stimuli, but I'm paying attention to only some of them. **Part of the brain's control over what you pay attention to is through these descending signals from the cortex, which act at the relay stations to prevent or enhance the passage of those signals up to the cortex**."
+},
+{
+"h": "Processing at relay nuclei (slides 29-31)",
+"t": "This cartoon shows convergence: several cells, each with its own receptive field and cell body in the dorsal root ganglion, converge onto a secondary neuron."
+},
+{
+"h": "Processing at relay nuclei (slides 29-31)",
+"t": "This cartoon shows lateral inhibition. We talked about touching a caliper with two points to the skin and telling the two points apart, and **part of that ability comes from lateral inhibition**. Two probes on the skin, separated by some distance, each activate sensory receptors. You get the strongest response from the receptors just under the probes and a weaker response from the one in the middle, which isn't stretched as much. But at the output there's a much more precise separation: **at the first stage there are two responses with a weak response in the center, but at the next stage the center response is lost and the two remain**. How does that work? There are **inhibitory neurons**, cells that make another cell less likely to fire action potentials. **When an outer cell fires a lot, its inhibitory connection to the central pathway makes it harder for the central cell to fire**, and the same from the other side. **These inhibitory cross connections make the central cell unresponsive to its weak stimulus**. That's the general idea of lateral inhibition."
+},
+{
+"h": "The primary somatic sensory cortex (slides 32-33)",
+"t": "Let's go up to the final step, the cortex. Here's the brain, with the **primary somatic sensory cortex** on the postcentral gyrus, the secondary somatic sensory cortex, and the thalamus below. The **central sulcus divides the somatosensory cortex from the precentral cortex**, which is the motor cortex; the sensory cortex is behind it."
+},
+{
+"h": "The primary somatic sensory cortex (slides 32-33)",
+"t": "**The main touch receptors project to areas 3b and 1**, and **areas 3a and 2 get input from the proprioceptors**, which we'll talk about in a little bit. **Area 5**, a little further from the central sulcus, is part of what's called the **association cortex**, where **inputs from the different kinds of receptors are combined**."
+},
+{
+"h": "Somatotopic order and the sensory homunculus (slides 34-35)",
+"t": "In the spinal cord, the peripheral receptors were mapped onto specific parts of the cord in an orderly way. In the somatosensory cortex there's **still a very ordered organization: each part of the body surface maps to a specific region of the cortex**. Which receptor type goes to which area isn't so important for the point I want to make; the point is the mapping of body parts. Here's the midline of the brain, medial, and over here is lateral. **The legs, trunk and neck map close to the medial side, the lips, tongue and face map on the lateral side, and in between we have the hands and fingers**."
+},
+{
+"h": "Somatotopic order and the sensory homunculus (slides 34-35)",
+"t": "What you see, consistent with the sizes of the receptive fields, is that **the area of somatosensory cortex devoted to each part of the body is proportional to the number of axons that come from that body surface**, and that is responsible for our high level of spatial discrimination there. The fingers had the best spatial discrimination, and **each finger occupies a significant part of the somatosensory cortex**, whereas **the forearm, legs and foot, though much bigger than the fingers, map to a very small area**, consistent with their low spatial discrimination."
+},
+{
+"h": "Somatotopic order and the sensory homunculus (slides 34-35)",
+"t": "You'll see this in most textbooks as the **sensory homunculus**, which shows how much cortex each part of the body occupies, in proportion to its spatial discrimination. **The hands and fingers are the biggest, the lips are second**, and the rest of the body is pretty small, all consistent with what I've been putting forward. [The slide states it as: the amount of sensory cortex devoted to a region is determined by the density of its sensory innervation, not its size.]"
+},
+{
+"h": "Cells in the cortex are arranged in columns (slide 36)",
+"t": "We've seen the mapping across the cortex in the x and y directions. What about the z direction? If you push an electrode down from the surface toward the white matter, passing through different cells, you find that **cells at different depths have receptive fields close to each other**: **your spatial location doesn't change as you record cells in depth**."
+},
+{
+"h": "The map in the somatic sensory cortex is not fixed (slide 37)",
+"t": "To a large extent these maps in the brain are **there from birth**; experience doesn't change them much. But that's not completely true. Here's a classic experiment on a monkey showing that **the maps can change a little with experience**. [He notes the experiment had animal-care approval because pain was involved.] The map of the monkey's fingers on the somatosensory cortex was made, showing where each of the five fingers mapped, next to each other. Then **one finger, the middle finger, was amputated**, the monkey was allowed to recover for some time, and the map was redone. One possibility was that there would be no response in the digit 3 area, since no finger was connected to it any more. Instead, **with time the area was still completely mapped, but from the four remaining fingers** instead of five. So there's **some plasticity**. [Aside: he has heard that a lifelong pianist's cortex shows an expanded finger area post mortem, but says he hasn't checked it.]"
+},
+{
+"h": "Receptive fields of cortical cells (slide 38)",
+"t": "I didn't mention how these maps are made. Physiologically, **a recording electrode is put into the cortex, the skin is stimulated, and you see whether the cell at the electrode fires action potentials**, repeating this at many sites and asking which part of the skin made each cell respond."
+},
+{
+"h": "Receptive fields of cortical cells (slide 38)",
+"t": "What you find, and this starts to get interesting, is that **in area 3b, close to the central sulcus, just as at the periphery, any one cell responds to only a small area of skin: it has a small receptive field**. In other parts of the somatosensory cortex, **area 1 or area 2, cells respond to a much larger area**: here's a cell in area 1 that responds to touching any of four fingers, and in area 2 the fields are even bigger."
+},
+{
+"h": "Receptive fields of cortical cells (slide 38)",
+"t": "But all of these are from the **same side of the body**: the left side of the body maps to the right side of the somatosensory cortex. This is generally true of most sensations: **the left side of the body maps to the right side of the brain and vice versa**. Everything we've recorded so far in the somatosensory cortex comes from the opposite side of the body, **except that in area 5 you begin to get cells that respond to touching either hand**. So there's **convergence in the cortex that puts together inputs from both sides**."
+},
+{
+"h": "Cortical neurons have more properties than just size (slide 39)",
+"t": "The last point has to do with the kind of stimuli that activate these cells. Up to now the only things we varied were the intensity and duration of the stimulus; we paid no attention to its spatial organization. But when you record from cortical cells and use, say, the edge of a butter knife on the hand, with the center of the stimulus in the same place but **the orientation changed**, you find **cells that respond best to a stimulus at a certain orientation** and give almost no response at the opposite orientation or at 90 degrees. These are **orientation-sensitive neurons**. And there's an even greater complication: **some cells respond to stroking in one direction but not the other**. Here, stroking from D to A gives a strong response, and from A to D almost none. These are **direction-sensitive neurons**. This is just a sampling of the complications of information processing in the brain, and we'll see more of it in the visual system."
+},
+{
+"h": "Cortical neurons have more properties than just size (slide 39)",
+"t": "That's the first hour. We'll take a five-minute break and then go on to the second part."
+},
+{
+"h": "Stochastic opening, revisited (after the break)",
+"t": "I was asked to go over the idea of stochastic opening again. **Stochastic means not controlled in a completely deterministic way: somewhat random, but not completely random**. At any one moment, given a stimulus, I can't know for sure whether a channel is open, but **the stronger the stimulus, the more likely the channel is to be open at that moment**. A process like that, where you can't say it happens at a specific moment but **its probability increases with the stimulus**, is a stochastic process. Is that clear?"
+},
+{
+"h": "Stochastic opening, revisited (after the break)",
+"t": "As I mentioned, **all the channel types** you've had in this course and others **operate that way**. The sodium and potassium channels that make up the action potential are stochastic, but **what changes their probability of opening is voltage**: at any one moment you can't know that a sodium channel is open, but at the peak of the action potential the chances of it being open are much better than before the action potential. The same for a synaptic response: the **acetylcholine receptor** is rarely open at rest, but **when acetylcholine binds, its chance of opening increases a lot**."
+},
+{
+"h": "What proprioceptors do (slide 40)",
+"t": "[He notes the class petitioned to take the remaining lectures on Zoom and says that's fine.] Let's talk about the next lecture, on **proprioceptors and spinal reflexes**. Proprioceptors are very interesting: **you're not conscious of them**. But if I close my eyes, put one hand out and then the other, and tell myself to touch my two fingers, I can do it. I can't see or smell what I'm doing, but I can touch my fingers without thinking. How do I know where my limbs are in space? **There's a class of receptors, the proprioceptors, that give us that information**. We're not conscious of them, but obviously they're extremely important."
+},
+{
+"h": "Why have more than one kind of proprioceptor? (slide 41)",
+"t": "It turns out we have two basic kinds of proprioceptors: **one gives information about the length of a muscle**, short or long, and **another detects muscle tension**. Why have a different receptor for length and for tension? **If muscle behaved like a spring, then as you stretched it passively the tension would increase, so if you knew the length you would know the tension** (T ≈ kL). But that's not true of muscle. If I do an **isometric contraction**, pushing my hands together, **I'm not changing the length of my muscle, but I'm changing the tension**. **That's the basic reason it's useful to have one receptor for muscle length and another for muscle tension**."
+},
+{
+"h": "Why have more than one kind of proprioceptor? (slide 41)",
+"t": "So the different kinds of proprioceptors are mostly the **muscle spindle**, which I'll go over first, **responsible for detecting muscle length**; the **Golgi tendon organ, responsible for muscle tension**; and **receptors in the joints**, which give information about the configuration of your limbs, but **I'm not going to talk about them**."
+},
+{
+"h": "Muscle spindle (slides 42-43)",
+"t": "What are muscle spindles? They're little **encapsulated structures, about a centimeter long, embedded in the muscle tissue**. You have many of them: any one muscle has not only a lot of muscle fibers but a lot of these spindles detecting muscle length."
+},
+{
+"h": "Muscle spindle (slides 42-43)",
+"t": "The main fibers of muscle are called **extrafusal muscle fibers**. Why that name? Because the spindle is an elongated, roughly 1 cm capsule with a fusiform shape, with little muscle fibers inside it, which we'll get to in a second; **the muscle fibers outside it, responsible for the main force of contraction, are called extrafusal fibers**. To remind you of their basic properties: **each is innervated at one place by a motor neuron called an alpha motor neuron, one per fiber**. Even though the fiber is long, you don't need synapses along its whole length, because the synaptic potential generates an action potential that spreads over the length of the fiber and makes the whole thing contract. You hopefully knew that already."
+},
+{
+"h": "Muscle spindle (slides 42-43)",
+"t": "**Inside the spindle are much tinier muscle fibers, called intrafusal muscle fibers**. [The recording says \"interfusal\".] **They don't generate much force; their purpose is to be part of the transduction mechanism of the spindle**. Like extrafusal fibers, each forms during development by the fusion of multiple cells, so each has multiple nuclei, and when the nuclei are gathered in the central region the fiber is called a **nuclear bag fiber**. These intrafusal fibers are **also innervated by motor neurons that make them contract, called gamma fibers**, which are **thinner than the alpha fibers**."
+},
+{
+"h": "Muscle spindle (slides 42-43)",
+"t": "**What's unique about intrafusal fibers is that they have afferents that send information from the muscle back to the spinal cord**. The extrafusal fibers are innervated only by motor neurons, which carry information from the spinal cord to the muscle. Intrafusal fibers are also innervated by afferents carrying information the other way, and there are two kinds, **group I and group II**."
+},
+{
+"h": "Muscle spindle (slides 42-43)",
+"t": "In a bit more detail, an intrafusal fiber is either a **nuclear bag fiber, with all the nuclei in the center**, or a **nuclear chain fiber, with the nuclei stretched out in a row**. In each case they're innervated by gamma efferents, and both have afferents: **Ia afferents from the nuclear bag fibers and type II afferents from the nuclear chain fibers**."
+},
+{
+"h": "First-order fibers are classified by conduction velocity and diameter (slide 44)",
+"t": "Let's talk about the naming of these fibers. There are two basic kinds of axons in a peripheral nerve. Those that carry information to the muscle are **efferents**; I mentioned two, the **alpha motor neurons for extrafusal fibers and the gamma motor neurons for intrafusal fibers**, and I won't go into more detail. What I want to concentrate on are the axons carrying **afferent** information back from the muscle or the skin."
+},
+{
+"h": "First-order fibers are classified by conduction velocity and diameter (slide 44)",
+"t": "**The thickest myelinated axons, carrying information from the nuclear bag fibers, are group I fibers**. **Slightly smaller axons come from the skin mechanoreceptors** we talked about. **Some pain fibers are thin myelinated fibers**, and **another kind of pain fiber and the warm fibers are thin unmyelinated fibers**."
+},
+{
+"h": "First-order fibers are classified by conduction velocity and diameter (slide 44)",
+"t": "If you haven't seen this before, it's important to realize that **myelination combined with axon diameter greatly increases the propagation velocity of action potentials**: across these fibers **velocities differ by about a factor of 100 to 1**. The fastest afferents conduct about 100 times faster than the axons of the warm temperature receptors. [Slide: group I 80-120 m/s, proprioceptors of skeletal muscle; II 35-75 m/s, skin mechanoreceptors; III (Aδ) 5-30 m/s, pain and temperature; IV (C) 0.5-2 m/s, temperature, pain, itch.]"
+},
+{
+"h": "First-order fibers are classified by conduction velocity and diameter (slide 44)",
+"t": "In general, **we don't care about changes in temperature with that level of temporal precision**. You turn on the thermostat and the room gets hotter, you step outside and feel colder, but the exact timing of that knowledge isn't critical. **That's why temperature can use thin unmyelinated fibers**. On the other hand, it's a measure of **the importance the brain attributes to the spindles that they have the largest and fastest axons in the peripheral nerve**: even though we're not conscious of them, **if I want to maintain my balance and have a good sense of where my body is, I want that information arriving rapidly and with precise timing**."
+},
+{
+"h": "Response of primary and secondary spindle afferents (slide 45)",
+"t": "If you record from one of the afferents from a muscle spindle as you lengthen the muscle by stretching it, you get a combination of rapidly and slowly adapting responses: **the Ia axons from the nuclear bag fibers are mostly rapidly adapting, whereas the afferents from the nuclear chain fibers are mostly slowly adapting**."
+},
+{
+"h": "Response of primary and secondary spindle afferents (slide 45)",
+"t": "One interesting way to sense this: **put a tuning fork on your biceps muscle**. It rapidly moves the muscle, so it's a good stimulus for the Ia afferents: the tuning fork really activates the spindle, **even though I'm not really changing the length of the muscle, but if I close my eyes I'll think I've moved my arm**. Try it sometime if you have a tuning fork: put it on your arm, close your eyes, and **your perception of where your arm is will change**."
+},
+{
+"h": "Golgi tendon organ (slide 46)",
+"t": "The spindles for muscle length are embedded along the length of the muscle tissue, so as the muscle contracts and lengthens, **the spindle, in parallel, also shortens and lengthens**, which makes it a **proxy for muscle length**."
+},
+{
+"h": "Golgi tendon organ (slide 46)",
+"t": "**The Golgi tendon organ, which responds to tension, is not found in the mass of the muscle**; as the name implies, **it's found in the tendon at the end of the muscle**. There's a free nerve ending among the collagen fibers of the tendon that gives the response. **These Ib afferents are very similar to the Ia axons from the spindle; the only difference is where they come from**. **They're also thick myelinated fibers**: the brain wants information about muscle tension and muscle length with roughly equal importance, so it uses the same large myelinated axons to report both. This part shows that for a bunch of different Golgi tendon organs, **as you increase the tension in the muscle, the firing rate increases**."
+},
+{
+"h": "Response of Ia and Ib fibers to passive stretch and active contraction (slide 47)",
+"t": "There's a difference in how the spindle, which reports length, and the Golgi tendon organ, which reports tension, respond to two ways of changing the muscle. In one example we passively stretch the muscle; in the other we actively contract the same muscle, which means activating the alpha motor neuron in that case but not in the passive one."
+},
+{
+"h": "Response of Ia and Ib fibers to passive stretch and active contraction (slide 47)",
+"t": "In **active contraction** the alpha motor neuron fires at a high rate and the muscle contracts. **The tension increases, so the Golgi tendon organ fires at a higher rate; the muscle gets shorter, so you don't get a response from the spindle**."
+},
+{
+"h": "Response of Ia and Ib fibers to passive stretch and active contraction (slide 47)",
+"t": "In **passive stretch** there's of course no motor neuron firing. What's interesting is that **there's almost no response from the Golgi tendon organ, even though the tension in the muscle is increasing**. The reason is that **in active contraction the tension is focused on just a few muscle fibers directly connected to the tendon organ, whereas in passive stretch the tension is spread over all the muscle fibers, and not much tension falls on any one fiber**, so you don't get much response. **The spindle, which responds to muscle length, fires at a higher rate as you stretch the muscle**."
+},
+{
+"h": "Spinal reflexes (slide 48)",
+"t": "I'm going to segue now into spinal reflexes, partly because **in the reflexes, the proprioceptors are the stimulating mechanism**. A **reflex is an involuntary and, in most cases, nearly instantaneous movement in response to a stimulus**."
+},
+{
+"h": "Spinal reflexes (slide 48)",
+"t": "Why understand spinal reflexes? There are three basic reasons. One: if we want to understand the brain, or the nervous system in general, which we believe is organized as circuits that perform various functions, **spinal reflexes include some of the simplest circuits in the nervous system**. Two: **spinal reflexes, which involve just a few components, are the building blocks for more complex movements**. And finally, **they're useful for diagnosing pathological conditions**."
+},
+{
+"h": "Knee jerk (myotatic) reflex (slide 49)",
+"t": "Let's look at some of the classic reflexes. The classic one, familiar from the playground, is the **knee jerk**. If you cross one leg over the other and tap just below the knee, on the patellar tendon, your leg kicks up. That's one example of the **myotatic reflex**, which can be produced elsewhere too, at the elbow for example; the knee jerk is just the classic example."
+},
+{
+"h": "Knee jerk (myotatic) reflex (slide 49)",
+"t": "What causes it? **When you tap the tendon, you stretch the muscle that crosses the knee, and when the muscle is stretched, the spindle in the muscle is activated**, as we just discussed. **The spindle sends an afferent back to the spinal cord**, past the dorsal root ganglion. In the last hour I talked about the branch of this axon that goes up to the somatosensory cortex; here I'm concentrating on the synapses it makes in the spinal cord."
+},
+{
+"h": "Knee jerk (myotatic) reflex (slide 49)",
+"t": "The axon comes in and makes two different synapses. **One synapse excites the motor neuron of the same muscle that was stretched, which now contracts it**. Again: **stretch the muscle, activate the Ia afferent, and through this excitatory synapse cause contraction of the same muscle**. [The recording says \"1b\" here; the spindle afferent of this reflex is Ia, as on the slide.] **At the same time, the same cell synapses onto an interneuron, and this interneuron makes an inhibitory synapse onto the motor neuron of the flexor, the opposite muscle**."
+},
+{
+"h": "Knee jerk (myotatic) reflex (slide 49)",
+"t": "So two things happen in this reflex: **we activate the stretched muscle to make it contract, and we inhibit the antagonistic muscle, which would have opposed that action**. Is that clear? The muscle that was stretched, as we'll see in a minute, is called the **homonymous muscle**, and we're inhibiting the antagonistic muscle. That's the basic reflex: **monosynaptic in the excitatory pathway, disynaptic in the inhibitory pathway**."
+},
+{
+"h": "Knee jerk (myotatic) reflex (slide 49)",
+"t": "We can call this reflex **homeostatic**, which means **restoring things to their initial condition**: the initial condition was changed by stretching the muscle, and the reflex brought it back. **Not all reflexes are homeostatic** (a sneeze isn't), but many are."
+},
+{
+"h": "Convergence and divergence in the myotatic reflex (slides 50-51)",
+"t": "This is the classic reflex, in all the textbooks, but some things about it just don't make sense. If you take any one Ia axon from a spindle and measure the synaptic potential it generates in the alpha motor neuron, **that synaptic potential is too small to reach threshold for an action potential in the motor neuron**: **an individual Ia axon is not capable of making that motor neuron fire**. So for it to happen you must **activate many muscle spindles and many Ia axons together**, which means there must be **convergence of afferents to reach threshold**."
+},
+{
+"h": "Convergence and divergence in the myotatic reflex (slides 50-51)",
+"t": "It's also true that if you reach threshold and activate a motor neuron, **activating one motor neuron is not enough to lift the leg**: you have to activate many more muscle fibers to get enough force. So a single activated motor neuron isn't effective; you must activate many at the same time, which means there must be **divergence of the Ia afferents onto multiple motor neurons** to get the force. This is just reminding you that nothing's simple: **you need both convergence and divergence at these synaptic relay stations**."
+},
+{
+"h": "Modulation of the myotatic reflex (slides 52-53)",
+"t": "If you've ever played with the knee jerk, you might be aware that **if you concentrate, you can prevent it from happening**: you have **some conscious control over the reflex**, even though it's a reflex response. **The reflex itself can be demonstrated in animals whose spinal cord has been cut, so we know it's a reflex**; on the other hand, we can prevent it, so it's not totally autonomous."
+},
+{
+"h": "Modulation of the myotatic reflex (slides 52-53)",
+"t": "These ideas were developed by **Sherrington**, who gave the names to all these things and was one of the first winners of the Nobel Prize in Physiology or Medicine, back in 1906, more than 100 years ago. [The 1906 date is as spoken; it is a passing detail.] **The muscle activated by the stimulus is called the homonymous muscle; muscles that act together with it are called synergistic muscles; and, as we showed, the antagonistic muscle is inhibited**. What's important is that **there are descending inputs, your conscious thought for example, that make contacts on these spinal synapses and can either enhance or inhibit the reflex**."
+},
+{
+"h": "Modulation of the myotatic reflex (slides 52-53)",
+"t": "Here's a cartoon of that: the afferent from the muscle spindle comes into the spinal cord and comes back out to activate the muscle, and **there are different sites, 1, 2 and 3, where modulation could occur**. Here's an example: **if the reflex inputs come in but are not strong enough to reach threshold, increasing the tonic input from descending pathways lets them reach threshold and fire action potentials**."
+},
+{
+"h": "Modulation of the myotatic reflex (slides 52-53)",
+"t": "There's a lot more one could say about this reflex, but those are the main points: **it's a very simple circuit, monosynaptic in one pathway and disynaptic in the inhibitory pathway; it requires convergence and divergence to work; and it can be modulated by descending inputs**. Those are the important things to know at this point."
+},
+{
+"h": "Golgi tendon organ (inverse myotatic) reflex (slide 54)",
+"t": "Another reflex is the **Golgi tendon organ, or inverse myotatic, reflex**. **If you actively contract the muscle, that activates the Golgi tendon organs in the tendon at its end, and so the Ib axons**. These come in and, just like the Ia axons, synapse in the spinal cord, but **they don't synapse directly on the motor neuron that caused the contraction**. Rather, **there's an interneuron, because we want the response to be inhibitory: with active shortening, we want to inhibit it**. So you have an **inhibitory interneuron, and this pathway is disynaptic**."
+},
+{
+"h": "Golgi tendon organ (inverse myotatic) reflex (slide 54)",
+"t": "And just as in the knee jerk, **if we inhibit the homonymous muscle through this inhibitory pathway, we want to excite the opposite muscle**, so **there's an interneuron with an excitatory output**. In this reflex **each pathway is disynaptic**: one synapse here and one here in one pathway, and the same in the other. Basically, **it's a rapid reflex that is homeostatic: when you increase the tension, the response is to decrease the tension**."
+},
+{
+"h": "Flexor (withdrawal) reflex (slide 55)",
+"t": "The last of the classic reflexes is the **flexor, or withdrawal, reflex**. The two reflexes I've talked about, the myotatic reflex and the Golgi tendon organ reflex, are both simple in the sense that **the inputs and outputs are at the same segment of the spinal cord**, because the same muscle is activated as was stimulated, and they're both **ipsilateral**: the input comes in on one side, synapses on that side, and goes back out; the other side isn't involved. Same segment, ipsilateral, and of course rapid."
+},
+{
+"h": "Flexor (withdrawal) reflex (slide 55)",
+"t": "**The withdrawal reflex is the classic example of a reflex more complicated than that**. If a person steps on a sharp tack, **they immediately withdraw that leg, but as part of the reflex they also extend the other leg, and maybe even extend the other arm**. Another example: touch a hot stove, withdraw the hand, and you often extend the other hand. **We know these are reflexes because they happen too fast to be conscious**, which you can measure, and **you can test it in animals whose spinal cord has been cut at the neck: touch a tack to the paw and it still shows the reflex**."
+},
+{
+"h": "Flexor (withdrawal) reflex (slide 55)",
+"t": "So it's really a reflex, but it's more complicated in the two ways I described. **It involves more than one segment of the spinal cord**: if I step on a tack and extend the arm on the other side, I've both crossed over, so **it's no longer only ipsilateral, it has a contralateral component**, and I've gone up to different segments of the cord to reach the arm. So **it's multisegmental**. This slide, which you can look at, shows the basic circuit elements of this reflex. It's pretty complicated, and it isn't even showing the multisegmental part."
+},
+{
+"h": "Reflex responses can change depending on the task (slide 56)",
+"t": "Here's another example of the complexity of reflexes: a person given the same reflex stimulus responds differently depending on the initial conditions. A person squats with one hand on a table and the other hand holding a ring, and the experimenter pulls the ring; the person uses the other hand to keep balance. **If you measure the force in the muscle of the arm holding the table and give the perturbation at time zero, the muscle contracts with the table as a support, and we know it's reflexive because the delay is only about 50 ms, too fast to be conscious**."
+},
+{
+"h": "Reflex responses can change depending on the task (slide 56)",
+"t": "Here's what's interesting. Now give a different condition: **instead of holding the table, she's holding a cup**. She knows the stimulus is coming, but her job is to hold the cup so she doesn't spill the water. Measure the same muscle and you get something different. **Same stimulus, and both are reflexes because both happen faster than conscious action, but the muscle response is entirely different, because she was prepared differently: the descending inputs to the reflex circuit were different**. I'm not asking you to know the details of this, but you should be aware that **reflexes can be much more complicated than their simple diagrams suggest, depending on the conscious inputs to them**."
+},
+{
+"h": "Rhythmic patterns during locomotion (slides 57-58)",
+"t": "Let me talk a little about what Sherrington studied when he got into reflexes. In one series of experiments he put a cat on a treadmill and had it walk as the treadmill moved. Then he **cut the spinal cord**, about in the middle, and put the cat back on the treadmill. His first interesting finding was that **even though the spinal cord was cut, so the cat had no conscious awareness of the stimulus, it walked with its hind legs, and the left and right legs alternated**. So **there is something in the spinal cord circuit below the cut that can organize the movement so the left and right sides alternate**. It's not a conscious thought; **it's worked out by the circuitry in the spinal cord**, part of the reflex circuitry that is recruited for this."
+},
+{
+"h": "Rhythmic patterns during locomotion (slides 57-58)",
+"t": "In another series of experiments, **instead of cutting the spinal cord he cut in the brainstem, below the cortex**. The animal still has no conscious awareness of what's going on in its body, but much more of the nervous system, from the brainstem down, is still intact. When the treadmill moves, **all four legs move in coordination**, and not only that: **as you increase the speed of the treadmill, the animal's gait changes**. At very slow speed it walks, with the left and right legs moving in a coordinated pattern, and as the speed increases the stepping pattern changes but stays coordinated. Since this is all below the cortex and the animal isn't conscious of it, **there must be circuits in the spinal cord that can carry out all of this coordination and transformation**. [Slide 58: the change in coordination with increasing speed is probably controlled at the spinal cord level, since the same changes occur in decerebrate animals when the treadmill speeds up. He did not discuss the slide's electrical stimulation of the mesencephalic locomotor region.]"
+},
+{
+"h": "Scratching reflex (slides 59-60)",
+"t": "One elaboration of this idea is the **scratching reflex**. A dog will lift its paw and scratch: irritate its skin and the animal reaches its paw up to scratch. **If you cut the dog's spinal cord, it will still carry out this reflex**. What's interesting is that **the response isn't just a movement, it's a coordinated movement, an oscillation: the stimulation causes an oscillating response**. And it **stays localized**: **irritate a different part of the skin and the animal moves its leg to the new location, even though it has no conscious awareness of where the stimulus is**. Finally, **if you amputate the lower half of that limb, it still moves the limb in the air in a coordinated oscillation, even though it's no longer scratching anything**. So there are many interesting complications of these reflexes, **all involving complex circuits localized in the spinal cord**."
+},
+{
+"h": "Rhythmic pattern generators (slide 61)",
+"t": "This is a cartoon, and **I don't want you to even think about it in detail**, but you can make circuit diagrams with these neurons that generate the alternating, oscillating pattern of the left and right limbs. **These circuits exist**."
+},
+{
+"h": "Rhythmic pattern generators (slide 61)",
+"t": "So rather than asking only what the brain is doing, from the top down into the spinal cord, here's an analogy I use. Suppose a computer is asked to print the letter A. One way would be for the computer to send the printer a command for each dot in the letter, maybe a hundred commands. Or you could build into the printer itself the ability to print the letter A, so all the computer sends is one command: \"print the letter A\", and the printer does the rest. It's a **division of labor**, and we think a lot of our movements are divided this way between parts of the nervous system: **the main commands come from the higher centers, but the details are worked out in the circuits of the spinal cord**. I'll leave you with that insight."
+},
+{
+"h": "Questions",
+"t": "**Student:** I have a question on slide 17 [the reflex-task slide, merged slide 56]. In both scenarios, wouldn't the response be to grab on? She grabs the table in one, and in the other she's trying not to drop the mug, so she's also grabbing."
+},
+{
+"h": "Questions",
+"t": "**Dr. Ross:** In the cup case there's no table. The thing she's holding is the cup, so she has to pre-determine what her response will be when the perturbation comes, but she doesn't know when it will happen. In the table case she also knows the perturbation is coming, but she knows she'll be able to use the table to stabilize herself, whereas with the cup she has to use internal circuitry for when the perturbation occurs."
+},
+{
+"h": "Questions",
+"t": "Any other questions? I'm glad we got some response from the Zoom audience. See you next time."
+}
+]
+}

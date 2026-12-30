@@ -862,6 +862,38 @@
        "transcriptPdf": "transcripts/intro-to-cns.pdf"
       },
       {
+       "name": "Sensory Receptors, Proprioceptors and Reflexes",
+       "practice": [
+        {
+         "id": "phys_sr_d1",
+         "title": "Depth 1",
+         "depth": 1,
+         "file": "questions/sensory-receptors-reflexes-depth-1.csv"
+        },
+        {
+         "id": "phys_sr_d2",
+         "title": "Depth 2",
+         "depth": 2,
+         "file": "questions/sensory-receptors-reflexes-depth-2.csv"
+        },
+        {
+         "id": "phys_sr_d3",
+         "title": "Depth 3",
+         "depth": 3,
+         "file": "questions/sensory-receptors-reflexes-depth-3.csv"
+        },
+        {
+         "id": "phys_srq",
+         "title": "Reflex Practice Questions",
+         "file": "questions/sensory-receptors-reflexes-practice-questions.csv"
+        }
+       ],
+       "source": "sensory-receptors-reflexes",
+       "guide": "guides/sensory-receptors-reflexes.pdf",
+       "transcript": true,
+       "transcriptPdf": "transcripts/sensory-receptors-reflexes.pdf"
+      },
+      {
        "name": "Visual System",
        "practice": [
         {

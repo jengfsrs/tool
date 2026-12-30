@@ -1,0 +1,1898 @@
+{
+"phys_sr_d1_01": {
+"s": [
+4
+],
+"p": [
+3,
+4
+],
+"q": [
+"**each individual sensation has its own pathway to the brain**",
+"**each sensation having its own separate pathway**",
+"**same basic mechanism of sending action potentials**"
+]
+},
+"phys_sr_d1_02": {
+"s": [
+5,
+6
+],
+"p": [
+6,
+5
+],
+"q": [
+"what the photoreceptors see has not changed when you switch from one to the other",
+"**our perception of something is not the same as the transduction of the initial signal**"
+]
+},
+"phys_sr_d1_03": {
+"s": [
+3
+],
+"p": [
+2
+],
+"q": [
+"**each sensation has its own basic mechanism for transducing the stimulus into an electrical signal**"
+]
+},
+"phys_sr_d1_04": {
+"s": [
+8
+],
+"p": [
+11
+],
+"q": [
+"a **cytoskeletal element is attached to the channel**",
+"when force pulls on that element, it opens the channel"
+]
+},
+"phys_sr_d1_05": {
+"s": [
+8
+],
+"p": [
+13
+],
+"q": [
+"a molecule called **Piezo2**, which transduces pressure or touch into an electrical signal",
+"under stretch its central region opens and lets ions flow through"
+]
+},
+"phys_sr_d1_06": {
+"s": [
+8
+],
+"p": [
+12
+],
+"q": [
+"**the driving force for sodium is greater**",
+"**more sodium flows in than potassium flows out, and you get a depolarization**"
+]
+},
+"phys_sr_d1_07": {
+"s": [
+9
+],
+"p": [
+14
+],
+"q": [
+"They **open in an all-or-none manner**",
+"**opens more often if the pressure is increased**"
+]
+},
+"phys_sr_d1_08": {
+"s": [
+9
+],
+"p": [
+16
+],
+"q": [
+"**the sum of the currents from all the channels on that cell**",
+"when you look at the cell as a whole you see a **graded potential**"
+]
+},
+"phys_sr_d1_09": {
+"s": [
+9,
+10
+],
+"p": [
+16,
+18
+],
+"q": [
+"**grows as the force increases**",
+"**lasts longer with a longer stimulus**",
+"**gets smaller and slower**",
+"**they can't spread very far by themselves**"
+]
+},
+"phys_sr_d1_10": {
+"s": [
+10
+],
+"p": [
+19
+],
+"q": [
+"A short distance from the receptor end of the cell there are **voltage-dependent sodium and potassium channels**",
+"**generates action potentials**"
+]
+},
+"phys_sr_d1_11": {
+"s": [
+10
+],
+"p": [
+20
+],
+"q": [
+"**The bigger, longer-lasting stimulus makes more action potentials, which persist for a longer time**",
+"**the amount of neurotransmitter released is related to the action potentials that arrive at the terminal**"
+]
+},
+"phys_sr_d1_12": {
+"s": [],
+"p": [
+62,
+63
+],
+"q": [
+"**Stochastic means not controlled in a completely deterministic way: somewhat random, but not completely random**",
+"**the stronger the stimulus, the more likely the channel is to be open at that moment**",
+"**what changes their probability of opening is voltage**",
+"**when acetylcholine binds, its chance of opening increases a lot**"
+]
+},
+"phys_sr_d1_13": {
+"s": [
+11
+],
+"p": [
+21
+],
+"q": [
+"**persists for the whole duration of the stimulus**"
+]
+},
+"phys_sr_d1_14": {
+"s": [
+11
+],
+"p": [
+23
+],
+"q": [
+"**increase the rate of rise of the pressure, the firing rate increases**",
+"when you reach a steady state it no longer fires"
+]
+},
+"phys_sr_d1_15": {
+"s": [
+12
+],
+"p": [
+24
+],
+"q": [
+"**very close to the surface of the skin**",
+"Two have their endings **deeper**"
+]
+},
+"phys_sr_d1_16": {
+"s": [
+12
+],
+"p": [
+25
+],
+"q": [
+"**the ones with corpuscular endings, Meissner's corpuscle and the Pacinian corpuscle, are rapidly adapting**",
+"**The Merkel cell and the Ruffini ending are slowly adapting**"
+]
+},
+"phys_sr_d1_17": {
+"s": [
+13
+],
+"p": [
+26
+],
+"q": [
+"**it is the most sensitive receptor**",
+"**a little less than 300 Hz the Pacinian corpuscle responds to an indentation of about 1 micron**",
+"**best frequency is lower, near 50 Hz**"
+]
+},
+"phys_sr_d1_18": {
+"s": [
+14
+],
+"p": [
+28
+],
+"q": [
+"**if you carefully dissect off the onion-like wrapping and stimulate the bare ending, the response to the same stimulus is slowly adapting**",
+"**the corpuscular, onion-like structure is what turns a slowly adapting response into a rapidly adapting one**"
+]
+},
+"phys_sr_d1_19": {
+"s": [
+11,
+12
+],
+"p": [
+21,
+25
+],
+"q": [
+"**respond only during the change in pressure, not during the steady state**",
+"**the ones with corpuscular endings, Meissner's corpuscle and the Pacinian corpuscle, are rapidly adapting**"
+]
+},
+"phys_sr_d1_20": {
+"s": [
+12,
+16,
+13
+],
+"p": [
+24,
+30,
+27,
+25
+],
+"q": [
+"Two have their endings **deeper**",
+"**Pacinian corpuscle and the Ruffini endings, each get input from a much larger area of skin**",
+"**our perception of very fine vibratory touch is dominated by the Pacinian corpuscles**",
+"**the ones with corpuscular endings, Meissner's corpuscle and the Pacinian corpuscle, are rapidly adapting**"
+]
+},
+"phys_sr_d1_21": {
+"s": [
+15
+],
+"p": [
+29
+],
+"q": [
+"**a place on the skin where you generate a receptor potential and action potentials, and a little way from that spot you get no response**",
+"That localized region is the axon's **receptive field**"
+]
+},
+"phys_sr_d1_22": {
+"s": [
+16
+],
+"p": [
+30
+],
+"q": [
+"**Merkel cells and Meissner corpuscles, have small receptive fields**"
+]
+},
+"phys_sr_d1_23": {
+"s": [
+12,
+16,
+17
+],
+"p": [
+24,
+30,
+25,
+31
+],
+"q": [
+"**very close to the surface of the skin**",
+"**Merkel cells and Meissner corpuscles, have small receptive fields**",
+"**The Merkel cell and the Ruffini ending are slowly adapting**",
+"**close to the surface give a response that matches the pattern of the Braille dots**"
+]
+},
+"phys_sr_d1_24": {
+"s": [
+20
+],
+"p": [
+34
+],
+"q": [
+"**On the fingers you can tell two points apart a couple of millimeters apart**",
+"**The lips are also pretty good, not quite as good as the fingers**"
+]
+},
+"phys_sr_d1_25": {
+"s": [
+18
+],
+"p": [
+32
+],
+"q": [
+"**your awareness of where your fingers are**",
+"**what you perceive from touch also depends on more than the touch receptors themselves**"
+]
+},
+"phys_sr_d1_26": {
+"s": [
+31
+],
+"p": [
+49
+],
+"q": [
+"**These inhibitory cross connections make the central cell unresponsive to its weak stimulus**",
+"**When an outer cell fires a lot, its inhibitory connection to the central pathway makes it harder for the central cell to fire**"
+]
+},
+"phys_sr_d1_27": {
+"s": [
+21,
+22
+],
+"p": [
+35
+],
+"q": [
+"**you have separate receptors for warm and for cold**",
+"**one receptor type increases its firing as the temperature goes up, and another increases its firing when the temperature goes down**"
+]
+},
+"phys_sr_d1_28": {
+"s": [
+21,
+22
+],
+"p": [
+36
+],
+"q": [
+"Those are mostly **perceived as pain**"
+]
+},
+"phys_sr_d1_29": {
+"s": [
+21,
+22
+],
+"p": [
+37
+],
+"q": [
+"**Both of these receptors are relatively rapidly adapting**",
+"That's their rapidly adapting character"
+]
+},
+"phys_sr_d1_30": {
+"s": [
+22,
+21
+],
+"p": [
+35,
+38,
+37
+],
+"q": [
+"**one receptor type increases its firing as the temperature goes up, and another increases its firing when the temperature goes down**",
+"**cold fibers generally send their signals to the spinal cord over small myelinated fibers, called Aδ fibers**",
+"**Both of these receptors are relatively rapidly adapting**",
+"**whereas warm fibers are generally unmyelinated fibers, called C fibers**"
+]
+},
+"phys_sr_d1_31": {
+"s": [
+23,
+24
+],
+"p": [
+39,
+40
+],
+"q": [
+"**Different TRP channels respond to different temperatures**",
+"**which ones are in the receptor determines the temperature range it responds to**",
+"This TRPV2 receptor responds to high temperatures",
+"the **VR1 receptor, responds not only to temperature but also to the chemical capsaicin**"
+]
+},
+"phys_sr_d1_32": {
+"s": [
+23,
+24
+],
+"p": [
+40
+],
+"q": [
+"the **VR1 receptor, responds not only to temperature but also to the chemical capsaicin**",
+"**That's why we perceive chili peppers as hot: they activate the same receptors as warmth**"
+]
+},
+"phys_sr_d1_33": {
+"s": [
+25
+],
+"p": [
+41
+],
+"q": [
+"Each region of skin, called a **dermatome**, has its own mapping into the spinal cord"
+]
+},
+"phys_sr_d1_34": {
+"s": [
+26,
+7
+],
+"p": [
+9,
+43
+],
+"q": [
+"**cell body in the dorsal root ganglion**",
+"**the second-order neuron crosses over to the opposite side**",
+"**ventral posterior nuclear complex of the thalamus**",
+"**the third axon goes up to the somatosensory cortex**"
+]
+},
+"phys_sr_d1_35": {
+"s": [
+26
+],
+"p": [
+42,
+43
+],
+"q": [
+"**goes up to the medulla, to the cuneate nucleus, where it makes its first synapse**",
+"a touch receptor from my left hand comes up on the left side of the cord, and one from my right hand on the right side"
+]
+},
+"phys_sr_d1_36": {
+"s": [
+27,
+28
+],
+"p": [
+44
+],
+"q": [
+"**The mechanosensory fibers from the face make their synapse not in the cuneate nucleus but in the principal nucleus of the trigeminal complex**",
+"**still ipsilateral at this point; then it crosses to the opposite side and goes up to the thalamus**"
+]
+},
+"phys_sr_d1_37": {
+"s": [
+29,
+31
+],
+"p": [
+46,
+47,
+49
+],
+"q": [
+"A bunch of axons can come together onto the same postsynaptic cell: that's **convergence**",
+"**the cortex sends signals down, and among its targets are these relay stops, both in the cuneate nucleus and in the thalamus**",
+"**it helps determine what we pay attention to**",
+"**These inhibitory cross connections make the central cell unresponsive to its weak stimulus**"
+]
+},
+"phys_sr_d1_38": {
+"s": [
+32,
+33
+],
+"p": [
+51
+],
+"q": [
+"**areas 3a and 2 get input from the proprioceptors**",
+"**The main touch receptors project to areas 3b and 1**"
+]
+},
+"phys_sr_d1_39": {
+"s": [
+34,
+35
+],
+"p": [
+52
+],
+"q": [
+"**The legs, trunk and neck map close to the medial side, the lips, tongue and face map on the lateral side, and in between we have the hands and fingers**"
+]
+},
+"phys_sr_d1_40": {
+"s": [
+34,
+35
+],
+"p": [
+53,
+54
+],
+"q": [
+"**the area of somatosensory cortex devoted to each part of the body is proportional to the number of axons that come from that body surface**",
+"**The hands and fingers are the biggest, the lips are second**"
+]
+},
+"phys_sr_d1_41": {
+"s": [
+36
+],
+"p": [
+55
+],
+"q": [
+"**cells at different depths have receptive fields close to each other**"
+]
+},
+"phys_sr_d1_42": {
+"s": [
+37
+],
+"p": [
+56
+],
+"q": [
+"**with time the area was still completely mapped, but from the four remaining fingers**",
+"**the maps can change a little with experience**"
+]
+},
+"phys_sr_d1_43": {
+"s": [
+39
+],
+"p": [
+60
+],
+"q": [
+"**some cells respond to stroking in one direction but not the other**",
+"These are **direction-sensitive neurons**"
+]
+},
+"phys_sr_d1_44": {
+"s": [
+38
+],
+"p": [
+58
+],
+"q": [
+"**in area 3b, close to the central sulcus, just as at the periphery, any one cell responds to only a small area of skin: it has a small receptive field**",
+"**area 1 or area 2, cells respond to a much larger area**"
+]
+},
+"phys_sr_d1_45": {
+"s": [
+33,
+38
+],
+"p": [
+51,
+59
+],
+"q": [
+"**inputs from the different kinds of receptors are combined**",
+"**except that in area 5 you begin to get cells that respond to touching either hand**",
+"**association cortex**"
+]
+},
+"phys_sr_d1_46": {
+"s": [
+41
+],
+"p": [
+65
+],
+"q": [
+"**If muscle behaved like a spring, then as you stretched it passively the tension would increase, so if you knew the length you would know the tension**",
+"**I'm not changing the length of my muscle, but I'm changing the tension**"
+]
+},
+"phys_sr_d1_47": {
+"s": [
+42,
+41
+],
+"p": [
+78,
+66,
+69
+],
+"q": [
+"**the spindle, in parallel, also shortens and lengthens**",
+"**responsible for detecting muscle length**",
+"**also innervated by motor neurons that make them contract, called gamma fibers**"
+]
+},
+"phys_sr_d1_48": {
+"s": [
+42,
+43
+],
+"p": [
+69,
+70
+],
+"q": [
+"**They don't generate much force; their purpose is to be part of the transduction mechanism of the spindle**",
+"**Inside the spindle are much tinier muscle fibers, called intrafusal muscle fibers**",
+"**What's unique about intrafusal fibers is that they have afferents that send information from the muscle back to the spinal cord**"
+]
+},
+"phys_sr_d1_49": {
+"s": [
+42,
+43
+],
+"p": [
+68
+],
+"q": [
+"**each is innervated at one place by a motor neuron called an alpha motor neuron, one per fiber**"
+]
+},
+"phys_sr_d1_50": {
+"s": [
+45,
+43
+],
+"p": [
+71,
+76
+],
+"q": [
+"**Ia afferents from the nuclear bag fibers and type II afferents from the nuclear chain fibers**",
+"**the Ia axons from the nuclear bag fibers are mostly rapidly adapting, whereas the afferents from the nuclear chain fibers are mostly slowly adapting**"
+]
+},
+"phys_sr_d1_51": {
+"s": [
+44
+],
+"p": [
+73,
+74
+],
+"q": [
+"**The thickest myelinated axons, carrying information from the nuclear bag fibers, are group I fibers**",
+"**another kind of pain fiber and the warm fibers are thin unmyelinated fibers**",
+"**velocities differ by about a factor of 100 to 1**",
+"**Slightly smaller axons come from the skin mechanoreceptors**"
+]
+},
+"phys_sr_d1_52": {
+"s": [
+46
+],
+"p": [
+79
+],
+"q": [
+"**it's found in the tendon at the end of the muscle**",
+"**They're also thick myelinated fibers**",
+"**as you increase the tension in the muscle, the firing rate increases**"
+]
+},
+"phys_sr_d1_53": {
+"s": [
+45
+],
+"p": [
+77
+],
+"q": [
+"**even though I'm not really changing the length of the muscle, but if I close my eyes I'll think I've moved my arm**",
+"it's a good stimulus for the Ia afferents"
+]
+},
+"phys_sr_d1_54": {
+"s": [
+48
+],
+"p": [
+84
+],
+"q": [
+"**spinal reflexes include some of the simplest circuits in the nervous system**",
+"**spinal reflexes, which involve just a few components, are the building blocks for more complex movements**",
+"**they're useful for diagnosing pathological conditions**"
+]
+},
+"phys_sr_d1_55": {
+"s": [
+49
+],
+"p": [
+87,
+88
+],
+"q": [
+"**One synapse excites the motor neuron of the same muscle that was stretched, which now contracts it**",
+"**monosynaptic in the excitatory pathway, disynaptic in the inhibitory pathway**"
+]
+},
+"phys_sr_d1_56": {
+"s": [
+49,
+52
+],
+"p": [
+89,
+87,
+93,
+92
+],
+"q": [
+"**restoring things to their initial condition**",
+"**At the same time, the same cell synapses onto an interneuron, and this interneuron makes an inhibitory synapse onto the motor neuron of the flexor, the opposite muscle**",
+"**there are descending inputs, your conscious thought for example, that make contacts on these spinal synapses and can either enhance or inhibit the reflex**",
+"**The reflex itself can be demonstrated in animals whose spinal cord has been cut, so we know it's a reflex**"
+]
+},
+"phys_sr_d1_57": {
+"s": [
+50,
+51
+],
+"p": [
+90
+],
+"q": [
+"**that synaptic potential is too small to reach threshold for an action potential in the motor neuron**",
+"**convergence of afferents to reach threshold**"
+]
+},
+"phys_sr_d1_58": {
+"s": [
+52,
+53
+],
+"p": [
+93
+],
+"q": [
+"**The muscle activated by the stimulus is called the homonymous muscle; muscles that act together with it are called synergistic muscles; and, as we showed, the antagonistic muscle is inhibited**"
+]
+},
+"phys_sr_d1_59": {
+"s": [
+52,
+53
+],
+"p": [
+92,
+93
+],
+"q": [
+"**The reflex itself can be demonstrated in animals whose spinal cord has been cut, so we know it's a reflex**",
+"**there are descending inputs, your conscious thought for example, that make contacts on these spinal synapses and can either enhance or inhibit the reflex**"
+]
+},
+"phys_sr_d1_60": {
+"s": [
+54
+],
+"p": [
+96,
+97
+],
+"q": [
+"**inhibitory interneuron, and this pathway is disynaptic**",
+"**each pathway is disynaptic**"
+]
+},
+"phys_sr_d1_61": {
+"s": [
+55
+],
+"p": [
+100,
+99
+],
+"q": [
+"**it's multisegmental**",
+"**they immediately withdraw that leg, but as part of the reflex they also extend the other leg, and maybe even extend the other arm**",
+"**you can test it in animals whose spinal cord has been cut at the neck: touch a tack to the paw and it still shows the reflex**",
+"**We know these are reflexes because they happen too fast to be conscious**"
+]
+},
+"phys_sr_d1_62": {
+"s": [
+57,
+58
+],
+"p": [
+103
+],
+"q": [
+"**even though the spinal cord was cut, so the cat had no conscious awareness of the stimulus, it walked with its hind legs, and the left and right legs alternated**",
+"**it's worked out by the circuitry in the spinal cord**"
+]
+},
+"phys_sr_d1_63": {
+"s": [
+57,
+58
+],
+"p": [
+104
+],
+"q": [
+"**all four legs move in coordination**",
+"**there must be circuits in the spinal cord that can carry out all of this coordination and transformation**"
+]
+},
+"phys_sr_d1_64": {
+"s": [
+59,
+60
+],
+"p": [
+105
+],
+"q": [
+"**if you amputate the lower half of that limb, it still moves the limb in the air in a coordinated oscillation, even though it's no longer scratching anything**",
+"**all involving complex circuits localized in the spinal cord**"
+]
+},
+"phys_sr_d1_65": {
+"s": [
+61
+],
+"p": [
+107
+],
+"q": [
+"**the main commands come from the higher centers, but the details are worked out in the circuits of the spinal cord**"
+]
+},
+"phys_sr_d1_66": {
+"s": [
+56
+],
+"p": [
+101
+],
+"q": [
+"**If you measure the force in the muscle of the arm holding the table and give the perturbation at time zero, the muscle contracts with the table as a support, and we know it's reflexive because the delay is only about 50 ms, too fast to be conscious**"
+]
+},
+"phys_sr_d2_01a": {
+"s": [
+10,
+9
+],
+"p": [
+18,
+20,
+19
+],
+"q": [
+"**the stronger the force, the bigger the receptor potential**",
+"**The bigger, longer-lasting stimulus makes more action potentials, which persist for a longer time**",
+"**they spread without decrement**"
+]
+},
+"phys_sr_d2_01b": {
+"s": [
+10
+],
+"p": [
+18,
+19
+],
+"q": [
+"**they can't spread very far by themselves**",
+"that's the main purpose of action potentials, to carry information without significant loss"
+]
+},
+"phys_sr_d2_02": {
+"s": [
+10
+],
+"p": [
+16,
+19,
+20
+],
+"q": [
+"**grows as the force increases**",
+"A short distance from the receptor end of the cell there are **voltage-dependent sodium and potassium channels**",
+"**they spread without decrement**",
+"**the amount of neurotransmitter released is related to the action potentials that arrive at the terminal**"
+]
+},
+"phys_sr_d2_03a": {
+"s": [
+11
+],
+"p": [
+21,
+23
+],
+"q": [
+"**respond only during the change in pressure, not during the steady state**",
+"when you reach a steady state it no longer fires"
+]
+},
+"phys_sr_d2_03b": {
+"s": [
+11,
+12
+],
+"p": [
+21,
+25,
+22
+],
+"q": [
+"**persists for the whole duration of the stimulus**",
+"**The Merkel cell and the Ruffini ending are slowly adapting**",
+"**increasing the pressure increases the number of action potentials, and they last for the whole duration of the stimulus**"
+]
+},
+"phys_sr_d2_04": {
+"s": [
+13
+],
+"p": [
+27,
+26
+],
+"q": [
+"**our perception of very fine vibratory touch is dominated by the Pacinian corpuscles**",
+"**best frequency is lower, near 50 Hz**"
+]
+},
+"phys_sr_d2_05": {
+"s": [
+14,
+13
+],
+"p": [
+28,
+26
+],
+"q": [
+"**the corpuscular, onion-like structure is what turns a slowly adapting response into a rapidly adapting one**",
+"it responds particularly well to a stimulus like a **tuning fork**"
+]
+},
+"phys_sr_d2_06a": {
+"s": [
+12,
+16
+],
+"p": [
+30,
+25
+],
+"q": [
+"**Merkel cells and Meissner corpuscles, have small receptive fields**",
+"**The Merkel cell and the Ruffini ending are slowly adapting**"
+]
+},
+"phys_sr_d2_06b": {
+"s": [
+12,
+16
+],
+"p": [
+30,
+25
+],
+"q": [
+"**Pacinian corpuscle and the Ruffini endings, each get input from a much larger area of skin**",
+"**The Merkel cell and the Ruffini ending are slowly adapting**"
+]
+},
+"phys_sr_d2_07": {
+"s": [
+17,
+16
+],
+"p": [
+31,
+30
+],
+"q": [
+"**deeper ones, the Ruffini endings and the Pacinian corpuscle, still respond (notice how well the Pacinian responds) but lose the spatial precision**",
+"**Pacinian corpuscle and the Ruffini endings, each get input from a much larger area of skin**"
+]
+},
+"phys_sr_d2_08a": {
+"s": [
+20,
+35
+],
+"p": [
+53
+],
+"q": [
+"**each finger occupies a significant part of the somatosensory cortex**",
+"**the area of somatosensory cortex devoted to each part of the body is proportional to the number of axons that come from that body surface**"
+]
+},
+"phys_sr_d2_08b": {
+"s": [
+20,
+35
+],
+"p": [
+34,
+53
+],
+"q": [
+"**The lips are also pretty good, not quite as good as the fingers**",
+"**the forearm, legs and foot, though much bigger than the fingers, map to a very small area**"
+]
+},
+"phys_sr_d2_09": {
+"s": [
+30
+],
+"p": [
+48
+],
+"q": [
+"several cells, each with its own receptive field and cell body in the dorsal root ganglion, converge onto a secondary neuron"
+]
+},
+"phys_sr_d2_10a": {
+"s": [
+22,
+21
+],
+"p": [
+35,
+36
+],
+"q": [
+"**one receptor type increases its firing as the temperature goes up, and another increases its firing when the temperature goes down**",
+"a **warm receptor starts at about 30 or 32 °C, peaks around 40 °C and dies off at 45 °C**"
+]
+},
+"phys_sr_d2_10b": {
+"s": [
+22,
+21
+],
+"p": [
+36,
+35
+],
+"q": [
+"A typical **cold fiber responds from about 5 °C up to about 36 or 37 °C**",
+"**one receptor type increases its firing as the temperature goes up, and another increases its firing when the temperature goes down**"
+]
+},
+"phys_sr_d2_11a": {
+"s": [
+24,
+4
+],
+"p": [
+40,
+4
+],
+"q": [
+"**the cool sensation from menthol comes from menthol activating the same receptors as the low-temperature receptors**",
+"**each sensation having its own separate pathway**"
+]
+},
+"phys_sr_d2_11b": {
+"s": [
+24,
+4
+],
+"p": [
+40
+],
+"q": [
+"so the receptor that normally signals warmth now signals the capsaicin",
+"**That's why we perceive chili peppers as hot: they activate the same receptors as warmth**"
+]
+},
+"phys_sr_d2_12": {
+"s": [
+44
+],
+"p": [
+75
+],
+"q": [
+"**That's why temperature can use thin unmyelinated fibers**",
+"**if I want to maintain my balance and have a good sense of where my body is, I want that information arriving rapidly and with precise timing**"
+]
+},
+"phys_sr_d2_13a": {
+"s": [
+26,
+38
+],
+"p": [
+43,
+59
+],
+"q": [
+"a touch receptor from my left hand comes up on the left side of the cord",
+"**the second-order neuron crosses over to the opposite side**",
+"**the left side of the body maps to the right side of the brain and vice versa**"
+]
+},
+"phys_sr_d2_13b": {
+"s": [
+27
+],
+"p": [
+44
+],
+"q": [
+"**The mechanosensory fibers from the face make their synapse not in the cuneate nucleus but in the principal nucleus of the trigeminal complex**",
+"**still ipsilateral at this point; then it crosses to the opposite side and goes up to the thalamus**"
+]
+},
+"phys_sr_d2_14": {
+"s": [
+29
+],
+"p": [
+47
+],
+"q": [
+"**Part of the brain's control over what you pay attention to is through these descending signals from the cortex, which act at the relay stations to prevent or enhance the passage of those signals up to the cortex**",
+"**the cortex sends signals down, and among its targets are these relay stops, both in the cuneate nucleus and in the thalamus**"
+]
+},
+"phys_sr_d2_15": {
+"s": [
+38
+],
+"p": [
+59,
+58
+],
+"q": [
+"there's **convergence in the cortex that puts together inputs from both sides**",
+"**area 1 or area 2, cells respond to a much larger area**"
+]
+},
+"phys_sr_d2_16": {
+"s": [
+39
+],
+"p": [
+60
+],
+"q": [
+"**cells that respond best to a stimulus at a certain orientation**",
+"These are **orientation-sensitive neurons**"
+]
+},
+"phys_sr_d2_17": {
+"s": [
+41,
+46
+],
+"p": [
+65,
+79
+],
+"q": [
+"**I'm not changing the length of my muscle, but I'm changing the tension**",
+"**as you increase the tension in the muscle, the firing rate increases**"
+]
+},
+"phys_sr_d2_18": {
+"s": [
+47
+],
+"p": [
+82
+],
+"q": [
+"**in active contraction the tension is focused on just a few muscle fibers directly connected to the tendon organ, whereas in passive stretch the tension is spread over all the muscle fibers, and not much tension falls on any one fiber**",
+"**there's almost no response from the Golgi tendon organ, even though the tension in the muscle is increasing**"
+]
+},
+"phys_sr_d2_19": {
+"s": [
+42,
+47
+],
+"p": [
+78,
+81,
+69
+],
+"q": [
+"**the spindle, in parallel, also shortens and lengthens**",
+"**The tension increases, so the Golgi tendon organ fires at a higher rate; the muscle gets shorter, so you don't get a response from the spindle**",
+"**also innervated by motor neurons that make them contract, called gamma fibers**"
+]
+},
+"phys_sr_d2_20a": {
+"s": [
+49
+],
+"p": [
+88
+],
+"q": [
+"**we activate the stretched muscle to make it contract, and we inhibit the antagonistic muscle, which would have opposed that action**"
+]
+},
+"phys_sr_d2_20b": {
+"s": [
+49,
+52
+],
+"p": [
+85,
+93
+],
+"q": [
+"which can be produced elsewhere too, at the elbow for example",
+"**The muscle activated by the stimulus is called the homonymous muscle; muscles that act together with it are called synergistic muscles; and, as we showed, the antagonistic muscle is inhibited**"
+]
+},
+"phys_sr_d2_21": {
+"s": [
+49
+],
+"p": [
+87,
+88
+],
+"q": [
+"**At the same time, the same cell synapses onto an interneuron, and this interneuron makes an inhibitory synapse onto the motor neuron of the flexor, the opposite muscle**",
+"**monosynaptic in the excitatory pathway, disynaptic in the inhibitory pathway**"
+]
+},
+"phys_sr_d2_22a": {
+"s": [
+50
+],
+"p": [
+90
+],
+"q": [
+"**an individual Ia axon is not capable of making that motor neuron fire**",
+"**convergence of afferents to reach threshold**"
+]
+},
+"phys_sr_d2_22b": {
+"s": [
+51
+],
+"p": [
+91
+],
+"q": [
+"**divergence of the Ia afferents onto multiple motor neurons**",
+"**activating one motor neuron is not enough to lift the leg**"
+]
+},
+"phys_sr_d2_23a": {
+"s": [
+53
+],
+"p": [
+94
+],
+"q": [
+"**if the reflex inputs come in but are not strong enough to reach threshold, increasing the tonic input from descending pathways lets them reach threshold and fire action potentials**"
+]
+},
+"phys_sr_d2_23b": {
+"s": [
+53,
+52
+],
+"p": [
+93,
+92
+],
+"q": [
+"**there are descending inputs, your conscious thought for example, that make contacts on these spinal synapses and can either enhance or inhibit the reflex**",
+"**if you concentrate, you can prevent it from happening**"
+]
+},
+"phys_sr_d2_24a": {
+"s": [
+54
+],
+"p": [
+97
+],
+"q": [
+"**if we inhibit the homonymous muscle through this inhibitory pathway, we want to excite the opposite muscle**",
+"**it's a rapid reflex that is homeostatic: when you increase the tension, the response is to decrease the tension**"
+]
+},
+"phys_sr_d2_24b": {
+"s": [
+49,
+54
+],
+"p": [
+88,
+97
+],
+"q": [
+"**monosynaptic in the excitatory pathway, disynaptic in the inhibitory pathway**",
+"**each pathway is disynaptic**"
+]
+},
+"phys_sr_d2_25": {
+"s": [
+54,
+55
+],
+"p": [
+98,
+97,
+79
+],
+"q": [
+"**the inputs and outputs are at the same segment of the spinal cord**",
+"they're both **ipsilateral**",
+"**it's a rapid reflex that is homeostatic: when you increase the tension, the response is to decrease the tension**",
+"**They're also thick myelinated fibers**"
+]
+},
+"phys_sr_d2_26": {
+"s": [
+55
+],
+"p": [
+100,
+99
+],
+"q": [
+"**it's no longer only ipsilateral, it has a contralateral component**",
+"**it's multisegmental**",
+"If a person steps on a sharp tack"
+]
+},
+"phys_sr_d2_27a": {
+"s": [
+57
+],
+"p": [
+103
+],
+"q": [
+"**there is something in the spinal cord circuit below the cut that can organize the movement so the left and right sides alternate**"
+]
+},
+"phys_sr_d2_27b": {
+"s": [
+58
+],
+"p": [
+104
+],
+"q": [
+"**there must be circuits in the spinal cord that can carry out all of this coordination and transformation**",
+"**as you increase the speed of the treadmill, the animal's gait changes**"
+]
+},
+"phys_sr_d2_28": {
+"s": [
+56
+],
+"p": [
+102
+],
+"q": [
+"**Same stimulus, and both are reflexes because both happen faster than conscious action, but the muscle response is entirely different, because she was prepared differently: the descending inputs to the reflex circuit were different**",
+"**reflexes can be much more complicated than their simple diagrams suggest, depending on the conscious inputs to them**"
+]
+},
+"phys_sr_d2_29": {
+"s": [
+60
+],
+"p": [
+105
+],
+"q": [
+"**irritate a different part of the skin and the animal moves its leg to the new location, even though it has no conscious awareness of where the stimulus is**"
+]
+},
+"phys_sr_d2_30": {
+"s": [
+13,
+16
+],
+"p": [
+26,
+30
+],
+"q": [
+"**Meissner's corpuscle is not as sensitive**",
+"**best frequency is lower, near 50 Hz**",
+"**Pacinian corpuscle and the Ruffini endings, each get input from a much larger area of skin**"
+]
+},
+"phys_sr_d3_01a": {
+"s": [
+10,
+8
+],
+"p": [
+19,
+18,
+20
+],
+"q": [
+"A short distance from the receptor end of the cell there are **voltage-dependent sodium and potassium channels**",
+"**they can't spread very far by themselves**",
+"**the amount of neurotransmitter released is related to the action potentials that arrive at the terminal**"
+]
+},
+"phys_sr_d3_01b": {
+"s": [
+9,
+10
+],
+"p": [
+16,
+18,
+20
+],
+"q": [
+"**the sum of the currents from all the channels on that cell**",
+"**the stronger the force, the bigger the receptor potential**",
+"**The bigger, longer-lasting stimulus makes more action potentials, which persist for a longer time**"
+]
+},
+"phys_sr_d3_02a": {
+"s": [
+14
+],
+"p": [
+28
+],
+"q": [
+"**if you carefully dissect off the onion-like wrapping and stimulate the bare ending, the response to the same stimulus is slowly adapting**",
+"**the corpuscular, onion-like structure is what turns a slowly adapting response into a rapidly adapting one**"
+]
+},
+"phys_sr_d3_02b": {
+"s": [
+13
+],
+"p": [
+26,
+27
+],
+"q": [
+"**a little less than 300 Hz the Pacinian corpuscle responds to an indentation of about 1 micron**",
+"**our perception of very fine vibratory touch is dominated by the Pacinian corpuscles**"
+]
+},
+"phys_sr_d3_03a": {
+"s": [
+15,
+17,
+12
+],
+"p": [
+25,
+31
+],
+"q": [
+"**the ones with corpuscular endings, Meissner's corpuscle and the Pacinian corpuscle, are rapidly adapting**",
+"**close to the surface give a response that matches the pattern of the Braille dots**"
+]
+},
+"phys_sr_d3_03b": {
+"s": [
+17,
+13
+],
+"p": [
+31,
+26
+],
+"q": [
+"**deeper ones, the Ruffini endings and the Pacinian corpuscle, still respond (notice how well the Pacinian responds) but lose the spatial precision**",
+"it responds particularly well to a stimulus like a **tuning fork**"
+]
+},
+"phys_sr_d3_04a": {
+"s": [
+31,
+20
+],
+"p": [
+49
+],
+"q": [
+"**at the first stage there are two responses with a weak response in the center, but at the next stage the center response is lost and the two remain**",
+"**part of that ability comes from lateral inhibition**"
+]
+},
+"phys_sr_d3_04b": {
+"s": [
+20,
+34,
+35
+],
+"p": [
+34,
+53
+],
+"q": [
+"**On the fingers you can tell two points apart a couple of millimeters apart**",
+"**the forearm, legs and foot, though much bigger than the fingers, map to a very small area**"
+]
+},
+"phys_sr_d3_05a": {
+"s": [
+22
+],
+"p": [
+36
+],
+"q": [
+"a **warm receptor starts at about 30 or 32 °C, peaks around 40 °C and dies off at 45 °C**",
+"Those are mostly **perceived as pain**"
+]
+},
+"phys_sr_d3_05b": {
+"s": [
+22,
+21
+],
+"p": [
+37,
+38
+],
+"q": [
+"**Both of these receptors are relatively rapidly adapting**",
+"**cold fibers generally send their signals to the spinal cord over small myelinated fibers, called Aδ fibers**"
+]
+},
+"phys_sr_d3_06a": {
+"s": [
+26,
+27
+],
+"p": [
+42,
+44
+],
+"q": [
+"**goes up to the medulla, to the cuneate nucleus, where it makes its first synapse**",
+"**The mechanosensory fibers from the face make their synapse not in the cuneate nucleus but in the principal nucleus of the trigeminal complex**"
+]
+},
+"phys_sr_d3_06b": {
+"s": [
+26,
+27
+],
+"p": [
+43,
+44
+],
+"q": [
+"**the second-order neuron crosses over to the opposite side**",
+"**still ipsilateral at this point; then it crosses to the opposite side and goes up to the thalamus**"
+]
+},
+"phys_sr_d3_07a": {
+"s": [
+38,
+33
+],
+"p": [
+59,
+51
+],
+"q": [
+"**except that in area 5 you begin to get cells that respond to touching either hand**",
+"**inputs from the different kinds of receptors are combined**"
+]
+},
+"phys_sr_d3_07b": {
+"s": [
+38,
+33
+],
+"p": [
+58,
+51
+],
+"q": [
+"**in area 3b, close to the central sulcus, just as at the periphery, any one cell responds to only a small area of skin: it has a small receptive field**",
+"**The main touch receptors project to areas 3b and 1**"
+]
+},
+"phys_sr_d3_08a": {
+"s": [
+37
+],
+"p": [
+56
+],
+"q": [
+"**with time the area was still completely mapped, but from the four remaining fingers**"
+]
+},
+"phys_sr_d3_08b": {
+"s": [
+36,
+37
+],
+"p": [
+55,
+56
+],
+"q": [
+"**cells at different depths have receptive fields close to each other**",
+"**with time the area was still completely mapped, but from the four remaining fingers**"
+]
+},
+"phys_sr_d3_09a": {
+"s": [
+47
+],
+"p": [
+81
+],
+"q": [
+"**The tension increases, so the Golgi tendon organ fires at a higher rate; the muscle gets shorter, so you don't get a response from the spindle**"
+]
+},
+"phys_sr_d3_09b": {
+"s": [
+47
+],
+"p": [
+82
+],
+"q": [
+"**there's almost no response from the Golgi tendon organ, even though the tension in the muscle is increasing**",
+"**The spindle, which responds to muscle length, fires at a higher rate as you stretch the muscle**"
+]
+},
+"phys_sr_d3_09c": {
+"s": [
+45
+],
+"p": [
+77
+],
+"q": [
+"**your perception of where your arm is will change**",
+"it's a good stimulus for the Ia afferents"
+]
+},
+"phys_sr_d3_10a": {
+"s": [
+49
+],
+"p": [
+88,
+87
+],
+"q": [
+"**monosynaptic in the excitatory pathway, disynaptic in the inhibitory pathway**",
+"**At the same time, the same cell synapses onto an interneuron, and this interneuron makes an inhibitory synapse onto the motor neuron of the flexor, the opposite muscle**"
+]
+},
+"phys_sr_d3_10b": {
+"s": [
+50,
+53
+],
+"p": [
+90
+],
+"q": [
+"**an individual Ia axon is not capable of making that motor neuron fire**",
+"**convergence of afferents to reach threshold**"
+]
+},
+"phys_sr_d3_11a": {
+"s": [
+54
+],
+"p": [
+97,
+96
+],
+"q": [
+"**there's an interneuron with an excitatory output**",
+"**inhibitory interneuron, and this pathway is disynaptic**"
+]
+},
+"phys_sr_d3_11b": {
+"s": [
+54,
+47
+],
+"p": [
+96,
+97
+],
+"q": [
+"**If you actively contract the muscle, that activates the Golgi tendon organs in the tendon at its end, and so the Ib axons**",
+"**it's a rapid reflex that is homeostatic: when you increase the tension, the response is to decrease the tension**"
+]
+},
+"phys_sr_d3_12a": {
+"s": [
+53,
+52
+],
+"p": [
+94,
+93
+],
+"q": [
+"**if the reflex inputs come in but are not strong enough to reach threshold, increasing the tonic input from descending pathways lets them reach threshold and fire action potentials**",
+"**there are descending inputs, your conscious thought for example, that make contacts on these spinal synapses and can either enhance or inhibit the reflex**"
+]
+},
+"phys_sr_d3_12b": {
+"s": [
+52
+],
+"p": [
+92,
+93
+],
+"q": [
+"**The reflex itself can be demonstrated in animals whose spinal cord has been cut, so we know it's a reflex**",
+"**there are descending inputs, your conscious thought for example, that make contacts on these spinal synapses and can either enhance or inhibit the reflex**"
+]
+},
+"phys_sr_d3_13a": {
+"s": [
+55
+],
+"p": [
+99
+],
+"q": [
+"**they immediately withdraw that leg, but as part of the reflex they also extend the other leg, and maybe even extend the other arm**"
+]
+},
+"phys_sr_d3_13b": {
+"s": [
+55
+],
+"p": [
+99,
+100
+],
+"q": [
+"**you can test it in animals whose spinal cord has been cut at the neck: touch a tack to the paw and it still shows the reflex**",
+"**it's no longer only ipsilateral, it has a contralateral component**"
+]
+},
+"phys_sr_d3_14a": {
+"s": [
+60,
+61
+],
+"p": [
+105
+],
+"q": [
+"**if you amputate the lower half of that limb, it still moves the limb in the air in a coordinated oscillation, even though it's no longer scratching anything**",
+"**all involving complex circuits localized in the spinal cord**"
+]
+},
+"phys_sr_d3_14b": {
+"s": [
+58,
+61
+],
+"p": [
+107,
+104
+],
+"q": [
+"**the main commands come from the higher centers, but the details are worked out in the circuits of the spinal cord**",
+"**there must be circuits in the spinal cord that can carry out all of this coordination and transformation**"
+]
+},
+"phys_sr_d3_15a": {
+"s": [
+56
+],
+"p": [
+101,
+102
+],
+"q": [
+"**If you measure the force in the muscle of the arm holding the table and give the perturbation at time zero, the muscle contracts with the table as a support, and we know it's reflexive because the delay is only about 50 ms, too fast to be conscious**",
+"**Same stimulus, and both are reflexes because both happen faster than conscious action, but the muscle response is entirely different, because she was prepared differently: the descending inputs to the reflex circuit were different**"
+]
+},
+"phys_sr_d3_15b": {
+"s": [
+56
+],
+"p": [
+109,
+102
+],
+"q": [
+"she has to pre-determine what her response will be when the perturbation comes, but she doesn't know when it will happen",
+"**Same stimulus, and both are reflexes because both happen faster than conscious action, but the muscle response is entirely different, because she was prepared differently: the descending inputs to the reflex circuit were different**"
+]
+},
+"phys_sr_d3_16a": {
+"s": [
+41
+],
+"p": [
+65
+],
+"q": [
+"**I'm not changing the length of my muscle, but I'm changing the tension**",
+"**That's the basic reason it's useful to have one receptor for muscle length and another for muscle tension**"
+]
+},
+"phys_sr_d3_16b": {
+"s": [
+41
+],
+"p": [
+65
+],
+"q": [
+"**If muscle behaved like a spring, then as you stretched it passively the tension would increase, so if you knew the length you would know the tension**"
+]
+},
+"phys_srq_01": {
+"s": [
+55
+],
+"p": [
+99,
+100
+],
+"q": [
+"**they immediately withdraw that leg, but as part of the reflex they also extend the other leg, and maybe even extend the other arm**",
+"**you can test it in animals whose spinal cord has been cut at the neck: touch a tack to the paw and it still shows the reflex**",
+"**it's no longer only ipsilateral, it has a contralateral component**"
+]
+},
+"phys_srq_02": {
+"s": [
+49,
+52
+],
+"p": [
+89,
+88,
+93
+],
+"q": [
+"**restoring things to their initial condition**",
+"**monosynaptic in the excitatory pathway, disynaptic in the inhibitory pathway**",
+"**there are descending inputs, your conscious thought for example, that make contacts on these spinal synapses and can either enhance or inhibit the reflex**"
+]
+}
+}
